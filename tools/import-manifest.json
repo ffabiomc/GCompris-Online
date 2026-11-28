@@ -614,6 +614,66 @@
       "options": {
         "type": "primes"
       }
+    },
+    {
+      "id": "gletters",
+      "engine": "gletters",
+      "options": {
+        "mode": "letter",
+        "wordlists": "activities/gletters/resource/"
+      },
+      "assets": [
+        {
+          "from": "src/activities/gletters/resource",
+          "to": "activities/gletters/resource"
+        }
+      ]
+    },
+    {
+      "id": "wordsgame",
+      "engine": "gletters",
+      "options": {
+        "mode": "word",
+        "wordlists": "activities/wordsgame/resource/"
+      },
+      "assets": [
+        {
+          "from": "src/activities/wordsgame/resource",
+          "to": "activities/wordsgame/resource"
+        }
+      ]
+    },
+    {
+      "id": "smallnumbers",
+      "engine": "gletters",
+      "evalData": true,
+      "options": {
+        "mode": "letter",
+        "falling": "dice",
+        "background": "activities/smallnumbers/resource/background.svg"
+      },
+      "assets": [
+        {
+          "from": "src/activities/smallnumbers/resource",
+          "to": "activities/smallnumbers/resource"
+        }
+      ]
+    },
+    {
+      "id": "smallnumbers2",
+      "engine": "gletters",
+      "evalData": true,
+      "options": {
+        "mode": "letter",
+        "falling": "domino",
+        "background": "activities/smallnumbers2/resource/background.svg"
+      },
+      "assets": [
+        {
+          "from": "src/activities/smallnumbers2/resource",
+          "to": "activities/smallnumbers2/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -801,6 +861,26 @@
     "gnumchTroggle": {
       "ctx": "WarnMonster",
       "msgid": "Be careful, a troggle!"
+    },
+    "uppercaseOnly": {
+      "ctx": "ActivityConfig",
+      "msgid": "Uppercase only mode"
+    },
+    "arabicNumbers": {
+      "ctx": "ActivityConfig",
+      "msgid": "Arabic numbers"
+    },
+    "romanNumbers": {
+      "ctx": "ActivityConfig",
+      "msgid": "Roman numbers"
+    },
+    "images": {
+      "ctx": "ActivityConfig",
+      "msgid": "Images"
+    },
+    "dominoRepresentation": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select Domino Representation"
     }
   },
   "voices": [

@@ -8418,6 +8418,391 @@
     ]
   },
   {
+    "file": "activities/gletters/gletters.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ar.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Zayed Al-Saidi"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ast.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-be.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Antoś Vaclaŭski"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-bg.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-br.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ca.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Antoni Bella Pérez"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ca@valencia.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Antoni Bella Pérez"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-cs.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-da.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-de.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-el.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-en_GB.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-es.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-et.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-eu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Iñigo Salvador Azurmendi"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-fa.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-fi.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-fr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ga.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-gd.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-gl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-gu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-he.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-hr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Igor Dobrača"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-hu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-it.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Paolo Gibellini"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ka.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-kn.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Priya C H and Praveen Kumar"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-lt.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-lv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Toms Trasūns"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-mk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ml.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Aiswarya Kaitheri Kandoth"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-nb.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-nl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-nn.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-pl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-pt_BR.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 André Marcelo Alvarenga"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ro.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ru.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-sk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-sl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-so.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-sq.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Besnik Bleta"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-sr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-sr@latin.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-sv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-ta.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-tr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Emir SARI"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-uk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/default-vi.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/upper-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/gletters/resource/upper-gd.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
     "file": "activities/gnumch-equality/gnumch-equality.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -12089,6 +12474,455 @@
       "2008 Bruno Coudoin"
     ],
     "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/smallnumbers/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/default-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice0.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice7.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice8.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/resource/dice9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers/smallnumbers.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers2/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers2/resource/default-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/smallnumbers2/smallnumbers2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/README",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Holger Kaelberer"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ],
+    "comment": "based on http://openclipart.org/detail/16504/castle-by-ibinbin"
+  },
+  {
+    "file": "activities/wordsgame/resource/default-af.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 friedelwolff"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ar.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Zayed Al-Saidi"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ast.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2010 Xandru Armesto"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-be.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Antoś Vaclaŭski"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-bg.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-br.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Envel Kervoas"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ca.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Antoni Bella Pérez"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ca@valencia.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-cs.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 Marek Černocký"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-da.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-de.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-el.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-en_GB.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-eo.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Jacob Nordfalk"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-es.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-et.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Tõnis Piirits"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-eu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-fi.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-fr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ga.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Séamus Ó Briain"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-gd.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 gunchleoc"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-gl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2010 Gonçalo Cordeiro"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-he.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-hr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Igor Dobrača"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-hu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-id.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-it.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Paolo Gibellini"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-lt.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-lv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Toms Trasūns"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-mk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ml.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Aiswarya Kaitheri Kandoth"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-nb.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-nl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-nn.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-pt.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-pt_BR.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 André Marcelo Alvarenga"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ro.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-ru.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-sk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-sl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-sq.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Besnik Bleta"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-sv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 yeager"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-tr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Emir SARI"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/resource/default-uk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Yuri Chornoivan"
+    ]
+  },
+  {
+    "file": "activities/wordsgame/wordsgame.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
   },
   {
     "file": "core/resource/bar_activity_config.svg",

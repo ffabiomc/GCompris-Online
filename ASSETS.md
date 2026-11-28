@@ -2435,6 +2435,61 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/geography/resource/southernafrica/uganda.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geography/resource/southernafrica/zambia.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geography/resource/southernafrica/zimbabwe.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/gletters/gletters.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/gletters/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/gletters/resource/default-ar.json` | CC0-1.0 | 2023 Zayed Al-Saidi |
+| `activities/gletters/resource/default-ast.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-be.json` | CC0-1.0 | 2016 Antoś Vaclaŭski |
+| `activities/gletters/resource/default-bg.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-br.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-ca.json` | CC0-1.0 | 2015 Antoni Bella Pérez |
+| `activities/gletters/resource/default-ca@valencia.json` | CC0-1.0 | 2015 Antoni Bella Pérez |
+| `activities/gletters/resource/default-cs.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-da.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-de.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-el.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-en.json` | CC0-1.0 | 2015 Bruno Coudoin |
+| `activities/gletters/resource/default-en_GB.json` | CC0-1.0 | 2021 Johnny Jazeix |
+| `activities/gletters/resource/default-es.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-et.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-eu.json` | CC0-1.0 | 2023 Iñigo Salvador Azurmendi |
+| `activities/gletters/resource/default-fa.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-fi.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-fr.json` | CC0-1.0 | 2013 Bruno Coudoin |
+| `activities/gletters/resource/default-ga.json` | CC0-1.0 | 2018 Johnny Jazeix |
+| `activities/gletters/resource/default-gd.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-gl.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-gu.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-he.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-hr.json` | CC0-1.0 | 2023 Igor Dobrača |
+| `activities/gletters/resource/default-hu.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-it.json` | CC0-1.0 | 2015 Paolo Gibellini |
+| `activities/gletters/resource/default-ka.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-kn.json` | CC0-1.0 | 2024 Priya C H and Praveen Kumar |
+| `activities/gletters/resource/default-lt.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
+| `activities/gletters/resource/default-mk.json` | CC0-1.0 | 2019 Johnny Jazeix |
+| `activities/gletters/resource/default-ml.json` | CC0-1.0 | 2020 Aiswarya Kaitheri Kandoth |
+| `activities/gletters/resource/default-nb.json` | CC0-1.0 | 2015 Bruno Coudoin |
+| `activities/gletters/resource/default-nl.json` | CC0-1.0 | 2015 Bruno Coudoin |
+| `activities/gletters/resource/default-nn.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-pl.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-pt_BR.json` | CC0-1.0 | 2014 André Marcelo Alvarenga |
+| `activities/gletters/resource/default-ro.json` | CC0-1.0 | 2015 Bruno Coudoin |
+| `activities/gletters/resource/default-ru.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-sk.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-sl.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-so.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-sq.json` | CC0-1.0 | 2022 Besnik Bleta |
+| `activities/gletters/resource/default-sr.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-sr@latin.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-sv.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-ta.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-tr.json` | CC0-1.0 | 2023 Emir SARI |
+| `activities/gletters/resource/default-uk.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/default-vi.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/upper-en.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/gletters/resource/upper-gd.json` | CC0-1.0 | 2013 gunchleoc |
 | `activities/gnumch-equality/gnumch-equality.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/gnumch-equality/resource/diaper.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/gnumch-equality/resource/eat.wav` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
@@ -3660,6 +3715,70 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
   All the paintings are from the WebMuseum.
   As per the WebMuseum license, the paintings are released under the GPLv3 or later.
   http://www.ibiblio.org/wm/about/license.html) |
+| `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
+| `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice4.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice5.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice6.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice7.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice8.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/resource/dice9.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers/smallnumbers.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers2/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/smallnumbers2/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
+| `activities/smallnumbers2/smallnumbers2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/wordsgame/resource/README` | CC0-1.0 | 2014 Holger Kaelberer |
+| `activities/wordsgame/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet (based on http://openclipart.org/detail/16504/castle-by-ibinbin) |
+| `activities/wordsgame/resource/default-af.json` | CC0-1.0 | 2011 friedelwolff |
+| `activities/wordsgame/resource/default-ar.json` | CC0-1.0 | 2023 Zayed Al-Saidi |
+| `activities/wordsgame/resource/default-ast.json` | CC0-1.0 | 2010 Xandru Armesto |
+| `activities/wordsgame/resource/default-be.json` | CC0-1.0 | 2016 Antoś Vaclaŭski |
+| `activities/wordsgame/resource/default-bg.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-br.json` | CC0-1.0 | 2019 Envel Kervoas |
+| `activities/wordsgame/resource/default-ca.json` | CC0-1.0 | 2015 Antoni Bella Pérez |
+| `activities/wordsgame/resource/default-ca@valencia.json` | CC0-1.0 | 2020 Johnny Jazeix |
+| `activities/wordsgame/resource/default-cs.json` | CC0-1.0 | 2011 Marek Černocký |
+| `activities/wordsgame/resource/default-da.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-de.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-el.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-en.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-en_GB.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-eo.json` | CC0-1.0 | 2007 Jacob Nordfalk |
+| `activities/wordsgame/resource/default-es.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-et.json` | CC0-1.0 | 2021 Tõnis Piirits |
+| `activities/wordsgame/resource/default-eu.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-fi.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-fr.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-ga.json` | CC0-1.0 | 2018 Séamus Ó Briain |
+| `activities/wordsgame/resource/default-gd.json` | CC0-1.0 | 2013 gunchleoc |
+| `activities/wordsgame/resource/default-gl.json` | CC0-1.0 | 2010 Gonçalo Cordeiro |
+| `activities/wordsgame/resource/default-he.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-hr.json` | CC0-1.0 | 2024 Igor Dobrača |
+| `activities/wordsgame/resource/default-hu.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-id.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-it.json` | CC0-1.0 | 2015 Paolo Gibellini |
+| `activities/wordsgame/resource/default-lt.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
+| `activities/wordsgame/resource/default-mk.json` | CC0-1.0 | 2019 Johnny Jazeix |
+| `activities/wordsgame/resource/default-ml.json` | CC0-1.0 | 2020 Aiswarya Kaitheri Kandoth |
+| `activities/wordsgame/resource/default-nb.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-nl.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-nn.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-pt.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-pt_BR.json` | CC0-1.0 | 2014 André Marcelo Alvarenga |
+| `activities/wordsgame/resource/default-ro.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-ru.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-sk.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-sl.json` | CC0-1.0 | 2007 Bruno Coudoin |
+| `activities/wordsgame/resource/default-sq.json` | CC0-1.0 | 2021 Besnik Bleta |
+| `activities/wordsgame/resource/default-sv.json` | CC0-1.0 | 2011 yeager |
+| `activities/wordsgame/resource/default-tr.json` | CC0-1.0 | 2023 Emir SARI |
+| `activities/wordsgame/resource/default-uk.json` | CC0-1.0 | 2014 Yuri Chornoivan |
+| `activities/wordsgame/wordsgame.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `core/resource/bar_activity_config.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_exit.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_help.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

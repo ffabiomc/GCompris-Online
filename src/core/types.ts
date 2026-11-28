@@ -99,6 +99,8 @@ export interface ActivityInstance {
   setLevel(index: number): void;
   /** Number of levels (flattened datasets). */
   readonly levelCount: number;
+  /** Resolves once levels are known, for activities that load them (wordlists). */
+  ready?: Promise<void>;
   /** Keyboard input routed by the shell. Return true if handled. */
   onKey?(e: KeyboardEvent): boolean;
   /** Settings changed in the config dialog. */
