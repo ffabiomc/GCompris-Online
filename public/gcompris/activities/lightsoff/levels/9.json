@@ -1,0 +1,97 @@
+{
+  "objective": {
+    "en": "9×9 grids, Very Difficult.",
+    "ar": "شَبَكَة (9×9)، صعبة جدًا.",
+    "az": "9×9 tor, Çox çətin.",
+    "be": "Табліцы 9x9, вельмі складана.",
+    "bg": "9×9 клетки, много трудно.",
+    "br": "Kaelioù 9x9, diaes-kenañ.",
+    "ca": "9x9 quadrícules. Molt difícil.",
+    "ca@valencia": "9x9 quadrícules. Molt difícil.",
+    "cs": "Mřížky 9*9, velmi těžké.",
+    "de": "9×9-Raster, sehr schwierig.",
+    "el": "Πλέγμα 9×9 - Πολύ δύσκολο.",
+    "eo": "9×9 kradoj, Tre Malfacila.",
+    "es": "Cuadrículas de 9×9, muy difícil.",
+    "et": "9*9 ruudustik, väga raske.",
+    "eu": "9×9ko saretak, oso zaila.",
+    "fa": "شبکه(توری) ۹در۹، خیلی سخت.",
+    "fi": "9 × 9 ruudukot, hyvin vaikea.",
+    "fr": "Grilles 9 × 9, très difficiles.",
+    "ga": "greillí 9×9, An-deacair.",
+    "gl": "Grades de 9×9, moi difícil.",
+    "gu": "9×9 ગ્રીડ, ખૂબ મુશ્કેલ.",
+    "he": "רשת של 9 על 9, קשה מאוד.",
+    "hr": "Mreža 9x9, vrlo teško.",
+    "hu": "9x9-es rács, Nagyon nehéz.",
+    "id": "Kisi 9 × 9, Sangat Sulit.",
+    "it": "Griglie 9x9, molto difficile.",
+    "ka": "9×9 ბადეები, ძალიან ძნელი.",
+    "kn": "9×9 ಗ್ರಿಡ್ ಗಳು, ಬಹಳ  ಕಷ್ಟ.",
+    "lt": "81 (9×9) langas, labai sudėtinga.",
+    "lv": "9×9 režģi, ļoti grūti.",
+    "mk": "9 × 9 мрежи, многу тешко.",
+    "ml": "9×9 ഗ്രിഡുകൾ, വളരെ കടുപ്പം.",
+    "nl": "6x6 rasters, erg moeilijk.",
+    "nn": "9 × 9-rutenett (veldig vanskeleg)",
+    "pl": "Siatki 9×9, bardzo trudne.",
+    "pt": "Grelhas 9×9, Muito Difícil.",
+    "pt_BR": "Grade de 9×9, muito difícil.",
+    "ro": "Grile de 9×9 ⟶ foarte dificil",
+    "ru": "Сетки 9х9, очень сложно.",
+    "sa": "९×९ जालम्, अतीव कठिनम्।",
+    "sk": "Mriežka 9×9, veľmi náročné.",
+    "sl": "Mreže 9*9. Zelo težko.",
+    "sq": "Rrjeta 9x9, Shumë e Vështirë.",
+    "sv": "9 x 9 rutnät. Mycket svårt.",
+    "sw": "Gridi 9×9, Ngumu Sana.",
+    "ta": "9×9 கட்டங்கள், மிகவும் கடினமானது.",
+    "tr": "9 × 9 ızgara, çok zor.",
+    "uk": "Дошка 9⨯9, дуже складна.",
+    "zh_CN": "9×9 网格，非常困难。",
+    "zh_TW": "9×9 格，非常困難。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    },
+    {
+      "size": 9,
+      "dynamic": true
+    }
+  ]
+}

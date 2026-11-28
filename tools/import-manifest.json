@@ -1623,6 +1623,21 @@
       ]
     },
     {
+      "id": "lightsoff",
+      "engine": "lightsoff",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/lightsoff/resource",
+          "to": "activities/lightsoff/resource"
+        },
+        {
+          "from": "src/activities/ballcatch/resource/tux.svg",
+          "to": "activities/ballcatch/resource/tux.svg"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,

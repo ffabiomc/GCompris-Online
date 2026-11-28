@@ -1,0 +1,97 @@
+{
+  "objective": {
+    "en": "7×7 grids, Very Difficult.",
+    "ar": "شَبَكَة (7×7)، صعبة جدًا.",
+    "az": "7×7 tor, Çox çətin.",
+    "be": "Табліцы 7x7, вельмі складана.",
+    "bg": "7×7 клетки, много трудно.",
+    "br": "Kaelioù 7z7,  diaes-kenañ.",
+    "ca": "7x7 quadrícules. Molt difícil.",
+    "ca@valencia": "7x7 quadrícules. Molt difícil.",
+    "cs": "Mřížky 7*7, velmi těžké.",
+    "de": "7×7-Raster, sehr schwierig.",
+    "el": "Πλέγμα 7×7 - Πολύ δύσκολο.",
+    "eo": "7×7 kradoj, Tre Malfacila.",
+    "es": "Cuadrículas de 7×7, muy difícil.",
+    "et": "7*7 ruudustik, väga raske.",
+    "eu": "7×7ko saretak, oso zaila.",
+    "fa": "شبکه(توری) ۷در۷، خیلی سخت.",
+    "fi": "7 × 7 ruudukot, hyvin vaikea.",
+    "fr": "Grilles 7 × 7, très difficiles.",
+    "ga": "greillí 7×7, An-deacair.",
+    "gl": "Grades de 7×7, moi difícil.",
+    "gu": "7×7 ગ્રીડ, ખૂબ મુશ્કેલ.",
+    "he": "רשת של 7 על 7, קשה מאוד.",
+    "hr": "Mreža 7×7, vrlo teško.",
+    "hu": "7x7-es rács, Nehéz.",
+    "id": "Kisi 7 × 7, Sangat Sulit.",
+    "it": "Griglie 7x7, molto difficile.",
+    "ka": "7×7 ბადეები, ძალიან ძნელი.",
+    "kn": "7×7 ಗ್ರಿಡ್ ಗಳು, ಬಹಳ  ಕಷ್ಟ.",
+    "lt": "49 (7×7) langai, labai sudėtinga.",
+    "lv": "7×7 režģi, ļoti grūti.",
+    "mk": "7 × 7 мрежи, многу тешко.",
+    "ml": "7×7 ഗ്രിഡുകൾ, വളരെ കടുപ്പം.",
+    "nl": "6x6 rasters, erg moeilijk.",
+    "nn": "7 × 7-rutenett (veldig vanskeleg)",
+    "pl": "Siatki 7×7, bardzo trudne.",
+    "pt": "Grelhas 7×7, Muito Difícil.",
+    "pt_BR": "Grade de 7×7, muito difícil.",
+    "ro": "Grile de 7×7 ⟶ foarte dificil",
+    "ru": "Сетки 7х7, очень сложно.",
+    "sa": "७×७ जालम्, अतीव कठिनम्।",
+    "sk": "Mriežka 7×7, veľmi náročné.",
+    "sl": "Mreže 7*7. Zelo težko.",
+    "sq": "Rrjeta 7×7, Shumë e Vështirë.",
+    "sv": "7 x 7 rutnät. Mycket svårt.",
+    "sw": "Gridi 7×7, Ngumu Sana.",
+    "ta": "7×7 கட்டங்கள், மிகவும் கடினமானது.",
+    "tr": "7 × 7 ızgara, çok zor.",
+    "uk": "Дошка 7⨯7, дуже складна.",
+    "zh_CN": "7×7 网格，非常困难。",
+    "zh_TW": "7×7 格，非常困難。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    },
+    {
+      "size": 7,
+      "dynamic": true
+    }
+  ]
+}

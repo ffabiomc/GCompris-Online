@@ -1,0 +1,97 @@
+{
+  "objective": {
+    "en": "8×8 grids, Very Difficult.",
+    "ar": "شَبَكَة (8×8)، صعبة جدًا.",
+    "az": "8×8 tor, Çox çətin.",
+    "be": "Табліцы 8x8, вельмі складана.",
+    "bg": "8×8 клетки, много трудно.",
+    "br": "Kaelioù 8x8, diaes-kenañ.",
+    "ca": "8x8 quadrícules. Molt difícil.",
+    "ca@valencia": "8x8 quadrícules. Molt difícil.",
+    "cs": "Mřížky 8*8, velmi těžké.",
+    "de": "8×8-Raster, sehr schwierig.",
+    "el": "Πλέγμα 8×8 - Πολύ δύσκολο.",
+    "eo": "8×8 kradoj, Tre Malfacila.",
+    "es": "Cuadrículas de 8×8, muy difícil.",
+    "et": "8*8 ruudustik, väga raske.",
+    "eu": "8×8ko saretak, oso zaila.",
+    "fa": "شبکه(توری) ۸در۸، خیلی سخت.",
+    "fi": "8 × 8 ruudukot, hyvin vaikea.",
+    "fr": "Grilles 8 × 8, très difficiles.",
+    "ga": "greillí 8×8, An-deacair.",
+    "gl": "Grades de 8×8, moi difícil.",
+    "gu": "8×8 ગ્રીડ, ખૂબ મુશ્કેલ.",
+    "he": "רשת של 8 על 8, קשה מאוד.",
+    "hr": "Mreža 8×8, vrlo teško.",
+    "hu": "8x8-as rács, Nagyon nehéz.",
+    "id": "Kisi 8 × 8, Sangat Sulit.",
+    "it": "Griglie 8x8, molto difficile.",
+    "ka": "8×8 ბადეები, ძალიან ძნელი.",
+    "kn": "8×8 ಗ್ರಿಡ್ ಗಳು, ಬಹಳ  ಕಷ್ಟ.",
+    "lt": "64 (8×8) langai, labai sudėtinga.",
+    "lv": "8×8 režģi, ļoti grūti.",
+    "mk": "8 × 8 мрежи, многу тешко.",
+    "ml": "8×8 ഗ്രിഡുകൾ, വളരെ കടുപ്പം.",
+    "nl": "6x6 rasters, erg moeilijk.",
+    "nn": "8 × 8-rutenett (veldig vanskeleg)",
+    "pl": "Siatki 8×8, bardzo trudne.",
+    "pt": "Grelhas 8×8, Muito Difícil.",
+    "pt_BR": "Grade de 8×8, muito difícil.",
+    "ro": "Grile de 8×8 ⟶ foarte dificil",
+    "ru": "Сетки 8х8, очень сложно.",
+    "sa": "८×८ जालम्, अतीव कठिनम्।",
+    "sk": "Mriežka 8×8, veľmi náročné.",
+    "sl": "Mreže 8*8. Zelo težko.",
+    "sq": "Rrjeta 8x8, Shumë e Vështirë.",
+    "sv": "8 x 8 rutnät. Mycket svårt.",
+    "sw": "Gridi 8×8, Ngumu Sana.",
+    "ta": "8×8 கட்டங்கள், மிகவும் கடினமானது.",
+    "tr": "8 × 8 ızgara, çok zor.",
+    "uk": "Дошка 8⨯8, дуже складна.",
+    "zh_CN": "8×8 网格，非常困难。",
+    "zh_TW": "8×8 格，非常困難。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    },
+    {
+      "size": 8,
+      "dynamic": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "objective": {
+    "en": "6×6 grids, Very Difficult.",
+    "ar": "شَبَكَة (6×6)، صعبة جدًا.",
+    "az": "6×6 tor, Çox çətin.",
+    "be": "Табліцы 6x6, вельмі складана.",
+    "bg": "6×6 клетки, много трудно.",
+    "br": "Kaelioù 6x6, diaes-kenañ.",
+    "ca": "6x6 quadrícules. Molt difícil.",
+    "ca@valencia": "6x6 quadrícules. Molt difícil.",
+    "cs": "Mřížky 6*6, velmi těžké.",
+    "de": "6×6-Raster, sehr schwierig.",
+    "el": "Πλέγμα 6×6 - Πολύ δύσκολο.",
+    "eo": "6×6 kradoj, Tre Malfacila.",
+    "es": "Cuadrículas de 6×6, muy difícil.",
+    "et": "6*6 ruudustik, väga raske.",
+    "eu": "6×6ko saretak, oso zaila.",
+    "fa": "شبکه(توری)۶در۶، خیلی سخت.",
+    "fi": "6 × 6 ruudukot, hyvin vaikea.",
+    "fr": "Grilles 6 × 6, très difficiles.",
+    "ga": "greillí 6×6, An-deacair.",
+    "gl": "Grades de 6×6, moi difícil.",
+    "gu": "6×6 ગ્રીડ, ખૂબ મુશ્કેલ.",
+    "he": "רשת של 6 על 6, קשה מאוד.",
+    "hr": "Mreža 6×6, vrlo teško.",
+    "hu": "6x6-os rács, Nehéz.",
+    "id": "Kisi 6 × 6, Sangat Sulit.",
+    "it": "Griglie 6x6, molto difficile.",
+    "ka": "6×6 ბადეები, ძალიან ძნელი.",
+    "kn": "6×6 ಗ್ರಿಡ್ ಗಳು, ಬಹಳ  ಕಷ್ಟ.",
+    "lt": "36 (6×6) langai, labai sudėtinga.",
+    "lv": "6×6 režģi, ļoti grūti.",
+    "mk": "6 × 6 мрежи, многу тешко.",
+    "ml": "6×6 ഗ്രിഡുകൾ, വളരെ കടുപ്പം.",
+    "nl": "6x6 rasters, erg moeilijk.",
+    "nn": "6 × 6-rutenett (veldig vanskeleg)",
+    "pl": "Siatki 6×6, bardzo trudne.",
+    "pt": "Grelhas 6×6, Muito Difícil.",
+    "pt_BR": "Grade de 6×6, muito difícil.",
+    "ro": "Grile de 6×6 ⟶ foarte dificil",
+    "ru": "Сетки 6х6, очень сложно.",
+    "sa": "६×६ जालम्, अतीव कठिनम्।",
+    "sk": "Mriežka 6×6, veľmi náročné.",
+    "sl": "Mreže 6*6. Zelo težko.",
+    "sq": "Rrjeta 6x6, Shumë e Vështirë.",
+    "sv": "6 x 6 rutnät. Mycket svårt.",
+    "sw": "Gridi 6×6, Ngumu Sana.",
+    "ta": "6×6 கட்டங்கள், மிகவும் கடினமானது.",
+    "tr": "6 × 6 ızgara, çok zor.",
+    "uk": "Дошка 6⨯6, дуже складна.",
+    "zh_CN": "6×6 网格，非常困难。",
+    "zh_TW": "6×6 格，非常困難。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    },
+    {
+      "size": 6,
+      "dynamic": true
+    }
+  ]
+}

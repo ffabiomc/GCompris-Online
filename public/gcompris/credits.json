@@ -14794,6 +14794,41 @@
     ]
   },
   {
+    "file": "activities/lightsoff/lightsoff.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/lightsoff/resource/back.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/lightsoff/resource/grass.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/lightsoff/resource/off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/lightsoff/resource/on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/louis-braille/louis-braille.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
