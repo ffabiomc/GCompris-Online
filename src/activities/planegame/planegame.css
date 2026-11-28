@@ -1,0 +1,78 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.planegame {
+  background-position: center bottom;
+}
+
+.pg-sky {
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+}
+
+.pg-plane {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: max(80px, calc(var(--unit) * 14));
+  z-index: 3;
+  pointer-events: none;
+  will-change: translate;
+}
+
+.pg-cloud {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  background: center / contain no-repeat;
+  font-weight: bold;
+  color: #2b2b2b;
+  z-index: 2;
+  will-change: translate;
+  transition: opacity 400ms;
+}
+
+.pg-cloud.done {
+  opacity: 0;
+  scale: 1.4;
+  transition: opacity 400ms, scale 400ms;
+}
+
+.pg-hint {
+  position: absolute;
+  top: calc(var(--unit) * 1.5);
+  left: 50%;
+  translate: -50%;
+  max-width: 70%;
+  margin: 0;
+  padding: calc(var(--unit) * 0.8) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  text-align: center;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.pg-next {
+  position: absolute;
+  right: calc(var(--unit) * 1.5);
+  bottom: calc(var(--bar) * 0.15);
+  min-width: max(56px, calc(var(--unit) * 9));
+  padding: calc(var(--unit) * 0.5) calc(var(--unit) * 1.5);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  font-size: max(24px, calc(var(--unit) * 4.5));
+  font-weight: bold;
+  text-align: center;
+  z-index: 4;
+}
+
+.pg-hint[hidden],
+.pg-next[hidden] {
+  display: none;
+}

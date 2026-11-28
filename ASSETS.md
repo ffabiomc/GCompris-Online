@@ -80,6 +80,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/algebra_div/algebra_div.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_minus/algebra_minus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_plus/algebra_plus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/algorithm/resource/desert_scene.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/alphabet-sequence/alphabet-sequence.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/babymatch/babymatch.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/error.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/images/apple.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
@@ -2865,6 +2867,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/number_sequence/resource/plane2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/sapin1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/sapin2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/numbers-odd-even/numbers-odd-even.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/ordering_alphabets/ordering_alphabets.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/ordering_numbers/ordering_numbers.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/ordering_sentences/ordering_sentences.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
@@ -3925,6 +3928,10 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/path_encoding/resource/tree.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/path_encoding/resource/water.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/path_encoding_relative/path_encoding_relative.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/planegame/planegame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

@@ -35,7 +35,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `erase`, `erase_clic`, `erase_2clic`: apagar os quadradinhos que cobrem fotos de animais passando o mouse/dedo, com um clique ou dois | ✅ 3 atividades, 6 níveis |
 | `maze`, `mazeinvisible`, `mazerelative`: labirintos gerados a cada partida (4×4 a 23×23), com paredes invisíveis ou setas do ponto de vista do Tux | ✅ 3 atividades, 25 níveis |
 | `colors`, `advanced_colors`, `instruments`: encontrar o pato da cor pedida, a borboleta da cor avançada ou o instrumento pelo som | ✅ 3 atividades, 32 níveis |
-| outras ~130 atividades | a portar |
+| `planegame`, `alphabet-sequence`, `numbers-odd-even`: pilotar o helicóptero do Tux e pegar as nuvens na ordem (números, alfabeto do idioma, pares e ímpares) | ✅ 3 atividades, 12 níveis |
+| outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
 
@@ -111,6 +112,7 @@ src/
     erase/                port de erase/ (apagar para revelar; usada por 3 atividades)
     maze/                 port de maze/ (labirintos; usada por 3 atividades)
     findit/               port de colors/FindIt (encontrar o item pedido; usada por 3 atividades)
+    planegame/            port de planegame/ (helicóptero e nuvens; usada por 3 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

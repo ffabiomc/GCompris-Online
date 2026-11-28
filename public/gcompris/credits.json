@@ -532,6 +532,20 @@
     ]
   },
   {
+    "file": "activities/algorithm/resource/desert_scene.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/alphabet-sequence/alphabet-sequence.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/babymatch/babymatch.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -11526,6 +11540,13 @@
     "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
   },
   {
+    "file": "activities/numbers-odd-even/numbers-odd-even.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/ordering_alphabets/ordering_alphabets.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -13985,6 +14006,34 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/planegame/planegame.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/planegame/resource/cloud.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/planegame/resource/cloud_storm.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/planegame/resource/tuxhelico.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
     ]
   },
   {

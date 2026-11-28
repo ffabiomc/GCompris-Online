@@ -16,6 +16,7 @@
 //   erase        ← erase, erase_clic, erase_2clic
 //   maze         ← maze, mazeinvisible, mazerelative
 //   findit       ← colors, advanced_colors, instruments
+//   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -35,5 +36,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   erase: () => import("./erase/view").then((m) => m.eraseEngine),
   maze: () => import("./maze/view").then((m) => m.mazeEngine),
   findit: () => import("./findit/view").then((m) => m.finditEngine),
+  planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

@@ -838,6 +838,37 @@
           "to": "activities/instruments/resource/background.svg"
         }
       ]
+    },
+    {
+      "id": "planegame",
+      "engine": "planegame",
+      "options": {
+        "sequence": "numbers"
+      },
+      "assets": [
+        {
+          "from": "src/activities/planegame/resource",
+          "to": "activities/planegame/resource"
+        },
+        {
+          "from": "src/activities/algorithm/resource/desert_scene.svg",
+          "to": "activities/planegame/desert_scene.svg"
+        }
+      ]
+    },
+    {
+      "id": "alphabet-sequence",
+      "engine": "planegame",
+      "options": {
+        "sequence": "alphabet"
+      }
+    },
+    {
+      "id": "numbers-odd-even",
+      "engine": "planegame",
+      "options": {
+        "sequence": "oddeven"
+      }
     }
   ],
   "coreAssets": [
@@ -1076,6 +1107,26 @@
     "mazeLook": {
       "ctx": "Maze",
       "msgid": "Look at your position, then switch back to invisible mode to continue your moves"
+    },
+    "zeroTooltip": {
+      "ctx": "Sequence",
+      "msgid": "Catch the numbers starting from 0."
+    },
+    "tenTooltip": {
+      "ctx": "Sequence",
+      "msgid": "Catch the numbers starting from 10."
+    },
+    "evenTooltip": {
+      "ctx": "NumbersOddEven",
+      "msgid": "Catch the even numbers."
+    },
+    "oddTooltip": {
+      "ctx": "NumbersOddEven",
+      "msgid": "Catch the odd numbers."
+    },
+    "alphabet": {
+      "ctx": "AlphabetSequence",
+      "msgid": "a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z"
     }
   },
   "voices": [
