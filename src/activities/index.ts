@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   tens_complement ← tens_complement_find, _use, _swap, _calculate
 //   tic_tac_toe  ← tic_tac_toe, tic_tac_toe_2players
 //   click_on_letter ← click_on_letter, click_on_letter_up
 //   tangram      ← tangram, baby_tangram
@@ -58,6 +59,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  tens_complement: () => import("./tens_complement/view").then((m) => m.tensComplementEngine),
   tic_tac_toe: () => import("./tic_tac_toe/view").then((m) => m.ticTacToeEngine),
   click_on_letter: () => import("./click_on_letter/view").then((m) => m.clickOnLetterEngine),
   tangram: () => import("./tangram/view").then((m) => m.tangramEngine),

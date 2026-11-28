@@ -1,0 +1,129 @@
+{
+  "objective": {
+    "en": "2 pairs to make from 4 numbers.",
+    "ar": "ثنائيتان 2 للإنشاء من 4 أعداد.",
+    "az": "4 saydan 2 cüt yarat",
+    "be": "2 пары з 4 лікаў.",
+    "bg": "2 двойки да се направят от 4 числа.",
+    "br": "2 goublad ingal diwar 4 niverenn.",
+    "ca": "Fer 2 parells a partir de 4 nombres.",
+    "ca@valencia": "Fer 2 parells a partir de 4 nombres.",
+    "cs": "Vytvoř 2 páry ze 4 čísel.",
+    "de": "2 Paare aus 4 Zahlen machen.",
+    "el": "4 αριθμοί μοιρασμένοι ανά 2 σε παρενθέσεις.",
+    "eo": "2 paroj por fari el 4 nombroj.",
+    "es": "Forma dos parejas a partir de 4 números.",
+    "et": "Tee 2 paari 4st numbrist.",
+    "eu": "4 zenbakien artetik 2 bikote egin behar dira.",
+    "fi": "4 luvusta tehtävät 2 paria.",
+    "fr": "2 paires à faire à partir de 4 nombres.",
+    "gl": "2 parellas para facer 4 números.",
+    "gu": "4 સંખ્યાઓમાંથી 2 જોડી બનાવો.",
+    "he": "ליצור 2 זוגות מ־4 מספרים.",
+    "hr": "Napravi 2 para od 4 broja.",
+    "hu": "Négy számból legyen két pár.",
+    "id": "Untuk membuat 2 pasangan dengan 4 angka.",
+    "it": "2 coppie da creare da 4 numeri.",
+    "ka": "2 წყვილი 4 რიცხვიდან.",
+    "kn": "4 ಸಂಖ್ಯೆಗಳನ್ನು ಉಪಯೋಗಿಸಿ 2 ಜೊತೆಗಳನ್ನು ಮಾಡಿ.",
+    "lt": "2 poros iš 4 skaičių.",
+    "lv": "2 pāri no 4 skaitļiem.",
+    "ml": "4 സംഖ്യകൾകൊണ്ട് 2 ജോടികൾ ഉണ്ടാക്കുക.",
+    "nl": "2 paren om vanaf 4 getallen te maken.",
+    "nn": "2 par frå 4 tal",
+    "pl": "2 pary do stworzenia z 4 liczb.",
+    "pt": "2 pares para fazer a partir de 4 números.",
+    "pt_BR": "2 pares a partir de 4 números.",
+    "ro": "2 perechi din 4 numere.",
+    "ru": "2 пары для составления из 4 чисел. ",
+    "sa": "४ सङ्ख्याभ्यः २ युग्मानि निर्मातव्यानि।",
+    "sk": "Vytvoriť 2 páry so 4 čísel.",
+    "sl": "naredite 2 para iz 4 števil.",
+    "sq": "2 dyshe për t’u krijuar nga 4 numra.",
+    "sv": "2 par att skapa från 4 tal.",
+    "sw": "Jozi 2 za kutengeneza kutoka kwa nambari 4.",
+    "ta": "4 எண்களில் இருந்து 2 ஜோடிகளை உருவாக்கவும்.",
+    "tr": "4 sayıdan yapılacak 2 çift.",
+    "uk": "Дві пари з 4 чисел.",
+    "zh_TW": "4 個數字組成兩對。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 4
+        }
+      ]
+    }
+  ]
+}

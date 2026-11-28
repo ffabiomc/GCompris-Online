@@ -1,0 +1,83 @@
+{
+  "objective": {
+    "en": "1 pair to make from 3 numbers.",
+    "ar": "اصنع ثنائية من بين 3 أعداد.",
+    "be": "1 пара з 3 лікаў.",
+    "bg": "1 двойка да се направи от 3 числа.",
+    "br": "1 c'houblad da gaout diwar 3 niverenn.",
+    "ca": "Fer 2 parells a partir de 3 nombres.",
+    "ca@valencia": "Fer 2 parells a partir de 3 nombres.",
+    "cs": "Vytvoř 1 pár ze 3 čísel.",
+    "de": "1 Paar aus 3 Zahlen machen.",
+    "el": "3 αριθμοί, οι 2 σε παρένθεση και 1 εκτός.",
+    "eo": "1 paro farenda el 3 nombroj.",
+    "es": "Forma una pareja a partir de 3 números.",
+    "eu": "3 zenbakien artetik bikote 1 egin behar da.",
+    "fr": "1 paire à faire à partir de 3 nombres.",
+    "gl": "1 parella para facer 3 números.",
+    "gu": "3 સંખ્યાઓમાંથી 1 જોડી બનાવો.",
+    "he": "ליצור זוג מ־3 מספרים.",
+    "hr": "Napravi 1 par od 3 broja.",
+    "hu": "Három számból legyen két pár.",
+    "ia": "1par a facer ex 3 numeros.",
+    "id": "1 pasang terbuat dari 3 angka.",
+    "it": "1 coppia da creare da 3 numeri.",
+    "ka": "1 წყვილი 3 რიცხვიდან.",
+    "lt": "1 pora iš 3 skaičių.",
+    "lv": "Viens pāris no trim skaitļiem.",
+    "ml": "3 സംഖ്യകൾകൊണ്ട് 1 ജോടി ഉണ്ടാക്കുക.",
+    "nl": "1 paar om vanaf 3 getallen te maken.",
+    "nn": "1 par frå 3 tal",
+    "pl": "1 para do stworzenia z 3 liczb.",
+    "pt": "Faz 1 par a partir de 3 números.",
+    "pt_BR": "1 par a partir de 3 números.",
+    "ro": "O pereche de format din trei numere.",
+    "ru": "1 пара для составления из 3 чисел.",
+    "sa": "३ सङ्ख्याभ्यः १ युग्मं निर्मातव्यम् ।",
+    "sk": "Vytvoriť 1 pár z 3 čísel.",
+    "sl": "naredite 1 par iz 3 števil.",
+    "sq": "1 dyshe për t’u krijuar nga 3 numra.",
+    "sv": "1 par att skapa från 3 tal.",
+    "tr": "3 sayıdan yapılacak 1 çift.",
+    "uk": "1 пара з 3 чисел."
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 3
+        }
+      ]
+    }
+  ]
+}

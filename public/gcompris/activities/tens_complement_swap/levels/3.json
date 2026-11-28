@@ -1,0 +1,129 @@
+{
+  "objective": {
+    "en": "3 pairs to make from 6 numbers.",
+    "ar": "3 ثنائيات للإنشاء من 6 أعداد.",
+    "az": "6 saydan 3 cüt yarat.",
+    "be": "3 пары з 6 лікаў.",
+    "bg": "3 двойки да се направят от 6 числа.",
+    "br": "3 goublad ingal diwar 6 niverenn.",
+    "ca": "Fer 3 parells a partir de 6 nombres.",
+    "ca@valencia": "Fer 3 parells a partir de 6 nombres.",
+    "cs": "Vytvoř 3 páry ze 6 čísel.",
+    "de": "3 Paare aus 6 Zahlen machen.",
+    "el": "6 αριθμοί μοιρασμένοι ανά 2 σε παρενθέσεις.",
+    "eo": "3 paroj por fari el 6 nombroj.",
+    "es": "Forma tres parejas a partir de 6 números.",
+    "et": "Tee 3 paari 6st numbrist.",
+    "eu": "6 zenbakien artetik 3 bikote egin behar dira.",
+    "fi": "6 luvusta tehtävät 3 paria.",
+    "fr": "3 paires à faire à partir de 6 nombres.",
+    "gl": "3 parellas para facer 6 números.",
+    "gu": "6 સંખ્યાઓમાંથી 3 જોડી બનાવો.",
+    "he": "ליצור 3 זוגות מ־6 מספרים.",
+    "hr": "Napravi 3 para od 6 broja.",
+    "hu": "Hat számból legyen három pár.",
+    "id": "Untuk membuat 3 pasangan dengan 6 angka.",
+    "it": "3 coppie da creare da 6 numeri.",
+    "ka": "3 წყვილი 6 რიცხვიდან.",
+    "kn": "6 ಸಂಖ್ಯೆಗಳನ್ನು ಉಪಯೋಗಿಸಿ 3 ಜೊತೆಗಳನ್ನು ಮಾಡಿ.",
+    "lt": "2 poros iš 6 skaičių.",
+    "lv": "3 pāri no 6 skaitļiem.",
+    "ml": "6 സംഖ്യകൾകൊണ്ട് 3 ജോടികൾ ഉണ്ടാക്കുക.",
+    "nl": "3 paren om vanaf 6 getallen te maken.",
+    "nn": "3 par frå 6 tal",
+    "pl": "3 pary do stworzenia z 6 liczb.",
+    "pt": "3 pares para fazer a partir de 6 números.",
+    "pt_BR": "3 pares a partir de 6 números.",
+    "ro": "3 perechi din 6 numere.",
+    "ru": "3 пары для составления из 6 чисел.",
+    "sa": "६ सङ्ख्याभ्यः ३ युग्मानि निर्मातव्यानि।",
+    "sk": "Vytvoriť 3 páry so 6 čísel.",
+    "sl": "naredite 3 pare iz 6 števil.",
+    "sq": "3 dyshe për t’u krijuar nga 6 numra.",
+    "sv": "3 par att skapa från 6 tal.",
+    "sw": "Jozi 3 za kutengeneza kutoka kwa nambari 6.",
+    "ta": "6 எண்களில் இருந்து 3 ஜோடிகளை உருவாக்கவும்.",
+    "tr": "6 sayıdan yapılacak 3 çift.",
+    "uk": "3 пари з 6 чисел.",
+    "zh_TW": "6 個數字組成兩對。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 6
+        }
+      ]
+    }
+  ]
+}

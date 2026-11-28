@@ -1,0 +1,129 @@
+{
+  "objective": {
+    "en": "2 pairs to make from 5 numbers.",
+    "ar": "ثنائيتان 2 للإنشاء من 5 أعداد.",
+    "az": "5 saydan 2 cüt yarat.",
+    "be": "2 пары з 5 лікаў.",
+    "bg": "2 двойки да се направят от 5 числа.",
+    "br": "2 goublad ingal diwar 5 niverenn.",
+    "ca": "Fer 2 parells a partir de 5 nombres.",
+    "ca@valencia": "Fer 2 parells a partir de 5 nombres.",
+    "cs": "Vytvoř 2 páry z 5 čísel.",
+    "de": "2 Paare aus 5 Zahlen machen.",
+    "el": "5 αριθμοί μοιρασμένοι ανά 2 σε παρενθέσεις και 1 εκτός.",
+    "eo": "2 paroj farendaj el 5 nombroj.",
+    "es": "Forma dos parejas a partir de 5 números.",
+    "et": "Tee 2 paari 5st numbrist.",
+    "eu": "5 zenbakien artetik 2 bikote egin behar dira.",
+    "fi": "5 luvusta tehtävät 2 paria.",
+    "fr": "2 paires à faire à partir de 5 nombres.",
+    "gl": "2 parellas para facer 5 números.",
+    "gu": "5 સંખ્યાઓમાંથી 2 જોડી બનાવો.",
+    "he": "ליצור 2 זוגות מ־5 מספרים.",
+    "hr": "Napravi 2 para od 5 broja.",
+    "hu": "Öt számból legyen két pár.",
+    "id": "Untuk membuat 2 pasangan dengan 5 angka.",
+    "it": "2 coppie da creare da 5 numeri.",
+    "ka": "2 წყვილი 5 რიცხვიდან.",
+    "kn": "5 ಸಂಖ್ಯೆಗಳನ್ನು ಉಪಯೋಗಿಸಿ 2 ಜೊತೆಗಳನ್ನು ಮಾಡಿ.",
+    "lt": "2 poros iš 5 skaičių.",
+    "lv": "Divi pāri no pieciem skaitļiem.",
+    "ml": "5 സംഖ്യകൾകൊണ്ട് 2 ജോടികൾ ഉണ്ടാക്കുക.",
+    "nl": "2 paren om vanaf 5 getallen te maken.",
+    "nn": "2 par frå 5 tal",
+    "pl": "2 pary do stworzenia z 5 liczb.",
+    "pt": "2 pares para fazer a partir de 5 números.",
+    "pt_BR": "2 pares a partir de 5 números.",
+    "ro": "2 perechi din 5 numere.",
+    "ru": "2 пары для составления из 5 чисел.",
+    "sa": "५ सङ्ख्याभ्यः २ युग्मानि निर्मातव्यानि।",
+    "sk": "Vytvoriť 2 páry s 5 čísel.",
+    "sl": "naredite 2 para iz 5 števil.",
+    "sq": "2 dyshe për t’u krijuar nga 5 numra.",
+    "sv": "2 par att skapa från 5 tal.",
+    "sw": "Jozi 2 za kutengeneza kutoka kwa nambari 5.",
+    "ta": "5 எண்களில் இருந்து 2 ஜோடிகளை உருவாக்கவும்.",
+    "tr": "5 sayıdan yapılacak 2 çift.",
+    "uk": "Дві пари з 5 чисел.",
+    "zh_TW": "5 個數字組成兩對。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        }
+      ]
+    },
+    {
+      "values": [
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        },
+        {
+          "randomValues": true,
+          "numberOfElements": 5
+        }
+      ]
+    }
+  ]
+}

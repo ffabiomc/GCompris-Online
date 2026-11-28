@@ -1464,6 +1464,38 @@
       "options": {
         "twoPlayers": true
       }
+    },
+    {
+      "id": "tens_complement_find",
+      "engine": "tens_complement",
+      "evalData": true,
+      "options": {
+        "mode": "find"
+      }
+    },
+    {
+      "id": "tens_complement_use",
+      "engine": "tens_complement",
+      "evalData": true,
+      "options": {
+        "mode": "use"
+      }
+    },
+    {
+      "id": "tens_complement_swap",
+      "engine": "tens_complement",
+      "evalData": true,
+      "options": {
+        "mode": "swap"
+      }
+    },
+    {
+      "id": "tens_complement_calculate",
+      "engine": "tens_complement",
+      "evalData": true,
+      "options": {
+        "mode": "calculate"
+      }
     }
   ],
   "coreAssets": [
