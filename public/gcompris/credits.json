@@ -2690,6 +2690,230 @@
     ]
   },
   {
+    "file": "activities/click_on_letter/click_on_letter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/carriage.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/cloud.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/engine.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ar.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Zayed Al-Saidi"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-be.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Antos Vaclauski"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ca.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Antoni Bella Pérez"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ca@valencia.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Antoni Bella Pérez"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-cs.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Vit Pelcak"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-el.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Yannis Kaskamanidis"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-en_GB.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-es.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-et.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Tõnis Piirits"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-eu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Iñigo Salvador Azurmendi"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-fr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-hr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Igor Dobrača"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-kn.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Priya C H and Praveen Kumar"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-lt.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Mantas Kriaučiūnas"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-lv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Toms Trasūns"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ml.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Aiswarya Kaitheri Kandoth"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-pt_BR.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Frederico Guimaraes"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ro.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Horia PELLE"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ru.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Konstantin Golubev"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-sq.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Besnik Bleta"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-ta.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Prasad Ramalingam"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-tr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Emir SARI"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/levels-uk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Yuri Chornoivan"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/railway.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter/resource/smoke.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/click_on_letter_up/click_on_letter_up.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/clickanddraw/clickanddraw.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -17096,13 +17320,6 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2024 Timothée Giet"
-    ]
-  },
-  {
-    "file": "activities/wordsgame/resource/README",
-    "license": "CC0-1.0",
-    "copyright": [
-      "2014 Holger Kaelberer"
     ]
   },
   {

@@ -429,7 +429,8 @@ for (const act of manifest.activities) {
     if (fs.statSync(from).isDirectory()) {
       // Top-level files only: level folders hold Data.qml, already converted.
       for (const f of fs.readdirSync(from).sort()) {
-        if (fs.statSync(path.join(from, f)).isFile() && !f.endsWith(".qml")) copy(`${a.from}/${f}`, `${a.to}/${f}`);
+        // Not data files: QML (already converted), scripts and notes for translators.
+        if (fs.statSync(path.join(from, f)).isFile() && !/\.(qml|py)$/.test(f) && f.includes(".")) copy(`${a.from}/${f}`, `${a.to}/${f}`);
       }
     } else copy(a.from, a.to);
   }

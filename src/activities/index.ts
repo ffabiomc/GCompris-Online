@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   click_on_letter ← click_on_letter, click_on_letter_up
 //   tangram      ← tangram, baby_tangram
 //   grammar      ← grammar_analysis, grammar_classes
 //   family       ← family, family_find_relative
@@ -56,6 +57,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  click_on_letter: () => import("./click_on_letter/view").then((m) => m.clickOnLetterEngine),
   tangram: () => import("./tangram/view").then((m) => m.tangramEngine),
   grammar: () => import("./grammar/view").then((m) => m.grammarEngine),
   family: () => import("./family/view").then((m) => m.familyEngine),

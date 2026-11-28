@@ -1420,6 +1420,26 @@
           "to": "activities/tangram/resource/m-tangram"
         }
       ]
+    },
+    {
+      "id": "click_on_letter",
+      "engine": "click_on_letter",
+      "options": {
+        "upper": false
+      },
+      "assets": [
+        {
+          "from": "src/activities/click_on_letter/resource",
+          "to": "activities/click_on_letter/resource"
+        }
+      ]
+    },
+    {
+      "id": "click_on_letter_up",
+      "engine": "click_on_letter",
+      "options": {
+        "upper": true
+      }
     }
   ],
   "coreAssets": [

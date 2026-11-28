@@ -54,6 +54,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `family`, `family_find_relative`: árvore genealógica — dizer o parentesco entre "Eu" e "?", ou escolher o par de pessoas com o parentesco pedido | ✅ 2 atividades, 18 árvores |
 | `grammar_analysis`, `grammar_classes`: classes gramaticais com os símbolos Montessori — escolher a classe e marcar as palavras. Frases nos 13 idiomas do original; em português (não existe no original) usa as frases em inglês | ✅ 2 atividades |
 | `tangram`, `baby_tangram`: arrastar as peças até a sombra, girar (alça ou R) e virar (botão, duplo toque ou F); 42 figuras do tangram e 9 do tangram infantil (trem, carro, caminhão) | ✅ 2 atividades |
+| `click_on_letter`, `click_on_letter_up`: a letra é falada (ou mostrada, sem voz) e a criança toca no vagão que a tem; minúsculas e maiúsculas, níveis do idioma (português incluso, 13 níveis com acentos) | ✅ 2 atividades |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -149,6 +150,7 @@ src/
     family/               port de family/ (usada por family e family_find_relative)
     grammar/              port de grammar_analysis/ (usada por grammar_analysis e grammar_classes)
     tangram/              port de tangram/ (usada por tangram e baby_tangram)
+    click_on_letter/      port de click_on_letter/ (usada por click_on_letter e click_on_letter_up)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

@@ -379,6 +379,38 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/chronos/resource/images/tuxtree-04.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/wright_flyer_3.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/yeager_X1.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
+| `activities/click_on_letter/click_on_letter.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter/resource/carriage.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter/resource/engine.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter/resource/levels-ar.json` | CC0-1.0 | 2023 Zayed Al-Saidi |
+| `activities/click_on_letter/resource/levels-be.json` | CC0-1.0 | 2016 Antos Vaclauski |
+| `activities/click_on_letter/resource/levels-ca.json` | CC0-1.0 | 2015 Antoni Bella Pérez |
+| `activities/click_on_letter/resource/levels-ca@valencia.json` | CC0-1.0 | 2015 Antoni Bella Pérez |
+| `activities/click_on_letter/resource/levels-cs.json` | CC0-1.0 | 2023 Vit Pelcak |
+| `activities/click_on_letter/resource/levels-el.json` | CC0-1.0 | 2018 Yannis Kaskamanidis |
+| `activities/click_on_letter/resource/levels-en.json` | CC0-1.0 | 2011 Bruno Coudoin |
+| `activities/click_on_letter/resource/levels-en_GB.json` | CC0-1.0 | 2021 Johnny Jazeix |
+| `activities/click_on_letter/resource/levels-es.json` | CC0-1.0 | 2015 Bruno Coudoin |
+| `activities/click_on_letter/resource/levels-et.json` | CC0-1.0 | 2021 Tõnis Piirits |
+| `activities/click_on_letter/resource/levels-eu.json` | CC0-1.0 | 2023 Iñigo Salvador Azurmendi |
+| `activities/click_on_letter/resource/levels-fr.json` | CC0-1.0 | 2014 Bruno Coudoin |
+| `activities/click_on_letter/resource/levels-hr.json` | CC0-1.0 | 2022 Igor Dobrača |
+| `activities/click_on_letter/resource/levels-kn.json` | CC0-1.0 | 2024 Priya C H and Praveen Kumar |
+| `activities/click_on_letter/resource/levels-lt.json` | CC0-1.0 | 2015 Mantas Kriaučiūnas |
+| `activities/click_on_letter/resource/levels-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
+| `activities/click_on_letter/resource/levels-ml.json` | CC0-1.0 | 2020 Aiswarya Kaitheri Kandoth |
+| `activities/click_on_letter/resource/levels-pt_BR.json` | CC0-1.0 | 2021 Frederico Guimaraes |
+| `activities/click_on_letter/resource/levels-ro.json` | CC0-1.0 | 2018 Horia PELLE |
+| `activities/click_on_letter/resource/levels-ru.json` | CC0-1.0 | 2019 Konstantin Golubev |
+| `activities/click_on_letter/resource/levels-sq.json` | CC0-1.0 | 2022 Besnik Bleta |
+| `activities/click_on_letter/resource/levels-ta.json` | CC0-1.0 | 2024 Prasad Ramalingam |
+| `activities/click_on_letter/resource/levels-tr.json` | CC0-1.0 | 2023 Emir SARI |
+| `activities/click_on_letter/resource/levels-uk.json` | CC0-1.0 | 2022 Yuri Chornoivan |
+| `activities/click_on_letter/resource/railway.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter/resource/smoke.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/click_on_letter_up/click_on_letter_up.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/clickanddraw/clickanddraw.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/clickgame/clickgame.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/clickgame/resource/QueenAngel.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
@@ -4351,7 +4383,6 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/vertical_addition/vertical_addition.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction/vertical_subtraction.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
-| `activities/wordsgame/resource/README` | CC0-1.0 | 2014 Holger Kaelberer |
 | `activities/wordsgame/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet (based on http://openclipart.org/detail/16504/castle-by-ibinbin) |
 | `activities/wordsgame/resource/default-af.json` | CC0-1.0 | 2011 friedelwolff |
 | `activities/wordsgame/resource/default-ar.json` | CC0-1.0 | 2023 Zayed Al-Saidi |
