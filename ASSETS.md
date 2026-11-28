@@ -283,6 +283,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/categorization/resource/images/alphabets/upperX.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperY.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperZ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/checkers/checkers.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers/resource/b.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers/resource/bk.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers/resource/checkers-black.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers/resource/checkers-white.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers/resource/w.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers/resource/wk.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/checkers_2players/checkers_2players.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/chess/chess.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
 | `activities/chess/resource/background-wood.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
 | `activities/chess/resource/bb.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |

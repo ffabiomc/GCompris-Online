@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   checkers     ← checkers, checkers_2players
 //   fifteen      ← fifteen, sixteen
 //   magic_hat    ← magic-hat-minus, magic-hat-plus
 //   fractions    ← fractions_create, fractions_find
@@ -50,6 +51,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  checkers: () => import("./checkers/view").then((m) => m.checkersEngine),
   fifteen: () => import("./fifteen/view").then((m) => m.fifteenEngine),
   magic_hat: () => import("./magic_hat/view").then((m) => m.magicHatEngine),
   fractions: () => import("./fractions/view").then((m) => m.fractionsEngine),

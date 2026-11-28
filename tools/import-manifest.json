@@ -1260,6 +1260,24 @@
           "to": "activities/path_encoding/resource/arrow.svg"
         }
       ]
+    },
+    {
+      "id": "checkers",
+      "engine": "checkers",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/checkers/resource",
+          "to": "activities/checkers/resource"
+        }
+      ]
+    },
+    {
+      "id": "checkers_2players",
+      "engine": "checkers",
+      "options": {
+        "twoPlayers": true
+      }
     }
   ],
   "coreAssets": [
@@ -1738,6 +1756,14 @@
     "mhCoef": {
       "ctx": "StarsBar",
       "msgid": "%1x"
+    },
+    "ckWhiteWins": {
+      "ctx": "checkers",
+      "msgid": "White wins"
+    },
+    "ckBlackWins": {
+      "ctx": "checkers",
+      "msgid": "Black wins"
     }
   },
   "voices": [
