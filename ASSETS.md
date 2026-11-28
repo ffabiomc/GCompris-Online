@@ -3277,6 +3277,10 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/ordering_alphabets/ordering_alphabets.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/ordering_numbers/ordering_numbers.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/ordering_sentences/ordering_sentences.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/oware/oware.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/oware/resource/boardSide.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/oware/resource/seed.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/oware_2players/oware_2players.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/paintings/paintings.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/paintings/resource/image/AlbrechtDurer_a1.webp` | GPL-3.0-only | 1994-2006 Nicolas Pioch; 2008 Bruno Coudoin (
   All the paintings are from the WebMuseum.

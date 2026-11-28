@@ -57,6 +57,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `click_on_letter`, `click_on_letter_up`: a letra é falada (ou mostrada, sem voz) e a criança toca no vagão que a tem; minúsculas e maiúsculas, níveis do idioma (português incluso, 13 níveis com acentos) | ✅ 2 atividades |
 | `tic_tac_toe`, `tic_tac_toe_2players`: jogo da velha contra o Tux (5 níveis: aleatório, completa, bloqueia, estratégia) ou entre duas pessoas, com placar | ✅ 2 atividades |
 | `tens_complement_find`, `tens_complement_use`, `tens_complement_swap`, `tens_complement_calculate`: complementos de 10 — completar a + ? = 10, decompor uma adição passando pelo 10, trocar números para cada parêntese somar 10 (e calcular o total) | ✅ 4 atividades, 12 níveis |
+| `oware`, `oware_2players`: oware (awalé) contra o Tux ou entre duas pessoas — semear no sentido anti-horário, capturar casas com 2 ou 3 sementes, alimentar o adversário | ✅ 2 atividades |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -155,6 +156,7 @@ src/
     click_on_letter/      port de click_on_letter/ (usada por click_on_letter e click_on_letter_up)
     tic_tac_toe/          port de tic_tac_toe/ (usada por tic_tac_toe e tic_tac_toe_2players)
     tens_complement/      port de tens_complement_find/, _use/ e _swap/ (usada por 4 atividades)
+    oware/                port de oware/ (usada por oware e oware_2players)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

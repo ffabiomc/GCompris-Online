@@ -1496,6 +1496,24 @@
       "options": {
         "mode": "calculate"
       }
+    },
+    {
+      "id": "oware",
+      "engine": "oware",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/oware/resource",
+          "to": "activities/oware/resource"
+        }
+      ]
+    },
+    {
+      "id": "oware_2players",
+      "engine": "oware",
+      "options": {
+        "twoPlayers": true
+      }
     }
   ],
   "coreAssets": [
@@ -2009,6 +2027,10 @@
     "grEmpty": {
       "ctx": "grammar_analysis",
       "msgid": "Empty"
+    },
+    "owInvalid": {
+      "ctx": "oware",
+      "msgid": "Invalid Move!"
     }
   },
   "voices": [
