@@ -1,0 +1,250 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.lang {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.2);
+  background: center / cover no-repeat #cde;
+}
+
+.lg-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+}
+
+.lg-category {
+  margin: 0;
+  justify-self: center;
+  padding: 0.2em 0.9em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font-size: max(18px, calc(var(--unit) * 3));
+  font-weight: 700;
+}
+
+.lg-stage {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+}
+
+.lg-card {
+  justify-self: stretch;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 1);
+  container-type: size;
+}
+
+.lg-image {
+  width: min(100cqw, 75cqh, 320px);
+  height: min(100cqw, 75cqh, 320px);
+  object-fit: contain;
+  border-radius: calc(var(--unit) * 1);
+  background: rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+}
+
+.lg-image.appear {
+  animation: lg-appear 400ms ease-out;
+}
+
+@keyframes lg-appear {
+  from {
+    opacity: 0;
+    scale: 0.8;
+  }
+}
+
+.lg-word,
+.lg-hint,
+.lg-answer {
+  margin: 0;
+  padding: 0.15em 0.6em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font-size: max(22px, calc(var(--unit) * 4));
+  font-weight: 700;
+  text-align: center;
+}
+
+.lg-review {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: stretch;
+  gap: calc(var(--unit) * 1);
+  min-height: 0;
+}
+
+.lg-nav {
+  align-self: center;
+}
+
+.lg-nav,
+.lg-repeat,
+.lg-ok {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.lg-nav img,
+.lg-ok img {
+  width: max(48px, calc(var(--unit) * 8));
+}
+
+.lg-repeat {
+  position: absolute;
+  right: calc(var(--unit) * 1.2);
+  bottom: calc(var(--bar) * 1.25);
+}
+
+.lg-repeat img {
+  width: max(48px, calc(var(--unit) * 8));
+}
+
+.lg-quiz {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: calc(var(--unit) * 2);
+  min-height: 0;
+}
+
+.lg-stage.quiz3 .lg-quiz {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+
+.lg-choices {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 0.8);
+  width: min(100%, 22em);
+}
+
+.lg-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.25em 0.6em;
+  border: 3px solid transparent;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font: inherit;
+  font-size: max(17px, calc(var(--unit) * 2.8));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lg-choice img {
+  width: 2.2em;
+  height: 2.2em;
+  object-fit: contain;
+}
+
+.lg-choice span {
+  flex: 1;
+  text-align: center;
+}
+
+.lg-choice.cursor {
+  border-color: #ffd54a;
+}
+
+.lg-choice.good {
+  border-color: #3c9a3c;
+  background: #c9f0c9;
+}
+
+.lg-choice.bad {
+  border-color: #c44;
+  background: #f6caca;
+}
+
+.lg-spell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 0.8);
+  min-height: 0;
+}
+
+.lg-spell .lg-card {
+  flex: 1;
+  width: 100%;
+}
+
+.lg-hint {
+  letter-spacing: 0.15em;
+}
+
+.lg-answer-row {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+}
+
+.lg-answer {
+  min-width: 8em;
+  min-height: 1.4em;
+  border: 2px solid #4a90c8;
+}
+
+.lg-keyboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 0.4);
+}
+
+.lg-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(var(--unit) * 0.4);
+}
+
+.lg-key {
+  min-width: max(30px, calc(var(--unit) * 4.6));
+  padding: 0.1em 0.3em;
+  border: 2px solid #2a6f97;
+  border-radius: var(--radius);
+  background: #fff;
+  color: #2a6f97;
+  font: inherit;
+  font-size: max(18px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .lg-quiz {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    justify-items: center;
+  }
+
+  .lg-repeat {
+    bottom: auto;
+    top: calc(var(--unit) * 1.2);
+    right: auto;
+    left: calc(var(--unit) * 1.2);
+  }
+
+  .lg-repeat img {
+    width: 44px;
+  }
+}

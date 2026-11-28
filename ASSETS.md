@@ -3079,6 +3079,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/instruments/resource/tuba.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
 | `activities/instruments/resource/violin.ogg` | CC0-1.0 | 2023 Finnssound (extract of https://freesound.org/people/Finnssound/sounds/668450/) |
 | `activities/instruments/resource/violin.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/lang/lang.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/lang/resource/content-ar.json` | CC0-1.0 | 2021 Zayed Al-Saidi |
 | `activities/lang/resource/content-az.json` | CC0-1.0 | 2021 Kheyyam Gojayev |
 | `activities/lang/resource/content-be.json` | CC0-1.0 | 2019 Antoś Vaclaŭski |

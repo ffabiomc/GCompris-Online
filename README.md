@@ -61,6 +61,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `nine_men_morris`, `nine_men_morris_2players`: trilha (moinho) contra o Tux — com o tutorial de 5 passos — ou entre duas pessoas; colocar, mover, "voar" com 3 peças, remover peças após formar uma trilha. A IA do Tux é própria (aleatória → completa trilhas → bloqueia → minimax de 1 a 3 lances), no lugar das heurísticas do original | ✅ 2 atividades, 6 níveis |
 | `roman_numerals`: converter números romanos em arábicos e vice-versa, com as regras explicadas, teclado virtual e dica com o valor convertido | ✅ 14 níveis |
 | `hangman`: forca com as palavras ilustradas do GCompris (conjunto de amostra, 6 lições), na língua escolhida ou em inglês; a névoa sobre a imagem se dissipa a cada erro; opções de mostrar a imagem e de falar a palavra | ✅ 6 níveis |
+| `lang`: vocabulário — cada nível é uma lição de palavras ilustradas (de 12 em 12): ver e ouvir cada palavra, três questionários (imagem com palavras ilustradas, só imagem, só voz) e soletrar com dicas. Sem o menu de lições favoritas do original: as lições são os níveis | ✅ 6 lições |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -170,7 +171,7 @@ src/
     oware/                port de oware/ (usada por oware e oware_2players)
     nine_men_morris/      port de nine_men_morris/ (usada por nine_men_morris e nine_men_morris_2players)
     roman_numerals/       port de roman_numerals/
-    lang/                 conjunto de palavras do lang/ (lang_api.js), usado pela forca
+    lang/                 port de lang/ (vocabulário) e do conjunto de palavras (lang_api.js), usado também pela forca
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

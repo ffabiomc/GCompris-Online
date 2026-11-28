@@ -1592,6 +1592,11 @@
       ]
     },
     {
+      "id": "lang",
+      "engine": "lang",
+      "options": {}
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2362,6 +2367,30 @@
     "validateAnswers": {
       "ctx": "ActivityConfig",
       "msgid": "Validate answers"
+    },
+    "lgCat_color": {
+      "ctx": "Lang",
+      "msgid": "color"
+    },
+    "lgCat_number": {
+      "ctx": "Lang",
+      "msgid": "number"
+    },
+    "lgCat_bodyparts": {
+      "ctx": "Lang",
+      "msgid": "bodyparts"
+    },
+    "lgCat_people": {
+      "ctx": "Lang",
+      "msgid": "people"
+    },
+    "lgCat_animal": {
+      "ctx": "Lang",
+      "msgid": "animal"
+    },
+    "lgCat_fruit": {
+      "ctx": "Lang",
+      "msgid": "fruit"
     }
   },
   "voices": [
