@@ -22,6 +22,7 @@
 //   nine_men_morris ← nine_men_morris, nine_men_morris_2players
 //   roman_numerals ← roman_numerals
 //   hangman      ← hangman
+//   sudoku       ← sudoku
 //   tens_complement ← tens_complement_find, _use, _swap, _calculate
 //   tic_tac_toe  ← tic_tac_toe, tic_tac_toe_2players
 //   click_on_letter ← click_on_letter, click_on_letter_up
@@ -64,6 +65,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
   oware: () => import("./oware/view").then((m) => m.owareEngine),
+  sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
   hangman: () => import("./hangman/view").then((m) => m.hangmanEngine),
   roman_numerals: () => import("./roman_numerals/view").then((m) => m.romanNumeralsEngine),
   nine_men_morris: () => import("./nine_men_morris/view").then((m) => m.nineMenMorrisEngine),

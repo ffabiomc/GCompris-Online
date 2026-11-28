@@ -1,0 +1,439 @@
+{
+  "objective": {
+    "en": "Small grids using symbols.",
+    "ar": "شَبَكَة صَغِيرَة باستعمال الرموز.",
+    "az": "Simvollar istifadə olunan kiçik torlar.",
+    "be": "Малыя табліцы з сімваламі.",
+    "bg": "Малки мрежи с използване на символи.",
+    "br": "Kaelioù bihan gant arouezioù.",
+    "ca": "Quadrícules més petites usant símbols.",
+    "ca@valencia": "Quadrícules més xicotetes utilitzant símbols.",
+    "cs": "Malé mřížky se symboly.",
+    "de": "Kleine Gitter mit Symbolen.",
+    "el": "Μικρά πλέγματα με σύμβολα.",
+    "eo": "Malgrandaj kradoj uzante simbolojn.",
+    "es": "Cuadrículas pequeñas con símbolos.",
+    "et": "Väikesed ruudustikud sümbolitega.",
+    "eu": "Sareta txikiak ikurrak erabiliz.",
+    "fi": "Pienet ruudukot symbolein.",
+    "fr": "Grilles de petite taille avec symboles.",
+    "gl": "Grades pequenas usando símbolos.",
+    "gu": "પ્રતીકોનો ઉપયોગ કરીને નાની ગ્રીડ.",
+    "he": "רשת קטנה עם סמלים.",
+    "hr": "Male mreže pomoću simbola.",
+    "hu": "Kis méretű négyzet szimbólumokkal.",
+    "id": "Kotak kecil menggunakan simbol.",
+    "it": "Griglie piccole utilizzando i simboli.",
+    "ja": "記号を使った小さい表。",
+    "ka": "პატარა ბადეები სიმბოლოების გამოყენებით.",
+    "kn": "ಚಿಹ್ನೆಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಸಣ್ಣ ಗ್ರಿಡ್‌ಗಳು.",
+    "lt": "Maža lentelė, naudosime simbolius.",
+    "lv": "Mazi režģi, izmanto simbolus.",
+    "mk": "Мали мрежи со употреба на симболи.",
+    "ml": "ചിഹ്നങ്ങൾ ഉപയോഗിച്ചുള്ള ചെറിയ ഗ്രിഡുകൾ.",
+    "nl": "Kleinere rasters met gebruikt van symbolen.",
+    "nn": "Små rutenett med figurar",
+    "pl": "Małe siatki używające symboli.",
+    "pt": "Grelhas menores que usam símbolos.",
+    "pt_BR": "Grades pequenas usando símbolos.",
+    "ro": "Joacă cu grile mai mici folosind simboluri.",
+    "ru": "Маленькие сетки с использованием символов.",
+    "sa": "चिह्नानां उपयोगेन लघुजालम्।",
+    "sk": "Malé mriežky so znakmi.",
+    "sl": "Majhne mreže z uporabo simbolov.",
+    "sq": "Rrjeta të vogla që përdorin simbole.",
+    "sv": "Små rutnät med användning av symboler.",
+    "sw": "Gridi ndogo kwa kutumia alama.",
+    "ta": "சின்னங்களைப் பயன்படுத்திய சிறிய கட்டங்கள்.",
+    "tr": "Sembolleri kullanan küçük ızgaralar.",
+    "uk": "Малі дошки з використанням символів.",
+    "zh_TW": "小格子，使用符號。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "symbols": [
+        {
+          "imgName": "circle.svg",
+          "text": "A"
+        },
+        {
+          "imgName": "rectangle.svg",
+          "text": "B"
+        },
+        {
+          "imgName": "rhombus.svg",
+          "text": "C"
+        },
+        {
+          "imgName": "star.svg",
+          "text": "D"
+        },
+        {
+          "imgName": "triangle.svg",
+          "text": "E"
+        }
+      ],
+      "data": [
+        [
+          [
+            ".",
+            "C",
+            "B"
+          ],
+          [
+            ".",
+            "B",
+            "A"
+          ],
+          [
+            ".",
+            "A",
+            "C"
+          ]
+        ],
+        [
+          [
+            "C",
+            "A",
+            "B"
+          ],
+          [
+            ".",
+            ".",
+            "."
+          ],
+          [
+            "B",
+            "C",
+            "A"
+          ]
+        ],
+        [
+          [
+            "C",
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            ".",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            "A",
+            ".",
+            "C"
+          ],
+          [
+            "C",
+            ".",
+            "B"
+          ],
+          [
+            "B",
+            ".",
+            "A"
+          ]
+        ],
+        [
+          [
+            "A",
+            ".",
+            "C"
+          ],
+          [
+            "B",
+            "C",
+            "."
+          ],
+          [
+            ".",
+            "A",
+            "B"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "B",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            "A",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "B",
+            "A"
+          ],
+          [
+            "B",
+            ".",
+            "C"
+          ],
+          [
+            "A",
+            "C",
+            "."
+          ]
+        ],
+        [
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            ".",
+            "C",
+            "A"
+          ],
+          [
+            ".",
+            "A",
+            "."
+          ]
+        ]
+      ]
+    },
+    {
+      "symbols": [
+        {
+          "imgName": "circle.svg",
+          "text": "A"
+        },
+        {
+          "imgName": "rectangle.svg",
+          "text": "B"
+        },
+        {
+          "imgName": "rhombus.svg",
+          "text": "C"
+        },
+        {
+          "imgName": "star.svg",
+          "text": "D"
+        },
+        {
+          "imgName": "triangle.svg",
+          "text": "E"
+        }
+      ],
+      "data": [
+        [
+          [
+            "A",
+            ".",
+            "."
+          ],
+          [
+            "D",
+            ".",
+            "."
+          ],
+          [
+            "C",
+            "A",
+            "."
+          ]
+        ],
+        [
+          [
+            "C",
+            ".",
+            "D"
+          ],
+          [
+            ".",
+            ".",
+            "B"
+          ],
+          [
+            ".",
+            "D",
+            "C"
+          ]
+        ],
+        [
+          [
+            ".",
+            "B",
+            "D"
+          ],
+          [
+            "D",
+            ".",
+            "."
+          ],
+          [
+            "B",
+            ".",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            ".",
+            "."
+          ],
+          [
+            ".",
+            "D",
+            "A"
+          ],
+          [
+            "D",
+            ".",
+            "C"
+          ]
+        ],
+        [
+          [
+            "C",
+            ".",
+            "D"
+          ],
+          [
+            ".",
+            "C",
+            "."
+          ],
+          [
+            "B",
+            ".",
+            "C"
+          ]
+        ]
+      ]
+    },
+    {
+      "symbols": [
+        {
+          "imgName": "circle.svg",
+          "text": "A"
+        },
+        {
+          "imgName": "rectangle.svg",
+          "text": "B"
+        },
+        {
+          "imgName": "rhombus.svg",
+          "text": "C"
+        },
+        {
+          "imgName": "star.svg",
+          "text": "D"
+        },
+        {
+          "imgName": "triangle.svg",
+          "text": "E"
+        }
+      ],
+      "data": [
+        [
+          [
+            ".",
+            "A",
+            "."
+          ],
+          [
+            "A",
+            "C",
+            "."
+          ],
+          [
+            ".",
+            "B",
+            "."
+          ]
+        ],
+        [
+          [
+            "B",
+            "A",
+            "."
+          ],
+          [
+            "A",
+            "C",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "A",
+            "C"
+          ],
+          [
+            ".",
+            ".",
+            "B"
+          ],
+          [
+            "C",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            ".",
+            "C"
+          ],
+          [
+            "D",
+            ".",
+            "A"
+          ],
+          [
+            "C",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            ".",
+            "C"
+          ],
+          [
+            "D",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            "A",
+            "."
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "objective": {
+    "en": "Medium grids using symbols.",
+    "ar": "شَبَكَة متوسطة باستعمال الرموز.",
+    "az": "Simvollar istifadə olunan orta torlar.",
+    "be": "Сярэднія табліцы з сімваламі.",
+    "bg": "Средни мрежи с използване на символи.",
+    "br": "Kaelioù krenn gant arouezioù.",
+    "ca": "Quadrícules de mida mitjana usant símbols.",
+    "ca@valencia": "Quadrícules de mida mitjana utilitzant símbols.",
+    "cs": "Střední mřížky se symboly.",
+    "de": "Mittlere Gitter mit Symbolen.",
+    "el": "Μέτρια πλέγματα με σύμβολα.",
+    "eo": "Mezaj kradoj uzante simbolojn.",
+    "es": "Cuadrículas medianas con símbolos.",
+    "et": "Keskmised ruudustikud sümbolitega.",
+    "eu": "Sareta ertainak ikurrak erabiliz.",
+    "fi": "Keskikokoiset ruudukot symbolein.",
+    "fr": "Grilles de taille moyenne, avec symboles.",
+    "gl": "Grades medianas usando símbolos.",
+    "gu": "પ્રતીકોનો ઉપયોગ કરીને મધ્યમ ગ્રીડ.",
+    "he": "רשת בינונית עם סמלים.",
+    "hr": "Srednje mreže pomoću simbola.",
+    "hu": "Közepes méretű négyzet szimbólumokkal.",
+    "id": "Kotak sedang menggunakan simbol.",
+    "it": "Griglie medie utilizzando i simboli.",
+    "ja": "記号を使った中サイズの表。",
+    "ka": "საშუალო ბადეები სიმბოლოების გამოყენებით.",
+    "kn": "ಚಿಹ್ನೆಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಮಧ್ಯಮ ಗ್ರಿಡ್‌ಗಳು.",
+    "lt": "Vidutinė lentelė, naudosime simbolius.",
+    "lv": "Vidēji režģi, izmanto simbolus.",
+    "mk": "Средни мрежи со употреба на симболи.",
+    "ml": "ചിഹ്നങ്ങൾ ഉപയോഗിച്ചുള്ള ഇടത്തരം ഗ്രിഡുകൾ.",
+    "nl": "Gewone afmetingen voor rasters met gebruikt van symbolen.",
+    "nn": "Mellomstore rutenett med figurar",
+    "pl": "Średnie siatki używające symboli.",
+    "pt": "Grelhas médias que usam símbolos.",
+    "pt_BR": "Grades médias usando símbolos.",
+    "ro": "Joacă cu grile de mărime medie folosind simboluri.",
+    "ru": "Средние сетки с использованием символов.",
+    "sa": "चिह्नानां उपयोगेन मध्यमजालम्।",
+    "sk": "Stredné mriežky s číslami.",
+    "sl": "Srednje mreže z uporabo simbolov.",
+    "sq": "Rrjeta mesatare që përdorin simbole.",
+    "sv": "Medelstora rutnät med användning av symboler.",
+    "sw": "Gridi za wastani zenye waendeshaji",
+    "ta": "சின்னங்களைப் பயன்படுத்திய நடுத்தர கட்டங்கள்.",
+    "tr": "Sembolleri kullanan orta boy ızgaralar.",
+    "uk": "Середні дошки з використанням символів.",
+    "zh_TW": "中等格子，使用符號。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "symbols": [
+        {
+          "imgName": "circle.svg",
+          "text": "A"
+        },
+        {
+          "imgName": "rectangle.svg",
+          "text": "B"
+        },
+        {
+          "imgName": "rhombus.svg",
+          "text": "C"
+        },
+        {
+          "imgName": "star.svg",
+          "text": "D"
+        },
+        {
+          "imgName": "triangle.svg",
+          "text": "E"
+        }
+      ],
+      "data": [
+        [
+          [
+            ".",
+            "B",
+            "C",
+            "D"
+          ],
+          [
+            "D",
+            "C",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            "D",
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "A",
+            ".",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            ".",
+            ".",
+            "D"
+          ],
+          [
+            "D",
+            "C",
+            "B",
+            "."
+          ],
+          [
+            "C",
+            "D",
+            "A",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            "D",
+            "C"
+          ]
+        ],
+        [
+          [
+            ".",
+            "B",
+            ".",
+            "."
+          ],
+          [
+            ".",
+            "C",
+            "B",
+            "A"
+          ],
+          [
+            "C",
+            "D",
+            "A",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            "D",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "B",
+            "A",
+            "."
+          ],
+          [
+            "D",
+            ".",
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C",
+            ".",
+            "B"
+          ],
+          [
+            ".",
+            "D",
+            "C",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            "D",
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C",
+            "D",
+            "B"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        ]
+      ]
+    },
+    {
+      "symbols": [
+        {
+          "imgName": "circle.svg",
+          "text": "A"
+        },
+        {
+          "imgName": "rectangle.svg",
+          "text": "B"
+        },
+        {
+          "imgName": "rhombus.svg",
+          "text": "C"
+        },
+        {
+          "imgName": "star.svg",
+          "text": "D"
+        },
+        {
+          "imgName": "triangle.svg",
+          "text": "E"
+        }
+      ],
+      "data": [
+        [
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            "D",
+            "A",
+            "B",
+            "."
+          ],
+          [
+            "C",
+            ".",
+            "A",
+            "B"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "D"
+          ]
+        ],
+        [
+          [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            "B",
+            "C",
+            "D",
+            "A"
+          ]
+        ],
+        [
+          [
+            ".",
+            ".",
+            "A",
+            "D"
+          ],
+          [
+            "D",
+            ".",
+            ".",
+            "C"
+          ],
+          [
+            "A",
+            ".",
+            ".",
+            "B"
+          ],
+          [
+            "B",
+            "D",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            ".",
+            "A",
+            "."
+          ],
+          [
+            "D",
+            "A",
+            "B",
+            "."
+          ],
+          [
+            ".",
+            "C",
+            "D",
+            "B"
+          ],
+          [
+            ".",
+            "D",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            "C",
+            "B",
+            ".",
+            "D"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "C"
+          ],
+          [
+            "A",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            "B",
+            ".",
+            "C",
+            "A"
+          ]
+        ]
+      ]
+    },
+    {
+      "symbols": [
+        {
+          "imgName": "circle.svg",
+          "text": "A"
+        },
+        {
+          "imgName": "rectangle.svg",
+          "text": "B"
+        },
+        {
+          "imgName": "rhombus.svg",
+          "text": "C"
+        },
+        {
+          "imgName": "star.svg",
+          "text": "D"
+        },
+        {
+          "imgName": "triangle.svg",
+          "text": "E"
+        }
+      ],
+      "data": [
+        [
+          [
+            "C",
+            ".",
+            ".",
+            "D"
+          ],
+          [
+            ".",
+            ".",
+            "B",
+            "."
+          ],
+          [
+            "A",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            "D",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "B",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            ".",
+            "B",
+            "."
+          ],
+          [
+            "C",
+            ".",
+            "D",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "C"
+          ]
+        ],
+        [
+          [
+            "A",
+            ".",
+            "B",
+            "."
+          ],
+          [
+            ".",
+            "C",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "D"
+          ],
+          [
+            "D",
+            ".",
+            "C",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "A",
+            ".",
+            "."
+          ],
+          [
+            "C",
+            ".",
+            "A",
+            "B"
+          ],
+          [
+            ".",
+            ".",
+            "C",
+            "."
+          ],
+          [
+            "D",
+            ".",
+            ".",
+            "A"
+          ]
+        ],
+        [
+          [
+            "C",
+            ".",
+            ".",
+            "D"
+          ],
+          [
+            "B",
+            ".",
+            "A",
+            "."
+          ],
+          [
+            ".",
+            "B",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "A",
+            "C",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "D"
+          ],
+          [
+            "C",
+            ".",
+            ".",
+            "A"
+          ],
+          [
+            ".",
+            "B",
+            ".",
+            "."
+          ]
+        ],
+        [
+          [
+            ".",
+            "C",
+            ".",
+            "D"
+          ],
+          [
+            "B",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          [
+            "C",
+            "A",
+            ".",
+            "B"
+          ]
+        ],
+        [
+          [
+            "B",
+            ".",
+            ".",
+            "C"
+          ],
+          [
+            ".",
+            "A",
+            ".",
+            "."
+          ],
+          [
+            ".",
+            ".",
+            "D",
+            "."
+          ],
+          [
+            ".",
+            "B",
+            ".",
+            "."
+          ]
+        ]
+      ]
+    }
+  ]
+}

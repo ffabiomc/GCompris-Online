@@ -1590,6 +1590,18 @@
           "to": "activities/reversecount/resource/flower6.svg"
         }
       ]
+    },
+    {
+      "id": "sudoku",
+      "engine": "sudoku",
+      "evalData": true,
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/sudoku/resource",
+          "to": "activities/sudoku/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -1638,7 +1650,9 @@
     "src/core/resource/arrow_left.svg",
     "src/core/resource/arrow_right.svg",
     "src/core/resource/cancel.svg",
-    "src/core/resource/apply.svg"
+    "src/core/resource/apply.svg",
+    "src/core/resource/sounds/bleep.wav",
+    "src/core/resource/sounds/darken.wav"
   ],
   "uiStrings": {
     "ready": {

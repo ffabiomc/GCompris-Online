@@ -4685,6 +4685,22 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/smallnumbers2/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers2/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers2/smallnumbers2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/4.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/5.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/6.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/7.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/8.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/9.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/circle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/rectangle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/rhombus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/star.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/resource/triangle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/sudoku/sudoku.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/tangram/resource/m-tangram/p0.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/resource/m-tangram/p1.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/resource/m-tangram/p2.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
@@ -4787,10 +4803,12 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/player_1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/player_2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/sounds/audioclick.wav` | CC-BY-3.0 | 2006-2023 Brandon Morris (Source: https://soundbible.com/1294-Button-Click-Off.html) |
+| `core/resource/sounds/bleep.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/bonus.wav` | CC0-1.0 | 2023 stormystock; 2023 Timothée Giet (extract from https://freesound.org/people/stormystock/sounds/677804/) |
 | `core/resource/sounds/brick.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/completetask.wav` | CC0-1.0 | 2015 Brandon Morris (Source: https://opengameart.org/content/completion-sound) |
 | `core/resource/sounds/crash.wav` | CC0-1.0 | 2018 Jacco18; 2023 Timothée Giet (remastered version of https://freesound.org/people/Jacco18/sounds/419023/) |
+| `core/resource/sounds/darken.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/scroll.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/smudge.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/win.wav` | CC0-1.0 | 2014 Gabriel Araujo (Source: https://www.freesound.org/people/GabrielAraujo/sounds/242501/) |
