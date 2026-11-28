@@ -1651,6 +1651,17 @@
           "to": "activities/guessnumber/resource"
         }
       ]
+    },
+    {
+      "id": "reversecount",
+      "engine": "reversecount",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/reversecount/resource",
+          "to": "activities/reversecount/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [

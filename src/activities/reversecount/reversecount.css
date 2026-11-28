@@ -1,0 +1,148 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.reversecount {
+  position: relative;
+  display: flex;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.3);
+  background: #1dade4;
+}
+
+.rc-clock {
+  width: max(56px, calc(var(--unit) * 9));
+  height: max(56px, calc(var(--unit) * 9));
+  flex: none;
+}
+
+.rc-clock.turn {
+  animation: rc-turn 800ms ease-out;
+}
+
+@keyframes rc-turn {
+  from {
+    opacity: 0;
+    rotate: 180deg;
+  }
+}
+
+.rc-area {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+/* The 5 × 5 ring of ice blocks (a block is 1/5 of the board). */
+.rc-board {
+  position: relative;
+  width: 100cqw;
+  height: 100cqh;
+  max-width: calc(100cqh * 1.6);
+  max-height: calc(100cqw * 1.2);
+  --bw: 20%;
+  --bh: 20%;
+  container-type: size;
+}
+
+.rc-block,
+.rc-fish,
+.rc-tux {
+  position: absolute;
+  left: calc(var(--x) * var(--bw));
+  top: calc(var(--y) * var(--bh));
+  width: var(--bw);
+  height: var(--bh);
+}
+
+.rc-block {
+  object-fit: fill;
+}
+
+/* Square, centred on their block, so that turning keeps them inside. */
+.rc-fish,
+.rc-tux {
+  --s: calc(min(20cqw, 20cqh) * 0.85);
+  width: var(--s);
+  height: var(--s);
+  left: calc(var(--x) * 20cqw + (20cqw - var(--s)) / 2);
+  top: calc(var(--y) * 20cqh + (20cqh - var(--s)) / 2);
+  object-fit: contain;
+}
+
+.rc-fish {
+  transition: opacity 500ms;
+}
+
+.rc-fish.hidden {
+  opacity: 0;
+}
+
+.rc-tux {
+  --speed: 1000ms;
+  z-index: 1;
+  transition: left var(--speed) linear, top var(--speed) linear, rotate calc(var(--speed) / 2);
+}
+
+.rc-bar {
+  position: absolute;
+  left: 20%;
+  top: 40%;
+  width: 60%;
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.rc-ok {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  height: min(100%, max(52px, calc(var(--unit) * 9)));
+  aspect-ratio: 1;
+}
+
+.rc-ok img {
+  width: 100%;
+  height: 100%;
+}
+
+.rc-ok:disabled {
+  opacity: 0.5;
+}
+
+.rc-domino {
+  height: min(100%, max(56px, calc(var(--unit) * 10)));
+  width: auto;
+}
+
+.rc-half {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: max(22px, calc(var(--unit) * 4));
+  font-weight: bold;
+  color: #2b2b2b;
+  cursor: pointer;
+  user-select: none;
+}
+
+.rc-half.cursor {
+  outline: 3px solid #ffd54a;
+  outline-offset: -3px;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .reversecount {
+    flex-direction: column;
+  }
+
+  .rc-clock {
+    align-self: center;
+  }
+}

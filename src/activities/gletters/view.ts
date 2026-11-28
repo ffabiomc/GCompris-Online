@@ -8,22 +8,9 @@ import { getLocale } from "../../core/i18n";
 import { createScore } from "../../core/score";
 import { soundFilenameForChar, voicesLocale } from "../../core/voices";
 import type { ActivityContext, Engine, LevelFile, Setting } from "../../core/types";
-import { datasetItems, dominoValues, keyboardRows, ROMANS, speeds, Typing, WordQueue, type GlettersMode, type WordLevel } from "./engine";
+import { DOMINO, dominoElement, dominoSetting } from "../../core/domino";
+import { datasetItems, dominoValues, keyboardRows, speeds, Typing, WordQueue, type GlettersMode, type WordLevel } from "./engine";
 
-const DOMINO = { DOT: 1, NUMBER: 2, ROMAN: 3, IMAGE: 4 } as const;
-/** Pip positions (column, row on a 3 × 3 grid) for 0 to 9 dots. */
-const PIPS: [number, number][][] = [
-  [],
-  [[1, 1]],
-  [[0, 0], [2, 2]],
-  [[0, 0], [1, 1], [2, 2]],
-  [[0, 0], [2, 0], [0, 2], [2, 2]],
-  [[0, 0], [2, 0], [1, 1], [0, 2], [2, 2]],
-  [[0, 0], [2, 0], [0, 1], [2, 1], [0, 2], [2, 2]],
-  [[0, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [2, 2]],
-  [[0, 0], [1, 0], [2, 0], [0, 1], [2, 1], [0, 2], [1, 2], [2, 2]],
-  [[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2], [2, 2]],
-];
 
 interface Falling {
   typing: Typing;
@@ -35,18 +22,7 @@ export const glettersEngine: Engine = {
   settings: (info) => {
     const list: Setting[] = [];
     if (info.options.falling === "domino") {
-      list.push({
-        type: "choice",
-        key: "domino",
-        label: "dominoRepresentation",
-        default: DOMINO.DOT,
-        choices: [
-          { value: DOMINO.DOT, label: "dots" },
-          { value: DOMINO.NUMBER, label: "arabicNumbers" },
-          { value: DOMINO.ROMAN, label: "romanNumbers" },
-          { value: DOMINO.IMAGE, label: "images" },
-        ],
-      });
+      list.push(dominoSetting());
     }
     if (!info.options.falling) list.push({ type: "toggle", key: "uppercase", label: "uppercaseOnly", default: 0 });
     list.push({ type: "range", key: "speed", label: "speed", min: 1, max: 10, default: 10 });
@@ -115,22 +91,8 @@ export const glettersEngine: Engine = {
     }
 
     function domino(n: number): HTMLElement {
-      const style = ctx.settings.domino ?? DOMINO.DOT;
-      const node = el("div", { className: "gl-item gl-domino" });
-      for (const v of dominoValues(n)) {
-        const half = el("div", { className: "gl-half" });
-        if (style === DOMINO.NUMBER) half.textContent = String(v);
-        else if (style === DOMINO.ROMAN) half.textContent = ROMANS[v];
-        else {
-          for (const [cx, cy] of PIPS[v] ?? []) {
-            const pip = style === DOMINO.IMAGE ? el("img", { className: "gl-pip-img", src: ctx.asset("activities/memory-enumerate/resource/butterfly.svg"), alt: "" }) : el("span", { className: "gl-pip" });
-            pip.style.left = `${18 + cx * 32}%`;
-            pip.style.top = `${18 + cy * 32}%`;
-            half.append(pip);
-          }
-        }
-        node.append(half);
-      }
+      const node = dominoElement(...dominoValues(n), ctx.settings.domino ?? DOMINO.DOT, ctx.asset);
+      node.classList.add("gl-item");
       return node;
     }
 

@@ -1,0 +1,62 @@
+{
+  "objective": {
+    "en": "Numbers between 1 and 2.",
+    "ar": "أعداد بين 1 و 2.",
+    "az": "1 və 2 arasındakı rəqəmlər.",
+    "be": "Лічбы паміж 1 і 2.",
+    "bg": "Числа между 1 и 2.",
+    "br": "Niveroù etre 1 hag 2.",
+    "ca": "Nombres entre el 1 i el 2.",
+    "ca@valencia": "Nombres entre 1 i 2.",
+    "cs": "Čísla mezi 1 a 2.",
+    "de": "Zahlen zwischen 1 und 2.",
+    "el": "Αριθμοί μεταξύ 1 και 2.",
+    "eo": "Nombroj inter 1 kaj 2.",
+    "es": "Números entre 1 y 2.",
+    "et": "Numbrid vahemikus 1 kuni 2.",
+    "eu": "1 eta 2 arteko zenbakiak.",
+    "fi": "Luvut väliltä 1–2.",
+    "fr": "Nombres entre 1 et 2.",
+    "gl": "Números do 1 ao 2.",
+    "gu": "1 અને 2 ની વચ્ચેના નંબરો.",
+    "he": "מספרים בין 1 ו 2.",
+    "hr": "Brojevi između 1 i 2.",
+    "hu": "Gondolj egy számra 1 és 2 között!",
+    "id": "Angka antara 1 dan 2.",
+    "it": "Numeri tra 1 e 2.",
+    "ka": "რიცხვები შუალედიდან 1-2.",
+    "kab": "Imiḍanen gar 1 d 2.",
+    "kn": "1-ಮತ್ತು 2-ರ ನಡುವಿನ ಸಂಖ್ಯೆಗಳು.",
+    "lt": "Skaičiai tarp 1 ir 2.",
+    "lv": "Skaitļi starp 1 un 2.",
+    "mk": "Броеви помеѓу 1 и 2.",
+    "ml": "1-നും 2-നും ഇടയിലുള്ള സംഖ്യകൾ.",
+    "nl": "Getallen tussen 1 en 2.",
+    "nn": "Tal mellom 1 og 2",
+    "pl": "Liczby spomiędzy 1 oraz 2.",
+    "pt": "Números entre 1 e 2.",
+    "pt_BR": "Números entre 1 e 2.",
+    "ro": "Numere între 1 și 2.",
+    "ru": "Числа от 1 до 2.",
+    "sa": "1 तः 2 पर्यन्तं सङ्ख्याः ।",
+    "sk": "Čísla medzi 1 a 2.",
+    "sl": "Števila med 1 in 2.",
+    "sq": "Numra mes 1 dhe 2.",
+    "sv": "Tal mellan 1 och 2.",
+    "sw": "Nambari kati ya 1 na 2.",
+    "tr": "1 ve 2 arasındaki sayılar.",
+    "uk": "Числа від 1 до 2.",
+    "zh_TW": "1 到 2 之間的數字。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "maxNumber": 1,
+      "values": [
+        1,
+        2
+      ],
+      "numberOfFish": 5
+    }
+  ]
+}

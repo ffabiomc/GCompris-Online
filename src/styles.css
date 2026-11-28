@@ -466,3 +466,45 @@ input:focus-visible {
   background: var(--panel);
   box-shadow: 0 0 0 calc(var(--unit) * 0.4) #ffd54a;
 }
+
+/* core/domino.ts (Domino.qml) */
+.domino {
+  display: flex;
+  width: max(110px, calc(var(--unit) * 18));
+  aspect-ratio: 2;
+  border: 3px solid #373737;
+  border-radius: calc(var(--unit) * 1.2);
+  background: #fffdf5;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.domino-half {
+  position: relative;
+  flex: 1;
+  display: grid;
+  place-items: center;
+  font-size: max(22px, calc(var(--unit) * 4));
+  font-weight: bold;
+  color: #2b2b2b;
+}
+
+.domino-half + .domino-half {
+  border-inline-start: 3px solid #373737;
+}
+
+.domino-pip,
+.domino-pip-img {
+  position: absolute;
+  translate: -50% -50%;
+}
+
+.domino-pip {
+  width: 17%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #2b2b2b;
+}
+
+.domino-pip-img {
+  width: 30%;
+}

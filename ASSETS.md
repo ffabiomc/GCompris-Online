@@ -4662,6 +4662,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/redraw/resource/white.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/redraw/resource/yellow.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/redraw_symmetrical/redraw_symmetrical.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/reversecount/resource/fish-blue.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower0.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower1.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower2.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
@@ -4669,6 +4670,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/reversecount/resource/flower4.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower5.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower6.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
+| `activities/reversecount/resource/ice-block.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
+| `activities/reversecount/resource/icy_walk.wav` | CC-BY-4.0 | 2007 tim kahn (Source: https://www.freesound.org/people/Corsica_S/sounds/28662/) |
+| `activities/reversecount/reversecount.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/roman_numerals/resource/arabian-building.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/roman_numerals/resource/roman-building.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/roman_numerals/roman_numerals.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |

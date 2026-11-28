@@ -26,6 +26,7 @@
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
 //   guessnumber  ← guessnumber
+//   reversecount ← reversecount
 //   tens_complement ← tens_complement_find, _use, _swap, _calculate
 //   tic_tac_toe  ← tic_tac_toe, tic_tac_toe_2players
 //   click_on_letter ← click_on_letter, click_on_letter_up
@@ -68,6 +69,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
   oware: () => import("./oware/view").then((m) => m.owareEngine),
+  reversecount: () => import("./reversecount/view").then((m) => m.reversecountEngine),
   guessnumber: () => import("./guessnumber/view").then((m) => m.guessnumberEngine),
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
