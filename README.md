@@ -61,7 +61,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `nine_men_morris`, `nine_men_morris_2players`: trilha (moinho) contra o Tux — com o tutorial de 5 passos — ou entre duas pessoas; colocar, mover, "voar" com 3 peças, remover peças após formar uma trilha. A IA do Tux é própria (aleatória → completa trilhas → bloqueia → minimax de 1 a 3 lances), no lugar das heurísticas do original | ✅ 2 atividades, 6 níveis |
 | `roman_numerals`: converter números romanos em arábicos e vice-versa, com as regras explicadas, teclado virtual e dica com o valor convertido | ✅ 14 níveis |
 | `hangman`: forca com as palavras ilustradas do GCompris (conjunto de amostra, 6 lições), na língua escolhida ou em inglês; a névoa sobre a imagem se dissipa a cada erro; opções de mostrar a imagem e de falar a palavra | ✅ 6 níveis |
-| `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 74 grades |
+| `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
