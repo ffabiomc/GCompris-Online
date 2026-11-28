@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Translations come from upstream GCompris .po files (see tools/import-gcompris.mjs).
 
-import type { Translated } from "./types";
+import type { ActivityInfo, Translated } from "./types";
 import { load, save } from "./storage";
 
 const RTL = new Set(["ar", "fa", "he", "ug", "ur"]);
@@ -62,6 +62,45 @@ export function matchLocale(wanted: readonly string[], available: readonly strin
 
 function detectLocale(): string {
   return matchLocale(navigator.languages?.length ? navigator.languages : [navigator.language], locales);
+}
+
+type ActivityTexts = Record<string, Record<string, string> & { levels?: Record<string, string> }>;
+const loadedTexts = new Set<string>();
+
+/**
+ * Activity texts other than English live in i18n/activities/<locale>.json;
+ * this merges the current locale (and its base language, e.g. "pt" for "pt_BR")
+ * into the Translated maps of `activities`.
+ */
+export async function loadActivityTexts(base: string, activities: ActivityInfo[]): Promise<void> {
+  const wanted = [...new Set([current.split(/[_@]/)[0], current])].filter((l) => l !== "en" && !loadedTexts.has(l));
+  await Promise.all(
+    wanted.map(async (locale) => {
+      loadedTexts.add(locale);
+      let data: ActivityTexts;
+      try {
+        const res = await fetch(`${base}i18n/activities/${locale}.json`);
+        if (!res.ok) return;
+        data = await res.json();
+      } catch {
+        loadedTexts.delete(locale); // retry later (offline)
+        return;
+      }
+      for (const a of activities) {
+        const t = data[a.id];
+        if (!t) continue;
+        for (const [field, value] of Object.entries(t)) {
+          if (field === "levels") continue;
+          const target = (a as unknown as Record<string, Translated | undefined>)[field];
+          if (target && typeof value === "string") target[locale] = value;
+        }
+        for (const [i, value] of Object.entries(t.levels ?? {})) {
+          const lv = a.levels[Number(i)];
+          if (lv?.objective) lv.objective[locale] = value;
+        }
+      }
+    }),
+  );
 }
 
 export function getLocale(): string {

@@ -352,7 +352,28 @@ for (const act of manifest.activities) {
   activities.push(info);
   console.log(`  ${act.id}: ${info.levels.length} levels`);
 }
-fs.writeFileSync(path.join(out, "activities.json"), JSON.stringify(activities, null, 2) + "\n");
+// Split activity texts by locale: activities.json keeps English only and
+// i18n/activities/<locale>.json holds the rest, so a browser downloads only
+// its own language (the full file was ~2 MB with 64 languages).
+const TEXT_FIELDS = ["title", "description", "goal", "prerequisite", "manual", "credit"];
+const perLocale = {};
+const keepEnglish = (t, put) => {
+  if (!t || typeof t !== "object") return t;
+  for (const [l, v] of Object.entries(t)) if (l !== "en") put(l, v);
+  return { en: t.en };
+};
+for (const a of activities) {
+  for (const f of TEXT_FIELDS) {
+    a[f] = keepEnglish(a[f], (l, v) => (((perLocale[l] ??= {})[a.id] ??= {})[f] = v));
+  }
+  a.levels.forEach((lv, i) => {
+    lv.objective = keepEnglish(lv.objective, (l, v) => ((((perLocale[l] ??= {})[a.id] ??= {}).levels ??= {})[i] = v));
+  });
+}
+const i18nDir = path.join(out, "i18n/activities");
+fs.mkdirSync(i18nDir, { recursive: true });
+for (const [l, data] of Object.entries(perLocale)) fs.writeFileSync(path.join(i18nDir, `${l}.json`), JSON.stringify(data) + "\n");
+fs.writeFileSync(path.join(out, "activities.json"), JSON.stringify(activities) + "\n");
 
 // ----------------------------------------------------------- core assets/UI
 for (const a of manifest.coreAssets) copy(a, a.replace(/^src\//, ""));

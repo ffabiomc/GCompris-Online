@@ -2,7 +2,7 @@
 
 import "./styles.css";
 import { engines } from "./activities";
-import { initI18n, tr } from "./core/i18n";
+import { initI18n, loadActivityTexts, tr } from "./core/i18n";
 import { initVoices } from "./core/voices";
 import { renderMenu } from "./core/menu";
 import { openActivity, type Shell } from "./core/shell";
@@ -25,6 +25,8 @@ async function route() {
   shell?.destroy();
   shell = null;
   const name = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+  await loadActivityTexts(BASE, activities);
+  if (id !== routeId) return;
   const info = activities.find((a) => a.id === name);
   const load = info && engines[info.engine];
   if (!info || !load) {
