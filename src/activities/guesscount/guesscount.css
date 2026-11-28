@@ -1,0 +1,148 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.guesscount {
+  --tile: clamp(40px, calc(var(--unit) * 8), 72px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #e8f0f8;
+  overflow-y: auto;
+}
+
+.gc-title {
+  margin: 0;
+  padding: 0.25em 0.9em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  color: #373737;
+  font-size: max(20px, calc(var(--unit) * 3.4));
+  font-weight: 700;
+}
+
+.gc-palette {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 0.8);
+  padding: calc(var(--unit) * 0.5) calc(var(--unit) * 1);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.gc-label {
+  min-width: 6em;
+  color: #373737;
+  font-weight: 700;
+  font-size: max(15px, calc(var(--unit) * 2.2));
+}
+
+.gc-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--unit) * 0.6);
+}
+
+.gc-tile,
+.gc-box,
+.gc-eq {
+  display: grid;
+  place-items: center;
+  width: var(--tile);
+  height: var(--tile);
+  padding: 0;
+  border-radius: calc(var(--unit) * 0.8);
+  color: #373737;
+  font: inherit;
+  font-size: calc(var(--tile) * 0.42);
+  font-weight: 700;
+  touch-action: none;
+  user-select: none;
+}
+
+.gc-tile {
+  border: 3px solid #fff;
+  cursor: pointer;
+}
+
+.gc-tile.op {
+  background: #f9a34c;
+}
+
+.gc-tile.num {
+  background: #9fdcf8;
+}
+
+.gc-tile:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.gc-rows {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 0.8);
+}
+
+.gc-row {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 0.8);
+}
+
+.gc-box {
+  border: 3px solid #1b8bd2;
+  background: #fff;
+}
+
+.gc-box.op {
+  border-color: #f9a34c;
+}
+
+.gc-box.prev {
+  border-color: orange;
+}
+
+.gc-box.result {
+  border-color: #3ca73c;
+}
+
+button.gc-box.filled {
+  cursor: pointer;
+}
+
+button.gc-box:disabled {
+  opacity: 1;
+}
+
+.gc-eq {
+  font-size: calc(var(--tile) * 0.5);
+}
+
+.gc-warning {
+  min-height: 1.4em;
+  margin: 0;
+  padding: 0 0.6em;
+  border-radius: var(--radius);
+  color: #fff;
+  background: rgba(200, 60, 60, 0.85);
+  font-weight: 700;
+}
+
+.gc-warning:empty {
+  visibility: hidden;
+}
+
+.gc-ghost {
+  position: fixed;
+  z-index: 1000;
+  translate: -50% -50%;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.guesscount > .score {
+  align-self: flex-end;
+}

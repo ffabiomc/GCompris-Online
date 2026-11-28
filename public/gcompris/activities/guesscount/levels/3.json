@@ -1,0 +1,278 @@
+{
+  "objective": {
+    "en": "Practice algebraic calculations with three operators.",
+    "ar": "تدرّب على الحساب بثلاث عمليات.",
+    "az": "Üç əməl ilə cəbri hesablama çalışması.",
+    "be": "Практыкуйце алгебраічныя вылічэнні з трыма аперацыямі.",
+    "bg": "Упражнения с алгебрични изчисления с три оператора.",
+    "br": "Pleustr war ar jediñ gant tri arouez matematik.",
+    "ca": "Practica càlculs algebraics amb tres operadors.",
+    "ca@valencia": "Practica càlculs algebraics amb tres operadors.",
+    "cs": "Procvičuj algebraické výpočty se třemi operátory.",
+    "de": "Übe algebraische Berechnungen mit drei Operatoren.",
+    "el": "Εξάσκηση στους αλγεβρικούς υπολογισμούς με τρεις τελεστές.",
+    "eo": "Ekzercu algebrajn kalkulojn kun tri operatoroj.",
+    "es": "Practica cálculos algebraicos con tres operadores.",
+    "et": "Harjutage algebralisi arvutusi kolme operaatoriga.",
+    "eu": "Trebatu kalkulu aljebraikoak egiten hiru eragilerekin.",
+    "fa": "تمرین محاسبات جبری با سه عملگر.",
+    "fi": "Harjoittele algebrallisia laskelmia kolmella operaattorilla.",
+    "fr": "Entraîne-toi à calculer avec trois opérateurs.",
+    "gl": "Practica cálculo alxébrico con tres operadores.",
+    "gu": "ત્રણ ચિહ્નો સાથે બીજગણિતની ગણતરીનો અભ્યાસ કરો.",
+    "he": "להתאמן בחישובים חשבוניים עם שלוש פעולות.",
+    "hr": "Vježbaj algebarske izračune s tri operatora.",
+    "hu": "A három műveletes algebria feladatok gyakorlása ",
+    "id": "Praktik perhitungan aljabar dengan tiga operator.",
+    "it": "Esercizi di calcolo algebrico con tre operatori.",
+    "ka": "იმეცადინეთ ალგებრულ გამოთვლებში სამი ოპერატორით.",
+    "kn": "ಮೂರು ತರದ ಕ್ರಿಯೆಗಳ ಮೂಲಕ ಬೀಜಗಣಿತದ ಲೆಕ್ಕಗಳನ್ನು ಅಭ್ಯಾಸ ಮಾಡೋಣ.",
+    "lt": "Mokykis aritmetikos su trimis matematiniais veiksmais.",
+    "lv": "Trenējies algebriskos aprēķinos ar trim operatoriem.",
+    "mk": "Вежбајте алгебарски пресметки со три оператори.",
+    "ml": "മൂന്നു തരം ക്രിയകളിലൂടെ ബീജഗണിതം പരിശീലിക്കുക.",
+    "nl": "Oefenen met algebraïsche berekeningen met drie operatoren.",
+    "nn": "Utrekningar med tre operatorar",
+    "pl": "Ćwicz obliczenia algebraiczne o trzech znakach działań.",
+    "pt": "Pratica cálculos matemáticos com três operadores.",
+    "pt_BR": "Pratique cálculos algébricos com três operadores.",
+    "ro": "Exersează calculele algebrice cu trei operatori.",
+    "ru": "Упражнения на алгебраические вычисления с тремя знаками.",
+    "sa": "त्रिभिः संचालकैः सह बीजगणितीयगणनायाः अभ्यासं कुर्वन्तु।",
+    "sk": "Precvičovať algebraic calculations with three operators.",
+    "sl": "Vaje algebrajski računov z tremi operatorji.",
+    "sq": "Ushtrohuni në përllogaritje algjebrike me tre veprime.",
+    "sv": "Öva algebraberäkningar med tre operatorer.",
+    "sw": "Fanya mazoezi ya kuhesabu aljebra na waendeshaji watatu.",
+    "ta": "மூன்று வகையான செயல்பாடுகளுடன் இயற்கணிதம் பயிற்சி செய்யுங்கள்.",
+    "tr": "Üç işleçle cebirsel hesaplamalar yap.",
+    "uk": "Вправи на алгебраїчні обчислення із трьома операторами.",
+    "zh_TW": "用三個運算元來練習代數計算。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "dataItems": [
+        [
+          [
+            [
+              "+",
+              "-",
+              "*"
+            ],
+            [
+              [
+                [
+                  1,
+                  4,
+                  3,
+                  5
+                ],
+                10
+              ],
+              [
+                [
+                  1,
+                  3,
+                  3,
+                  5
+                ],
+                5
+              ],
+              [
+                [
+                  5,
+                  4,
+                  3,
+                  5
+                ],
+                30
+              ],
+              [
+                [
+                  1,
+                  2,
+                  6,
+                  5
+                ],
+                25
+              ]
+            ]
+          ],
+          [
+            [
+              "-",
+              "*",
+              "/"
+            ],
+            [
+              [
+                [
+                  1,
+                  4,
+                  3,
+                  3
+                ],
+                3
+              ],
+              [
+                [
+                  3,
+                  4,
+                  3,
+                  3
+                ],
+                1
+              ],
+              [
+                [
+                  7,
+                  4,
+                  2,
+                  1
+                ],
+                6
+              ],
+              [
+                [
+                  8,
+                  4,
+                  2,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  9,
+                  4,
+                  5,
+                  3
+                ],
+                3
+              ]
+            ]
+          ],
+          [
+            [
+              "*",
+              "/",
+              "+"
+            ],
+            [
+              [
+                [
+                  1,
+                  8,
+                  4,
+                  3
+                ],
+                5
+              ],
+              [
+                [
+                  10,
+                  8,
+                  9,
+                  3
+                ],
+                5
+              ],
+              [
+                [
+                  9,
+                  1,
+                  3,
+                  3
+                ],
+                6
+              ],
+              [
+                [
+                  5,
+                  8,
+                  4,
+                  3
+                ],
+                13
+              ]
+            ]
+          ],
+          [
+            [
+              "/",
+              "+",
+              "-"
+            ],
+            [
+              [
+                [
+                  2,
+                  8,
+                  2,
+                  3
+                ],
+                3
+              ],
+              [
+                [
+                  10,
+                  2,
+                  9,
+                  3
+                ],
+                11
+              ],
+              [
+                [
+                  9,
+                  3,
+                  3,
+                  2
+                ],
+                4
+              ],
+              [
+                [
+                  5,
+                  5,
+                  4,
+                  3
+                ],
+                6
+              ]
+            ]
+          ]
+        ]
+      ],
+      "levelSchema": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "defaultOperators": [
+        [
+          "+",
+          "-",
+          "*"
+        ],
+        [
+          "-",
+          "*",
+          "/"
+        ],
+        [
+          "*",
+          "/",
+          "+"
+        ],
+        [
+          "/",
+          "+",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

@@ -31,6 +31,7 @@
 //   enumerate    ← enumerate
 //   mosaic       ← mosaic
 //   frieze       ← frieze
+//   guesscount   ← guesscount
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -87,6 +88,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  guesscount: () => import("./guesscount/view").then((m) => m.guesscountEngine),
   frieze: () => import("./frieze/view").then((m) => m.friezeEngine),
   mosaic: () => import("./mosaic/view").then((m) => m.mosaicEngine),
   enumerate: () => import("./enumerate/view").then((m) => m.enumerateEngine),

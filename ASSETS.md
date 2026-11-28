@@ -3050,6 +3050,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/graph-coloring/resource/shapes/star.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/star_simple.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/triangle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/guesscount/guesscount.svg` | CC-BY-SA-4.0 | 2017 Rahul Yadav; 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guessnumber/guessnumber.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |

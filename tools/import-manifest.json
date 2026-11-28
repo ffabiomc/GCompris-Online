@@ -1693,6 +1693,17 @@
       "evalData": true
     },
     {
+      "id": "guesscount",
+      "engine": "guesscount",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/guesscount/resource/backgroundW01.svg",
+          "to": "activities/guesscount/resource/backgroundW01.svg"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2559,6 +2570,26 @@
     "frReady": {
       "ctx": "Frieze",
       "msgid": "I am Ready"
+    },
+    "gcNumbers": {
+      "ctx": "OperandRow",
+      "msgid": "Numbers"
+    },
+    "gcOperators": {
+      "ctx": "OperatorRow",
+      "msgid": "Operators"
+    },
+    "gcTitle": {
+      "ctx": "Guesscount",
+      "msgid": "Guesscount: %1"
+    },
+    "gcNotPositive": {
+      "ctx": "guesscount",
+      "msgid": "result is not positive integer"
+    },
+    "gcNotInteger": {
+      "ctx": "guesscount",
+      "msgid": "result is not an integer"
     }
   },
   "voices": [

@@ -1,0 +1,413 @@
+{
+  "objective": {
+    "en": "Practice algebraic calculations with a single operator.",
+    "ar": "تدرّب على الحساب بعملية واحدة.",
+    "az": "Tək bir əməl ilə cəbri hesablama çalışması.",
+    "be": "Практыкуйце алгебраічныя вылічэнні з адной аперацыяй.",
+    "bg": "Упражнения с алгебрични изчисления с един оператор.",
+    "br": "Pleustr war ar jediñ gant un arouez matematik nemetken.",
+    "ca": "Practica càlculs algebraics amb un sol operador.",
+    "ca@valencia": "Practica càlculs algebraics amb un sol operador.",
+    "cs": "Procvičuj algebraické výpočty s jediným operátorem.",
+    "de": "Übe algebraische Berechnungen mit einem Operator.",
+    "el": "Εξάσκηση στους αλγεβρικούς υπολογισμούς με έναν μόνο τελεστή.",
+    "eo": "Ekzercu algebrajn kalkulojn kun ununura operatoro.",
+    "es": "Practica cálculos algebraicos un único operador.",
+    "et": "Harjutage algebralisi arvutusi ühe operaatoriga.",
+    "eu": "Trebatu kalkulu aljebraikoak egiten eragile bakar barekin.",
+    "fa": "تمرین محاسبات جبری با یک عملگر.",
+    "fi": "Harjoittele algebrallisia laskelmia yhdellä operaattorilla.",
+    "fr": "Entraîne-toi à calculer avec un seul opérateur.",
+    "gl": "Practica cálculo alxébrico cun único operador.",
+    "gu": "એક ચિહ્ન સાથે બીજગણિતની ગણતરીનો અભ્યાસ કરો.",
+    "he": "להתאמן בחישובים אלגבריים עם פעולה אחת.",
+    "hr": "Vježbaj algebarske izračune s jednim operatorom.",
+    "hu": "Gyakorold a kivonást egy vidám játékkal!",
+    "id": "Praktik perhitungan aljabar dengan operator tunggal.",
+    "it": "Esercizi di calcolo algebrico con un singolo operatore.",
+    "ka": "იმეცადინეთ ალგებრულ გამოთვლებში ერთი ოპერატორით.",
+    "kn": "ಒಂದೇ ಒಂದು ತರದ ಕ್ರಿಯೆಗಳ ಮೂಲಕ ಬೀಜಗಣಿತದ ಲೆಕ್ಕಗಳನ್ನು ಅಭ್ಯಾಸ ಮಾಡೋಣ.",
+    "lt": "Mokykis aritmetikos su vienu matematiniu veiksmu.",
+    "lv": "Trenējies algebriskos aprēķinus ar vienu operāciju.",
+    "mk": "Вежбање одземање со забавна игра.",
+    "ml": "ഒരൊറ്റ തരം ക്രിയയിലൂടെ ബീജഗണിതം പരിശീലിക്കുക.",
+    "nl": "Oefenen met algebraïsche berekeningen met een enkele operator.",
+    "nn": "Utrekningar med éin operator",
+    "pl": "Ćwicz obliczenia algebraiczne o pojedynczym znaku działania.",
+    "pt": "Pratica cálculos matemáticos com um único operador.",
+    "pt_BR": "Pratique cálculos algébricos com um único operador.",
+    "ro": "Exersează calculele algebrice cu un singur operator.",
+    "ru": "Упражнения на алгебраические вычисления с одним знаком.",
+    "sa": "एकेन संचालकेन बीजगणितीयगणनानां अभ्यासं कुर्वन्तु।",
+    "sk": "Precvičovanie algebraických výpočtov s jedným operátorom.",
+    "sl": "Vaja algebrajskih operacij z enim operatorjem.",
+    "sq": "Ushtrohuni në përllogaritje algjebrike me një veprim.",
+    "sv": "Öva algebraberäkningar med en operator.",
+    "sw": "Fanya mazoezi ya kuhesabu aljebra na opereta mmoja.",
+    "ta": "ஒரே ஒரு செயல்பாட்டின் மூலம் இயற்கணிதம் பயிற்சி செய்யுங்கள்.",
+    "tr": "Tek bir işleçle cebirsel hesaplamalar yap.",
+    "uk": "Вправи на алгебраїчні обчислення із одним оператором.",
+    "zh_TW": "用單一運算元來練習代數計算。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "dataItems": [
+        [
+          [
+            [
+              "+"
+            ],
+            [
+              [
+                [
+                  1,
+                  2,
+                  4
+                ],
+                3
+              ],
+              [
+                [
+                  3,
+                  4,
+                  5
+                ],
+                7
+              ],
+              [
+                [
+                  6,
+                  2,
+                  7
+                ],
+                8
+              ],
+              [
+                [
+                  5,
+                  2,
+                  4
+                ],
+                7
+              ],
+              [
+                [
+                  9,
+                  2,
+                  4
+                ],
+                11
+              ],
+              [
+                [
+                  4,
+                  6,
+                  2
+                ],
+                6
+              ],
+              [
+                [
+                  1,
+                  6,
+                  5
+                ],
+                7
+              ],
+              [
+                [
+                  3,
+                  2,
+                  4
+                ],
+                5
+              ],
+              [
+                [
+                  13,
+                  1,
+                  4
+                ],
+                14
+              ],
+              [
+                [
+                  5,
+                  8,
+                  9
+                ],
+                13
+              ]
+            ]
+          ],
+          [
+            [
+              "-"
+            ],
+            [
+              [
+                [
+                  2,
+                  1,
+                  3
+                ],
+                1
+              ],
+              [
+                [
+                  3,
+                  1,
+                  0
+                ],
+                2
+              ],
+              [
+                [
+                  7,
+                  2,
+                  3
+                ],
+                5
+              ],
+              [
+                [
+                  6,
+                  2,
+                  2
+                ],
+                4
+              ],
+              [
+                [
+                  9,
+                  2,
+                  4
+                ],
+                7
+              ],
+              [
+                [
+                  8,
+                  5,
+                  5
+                ],
+                3
+              ],
+              [
+                [
+                  9,
+                  5,
+                  3
+                ],
+                4
+              ],
+              [
+                [
+                  18,
+                  9,
+                  8
+                ],
+                9
+              ],
+              [
+                [
+                  5,
+                  1,
+                  2
+                ],
+                4
+              ],
+              [
+                [
+                  6,
+                  3,
+                  7
+                ],
+                3
+              ],
+              [
+                [
+                  5,
+                  4,
+                  1
+                ],
+                1
+              ]
+            ]
+          ],
+          [
+            [
+              "*"
+            ],
+            [
+              [
+                [
+                  2,
+                  1,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  1,
+                  4
+                ],
+                3
+              ],
+              [
+                [
+                  7,
+                  2,
+                  5
+                ],
+                14
+              ],
+              [
+                [
+                  6,
+                  2,
+                  1
+                ],
+                12
+              ],
+              [
+                [
+                  9,
+                  2,
+                  3
+                ],
+                18
+              ],
+              [
+                [
+                  8,
+                  5,
+                  5
+                ],
+                40
+              ],
+              [
+                [
+                  9,
+                  5,
+                  6
+                ],
+                45
+              ],
+              [
+                [
+                  1,
+                  9,
+                  2
+                ],
+                9
+              ],
+              [
+                [
+                  5,
+                  1,
+                  4
+                ],
+                5
+              ]
+            ]
+          ],
+          [
+            [
+              "/"
+            ],
+            [
+              [
+                [
+                  2,
+                  1,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  1,
+                  2
+                ],
+                3
+              ],
+              [
+                [
+                  8,
+                  2,
+                  1
+                ],
+                4
+              ],
+              [
+                [
+                  6,
+                  2,
+                  7
+                ],
+                3
+              ],
+              [
+                [
+                  9,
+                  3,
+                  2
+                ],
+                3
+              ],
+              [
+                [
+                  6,
+                  4,
+                  2
+                ],
+                2
+              ],
+              [
+                [
+                  9,
+                  3,
+                  4
+                ],
+                3
+              ],
+              [
+                [
+                  18,
+                  9,
+                  3
+                ],
+                2
+              ]
+            ]
+          ]
+        ]
+      ],
+      "levelSchema": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "defaultOperators": [
+        [
+          "+"
+        ],
+        [
+          "-"
+        ],
+        [
+          "/"
+        ],
+        [
+          "*"
+        ]
+      ]
+    }
+  ]
+}
