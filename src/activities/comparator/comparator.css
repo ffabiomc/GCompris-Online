@@ -1,0 +1,148 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.comparator {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #6b4423;
+}
+
+.cp-main {
+  display: flex;
+  align-items: stretch;
+  gap: calc(var(--unit) * 1.5);
+  width: min(100%, 36em);
+}
+
+.cp-arrows {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cp-arrow {
+  width: max(44px, calc(var(--unit) * 7));
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+
+.cp-arrow img {
+  width: 100%;
+  height: 100%;
+}
+
+.cp-arrow[hidden] {
+  visibility: hidden;
+}
+
+.cp-lines {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.6em minmax(0, 1fr) 1.2em;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.15em 0.4em;
+  border: 0;
+  border-top: 2px solid #4a90c8;
+  background: #e9f1f8;
+  color: #373737;
+  font: inherit;
+  font-size: max(20px, calc(var(--unit) * 3.6));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cp-line:last-child {
+  border-bottom: 2px solid #4a90c8;
+}
+
+.cp-line.selected {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  outline: 4px solid #4a90c8;
+  outline-offset: -2px;
+}
+
+.cp-number {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.cp-symbol {
+  text-align: center;
+  color: #315aaa;
+}
+
+.cp-mark {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+.cp-bottom {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.cp-signs {
+  display: flex;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.cp-sign {
+  width: max(56px, calc(var(--unit) * 9));
+  aspect-ratio: 1;
+  padding: 8%;
+  border: 3px solid transparent;
+  border-radius: var(--radius);
+  background: #4a90c8;
+  cursor: pointer;
+}
+
+.cp-sign img {
+  width: 100%;
+  height: 100%;
+}
+
+.cp-sign.cursor,
+.cp-sign:hover {
+  border-color: #ffd54a;
+  background: #2a6f97;
+}
+
+.cp-ok {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.cp-ok img {
+  width: max(56px, calc(var(--unit) * 9));
+}
+
+.cp-ok[hidden] {
+  display: block;
+  visibility: hidden;
+}
+
+.comparator > .score {
+  position: absolute;
+  right: calc(var(--unit) * 1.5);
+  bottom: calc(var(--bar) * 1.3);
+}

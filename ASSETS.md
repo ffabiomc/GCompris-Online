@@ -484,6 +484,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/colors/resource/red_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
 | `activities/colors/resource/white_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
 | `activities/colors/resource/yellow_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/comparator/comparator.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/comparator/resource/equal.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/comparator/resource/superior.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/details/details.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/details/resource/image/Chenonceau_0.webp` | CC-BY-SA-4.0 | 2000, 2008 Bruno Coudoin and others (based on an original image by Ra-smit, license CC-BY-SA 3.0, source at https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008.jpg) |
 | `activities/details/resource/image/Chenonceau_1.webp` | CC-BY-SA-4.0 | 2000, 2008 Bruno Coudoin and others (based on an original image by Ra-smit, license CC-BY-SA 3.0, source at https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008.jpg) |
