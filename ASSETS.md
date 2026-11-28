@@ -95,6 +95,39 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/align4_2players/resource/win1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `activities/align4_2players/resource/win2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `activities/alphabet-sequence/alphabet-sequence.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/baby_tangram/baby_tangram.svg` | CC-BY-SA-4.0 | 2019 Johnny Jazeix |
+| `activities/baby_tangram/resource/car1/bumper.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/car1/car.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/car1/grille.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/car1/headlights.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/car1/tire_right.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/car1/windshield.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-car1/bumper.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-car1/grille.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-car1/headlights.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-car1/tire_right.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-car1/windshield.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-train/coal.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/m-train/loco.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/m-train/passenger.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/m-train/wood.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/m-truck/back_road.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-truck/cabin.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-truck/container.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-truck/engine.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/m-truck/front_road.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/tangram/background.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/tangram/flip.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/train/coal.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/train/loco.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/train/passenger.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/train/wood.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet (Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)) |
+| `activities/baby_tangram/resource/truck/back_road.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/truck/cabin.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/truck/container.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/truck/engine.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/truck/front_road.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_tangram/resource/truck/traffic_bg.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
 | `activities/babymatch/babymatch.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/error.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/images/apple.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
@@ -4303,6 +4336,18 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/smallnumbers2/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers2/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers2/smallnumbers2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tangram/resource/m-tangram/p0.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/m-tangram/p1.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/m-tangram/p2.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/m-tangram/p3.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/m-tangram/p4.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/tangram/flip.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/tangram/p0.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/tangram/p1.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/tangram/p2.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/tangram/p3.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/resource/tangram/p4.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/tangram/tangram.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/vertical_addition/vertical_addition.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction/vertical_subtraction.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |

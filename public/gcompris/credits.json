@@ -618,6 +618,269 @@
     ]
   },
   {
+    "file": "activities/baby_tangram/baby_tangram.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Johnny Jazeix"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/car1/bumper.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/car1/car.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/car1/grille.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/car1/headlights.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/car1/tire_right.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/car1/windshield.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-car1/bumper.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-car1/grille.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-car1/headlights.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-car1/tire_right.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-car1/windshield.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-train/coal.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-train/loco.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-train/passenger.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-train/wood.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-truck/back_road.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-truck/cabin.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-truck/container.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-truck/engine.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/m-truck/front_road.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/tangram/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/tangram/flip.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/train/coal.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/train/loco.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/train/passenger.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/train/wood.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ],
+    "comment": "Inspired from https://openclipart.org/detail/218332/toy-train-with-5-wagons (public domain)"
+  },
+  {
+    "file": "activities/baby_tangram/resource/truck/back_road.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/truck/cabin.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/truck/container.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/truck/engine.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/truck/front_road.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/baby_tangram/resource/truck/traffic_bg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet",
+      "2016 Bruno Coudoin"
+    ]
+  },
+  {
     "file": "activities/babymatch/babymatch.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -16727,6 +16990,91 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/m-tangram/p0.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/m-tangram/p1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/m-tangram/p2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/m-tangram/p3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/m-tangram/p4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/tangram/flip.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/tangram/p0.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/tangram/p1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/tangram/p2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/tangram/p3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/resource/tangram/p4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/tangram/tangram.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2017 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
     ]
   },
   {

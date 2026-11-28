@@ -1,0 +1,81 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.tangram {
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1) var(--bar);
+  background: #b9d3ff;
+}
+
+.tg-wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+/* The 1 × 1 play area of the dataset (upstream: a centred square). */
+.tg-play {
+  position: relative;
+  width: min(100cqw, 100cqh);
+  height: min(100cqw, 100cqh);
+  touch-action: none;
+}
+
+.tg-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tg-target,
+.tg-piece {
+  position: absolute;
+}
+
+.tg-piece {
+  cursor: grab;
+  transition: transform 120ms;
+}
+
+.tg-piece img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tg-piece.selected {
+  filter: drop-shadow(0 0 4px #fff) drop-shadow(0 0 2px #2a6bd6);
+}
+
+.tg-piece:focus-visible {
+  outline: none;
+  filter: drop-shadow(0 0 4px #fff) drop-shadow(0 0 3px #e77936);
+}
+
+.tg-handle {
+  position: absolute;
+  z-index: 1000;
+  width: max(36px, 6%);
+  height: max(36px, 6%);
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  translate: -50% -50%;
+  touch-action: none;
+}
+
+.tg-rotate {
+  translate: -110% -50%;
+}
+
+.tg-handle[hidden] {
+  display: none;
+}
+
+.tg-handle img {
+  width: 100%;
+  height: 100%;
+}

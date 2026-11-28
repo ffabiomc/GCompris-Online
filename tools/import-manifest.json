@@ -1364,6 +1364,62 @@
           "to": "activities/grammar_classes/resource"
         }
       ]
+    },
+    {
+      "id": "baby_tangram",
+      "engine": "tangram",
+      "options": {
+        "resource": "activities/baby_tangram/resource"
+      },
+      "datasetJs": "src/activities/baby_tangram/dataset.js",
+      "assets": [
+        {
+          "from": "src/activities/baby_tangram/resource/car1",
+          "to": "activities/baby_tangram/resource/car1"
+        },
+        {
+          "from": "src/activities/baby_tangram/resource/m-car1",
+          "to": "activities/baby_tangram/resource/m-car1"
+        },
+        {
+          "from": "src/activities/baby_tangram/resource/m-train",
+          "to": "activities/baby_tangram/resource/m-train"
+        },
+        {
+          "from": "src/activities/baby_tangram/resource/m-truck",
+          "to": "activities/baby_tangram/resource/m-truck"
+        },
+        {
+          "from": "src/activities/baby_tangram/resource/tangram",
+          "to": "activities/baby_tangram/resource/tangram"
+        },
+        {
+          "from": "src/activities/baby_tangram/resource/train",
+          "to": "activities/baby_tangram/resource/train"
+        },
+        {
+          "from": "src/activities/baby_tangram/resource/truck",
+          "to": "activities/baby_tangram/resource/truck"
+        }
+      ]
+    },
+    {
+      "id": "tangram",
+      "engine": "tangram",
+      "options": {
+        "resource": "activities/tangram/resource"
+      },
+      "datasetJs": "src/activities/tangram/dataset.js",
+      "assets": [
+        {
+          "from": "src/activities/tangram/resource/tangram",
+          "to": "activities/tangram/resource/tangram"
+        },
+        {
+          "from": "src/activities/tangram/resource/m-tangram",
+          "to": "activities/tangram/resource/m-tangram"
+        }
+      ]
     }
   ],
   "coreAssets": [

@@ -53,6 +53,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `calendar`: encontrar dias, dias da semana, meses e datas num calendário (nomes de meses e dias no idioma do navegador) | ✅ 7 níveis |
 | `family`, `family_find_relative`: árvore genealógica — dizer o parentesco entre "Eu" e "?", ou escolher o par de pessoas com o parentesco pedido | ✅ 2 atividades, 18 árvores |
 | `grammar_analysis`, `grammar_classes`: classes gramaticais com os símbolos Montessori — escolher a classe e marcar as palavras. Frases nos 13 idiomas do original; em português (não existe no original) usa as frases em inglês | ✅ 2 atividades |
+| `tangram`, `baby_tangram`: arrastar as peças até a sombra, girar (alça ou R) e virar (botão, duplo toque ou F); 42 figuras do tangram e 9 do tangram infantil (trem, carro, caminhão) | ✅ 2 atividades |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -147,6 +148,7 @@ src/
     calendar/             port de calendar/
     family/               port de family/ (usada por family e family_find_relative)
     grammar/              port de grammar_analysis/ (usada por grammar_analysis e grammar_classes)
+    tangram/              port de tangram/ (usada por tangram e baby_tangram)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão
