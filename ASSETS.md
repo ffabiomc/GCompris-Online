@@ -3250,6 +3250,18 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/money_back_cents/money_back_cents.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money_cents/money_cents.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/mosaic/resource/tux.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/nine_men_morris/nine_men_morris.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet; 2016 Pulkit Gupta |
+| `activities/nine_men_morris/resource/black_piece.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/board.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/score_1.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/score_2.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/tutorial1.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/tutorial2.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/tutorial3.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/tutorial4.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/tutorial5.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris/resource/white_piece.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
+| `activities/nine_men_morris_2players/nine_men_morris_2players.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet; 2016 Pulkit Gupta |
 | `activities/number_sequence/number_sequence.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/number_sequence/resource/bear1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/bear2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |

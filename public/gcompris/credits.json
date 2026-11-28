@@ -14325,6 +14325,92 @@
     ]
   },
   {
+    "file": "activities/nine_men_morris/nine_men_morris.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Timothée Giet",
+      "2016 Pulkit Gupta"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/black_piece.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/board.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/score_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/score_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/tutorial1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/tutorial2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/tutorial3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/tutorial4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/tutorial5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris/resource/white_piece.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/nine_men_morris_2players/nine_men_morris_2players.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Timothée Giet",
+      "2016 Pulkit Gupta"
+    ]
+  },
+  {
     "file": "activities/number_sequence/number_sequence.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
