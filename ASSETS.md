@@ -868,6 +868,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/fifteen/resource/Fishing_Boat_Scene.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fifteen/resource/background.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fifteen/resource/blueframe.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
+| `activities/find_the_day/find_the_day.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |

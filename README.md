@@ -50,7 +50,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `fifteen`, `sixteen`: jogo do 15 (deslizar as peças) e a variação de girar linhas e colunas, com dica e recomeço | ✅ 2 atividades, 14 níveis cada |
 | `checkers`, `checkers_2players`: damas internacionais (10 × 10, captura obrigatória) contra o Tux (5 níveis) ou entre duas pessoas; mostra destinos e peças capturáveis, desfazer/refazer | ✅ 2 atividades |
 | `graduated_line_read`, `graduated_line_use`: ler o número de um traço da reta numérica (inteiros e decimais) e levar a seta até o número pedido | ✅ 2 atividades, 10 níveis cada |
-| `calendar`: encontrar dias, dias da semana, meses e datas num calendário (nomes de meses e dias no idioma do navegador) | ✅ 7 níveis |
+| `calendar`, `find_the_day`: encontrar dias, dias da semana, meses e datas num calendário, e contar dias para frente e para trás (nomes de meses e dias no idioma do navegador) | ✅ 7 níveis |
 | `family`, `family_find_relative`: árvore genealógica — dizer o parentesco entre "Eu" e "?", ou escolher o par de pessoas com o parentesco pedido | ✅ 2 atividades, 18 árvores |
 | `grammar_analysis`, `grammar_classes`: classes gramaticais com os símbolos Montessori — escolher a classe e marcar as palavras. Frases nos 13 idiomas do original; em português (não existe no original) usa as frases em inglês | ✅ 2 atividades |
 | `tangram`, `baby_tangram`: arrastar as peças até a sombra, girar (alça ou R) e virar (botão, duplo toque ou F); 42 figuras do tangram e 9 do tangram infantil (trem, carro, caminhão) | ✅ 2 atividades |

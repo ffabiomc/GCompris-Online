@@ -1440,6 +1440,12 @@
       "options": {
         "upper": true
       }
+    },
+    {
+      "id": "find_the_day",
+      "engine": "calendar",
+      "options": {},
+      "datasetJs": "src/activities/find_the_day/find_the_day_dataset.js"
     }
   ],
   "coreAssets": [

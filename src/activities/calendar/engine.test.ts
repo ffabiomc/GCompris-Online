@@ -4,11 +4,14 @@ import fs from "node:fs";
 import path from "node:path";
 import { CalendarGame, monthGrid, type CalendarLevel } from "./engine";
 
-const dir = path.resolve(import.meta.dirname, "../../../public/gcompris/activities/calendar/levels");
-const levels: CalendarLevel[] = fs
-  .readdirSync(dir)
-  .sort((a, b) => parseInt(a) - parseInt(b))
-  .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")).data[0]);
+const load = (id: string): CalendarLevel[] => {
+  const dir = path.resolve(import.meta.dirname, "../../../public/gcompris/activities", id, "levels");
+  return fs
+    .readdirSync(dir)
+    .sort((a, b) => parseInt(a) - parseInt(b))
+    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")).data[0]);
+};
+const levels = load("calendar");
 
 describe("calendar", () => {
   it("draws March 2018 starting on a Thursday", () => {
@@ -19,11 +22,12 @@ describe("calendar", () => {
 
   it("has answers that match the real calendar", () => {
     expect(levels).toHaveLength(7);
-    for (const level of levels) {
+    for (const level of [...levels, ...load("find_the_day")]) {
       const c = level[0][0];
       for (const q of level[1]) {
         const a = q.answer;
         if (c.mode === "findDayOfWeek") {
+          if (!/of the given month/.test(q.question.en)) continue;
           const day = Number(q.question.en.match(/(\d+)(st|nd|rd|th)/)![1]);
           expect(new Date(c.visibleYear, c.visibleMonth, day).getDay(), q.question.en).toBe(a.dayOfWeek);
         } else if (c.mode !== "findMonthOnly") {
@@ -54,5 +58,25 @@ describe("calendar", () => {
     expect(g.check()).toBe(true);
     g.day = a.day! === 1 ? 2 : 1;
     expect(g.check()).toBe(false);
+  });
+});
+
+describe("find the day", () => {
+  it("adds and subtracts days as the questions say", () => {
+    const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    let checked = 0;
+    for (const level of load("find_the_day"))
+      for (const q of level[1]) {
+        const m = q.question.en.match(/(\d+|one|two|three|four) (days?|weeks?) (after|before) (\w+) (\d+)/);
+        const a = q.answer;
+        // Compound phrases ("2 weeks and 3 days") are not parsed here.
+        if (!m || a.day === undefined || q.question.en.includes(" and ")) continue;
+        const n = { one: 1, two: 2, three: 3, four: 4 }[m[1]] ?? Number(m[1]);
+        const days = n * (m[2].startsWith("week") ? 7 : 1) * (m[3] === "after" ? 1 : -1);
+        const from = new Date(a.year!, months.indexOf(m[4]), Number(m[5]) + days);
+        expect([from.getMonth(), from.getDate()], q.question.en).toEqual([a.month, a.day]);
+        checked++;
+      }
+    expect(checked).toBeGreaterThan(5);
   });
 });
