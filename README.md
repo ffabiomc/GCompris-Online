@@ -33,7 +33,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `learn_decimals`, `learn_decimals_additions`, `learn_decimals_subtractions`, `learn_quantities`: representar decimais e quantidades com barras de 10, somar e subtrair decimais | ✅ 4 atividades, 15 níveis |
 | `path_encoding`, `path_encoding_relative`, `path_decoding`, `path_decoding_relative`: programar e ler caminhos com setas (absolutas ou do ponto de vista do Tux) | ✅ 4 atividades, 16 níveis |
 | `erase`, `erase_clic`, `erase_2clic`: apagar os quadradinhos que cobrem fotos de animais passando o mouse/dedo, com um clique ou dois | ✅ 3 atividades, 6 níveis |
-| outras ~136 atividades | a portar |
+| `maze`, `mazeinvisible`, `mazerelative`: labirintos gerados a cada partida (4×4 a 23×23), com paredes invisíveis ou setas do ponto de vista do Tux | ✅ 3 atividades, 25 níveis |
+| outras ~133 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
 
@@ -107,6 +108,7 @@ src/
     learn_decimals/       port de learn_decimals/ (decimais com barras; usada por 4 atividades)
     path/                 port de path_encoding/ (caminhos com setas; usada por 4 atividades)
     erase/                port de erase/ (apagar para revelar; usada por 3 atividades)
+    maze/                 port de maze/ (labirintos; usada por 3 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

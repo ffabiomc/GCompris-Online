@@ -777,6 +777,31 @@
       "options": {
         "type": "double_click"
       }
+    },
+    {
+      "id": "maze",
+      "engine": "maze",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/maze/resource",
+          "to": "activities/maze/resource"
+        }
+      ]
+    },
+    {
+      "id": "mazeinvisible",
+      "engine": "maze",
+      "options": {
+        "invisible": true
+      }
+    },
+    {
+      "id": "mazerelative",
+      "engine": "maze",
+      "options": {
+        "relative": true
+      }
     }
   ],
   "coreAssets": [
@@ -816,7 +841,8 @@
     "src/core/resource/bonus/gnu_good.svg",
     "src/core/resource/bonus/gnu_bad.svg",
     "src/core/resource/bonus/tux_good.svg",
-    "src/core/resource/bonus/tux_bad.svg"
+    "src/core/resource/bonus/tux_bad.svg",
+    "src/core/resource/sounds/brick.wav"
   ],
   "uiStrings": {
     "ready": {
@@ -1010,6 +1036,10 @@
     "errors": {
       "ctx": "GridPath",
       "msgid": "Errors: %1"
+    },
+    "mazeLook": {
+      "ctx": "Maze",
+      "msgid": "Look at your position, then switch back to invisible mode to continue your moves"
     }
   },
   "voices": [

@@ -2580,7 +2580,15 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/maze/maze.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/maze/resource/door.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/maze/resource/fast-mode-button.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/maze/resource/maze-2d-bubble.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/maze/resource/maze_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/maze/resource/tux_shoes_top_south.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/maze/resource/tux_top_south.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mazeinvisible/mazeinvisible.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mazerelative/mazerelative.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/memory-case-association-tux/memory-case-association-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-case-association/memory-case-association.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-enumerate/memory-enumerate.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
@@ -3863,6 +3871,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/fonts/Andika-R.ttf` | OFL-1.1 | 2006 SIL NRSI team |
 | `core/resource/sounds/audioclick.wav` | CC-BY-3.0 | 2006-2023 Brandon Morris (Source: https://soundbible.com/1294-Button-Click-Off.html) |
 | `core/resource/sounds/bonus.wav` | CC0-1.0 | 2023 stormystock; 2023 Timothée Giet (extract from https://freesound.org/people/stormystock/sounds/677804/) |
+| `core/resource/sounds/brick.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/completetask.wav` | CC0-1.0 | 2015 Brandon Morris (Source: https://opengameart.org/content/completion-sound) |
 | `core/resource/sounds/crash.wav` | CC0-1.0 | 2018 Jacco18; 2023 Timothée Giet (remastered version of https://freesound.org/people/Jacco18/sounds/419023/) |
 | `core/resource/sounds/scroll.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |

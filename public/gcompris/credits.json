@@ -9469,7 +9469,63 @@
     ]
   },
   {
+    "file": "activities/maze/maze.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/maze/resource/door.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/maze/resource/fast-mode-button.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/maze/resource/maze-2d-bubble.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/maze/resource/maze_bg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/maze/resource/tux_shoes_top_south.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/maze/resource/tux_top_south.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mazeinvisible/mazeinvisible.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mazerelative/mazerelative.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
@@ -13549,6 +13605,14 @@
       "2023 Timothée Giet"
     ],
     "comment": "extract from https://freesound.org/people/stormystock/sounds/677804/"
+  },
+  {
+    "file": "core/resource/sounds/brick.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
   },
   {
     "file": "core/resource/sounds/completetask.wav",
