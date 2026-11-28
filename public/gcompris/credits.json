@@ -17120,6 +17120,28 @@
     ]
   },
   {
+    "file": "activities/roman_numerals/resource/arabian-building.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/roman_numerals/resource/roman-building.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/roman_numerals/roman_numerals.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2017 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
     "file": "activities/scalesboard/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

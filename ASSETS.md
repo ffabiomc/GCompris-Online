@@ -4354,6 +4354,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/roman_numerals/resource/arabian-building.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/roman_numerals/resource/roman-building.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/roman_numerals/roman_numerals.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/scalesboard/resource/background.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard/resource/gift.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard/resource/masse1.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |

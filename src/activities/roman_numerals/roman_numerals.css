@@ -1,0 +1,129 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.roman {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.2);
+  background: center / cover no-repeat #f4e3c1;
+}
+
+.rn-question,
+.rn-instruction {
+  margin: 0;
+  width: 100%;
+  max-width: 50em;
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 2);
+  border: 2px solid #4a90c8;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  color: #2b2b2b;
+  text-align: center;
+}
+
+.rn-question {
+  font-size: max(18px, calc(var(--unit) * 3));
+  font-weight: 700;
+}
+
+.rn-instruction {
+  max-width: 40em;
+  white-space: pre-line;
+  font-size: max(14px, calc(var(--unit) * 2.1));
+  overflow-y: auto;
+  min-height: 0;
+  flex-shrink: 1;
+}
+
+.rn-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.rn-answer {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1);
+  width: min(70vw, 22em);
+}
+
+.rn-input,
+.rn-feedback {
+  min-height: 1.6em;
+  padding: 0.15em 0.4em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  color: #2b2b2b;
+  text-align: center;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.rn-input {
+  position: relative;
+  font-size: max(26px, calc(var(--unit) * 5));
+  border: 2px solid #4a90c8;
+}
+
+.rn-feedback {
+  font-size: max(17px, calc(var(--unit) * 2.8));
+}
+
+.rn-feedback.hidden {
+  visibility: hidden;
+}
+
+.rn-side {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.rn-ok,
+.rn-hint {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.rn-ok img {
+  width: max(56px, calc(var(--unit) * 9));
+}
+
+.rn-hint img {
+  width: max(44px, calc(var(--unit) * 6.5));
+}
+
+.rn-ok:disabled {
+  opacity: 0.5;
+}
+
+.rn-keys {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(var(--unit) * 0.6);
+}
+
+.rn-key {
+  min-width: max(38px, calc(var(--unit) * 6.5));
+  padding: 0.25em 0.4em;
+  border: 2px solid #2a6f97;
+  border-radius: var(--radius);
+  background: #fff;
+  color: #2a6f97;
+  font: inherit;
+  font-size: max(20px, calc(var(--unit) * 3.2));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rn-key:active {
+  background: #d6ecf7;
+}

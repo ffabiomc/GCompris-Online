@@ -16,6 +16,7 @@ const LOCAL: Record<string, Translated> = {
   ok: { en: "OK", pt_BR: "OK" },
   close: { en: "Close", pt_BR: "Fechar", pt: "Fechar", es: "Cerrar", fr: "Fermer" },
   language: { en: "Language", pt_BR: "Idioma", pt: "Idioma", es: "Idioma", fr: "Langue" },
+  hint: { en: "Hint", pt_BR: "Dica", pt: "Dica", es: "Pista", fr: "Indice" },
   backspace: { en: "Delete", pt_BR: "Apagar", pt: "Apagar", es: "Borrar", fr: "Effacer" },
   "section.all": { en: "All activities", pt_BR: "Todas as atividades", pt: "Todas as atividades", es: "Todas las actividades", fr: "Toutes les activités" },
   "section.computer": { en: "Computer", pt_BR: "Computador", pt: "Computador", es: "Ordenador", fr: "Ordinateur" },
