@@ -63,8 +63,13 @@ input:focus-visible {
 
 /* ------------------------------------------------------------ menu */
 
+/* #app itself becomes the menu page: beat the "#app { overflow: hidden }"
+   above (an id selector), or the list cannot scroll on phones. */
+#app.menu,
 .menu {
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   padding: calc(var(--unit) * 2) calc(var(--unit) * 3) calc(var(--unit) * 6);
 }
 

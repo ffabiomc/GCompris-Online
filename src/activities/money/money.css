@@ -9,6 +9,8 @@
   inset: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.4);
   display: grid;
   grid-template-rows: 1fr 1fr auto 1fr;
+  /* minmax(0, …): long texts must wrap, not widen the column past the screen. */
+  grid-template-columns: minmax(0, 1fr);
   gap: calc(var(--unit) * 1);
 }
 
