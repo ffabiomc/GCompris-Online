@@ -1446,6 +1446,24 @@
       "engine": "calendar",
       "options": {},
       "datasetJs": "src/activities/find_the_day/find_the_day_dataset.js"
+    },
+    {
+      "id": "tic_tac_toe",
+      "engine": "tic_tac_toe",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/tic_tac_toe/resource",
+          "to": "activities/tic_tac_toe/resource"
+        }
+      ]
+    },
+    {
+      "id": "tic_tac_toe_2players",
+      "engine": "tic_tac_toe",
+      "options": {
+        "twoPlayers": true
+      }
     }
   ],
   "coreAssets": [

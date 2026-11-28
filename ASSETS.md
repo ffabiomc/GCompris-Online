@@ -4381,6 +4381,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/tangram/resource/tangram/p3.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/resource/tangram/p4.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/tangram.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/tic_tac_toe/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe/resource/board.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe/resource/circle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe/resource/cross.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe/resource/score_1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe/resource/score_2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe/tic_tac_toe.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/tic_tac_toe_2players/tic_tac_toe_2players.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/vertical_addition/vertical_addition.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction/vertical_subtraction.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
