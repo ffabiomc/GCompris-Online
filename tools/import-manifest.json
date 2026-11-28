@@ -1094,6 +1094,24 @@
       "options": {
         "mode": "simplified"
       }
+    },
+    {
+      "id": "align4",
+      "engine": "align4",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/align4_2players/resource",
+          "to": "activities/align4_2players/resource"
+        }
+      ]
+    },
+    {
+      "id": "align4_2players",
+      "engine": "align4",
+      "options": {
+        "twoPlayers": true
+      }
     }
   ],
   "coreAssets": [
@@ -1134,7 +1152,9 @@
     "src/core/resource/bonus/gnu_bad.svg",
     "src/core/resource/bonus/tux_good.svg",
     "src/core/resource/bonus/tux_bad.svg",
-    "src/core/resource/sounds/brick.wav"
+    "src/core/resource/sounds/brick.wav",
+    "src/core/resource/player_1.svg",
+    "src/core/resource/player_2.svg"
   ],
   "uiStrings": {
     "ready": {

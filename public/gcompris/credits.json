@@ -539,6 +539,78 @@
     ]
   },
   {
+    "file": "activities/align4/align4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/align4_2players.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/score_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/score_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/slide.wav",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2011 jberkuta14",
+      "2014 kwahmah_02"
+    ],
+    "comment": "\n  A mix of the 2 sounds\n    https://www.freesound.org/people/jberkuta14/sounds/134894/ (under CC-BY-3.0)\n    https://www.freesound.org/people/kwahmah_02/sounds/251366/ (under CC0-1.0)"
+  },
+  {
+    "file": "activities/align4_2players/resource/stone_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/stone_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/win1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/align4_2players/resource/win2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/alphabet-sequence/alphabet-sequence.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -16168,6 +16240,20 @@
     "license": "OFL-1.1",
     "copyright": [
       "2006 SIL NRSI team"
+    ]
+  },
+  {
+    "file": "core/resource/player_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/player_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
     ]
   },
   {

@@ -81,6 +81,19 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/algebra_minus/algebra_minus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_plus/algebra_plus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algorithm/resource/desert_scene.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/align4/align4.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/align4_2players.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/background.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/score_1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/score_2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/slide.wav` | CC-BY-3.0 | 2011 jberkuta14; 2014 kwahmah_02 (
+  A mix of the 2 sounds
+    https://www.freesound.org/people/jberkuta14/sounds/134894/ (under CC-BY-3.0)
+    https://www.freesound.org/people/kwahmah_02/sounds/251366/ (under CC0-1.0)) |
+| `activities/align4_2players/resource/stone_1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/stone_2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/win1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/align4_2players/resource/win2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `activities/alphabet-sequence/alphabet-sequence.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/babymatch/babymatch.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/error.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
@@ -4221,6 +4234,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bonus/tux_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/tux_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/fonts/Andika-R.ttf` | OFL-1.1 | 2006 SIL NRSI team |
+| `core/resource/player_1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `core/resource/player_2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/sounds/audioclick.wav` | CC-BY-3.0 | 2006-2023 Brandon Morris (Source: https://soundbible.com/1294-Button-Click-Off.html) |
 | `core/resource/sounds/bonus.wav` | CC0-1.0 | 2023 stormystock; 2023 Timothée Giet (extract from https://freesound.org/people/stormystock/sounds/677804/) |
 | `core/resource/sounds/brick.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
