@@ -422,6 +422,47 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/drawnumbers/resource/three.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawnumbers/resource/two.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawnumbers/resource/zero.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/erase/erase.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/erase/resource/alpaca.webp` | CC-BY-SA-4.0 | 2020 Dietmar Rabich / Wikimedia Commons (cropping, sharpening of https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Alpakas_--_2020_--_5338.jpg) |
+| `activities/erase/resource/bee.webp` | CC-BY-SA-4.0 | 2011 aussiegall (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Pollinationn.jpg) |
+| `activities/erase/resource/butterfly.webp` | CC-BY-SA-4.0 | 2014 Jee & Rani Nature Photography (non-linear rescaling, cropping, sharpening of https://commons.wikimedia.org/wiki/File:Parantica_aglea_at_Nayikayam_Thattu.jpg) |
+| `activities/erase/resource/calf.webp` | CC-BY-SA-4.0 | 2021 Basile Morin (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Close-up_photograph_of_a_calf%27s_head_looking_at_the_viewer_with_pricked_ears_in_Don_Det_Laos.jpg) |
+| `activities/erase/resource/camels.webp` | CC-BY-SA-4.0 | 2019 Alexandr frolov (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Camelus_bactrianus_in_western_Mongolia_02.jpg) |
+| `activities/erase/resource/caterpillar.webp` | CC-BY-SA-4.0 | 2019 Ivar Leidus (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_Daucus_carota_-_Keila.jpg) |
+| `activities/erase/resource/chamaeleon.webp` | CC-BY-3.0 | 2011 Benny Trapp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:BennyTrapp_Chamaeleo_chamaeleon_Samos_Griechenland.jpg) |
+| `activities/erase/resource/cheetah.webp` | CC-BY-SA-4.0 | 2015 Charles J. Sharp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg) |
+| `activities/erase/resource/crab.webp` | CC0-1.0 | 2019 Nosferattus (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Sally_Lightfoot_Crab_2019.jpg) |
+| `activities/erase/resource/dolphin.webp` | CC-BY-SA-4.0 | 2017 טל שמע (cropping, sharpening, removed a few spots of https://commons.wikimedia.org/wiki/File:Eilat_Dolphin_Reef_(3).jpg) |
+| `activities/erase/resource/eraser1.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `activities/erase/resource/eraser2.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `activities/erase/resource/flying_fox.webp` | CC-BY-SA-4.0 | 2019 Andrew Mercer (cropping, sharpening, removed a few spots of https://commons.wikimedia.org/wiki/File:Grey_headed_flying_fox_-_AndrewMercer_IMG41848.jpg) |
+| `activities/erase/resource/gibbon.webp` | CC-BY-3.0 | 2012 JJ Harrison (cropping of https://commons.wikimedia.org/wiki/File:Hylobates_lar_-_Kaeng_Krachan_WB.jpg) |
+| `activities/erase/resource/giraffe.webp` | CC0-1.0 | 2020 Reinhard Berlin (cropping of https://commons.wikimedia.org/wiki/File:RB_20200115_Murchison_Falls_1-92.jpg) |
+| `activities/erase/resource/goat.webp` | CC-BY-SA-4.0 | 2014 JoachimKohlerBremen (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Walliser_Schwarzhalsziege,_Belalp_2014.jpg) |
+| `activities/erase/resource/gorilla.webp` | CC-BY-SA-4.0 | 2016 Charles J. Sharp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_2.jpg) |
+| `activities/erase/resource/gosling.webp` | CC-BY-SA-4.0 | 2020 Stephan Sprinz (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Graugans-G%C3%B6ssel_(anser_anser)_im_Naturschutzgebiet_Wagbachniederung.jpg) |
+| `activities/erase/resource/heron.webp` | CC-BY-SA-4.0 | 2021 Stephan Sprinz (cropping of https://commons.wikimedia.org/wiki/File:Purpurreiher_(ardea_purpurea)_im_Flug_-_NSG_Wagbachniederung_1.jpg) |
+| `activities/erase/resource/horse.webp` | CC-BY-SA-4.0 | 2018 Eatcha (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Zaniskari_Horse_in_Ladakh.jpg) |
+| `activities/erase/resource/kingfisher.webp` | CC0-1.0 | 2016 Frank-2.0 (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Eisvogel_kingfisher.jpg) |
+| `activities/erase/resource/kitten.webp` | CC-BY-2.0 | 2013 GalgenTX (cropping, colour adjustment, sharpening of https://commons.wikimedia.org/wiki/File:A_posing_kitten_(Flickr).jpg) |
+| `activities/erase/resource/long_nosed_monkey.webp` | CC-BY-SA-4.0 | 2015 Charles J. Sharp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_female_and_baby.jpg) |
+| `activities/erase/resource/macaque.webp` | CC-BY-SA-4.0 | 2015 PJeganathan (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Bonnet_macaques_in_anaimalai_hills_JEG2730.jpg) |
+| `activities/erase/resource/meerkats.webp` | CC-BY-SA-4.0 | 2015 Charles J. Sharp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg) |
+| `activities/erase/resource/northern_harrier.webp` | CC-BY-SA-4.0 | 2022 Frank Schulenburg (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Female_northern_harrier_in_flight-1142.jpg) |
+| `activities/erase/resource/nubian_ibex.webp` | CC-BY-SA-4.0 | 2017 Rhododendrites (non-linear rescaling, ccropping, sharpening of https://commons.wikimedia.org/wiki/File:Juvenile_Nubian_ibex_in_Mitzpe_Ramon_(40409).jpg) |
+| `activities/erase/resource/penguin.webp` | CC-BY-SA-4.0 | 2019 Gordon Leggett / Wikimedia Commons (non-linear rescaling, cropping, sharpening of https://commons.wikimedia.org/wiki/File:2019-03-03_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg) |
+| `activities/erase/resource/pika.webp` | Unlicense | 2015 NPS Climate Change Response (cropping, sharpening of https://www.flickr.com/photos/npsclimatechange/23072904076/) |
+| `activities/erase/resource/red_panda.webp` | CC0-1.0 | 2016 Mathias Appel (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Red_Panda_(30324056733).jpg) |
+| `activities/erase/resource/rhinoceros.webp` | CC-BY-SA-4.0 | 2015 Charles J. Sharp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_4.jpg) |
+| `activities/erase/resource/spoonbills.webp` | CC-BY-SA-4.0 | 2016 Ryzhkov Sergey (cropping, sharpening of https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%B0%D1%80%D1%96_%D0%B2_%D0%B4%D0%B5%D0%BB%D1%8C%D1%82%D1%96_%D0%94%D1%83%D0%BD%D0%B0%D1%8E.jpg) |
+| `activities/erase/resource/squirrel.webp` | CC-BY-SA-4.0 | 2017 Роман Наумов (cropping, sharpening of https://commons.wikimedia.org/wiki/File:%D0%91%D1%96%D0%BB%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%96_%D0%B2_%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%D1%83_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D1%8F.jpg) |
+| `activities/erase/resource/swans.webp` | CC-BY-SA-4.0 | 2016 Charles J. Sharp (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Mute_swans_(Cygnus_olor)_and_cygnets.jpg) |
+| `activities/erase/resource/toucan.webp` | CC-BY-SA-4.0 | 2017 LG Nyqvist (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Pteroglossus_torquatus_Costa_Rica.jpg) |
+| `activities/erase/resource/transparent_square.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/erase/resource/transparent_square_green.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/erase/resource/transparent_square_yellow.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/erase_2clic/erase_2clic.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/erase_clic/erase_clic.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/family/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geo-country/resource/argentina/argentina.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet (

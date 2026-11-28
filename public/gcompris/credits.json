@@ -3186,6 +3186,328 @@
     ]
   },
   {
+    "file": "activities/erase/erase.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/erase/resource/alpaca.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Dietmar Rabich / Wikimedia Commons"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Alpakas_--_2020_--_5338.jpg"
+  },
+  {
+    "file": "activities/erase/resource/bee.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 aussiegall"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Pollinationn.jpg"
+  },
+  {
+    "file": "activities/erase/resource/butterfly.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Jee & Rani Nature Photography"
+    ],
+    "comment": "non-linear rescaling, cropping, sharpening of https://commons.wikimedia.org/wiki/File:Parantica_aglea_at_Nayikayam_Thattu.jpg"
+  },
+  {
+    "file": "activities/erase/resource/calf.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Basile Morin"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Close-up_photograph_of_a_calf%27s_head_looking_at_the_viewer_with_pricked_ears_in_Don_Det_Laos.jpg"
+  },
+  {
+    "file": "activities/erase/resource/camels.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Alexandr frolov"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Camelus_bactrianus_in_western_Mongolia_02.jpg"
+  },
+  {
+    "file": "activities/erase/resource/caterpillar.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Ivar Leidus"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_Daucus_carota_-_Keila.jpg"
+  },
+  {
+    "file": "activities/erase/resource/chamaeleon.webp",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2011 Benny Trapp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:BennyTrapp_Chamaeleo_chamaeleon_Samos_Griechenland.jpg"
+  },
+  {
+    "file": "activities/erase/resource/cheetah.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Charles J. Sharp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"
+  },
+  {
+    "file": "activities/erase/resource/crab.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Nosferattus"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Sally_Lightfoot_Crab_2019.jpg"
+  },
+  {
+    "file": "activities/erase/resource/dolphin.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 טל שמע"
+    ],
+    "comment": "cropping, sharpening, removed a few spots of https://commons.wikimedia.org/wiki/File:Eilat_Dolphin_Reef_(3).jpg"
+  },
+  {
+    "file": "activities/erase/resource/eraser1.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
+    "file": "activities/erase/resource/eraser2.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
+    "file": "activities/erase/resource/flying_fox.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Andrew Mercer"
+    ],
+    "comment": "cropping, sharpening, removed a few spots of https://commons.wikimedia.org/wiki/File:Grey_headed_flying_fox_-_AndrewMercer_IMG41848.jpg"
+  },
+  {
+    "file": "activities/erase/resource/gibbon.webp",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2012 JJ Harrison"
+    ],
+    "comment": "cropping of https://commons.wikimedia.org/wiki/File:Hylobates_lar_-_Kaeng_Krachan_WB.jpg"
+  },
+  {
+    "file": "activities/erase/resource/giraffe.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Reinhard Berlin"
+    ],
+    "comment": "cropping of https://commons.wikimedia.org/wiki/File:RB_20200115_Murchison_Falls_1-92.jpg"
+  },
+  {
+    "file": "activities/erase/resource/goat.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 JoachimKohlerBremen"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Walliser_Schwarzhalsziege,_Belalp_2014.jpg"
+  },
+  {
+    "file": "activities/erase/resource/gorilla.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Charles J. Sharp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_2.jpg"
+  },
+  {
+    "file": "activities/erase/resource/gosling.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Stephan Sprinz"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Graugans-G%C3%B6ssel_(anser_anser)_im_Naturschutzgebiet_Wagbachniederung.jpg"
+  },
+  {
+    "file": "activities/erase/resource/heron.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Stephan Sprinz"
+    ],
+    "comment": "cropping of https://commons.wikimedia.org/wiki/File:Purpurreiher_(ardea_purpurea)_im_Flug_-_NSG_Wagbachniederung_1.jpg"
+  },
+  {
+    "file": "activities/erase/resource/horse.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Eatcha"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Zaniskari_Horse_in_Ladakh.jpg"
+  },
+  {
+    "file": "activities/erase/resource/kingfisher.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Frank-2.0"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Eisvogel_kingfisher.jpg"
+  },
+  {
+    "file": "activities/erase/resource/kitten.webp",
+    "license": "CC-BY-2.0",
+    "copyright": [
+      "2013 GalgenTX"
+    ],
+    "comment": "cropping, colour adjustment, sharpening of https://commons.wikimedia.org/wiki/File:A_posing_kitten_(Flickr).jpg"
+  },
+  {
+    "file": "activities/erase/resource/long_nosed_monkey.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Charles J. Sharp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_female_and_baby.jpg"
+  },
+  {
+    "file": "activities/erase/resource/macaque.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 PJeganathan"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Bonnet_macaques_in_anaimalai_hills_JEG2730.jpg"
+  },
+  {
+    "file": "activities/erase/resource/meerkats.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Charles J. Sharp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg"
+  },
+  {
+    "file": "activities/erase/resource/northern_harrier.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Frank Schulenburg"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Female_northern_harrier_in_flight-1142.jpg"
+  },
+  {
+    "file": "activities/erase/resource/nubian_ibex.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Rhododendrites"
+    ],
+    "comment": "non-linear rescaling, ccropping, sharpening of https://commons.wikimedia.org/wiki/File:Juvenile_Nubian_ibex_in_Mitzpe_Ramon_(40409).jpg"
+  },
+  {
+    "file": "activities/erase/resource/penguin.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Gordon Leggett / Wikimedia Commons"
+    ],
+    "comment": "non-linear rescaling, cropping, sharpening of https://commons.wikimedia.org/wiki/File:2019-03-03_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg"
+  },
+  {
+    "file": "activities/erase/resource/pika.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2015 NPS Climate Change Response"
+    ],
+    "comment": "cropping, sharpening of https://www.flickr.com/photos/npsclimatechange/23072904076/"
+  },
+  {
+    "file": "activities/erase/resource/red_panda.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Mathias Appel"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Red_Panda_(30324056733).jpg"
+  },
+  {
+    "file": "activities/erase/resource/rhinoceros.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Charles J. Sharp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_4.jpg"
+  },
+  {
+    "file": "activities/erase/resource/spoonbills.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Ryzhkov Sergey"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%B0%D1%80%D1%96_%D0%B2_%D0%B4%D0%B5%D0%BB%D1%8C%D1%82%D1%96_%D0%94%D1%83%D0%BD%D0%B0%D1%8E.jpg"
+  },
+  {
+    "file": "activities/erase/resource/squirrel.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Роман Наумов"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:%D0%91%D1%96%D0%BB%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%96_%D0%B2_%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%D1%83_%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D1%8F.jpg"
+  },
+  {
+    "file": "activities/erase/resource/swans.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Charles J. Sharp"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Mute_swans_(Cygnus_olor)_and_cygnets.jpg"
+  },
+  {
+    "file": "activities/erase/resource/toucan.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 LG Nyqvist"
+    ],
+    "comment": "cropping, sharpening of https://commons.wikimedia.org/wiki/File:Pteroglossus_torquatus_Costa_Rica.jpg"
+  },
+  {
+    "file": "activities/erase/resource/transparent_square.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/erase/resource/transparent_square_green.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/erase/resource/transparent_square_yellow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/erase_2clic/erase_2clic.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/erase_clic/erase_clic.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/family/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

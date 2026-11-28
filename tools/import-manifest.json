@@ -750,6 +750,33 @@
         "mode": "decode",
         "movement": "relative"
       }
+    },
+    {
+      "id": "erase",
+      "engine": "erase",
+      "options": {
+        "type": "erase"
+      },
+      "assets": [
+        {
+          "from": "src/activities/erase/resource",
+          "to": "activities/erase/resource"
+        }
+      ]
+    },
+    {
+      "id": "erase_clic",
+      "engine": "erase",
+      "options": {
+        "type": "click"
+      }
+    },
+    {
+      "id": "erase_2clic",
+      "engine": "erase",
+      "options": {
+        "type": "double_click"
+      }
     }
   ],
   "coreAssets": [

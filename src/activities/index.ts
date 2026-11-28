@@ -13,6 +13,7 @@
 //   gletters     ← gletters, wordsgame, smallnumbers, smallnumbers2
 //   learn_decimals ← learn_decimals, learn_decimals_additions, learn_decimals_subtractions, learn_quantities
 //   path         ← path_encoding, path_encoding_relative, path_decoding, path_decoding_relative
+//   erase        ← erase, erase_clic, erase_2clic
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -29,5 +30,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   gletters: () => import("./gletters/view").then((m) => m.glettersEngine),
   learn_decimals: () => import("./learn_decimals/view").then((m) => m.learnDecimalsEngine),
   path: () => import("./path/view").then((m) => m.pathEngine),
+  erase: () => import("./erase/view").then((m) => m.eraseEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

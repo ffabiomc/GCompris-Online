@@ -32,7 +32,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gletters`, `wordsgame`, `smallnumbers`, `smallnumbers2`: letras, palavras, dados e dominós caindo para digitar (teclado físico ou na tela) | ✅ 4 atividades, listas de palavras em 47 idiomas |
 | `learn_decimals`, `learn_decimals_additions`, `learn_decimals_subtractions`, `learn_quantities`: representar decimais e quantidades com barras de 10, somar e subtrair decimais | ✅ 4 atividades, 15 níveis |
 | `path_encoding`, `path_encoding_relative`, `path_decoding`, `path_decoding_relative`: programar e ler caminhos com setas (absolutas ou do ponto de vista do Tux) | ✅ 4 atividades, 16 níveis |
-| outras ~139 atividades | a portar |
+| `erase`, `erase_clic`, `erase_2clic`: apagar os quadradinhos que cobrem fotos de animais passando o mouse/dedo, com um clique ou dois | ✅ 3 atividades, 6 níveis |
+| outras ~136 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
 
@@ -105,6 +106,7 @@ src/
     gletters/             port de gletters/ (digitar o que cai; usada por 4 atividades)
     learn_decimals/       port de learn_decimals/ (decimais com barras; usada por 4 atividades)
     path/                 port de path_encoding/ (caminhos com setas; usada por 4 atividades)
+    erase/                port de erase/ (apagar para revelar; usada por 3 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão
