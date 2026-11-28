@@ -46,19 +46,31 @@ function unquote(s) {
 function parsePo(file) {
   const map = new Map();
   const text = fs.readFileSync(file, "utf8");
+  // Plural forms (msgstr[N]) and the header's Plural-Forms formula.
+  map.plurals = new Map();
+  // The header (first entry) may split Plural-Forms over several lines.
+  const header = (text.split(/\n\s*\n/).find((b) => /^msgid ""$/m.test(b)) ?? "")
+    .split("\n").filter((l) => /^(msgstr )?"/.test(l)).map((l) => unquote(l.replace(/^msgstr /, ""))).join("");
+  const formula = header.match(/plural=([^;\n]+)/)?.[1];
+  map.pluralIndex = formula ? new Function("n", `return Number(${formula});`) : (n) => Number(n !== 1);
   for (const block of text.split(/\n\s*\n/)) {
     if (/^#~/m.test(block) && !/^msgid/m.test(block)) continue;
     let ctx = "", id = "", str = "", cur = null, fuzzy = /^#,.*fuzzy/m.test(block);
+    const forms = [];
     for (const line of block.split("\n")) {
       let m;
       if ((m = line.match(/^msgctxt (".*")$/))) { cur = "ctx"; ctx = unquote(m[1]); }
       else if ((m = line.match(/^msgid (".*")$/))) { cur = "id"; id = unquote(m[1]); }
+      else if ((m = line.match(/^msgid_plural (".*")$/))) { cur = "plural"; }
       else if ((m = line.match(/^msgstr (".*")$/))) { cur = "str"; str = unquote(m[1]); }
-      else if ((m = line.match(/^(".*")$/)) && cur) {
+      else if ((m = line.match(/^msgstr\[(\d+)\] (".*")$/))) { cur = Number(m[1]); forms[cur] = unquote(m[2]); }
+      else if ((m = line.match(/^(".*")$/)) && cur !== null) {
         const v = unquote(m[1]);
-        if (cur === "ctx") ctx += v; else if (cur === "id") id += v; else str += v;
+        if (cur === "ctx") ctx += v; else if (cur === "id") id += v; else if (cur === "str") str += v;
+        else if (typeof cur === "number") forms[cur] += v;
       } else if (!line.startsWith("#")) cur = null;
     }
+    if (id && forms.length && forms.every(Boolean) && !fuzzy) map.plurals.set(`${ctx}${id}`, forms);
     if (!id || !str || fuzzy) continue;
     map.set(`${ctx}${id}`, str);
     if (!map.has(`*${id}`)) map.set(`*${id}`, str);
@@ -475,7 +487,20 @@ fs.writeFileSync(path.join(out, "activities.json"), JSON.stringify(activities) +
 for (const a of manifest.coreAssets) copy(a, a.replace(/^src\//, ""));
 
 const ui = {};
-for (const [key, { ctx, msgid }] of Object.entries(manifest.uiStrings)) {
+for (const [key, { ctx, msgid, plural }] of Object.entries(manifest.uiStrings)) {
+  if (plural) {
+    // qsTr("…%n…", "", n): one string per n from 1 to PLURAL_MAX ("key|n"),
+    // chosen with each language's Plural-Forms; "%n" is left to replace.
+    for (let n = 1; n <= 10; n++) {
+      const k = `${key}|${n}`;
+      ui[k] = { en: n === 1 ? msgid : plural };
+      for (const l of locales) {
+        const forms = po[l].plurals.get(`${ctx}|${msgid}`);
+        if (forms) ui[k][l] = forms[po[l].pluralIndex(n)] ?? forms.at(-1);
+      }
+    }
+    continue;
+  }
   ui[key] = { en: msgid };
   for (const l of locales) {
     const v = lookup(l, ctx, msgid);

@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Find numbers between 0 and 20.",
+    "ar": "جِد أعدادًا بين 1 و 20.",
+    "be": "Лічбы паміж 0 і 20.",
+    "bg": "Намери числата между 0 и 20.",
+    "br": "Kav niveroù etre 0 hag 20",
+    "ca": "Troba nombres entre 0 i 20.",
+    "ca@valencia": "Troba nombres entre 0 i 20.",
+    "cs": "Najdi čísla mezi 0 a 20.",
+    "de": "Finde Zahlen zwischen 0 und 20.",
+    "el": "Βρες αριθμούς μεταξύ 0 και 20.",
+    "eo": "Trovu nombrojn inter 0 kaj 20.",
+    "es": "Encuentra números entre 0 y 20.",
+    "eu": "Aurkitu 0 eta 20 arteko zenbakiak.",
+    "fi": "Etsi lukuja väliltä 0…20.",
+    "fr": "Trouver les nombres entre 1 et 20.",
+    "gl": "Atopar números entre o 0 e o 20.",
+    "gu": "0 અને 20 ની વચ્ચેના અંકો શોધો.",
+    "he": "לאתר מספרים בין 0 ל־20.",
+    "hr": "Pronađi brojeve između 0 i 20.",
+    "hu": "Találd meg a hiányzó számokat 0-20 között!",
+    "id": "Temukan angka antara 0 dan 20.",
+    "it": "Trova i numeri tra 0 e 20.",
+    "ka": "იპოვეთ რიცხვები 1-სა და 20-ს შორის.",
+    "kab": "Af-d amḍan gar 2 d 20.",
+    "ko": "0부터 20까지의 수를 찾으세요.",
+    "lt": "Rask skaičius tarp 0 ir 20.",
+    "lv": "Atrodi skaitļus starp 0 un 20.",
+    "ml": "20നും 0നും ഇടയിലുള്ള സംഖ്യകൾ കണ്ടെത്തുക.",
+    "nl": "Zoek getallen tussen 0 en 20.",
+    "nn": "Tal frå 0 til 20",
+    "pl": "Znajdź liczby spomiędzy 0 oraz 20.",
+    "pt": "Descobrir os números de 0 a 20.",
+    "pt_BR": "Encontre números entre 0 e 20.",
+    "ro": "Găsește numere între 0 și 20.",
+    "ru": "Поиск чисел от 0 до 20.",
+    "sa": "0 तः 20 पर्यन्तं सङ्ख्याः ज्ञातव्याः ।",
+    "sk": "Nájdi čísla medzi 0 a 20.",
+    "sl": "Poiščite števila med 0 in 20.",
+    "sq": "Gjeni numra mes 0 dhe 20.",
+    "sv": "Finn tal mellan 0 och 20.",
+    "sw": "Tafuta nambari kati ya 0 na 20.",
+    "tr": "0 ve 20 arasındaki sayıları bul.",
+    "uk": "Знайдіть числа від 0 до 20.",
+    "zh_CN": "查找 0 到 20 之间的数字。 "
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "randomSubLevels": true,
+      "lowerBound": 0,
+      "upperBound": 18,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        2
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 5
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": 0,
+      "upperBound": 18,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        0
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 5
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": 0,
+      "upperBound": 18,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        1
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 5
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": 0,
+      "upperBound": 18,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        0,
+        2
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 7
+    }
+  ]
+}

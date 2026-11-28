@@ -4,6 +4,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 
 | Arquivo | Licença | Autoria |
 |---|---|---|
+| `activities/adjacent_numbers/adjacent_numbers.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/advanced_colors/advanced_colors.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
 | `activities/advanced_colors/resource/absinthe_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
 | `activities/advanced_colors/resource/alabaster_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |

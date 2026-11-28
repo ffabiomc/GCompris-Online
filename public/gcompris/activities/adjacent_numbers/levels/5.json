@@ -1,0 +1,118 @@
+{
+  "objective": {
+    "en": "Find numbers between -10 and 10.",
+    "ar": "جِد أعدادًا بين -10 و 10.",
+    "be": "Лічбы паміж -10 і 10.",
+    "bg": "Намери числата между -10 и 10",
+    "br": "Kav niveroù etre -10 ha 10.",
+    "ca": "Troba nombres entre -10 i 10.",
+    "ca@valencia": "Troba nombres entre -10 i 10.",
+    "cs": "Najdi čísla mezi -10 a 10.",
+    "de": "Finde Zahlen zwischen −10 und 10.",
+    "el": "Βρες αριθμούς μεταξύ -10 και 10.",
+    "eo": "Trovu nombrojn inter -10 kaj 10.",
+    "es": "Encuentra números entre -10 y 10.",
+    "eu": "Aurkitu -10 eta 10 arteko zenbakiak.",
+    "fi": "Etsi lukuja väliltä -10…10.",
+    "fr": "Trouver les nombres entre -10 et 10.",
+    "gl": "Atopar números entre o -10 e o 10.",
+    "gu": "-10 અને 10 ની વચ્ચેના અંકો શોધો.",
+    "he": "לאתר מספרים בין ‎-10 ל־10.",
+    "hr": "Pronađi brojeve između -10 i 10.",
+    "hu": "Találd meg a hiányzó számokat -10 és 10 között!",
+    "id": "Temukan angka antara -10 dan -10.",
+    "it": "Trova i numeri compresi tra -10 e 10.",
+    "ka": "იპოვეთ რიცხვები -10-სა და 10-ს შორის.",
+    "kab": "Af-d imiḍanen gar -10 d 10.",
+    "ko": "-10부터 10까지의 수를 찾으세요.",
+    "lt": "Rask skaičius tarp -10 ir 10.",
+    "lv": "Atrodi skaitļus starp −10 un 10.",
+    "ml": "-10നും 10നും ഇടയിലുള്ള സംഖ്യകൾ കണ്ടെത്തുക.",
+    "nl": "Zoek getallen tussen -10 en 10.",
+    "nn": "Tala frå −10 til 10",
+    "pl": "Znajdź liczby spomiędzy -10 oraz 10.",
+    "pt": "Descobrir os números de -10 a 10.",
+    "pt_BR": "Encontre números entre -10 e 10.",
+    "ro": "Găsește numere între −10 și 10.",
+    "ru": "Поиск чисел от -10 до 10.",
+    "sa": "-10 तः 10 पर्यन्तं सङ्ख्याः ज्ञातव्याः ।",
+    "sk": "Nájdi čísla medzi -10 a 10.",
+    "sl": "Poiščite števila med -10 in 10.",
+    "sq": "Gjeni numra mes -10 dhe 10.",
+    "sv": "Finn tal mellan -10 och 10.",
+    "sw": "Tafuta nambari kati ya -10 na 10.",
+    "tr": "−10 ve 10 arasındaki sayıları bul.",
+    "uk": "Знайдіть числа від -10 до 10."
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomSubLevels": true,
+      "lowerBound": -10,
+      "upperBound": 8,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        2
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 5
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": -10,
+      "upperBound": 8,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        0
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 5
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": -5,
+      "upperBound": 3,
+      "step": 1,
+      "numberShown": 3,
+      "indicesToGuess": [
+        1
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 3
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": -10,
+      "upperBound": 8,
+      "step": 1,
+      "numberShown": 4,
+      "indicesToGuess": [
+        0,
+        3
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 7
+    },
+    {
+      "randomSubLevels": true,
+      "lowerBound": -10,
+      "upperBound": 6,
+      "step": 1,
+      "numberShown": 5,
+      "indicesToGuess": [
+        1,
+        2,
+        3
+      ],
+      "numberRandomLevel": 5,
+      "fixedLevels": [],
+      "numberPropositions": 7
+    }
+  ]
+}

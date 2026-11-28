@@ -1673,6 +1673,11 @@
           "to": "activities/comparator/resource"
         }
       ]
+    },
+    {
+      "id": "adjacent_numbers",
+      "engine": "adjacent_numbers",
+      "options": {}
     }
   ],
   "coreAssets": [
@@ -2333,6 +2338,30 @@
     "gnFound": {
       "ctx": "guessnumber",
       "msgid": "You found the number!"
+    },
+    "anPrev": {
+      "ctx": "Adjacent_numbers",
+      "msgid": "Find the %n previous number(s).",
+      "plural": "Find the %n previous number(s)."
+    },
+    "anNext": {
+      "ctx": "Adjacent_numbers",
+      "msgid": "Find the %n next number(s).",
+      "plural": "Find the %n next number(s)."
+    },
+    "anMiddle": {
+      "ctx": "Adjacent_numbers",
+      "msgid": "Find the %n in-between number(s)",
+      "plural": "Find the %n in-between number(s)"
+    },
+    "anMissing": {
+      "ctx": "Adjacent_numbers",
+      "msgid": "Find the %n missing numbers",
+      "plural": "Find the %n missing numbers"
+    },
+    "validateAnswers": {
+      "ctx": "ActivityConfig",
+      "msgid": "Validate answers"
     }
   },
   "voices": [
