@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "Practice addition inequality.",
+    "ar": "تدرّب على متباينة الجمع.",
+    "az": "Toplama bərabərsizliyi üzərində çalışın.",
+    "be": "Практыка няроўнасці сум.",
+    "bg": "Упражняване на неравенството при събиране.",
+    "br": "Pleustriñ war ar sammañ dizingal.",
+    "ca": "Practica la desigualtat de la suma.",
+    "ca@valencia": "Practica la desigualtat de la suma.",
+    "cs": "Procvičuj nerovnost sčítání.",
+    "de": "Übe Additionsungleichheit.",
+    "el": "Εξάσκηση σε προσθέσεις με αθροίσματα διαφορετικό από το συγκεκριμένο.",
+    "eo": "Ekzercu adician malegalecon.",
+    "es": "Practica la desigualdad de la suma.",
+    "et": "Liitmise harjutamine.",
+    "eu": "Trebatu batuketen ezberdinekin.",
+    "fa": "یادگیری جمع نامساوی",
+    "fi": "Harjoittele yhteenlasku epätasa-arvoa.",
+    "fr": "Additions dont le résultat est différent de…",
+    "ga": "Déan cleachtadh ar éagothromóidí suimithe.",
+    "gl": "Practicar a desigualdade de suma.",
+    "gu": "સરવાળાની અસમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן באי־שוויון בחיבור.",
+    "hr": "Vježbaj nejednakost zbrajanja.",
+    "hu": "Gyakorold az összeadást!",
+    "id": "Latihan ketidaksamaan penambahan.",
+    "it": "Esercizi con la diseguaglianza di addizione.",
+    "ka": "ივარჯიშეთ მიმატების უტოლობაში.",
+    "kn": "ಸಂಕಲನ ಅಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokykis sudėti skaičius.",
+    "lv": "Trenējies saskaitīšanu nevienādību",
+    "mk": "Вежбајте собирање на броеви.",
+    "ml": "സങ്കലന അസമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met niet gelijk zijn na optellen.",
+    "nn": "Reknestykke med addisjon",
+    "pl": "Ćwicz nierówność dodawania.",
+    "pt": "Pratica a desigualdade de adições.",
+    "pt_BR": "Pratique a soma em inequações.",
+    "ro": "Exersează adunarea numerelor cu o inegalitate fixă.",
+    "ru": "Упражнения на неравенство со сложением.",
+    "sa": "अतिरिक्त असमानता अभ्यास।",
+    "sk": "Precvičovanie nerovnosti súčtov.",
+    "sl": "Vadite neenakost seštevanja.",
+    "sq": "Ushtrohuni në mosbarazime me mbledhje.",
+    "sv": "Träna på additionsolikhet.",
+    "sw": "Fanya mazoezi ya kuongeza usawa.",
+    "ta": "கூட்டல் சமத்துவமின்மையை பயிற்சி செய்யுங்கள்.",
+    "tr": "Eşit olmayan toplamalar üzerine alıştırma yap.",
+    "uk": "Вправи на нерівності із додаванням.",
+    "zh_TW": "練習加法不等式。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "goal": 6,
+      "operator": " + ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 7,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 8,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 9,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 10,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 11,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 13,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 14,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 15,
+      "operator": " + ",
+      "spawnMonsters": true
+    }
+  ]
+}

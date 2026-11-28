@@ -2435,6 +2435,19 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/geography/resource/southernafrica/uganda.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geography/resource/southernafrica/zambia.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geography/resource/southernafrica/zimbabwe.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/gnumch-equality/gnumch-equality.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/diaper.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/eat.wav` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
+| `activities/gnumch-equality/resource/eater.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/fraidy.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/muncher.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/muncherIcon.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/reggie.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-equality/resource/smarty.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-factors/gnumch-factors.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-inequality/gnumch-inequality.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-multiples/gnumch-multiples.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gnumch-primes/gnumch-primes.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/imagename/imagename.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
@@ -3657,6 +3670,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bar_repeat.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bonus/flower_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/flower_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/gnu_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/gnu_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/lion_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/lion_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
@@ -3667,5 +3682,6 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/sounds/completetask.wav` | CC0-1.0 | 2015 Brandon Morris (Source: https://opengameart.org/content/completion-sound) |
 | `core/resource/sounds/crash.wav` | CC0-1.0 | 2018 Jacco18; 2023 Timothée Giet (remastered version of https://freesound.org/people/Jacco18/sounds/419023/) |
 | `core/resource/sounds/scroll.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `core/resource/sounds/smudge.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/win.wav` | CC0-1.0 | 2014 Gabriel Araujo (Source: https://www.freesound.org/people/GabrielAraujo/sounds/242501/) |
 | `core/resource/tuxballoon.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

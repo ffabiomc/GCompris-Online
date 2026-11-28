@@ -573,6 +573,47 @@
       "options": {
         "mode": "sentences"
       }
+    },
+    {
+      "id": "gnumch-equality",
+      "engine": "gnumch",
+      "options": {
+        "type": "equality"
+      },
+      "assets": [
+        {
+          "from": "src/activities/gnumch-equality/resource",
+          "to": "activities/gnumch-equality/resource"
+        }
+      ]
+    },
+    {
+      "id": "gnumch-inequality",
+      "engine": "gnumch",
+      "options": {
+        "type": "inequality"
+      }
+    },
+    {
+      "id": "gnumch-factors",
+      "engine": "gnumch",
+      "options": {
+        "type": "factors"
+      }
+    },
+    {
+      "id": "gnumch-multiples",
+      "engine": "gnumch",
+      "options": {
+        "type": "multiples"
+      }
+    },
+    {
+      "id": "gnumch-primes",
+      "engine": "gnumch",
+      "options": {
+        "type": "primes"
+      }
     }
   ],
   "coreAssets": [
@@ -607,7 +648,10 @@
     "src/core/resource/sounds/win.wav",
     "src/core/resource/sounds/audioclick.wav",
     "src/core/resource/bonus/lion_good.svg",
-    "src/core/resource/bonus/lion_bad.svg"
+    "src/core/resource/bonus/lion_bad.svg",
+    "src/core/resource/sounds/smudge.wav",
+    "src/core/resource/bonus/gnu_good.svg",
+    "src/core/resource/bonus/gnu_bad.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -705,6 +749,58 @@
     "orderSentences": {
       "ctx": "ordering",
       "msgid": "Drag and drop the words to the upper box to form a meaningful sentence."
+    },
+    "gnumchEqual": {
+      "ctx": "TopPanel",
+      "msgid": "Equal to %1"
+    },
+    "gnumchNotEqual": {
+      "ctx": "TopPanel",
+      "msgid": "Not equal to %1"
+    },
+    "gnumchFactor": {
+      "ctx": "TopPanel",
+      "msgid": "Factor of %1"
+    },
+    "gnumchMultiple": {
+      "ctx": "TopPanel",
+      "msgid": "Multiple of %1"
+    },
+    "gnumchPrimes": {
+      "ctx": "TopPanel",
+      "msgid": "Primes less than %1"
+    },
+    "gnumchEaten": {
+      "ctx": "Warning",
+      "msgid": "You were eaten by a Troggle."
+    },
+    "gnumchWrong": {
+      "ctx": "Warning",
+      "msgid": "You ate a wrong number."
+    },
+    "gnumchOneNotPrime": {
+      "ctx": "Warning",
+      "msgid": "1 is not a prime number."
+    },
+    "gnumchNonPrime": {
+      "ctx": "Warning",
+      "msgid": "%1 is a non-prime number, its divisors are: %2"
+    },
+    "gnumchFactorFault": {
+      "ctx": "Warning",
+      "msgid": "Multiples of %1 include %2 or %3 but %4 is not a multiple of %5."
+    },
+    "gnumchDivisors": {
+      "ctx": "Warning",
+      "msgid": "Divisors of %1 are: %2"
+    },
+    "gnumchContinue": {
+      "ctx": "Warning",
+      "msgid": "Press \"Return\" or click on me to continue."
+    },
+    "gnumchTroggle": {
+      "ctx": "WarnMonster",
+      "msgid": "Be careful, a troggle!"
     }
   },
   "voices": [

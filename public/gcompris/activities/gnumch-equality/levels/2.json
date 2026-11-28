@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "Practice subtraction equality.",
+    "ar": "تدرّب على مساواة الطرح.",
+    "az": "Çıxma bərabərliyi ilə çalışma.",
+    "be": "Практыка на роўнасці адымання.",
+    "bg": "Практикувай равенство при изваждане.",
+    "br": "Pleustriñ war al lemel ingal.",
+    "ca": "Practica la igualtat de la resta.",
+    "ca@valencia": "Practica la igualtat de la resta.",
+    "cs": "Procvičuj rovnost při odčítání.",
+    "de": "Übe Subtraktionsgleichheit.",
+    "el": "Εξάσκηση σε αφαιρέσεις με ίσες διαφορές.",
+    "eo": "Ekzercu subtrahan egalecon.",
+    "es": "Practica la igualdad de la resta.",
+    "et": "Lahutamise harjutamine.",
+    "eu": "Trebatu kenketen berdintasunekin.",
+    "fa": "یادگیری تفریق مساوی",
+    "fi": "Harjoittlele vähennyksen yhdenvertaisuutta.",
+    "fr": "Soustractions dont le résultat est égal à…",
+    "ga": "Déan cleachtadh ar dhealú.",
+    "gl": "Practicar a igualdade de resta.",
+    "gu": "બાદબાકીની સમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן במשוואת חיסור.",
+    "hr": "Vježbaj jednakost oduzimanja.",
+    "hu": "Gyakorold a kivonást!",
+    "id": "Latihan persamaan pengurangan.",
+    "it": "Esercizi con l'uguaglianza di sottrazione.",
+    "ka": "ივარჯიშეთ გამოკლების ტოლობაში.",
+    "kn": "ವ್ಯವಕಲನ ಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokytis atimties veiksmų.",
+    "lv": "Trenējies atņemšanas vienādību.",
+    "mk": "Вежбајте ја операцијата одземање.",
+    "ml": "വ്യവകലന സമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met gelijk zijn na aftrekken.",
+    "nn": "Reknestykke med subtraksjon",
+    "pl": "Ćwicz równość odejmowania.",
+    "pt": "Pratica a igualdade de subtracções.",
+    "pt_BR": "Pratique a subtração em equações.",
+    "ro": "Exersează operația de scădere cu un rezultat fix.",
+    "ru": "Упражнения на равенство с вычитанием.",
+    "sa": "घटावसमतायाः अभ्यासं कुरुत।",
+    "sk": "Precvičovanie rovnosti po odčítaní.",
+    "sl": "Vadite enakost odštevanja.",
+    "sq": "Ushtrohuni në barazime me zbritje.",
+    "sv": "Träna på subtraktionslikhet.",
+    "sw": "Fanya mazoezi ya usawa wa kutoa.",
+    "ta": "கழித்தல் சமத்துவத்தை பயிற்சி செய்வோம்.",
+    "tr": "Çıkarma eşitliği alıştırması yap.",
+    "uk": "Вправи на рівності із відніманням.",
+    "zh_TW": "練習減法運算。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "goal": 6,
+      "operator": " - ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 7,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 8,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 9,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 10,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 11,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 13,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 14,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 15,
+      "operator": " - ",
+      "spawnMonsters": true
+    }
+  ]
+}

@@ -28,7 +28,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `number_sequence`, `clickanddraw`, `drawletters`, `drawnumbers`: ligue os pontos (números, desenhos, letras e algarismos) | ✅ 4 atividades, 54 níveis |
 | `money`, `money_cents`, `money_back`, `money_back_cents`: pagar na loja e dar troco ao Tux, com e sem centavos | ✅ 4 atividades, 12 níveis |
 | `ordering_numbers`, `ordering_alphabets`, `ordering_sentences`: pôr números, letras e palavras em ordem (arrastando ou tocando) | ✅ 3 atividades, 16 níveis (+ sentenças por idioma) |
-| outras ~155 atividades | a portar |
+| `gnumch-equality`, `-inequality`, `-factors`, `-multiples`, `-primes`: o comilão que come os números certos fugindo dos monstros | ✅ 5 atividades |
+| outras ~151 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
 
@@ -97,6 +98,7 @@ src/
     number_sequence/      port de number_sequence/ (ligue os pontos; usada por 4 atividades)
     money/                port de money/ (dinheiro e troco; usada por 4 atividades)
     ordering/             port de ordering_numbers/ (ordenar; usada por 3 atividades)
+    gnumch/               port de gnumch-equality/ (comilão e monstros; usada por 5 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

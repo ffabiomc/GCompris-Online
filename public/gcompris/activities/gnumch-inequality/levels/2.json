@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "Practice subtraction inequality.",
+    "ar": "تدرّب على متباينة الطرح.",
+    "az": "Çıxma bərabərsizliyi üzərində çalışın.",
+    "be": "Практыка няроўнасці рознасцяў.",
+    "bg": "Упражняване на неравенството при изваждане.",
+    "br": "Pleustriñ war al lemel dizingal.",
+    "ca": "Practica la desigualtat de la resta.",
+    "ca@valencia": "Practica la desigualtat de la resta.",
+    "cs": "Procvičuj nerovnost odčítání.",
+    "de": "Übe Subtraktionsungleichheit.",
+    "el": "Εξάσκηση σε αφαιρέσεις με διαφορές διαφορετικές από τη συγκεκριμένη",
+    "eo": "Ekzercu subtrahan malegalecon.",
+    "es": "Practica la desigualdad de la resta.",
+    "et": "Lahutamise harjutamine.",
+    "eu": "Trebatu kenketen ezberdinekin.",
+    "fa": "یادگیری تفریق نامساوی",
+    "fi": "Harjoittele vähennyksen epätasa-arvoa.",
+    "fr": "Soustractions dont le résultat est différent de…",
+    "ga": "Déan cleachtadh ar éagothromóidí dealaithe.",
+    "gl": "Practicar a desigualdade de resta.",
+    "gu": "બાદબાકીની અસમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן באי־שוויון בחיסור.",
+    "hr": "Vježbaj nejednakost oduzimanja.",
+    "hu": "Gyakorold a kivonást!",
+    "id": "Latihan ketidaksamaan pengurangan.",
+    "it": "Esercizi con la diseguaglianza di sottrazione.",
+    "ka": "ივარჯიშეთ გამოკლების უტოლობაში.",
+    "kn": "ವ್ಯವಕಲನ ಅಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokykis atimti skaičius.",
+    "lv": "Trenējies saskaitīšanas nevienādību.",
+    "mk": "Вежбајте ја операцијата одземање.",
+    "ml": "വ്യവകലന അസമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met niet gelijk zijn na aftrekken.",
+    "nn": "Reknestykke med likskap",
+    "pl": "Ćwicz nierówność odejmowania.",
+    "pt": "Pratica a desigualdade de subtracções.",
+    "pt_BR": "Pratique a subtração em inequações.",
+    "ro": "Exersează operația de scădere cu un rezultat fix.",
+    "ru": "Упражнения на неравенство с вычитанием.",
+    "sa": "घटाववैषम्यस्य अभ्यासं कुरुत।",
+    "sk": "Precvičovanie nerovnosti po odčítaní.",
+    "sl": "Vadite neenakost odštevanja.",
+    "sq": "Ushtrohuni në mosbarazime me zbritje.",
+    "sv": "Träna på subtraktionsolikhet.",
+    "sw": "Fanya mazoezi ya kutoa usawa.",
+    "ta": "கழித்தல் சமத்துவமின்மையை பயிற்சி செய்யுங்கள்.",
+    "tr": "Eşit olmayan çıkarmalar üzerine alıştırma yap.",
+    "uk": "Вправи на нерівності із відніманням.",
+    "zh_TW": "練習減法不等式。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "goal": 6,
+      "operator": " - ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 7,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 8,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 9,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 10,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 11,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 13,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 14,
+      "operator": " - ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 15,
+      "operator": " - ",
+      "spawnMonsters": true
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "Practice division inequality.",
+    "ar": "تدرّب على متباينة القسمة.",
+    "az": "Bölmə bərabərsizliyi üzərində çalışın.",
+    "be": "Практыка няроўнасці дзяленняў.",
+    "bg": "Упражняване на неравенството при деление.",
+    "br": "Pleustriñ war ar rannañ dizingal.",
+    "ca": "Practica la desigualtat de la divisió.",
+    "ca@valencia": "Practica la desigualtat de la divisió.",
+    "cs": "Procvičuj nerovnost dělení.",
+    "de": "Übe Divisionsungleichheit.",
+    "el": "Εξάσκηση σε διαιρέσεις με πηλίκα διαφορετικά από το συγκεκριμένο.",
+    "eo": "Ekzercu dividan malegalecon.",
+    "es": "Practica la desigualdad de la división.",
+    "et": "Jagamise harjutamine(ebavõrdsed tehted)",
+    "eu": "Trebatu zatiketen ezberdinekin.",
+    "fa": "یادگیری تقسیم نامساوی.",
+    "fi": "Harjoittele jakolasku epätasa-arvoa.",
+    "fr": "Divisions dont le résultat est différent de…",
+    "ga": "Déan cleachtadh ar éagothromóidí roinnte.",
+    "gl": "Practicar a desigualdade de división.",
+    "gu": "ભાગાકારની અસમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן באי־שוויון בחילוק.",
+    "hr": "Vježbaj nejednakost dijeljenja.",
+    "hu": "Osztás gyakorlása.",
+    "id": "Latihan ketidaksamaan pembagian.",
+    "it": "Esercizi con la diseguaglianza di divisione.",
+    "ka": "ივარჯიშეთ გაყოფის უტოლობაში.",
+    "kn": "ಭಾಗಾಕಾರ ಅಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokykis dalybos veiksmų.",
+    "lv": "Trenējies dalīšanas nevienādību.",
+    "mk": "Вежбајте ја операцијата делење.",
+    "ml": "ഹരണ അസമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met niet gelijk zijn na delen.",
+    "nn": "Reknestykke med divisjon",
+    "pl": "Ćwicz nierówność dzielenia.",
+    "pt": "Pratica a desigualdade de divisões.",
+    "pt_BR": "Pratique a divisão em inequações.",
+    "ro": "Exersează operația de împărțire cu o inegalitate fixă.",
+    "ru": "Упражнения на неравенство с делением.",
+    "sa": "विभागविषमता अभ्यासं कुरुत।",
+    "sk": "Precvičovanie nerovnosti po delení.",
+    "sl": "Vadite neenakost deljenja.",
+    "sq": "Ushtrohuni në mosbarazime me pjesëtime.",
+    "sv": "Träna på divisionsolikhet.",
+    "sw": "Fanya mazoezi ya kutofautiana kwa mgawanyiko.",
+    "ta": "வகுத்தல் சமத்துவமின்மையை பயிற்சி செய்யுங்கள்.",
+    "tr": "Eşit olmayan bölmeler üzerine alıştırma yap.",
+    "uk": "Вправи на нерівності з діленням.",
+    "zh_TW": "練習除法不等式。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "goal": 3,
+      "operator": " / ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 4,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 5,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 6,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 7,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 8,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 9,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 10,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 11,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " / ",
+      "spawnMonsters": true
+    }
+  ]
+}

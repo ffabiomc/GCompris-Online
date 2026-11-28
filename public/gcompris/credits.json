@@ -8418,6 +8418,97 @@
     ]
   },
   {
+    "file": "activities/gnumch-equality/gnumch-equality.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/diaper.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/eat.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/eater.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/fraidy.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/muncher.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/muncherIcon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/reggie.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-equality/resource/smarty.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-factors/gnumch-factors.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-inequality/gnumch-inequality.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-multiples/gnumch-multiples.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gnumch-primes/gnumch-primes.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/guesscount/resource/backgroundW01.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -12070,6 +12161,20 @@
     ]
   },
   {
+    "file": "core/resource/bonus/gnu_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/gnu_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "core/resource/bonus/lion_bad.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -12140,6 +12245,14 @@
   },
   {
     "file": "core/resource/sounds/scroll.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
+    "file": "core/resource/sounds/smudge.wav",
     "license": "GPL-2.0-or-later",
     "copyright": [
       "2007 William Kendrick"

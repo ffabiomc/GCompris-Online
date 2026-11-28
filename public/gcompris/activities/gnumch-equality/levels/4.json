@@ -1,0 +1,107 @@
+{
+  "objective": {
+    "en": "Practice division equality.",
+    "ar": "تدرّب على مساواة القسمة.",
+    "az": "Bölmə ilə çalışma.",
+    "be": "Практыка на роўнасці дзялення.",
+    "bg": "Упражняване на равенство при деление.",
+    "br": "Pleustriñ war ar rannañ ingal.",
+    "ca": "Practica la igualtat de la divisió.",
+    "ca@valencia": "Practica la igualtat de la divisió.",
+    "cs": "Procvičuj rovnost při dělení.",
+    "de": "Übe Divisionsgleichheit.",
+    "el": "Εξάσκηση σε διαιρέσεις με ίσα πηλίκα.",
+    "eo": "Ekzercu dividan egalecon.",
+    "es": "Practica la igualdad de la división.",
+    "et": "Harjutage võrdset jagamist.",
+    "eu": "Trebatu zatiketen berdintasunekin.",
+    "fa": "یادگیری تقسیم مساوی.",
+    "fi": "Harjoittele jakolaskun yhdenvertaisuutta.",
+    "fr": "Divisions dont le résultat est égal à…",
+    "ga": "Cleachtadh ar a bheith ag roinnt.",
+    "gl": "Practicar a igualdade de división.",
+    "gu": "ભાગાકારની સમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן במשוואת חילוק.",
+    "hr": "Vježbaj jednakost dijeljenja.",
+    "hu": "Osztás gyakorlása.",
+    "id": "Latihan persamaan pembagian.",
+    "it": "Esercizi con l'uguaglianza di divisione",
+    "ka": "ივარჯიშეთ გაყოფის ტოლობაში.",
+    "kn": "ಭಾಗಾಕಾರ ಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokytis dalybos veiksmų.",
+    "lv": "Trenējies dalīšanas vienādību.",
+    "mk": "Вежбајте ја операцијата делење.",
+    "ml": "ഹരണ സമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met gelijk zijn na delen.",
+    "nn": "Reknestykke med divisjon",
+    "pa": "ਬਰਾਬਰ ਵੰਡ ਦਾ ਅਭਿਆਸ।",
+    "pl": "Ćwicz równość dzielenia.",
+    "pt": "Pratica a igualdade de divisões.",
+    "pt_BR": "Pratique a divisão em equações.",
+    "ro": "Exersează operația de împărțire cu un rezultat fix.",
+    "ru": "Упражнения на равенство с делением.",
+    "sa": "विभागसमतायाः अभ्यासं कुरुत।",
+    "sk": "Precvičovanie rovnosti po delení.",
+    "sl": "Vadite enakost deljenja.",
+    "sq": "Ushtrohuni në barazime me pjesëtim.",
+    "sv": "Träna på divisionslikhet.",
+    "sw": "Fanya mazoezi ya usawa wa mgawanyiko.",
+    "ta": "வகுத்தல் சமத்துவத்தை பயிற்சி செய்வோம்.",
+    "tr": "Bölme eşitliği alıştırması yap.",
+    "uk": "Вправи на рівності з діленням.",
+    "zh_TW": "練習除法運算。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "goal": 3,
+      "operator": " / ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 4,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 5,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 6,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 7,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 8,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 9,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 10,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 11,
+      "operator": " / ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " / ",
+      "spawnMonsters": true
+    }
+  ]
+}

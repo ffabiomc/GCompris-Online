@@ -9,6 +9,7 @@
 //   number_sequence ← number_sequence, clickanddraw, drawletters, drawnumbers
 //   money        ← money, money_cents, money_back, money_back_cents
 //   ordering     ← ordering_numbers, ordering_alphabets, ordering_sentences
+//   gnumch       ← gnumch-equality, -inequality, -factors, -multiples, -primes
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -21,5 +22,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   number_sequence: () => import("./number_sequence/view").then((m) => m.numberSequenceEngine),
   money: () => import("./money/view").then((m) => m.moneyEngine),
   ordering: () => import("./ordering/view").then((m) => m.orderingEngine),
+  gnumch: () => import("./gnumch/view").then((m) => m.gnumchEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "Practice multiplication inequality.",
+    "ar": "تدرّب على متباينة الطرح.",
+    "az": "Vurma bərabərsizliyi üzərində çalışın.",
+    "be": "Практыка няроўнасці множанняў.",
+    "bg": "Упражняване на неравенството при умножение.",
+    "br": "Pleustriñ war al liesaat dizingal.",
+    "ca": "Practica la desigualtat de la multiplicació.",
+    "ca@valencia": "Practica la desigualtat de la multiplicació.",
+    "cs": "Procvičuj nerovnost násobení.",
+    "de": "Übe Multiplikationsungleichheit.",
+    "el": "Εξάσκηση σε πολλαπλασιασμούς με γινόμενα διαφορετικά από το συγκεκριμένο.",
+    "eo": "Ekzercu multiplikan malegalecon.",
+    "es": "Practica la desigualdad de la multiplicación.",
+    "et": "Harjuta erinevate arvude korrutamist.",
+    "eu": "Trebatu biderketen ezberdinekin.",
+    "fa": "یادگیری ضرب نامساوی",
+    "fi": "Harjoittele kertolasku epätasa-arvoa.",
+    "fr": "Multiplications dont le résultat est différent de…",
+    "ga": "Déan cleachtadh ar éagothromóidí iolraithe.",
+    "gl": "Practicar a desigualdade de multiplicación.",
+    "gu": "ગુણાકારની અસમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן באי־שוויון בכפל.",
+    "hr": "Vježbaj nejednakost množenja.",
+    "hu": "Gyakorold a szorzást!",
+    "id": "Latihan ketidaksamaan perkalian.",
+    "it": "Esercizi con la diseguaglianza di moltiplicazione.",
+    "ka": "ივარჯიშეთ გამრავლების უტოლობაში.",
+    "kn": "ಗುಣಾಕಾರ ಅಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokykis sudauginti skaičius.",
+    "lv": "Trenējies reizināšanas nevienādību.",
+    "mk": "Вежбајте ја операцијата множење.",
+    "ml": "ഗുണന അസമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met niet gelijk zijn na vermenigvuldigen.",
+    "nn": "Reknestykke med multiplikasjon",
+    "pl": "Ćwicz nierówność mnożenia.",
+    "pt": "Pratica a desigualdade de multiplicações.",
+    "pt_BR": "Pratique a multiplicação em inequações.",
+    "ro": "Exersează operația de înmulțire cu o inegalitate fixă.",
+    "ru": "Упражнения на неравенство с умножением.",
+    "sa": "गुणनवैषम्यस्य अभ्यासं कुरुत।",
+    "sk": "Precvičovanie nerovnosti po násobení",
+    "sl": "Vadite neenakost množenja.",
+    "sq": "Ushtrohuni në mosbarazime me shumëzime.",
+    "sv": "Träna på multiplikationsolikhet.",
+    "sw": "Fanya mazoezi ya kutofautiana kwa kuzidisha.",
+    "ta": "பெருக்கல் சமத்துவமின்மையை பயிற்சி செய்யுங்கள்.",
+    "tr": "Eşit olmayan çarpmalar üzerine alıştırma yap.",
+    "uk": "Вправи на нерівності із множенням.",
+    "zh_TW": "練習乘法不等式。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "goal": 8,
+      "operator": " * ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 10,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 14,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 15,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 16,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 18,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 20,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 24,
+      "operator": " * ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 28,
+      "operator": " * ",
+      "spawnMonsters": true
+    }
+  ]
+}

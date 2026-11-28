@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "Practice addition equality.",
+    "ar": "تدرّب على مساواة الجمع.",
+    "az": "Əlavə bərabərlik ilə çalışma.",
+    "be": "Практыка на роўнасці складання.",
+    "bg": "Упражняване на равенство в събирането.",
+    "br": "Pleustriñ war ar sammañ ingal.",
+    "ca": "Practica la igualtat de la suma.",
+    "ca@valencia": "Practica la igualtat de la suma.",
+    "cs": "Procvičuj rovnost při sčítání.",
+    "de": "Übe Additionsgleichheit.",
+    "el": "Εξάσκηση σε προσθέσεις με ίσα αθροίσματα.",
+    "eo": "Ekzercu adician egalecon.",
+    "es": "Practica la igualdad de la suma.",
+    "et": "Liitmise harjutamine.",
+    "eu": "Trebatu baturen berdintasunekin.",
+    "fa": "یادگیری جمع مساوی.",
+    "fi": "Harjoittele yhteenlaskennan yhdenvertaisuutta.",
+    "fr": "Additions dont le résultat est égal à…",
+    "ga": "Cleachtadh suimiú.",
+    "gl": "Practicar a igualdade de suma.",
+    "gu": "સરવાળાની સમાનતાનો અભ્યાસ કરો.",
+    "he": "להתאמן במשוואת חיבור.",
+    "hr": "Vježbaj jednakost zbrajanja.",
+    "hu": "Gyakorold az összeadást!",
+    "id": "Latihan persamaan penambahan.",
+    "it": "Esercizi con l'uguaglianza di addizione.",
+    "ka": "ივარჯიშეთ მიმატების ტოლობაში.",
+    "kn": "ಸಂಕಲನ ಸಮತ್ವವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿರಿ.",
+    "lt": "Mokytis sudėties lygybės.",
+    "lv": "Trenējies saskaitīšanas vienādību.",
+    "mk": "Вежбајте собирање на броеви.",
+    "ml": "സങ്കലന സമത്വം പരിശീലിക്കുക.",
+    "nl": "Oefenen met gelijk zijn na optellen.",
+    "nn": "Reknestykke med addisjon",
+    "pl": "Ćwicz równość dodawania.",
+    "pt": "Pratica a igualdade de adições.",
+    "pt_BR": "Pratique a soma em equações.",
+    "ro": "Exersează adunarea cu un rezultat fix.",
+    "ru": "Упражнения на равенство со сложением.",
+    "sa": "अतिरिक्तसमतायाः अभ्यासं कुरुत।",
+    "sk": "Precvičovanie rovnosti súčtov.",
+    "sl": "Vadite enakost seštevanja.",
+    "sq": "Ushtrohuni në barazime me mbledhje.",
+    "sv": "Träna på additionslikhet.",
+    "sw": "Fanya mazoezi ya usawa wa kuongeza.",
+    "ta": "கூட்டல் சமத்துவத்தை பயிற்சிசெய்வோம்.",
+    "tr": "Toplama eşitliği alıştırması yap.",
+    "uk": "Вправи на рівності з додаванням.",
+    "zh_TW": "練習加法運算。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "goal": 6,
+      "operator": " + ",
+      "spawnMonsters": false
+    },
+    {
+      "goal": 7,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 8,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 9,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 10,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 11,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 12,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 13,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 14,
+      "operator": " + ",
+      "spawnMonsters": true
+    },
+    {
+      "goal": 15,
+      "operator": " + ",
+      "spawnMonsters": true
+    }
+  ]
+}
