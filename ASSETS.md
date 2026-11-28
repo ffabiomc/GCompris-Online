@@ -2598,6 +2598,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/number_sequence/resource/plane2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/sapin1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/sapin2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/ordering_alphabets/ordering_alphabets.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/ordering_numbers/ordering_numbers.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/ordering_sentences/ordering_sentences.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/paintings/paintings.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/paintings/resource/image/AlbrechtDurer_a1.webp` | GPL-3.0-only | 1994-2006 Nicolas Pioch; 2008 Bruno Coudoin (
   All the paintings are from the WebMuseum.
@@ -3654,6 +3657,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bar_repeat.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bonus/flower_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/flower_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/lion_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/lion_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/fonts/Andika-R.ttf` | OFL-1.1 | 2006 SIL NRSI team |

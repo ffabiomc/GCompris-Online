@@ -9615,6 +9615,27 @@
     "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
   },
   {
+    "file": "activities/ordering_alphabets/ordering_alphabets.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ordering_numbers/ordering_numbers.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ordering_sentences/ordering_sentences.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/paintings/paintings.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -12043,6 +12064,20 @@
   },
   {
     "file": "core/resource/bonus/flower_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/lion_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/lion_good.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"

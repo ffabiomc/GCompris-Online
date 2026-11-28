@@ -549,6 +549,30 @@
         "cents": true,
         "back": true
       }
+    },
+    {
+      "id": "ordering_numbers",
+      "engine": "ordering",
+      "evalData": true,
+      "options": {
+        "mode": "numbers"
+      }
+    },
+    {
+      "id": "ordering_alphabets",
+      "engine": "ordering",
+      "evalData": true,
+      "options": {
+        "mode": "alphabets"
+      }
+    },
+    {
+      "id": "ordering_sentences",
+      "engine": "ordering",
+      "evalData": true,
+      "options": {
+        "mode": "sentences"
+      }
     }
   ],
   "coreAssets": [
@@ -581,7 +605,9 @@
     "src/activities/menu/resource/reading.svg",
     "src/activities/menu/resource/strategy.svg",
     "src/core/resource/sounds/win.wav",
-    "src/core/resource/sounds/audioclick.wav"
+    "src/core/resource/sounds/audioclick.wav",
+    "src/core/resource/bonus/lion_good.svg",
+    "src/core/resource/bonus/lion_bad.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -659,6 +685,26 @@
     "okButton": {
       "ctx": "ActivityConfig",
       "msgid": "OK button"
+    },
+    "orderNumbersAsc": {
+      "ctx": "ordering",
+      "msgid": "Drag and drop the items in ascending order."
+    },
+    "orderNumbersDesc": {
+      "ctx": "ordering",
+      "msgid": "Drag and drop the items in descending order."
+    },
+    "orderAlphaAsc": {
+      "ctx": "ordering",
+      "msgid": "Drag and drop the letters in alphabetical order."
+    },
+    "orderAlphaDesc": {
+      "ctx": "ordering",
+      "msgid": "Drag and drop the letters in reverse alphabetical order."
+    },
+    "orderSentences": {
+      "ctx": "ordering",
+      "msgid": "Drag and drop the words to the upper box to form a meaningful sentence."
     }
   },
   "voices": [
