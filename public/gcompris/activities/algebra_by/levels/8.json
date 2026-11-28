@@ -1,0 +1,105 @@
+{
+  "objective": {
+    "en": "Learn multiplication table of 8.",
+    "ar": "تَعَلَّم جَدْوَل ضَرْب العَدَد 8.",
+    "az": "8-ə vurma cədvəlini öyrənin",
+    "be": "Вывучыце табліцу множання 9.",
+    "bg": "Научи таблицата за умножение с 8.",
+    "br": "Taolenn liesaat gant 8.",
+    "ca": "Aprendre la taula de multiplicar del 8.",
+    "ca@valencia": "Aprendre la taula de multiplicar del 8.",
+    "cs": "Nauč se tabulku násobení 8.",
+    "de": "Multiplikationstabelle mit 8.",
+    "el": "Μαθαίνω τον πίνακα πολλαπλασιασμού του 8.",
+    "eo": "Lernu multipliktabelon de 8.",
+    "es": "Aprende la tabla de multiplicar del 8.",
+    "et": "Õpi 8ga jaguvaid arve.",
+    "eu": "8ren biderkatzeko taula ikastea.",
+    "fa": "جدول ضرب عدد ۸ را یاد بگیر.",
+    "fi": "Opi 8:n kertotaulu.",
+    "fr": "Apprendre la table de multiplication de 8.",
+    "ga": "Foghlaim tábla iolrúcháin 8.",
+    "gl": "Aprende a táboa de multiplicar do 8.",
+    "gu": "૮ નો ઘડિયો શીખો.",
+    "he": "טבלאות כפל של 8.",
+    "hi": "8 की गुणन सारणी (पहाड़ा)",
+    "hr": "Nauči tablicu množenja brojem 8.",
+    "hu": "Nyolcas szorzótábla.",
+    "id": "Belajar tabel perkalian 8.",
+    "it": "Impara la tavola della moltiplicazione di 8.",
+    "ja": "8の段のかけ算を学びます。",
+    "ka": "ისწავლეთ 8-ზე გამრავლების ცხრილი.",
+    "kn": "8-ರ ಗುಣಾಕಾರ ಪಟ್ಟಿಯನ್ನು  ಕಲಿಯೋಣ.",
+    "lt": "Išmok daugybos iš 8 lentelę.",
+    "lv": "Apgūsti reizināšanu ar 8.",
+    "mk": "Таблица за множење со 8.",
+    "ml": "8-ന്റെ ഗുണനപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel van vermenigvuldiging van 8 leren.",
+    "nn": "Lær gongetabellen for talet 8",
+    "pl": "Naucz się tabliczki mnożenia do 8.",
+    "pt": "Aprende a tabuada do 8.",
+    "pt_BR": "Aprender a tabuada de multiplicação de 8.",
+    "ro": "Învață tabla înmulțirii cu 8.",
+    "ru": "Таблица умножения на 8.",
+    "sa": "8 इत्यस्य गुणनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku násobkov 8.",
+    "sl": "Uči se poštevanko za množenje števila 8.",
+    "sq": "Mësoni tabelën e shumëzimeve me 8.",
+    "sv": "Lär dig multiplikationstabellen för 8.",
+    "sw": "Jifunze jedwali la kuzidisha la 8.",
+    "ta": "8-ஆம் பெருக்கல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "8’ler çarpım tablosunu öğren.",
+    "uk": "Вивчення таблиці множення на 8.",
+    "zh_CN": "学习8的乘法表。",
+    "zh_TW": "學習 8 的乘法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 8,
+          "second": 1
+        },
+        {
+          "first": 8,
+          "second": 2
+        },
+        {
+          "first": 8,
+          "second": 3
+        },
+        {
+          "first": 8,
+          "second": 4
+        },
+        {
+          "first": 8,
+          "second": 5
+        },
+        {
+          "first": 8,
+          "second": 6
+        },
+        {
+          "first": 8,
+          "second": 7
+        },
+        {
+          "first": 8,
+          "second": 8
+        },
+        {
+          "first": 8,
+          "second": 9
+        },
+        {
+          "first": 8,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

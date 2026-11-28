@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 9.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 9.",
+    "az": "9-a toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 9.",
+    "bg": "Научи таблица за събиране с 9.",
+    "br": "Taolenn sammañ gant 9.",
+    "ca": "Aprendre la taula de sumar del 9.",
+    "ca@valencia": "Aprendre la taula de sumar del 9.",
+    "cs": "Nauč se tabulku sčítání 9.",
+    "de": "Additionstabelle mit 9.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 9.",
+    "eo": "Lernu adicitabelon de 9.",
+    "es": "Aprende la tabla de sumar del 9.",
+    "et": "Õppige liitmist, kus üks liidetav on 9.",
+    "eu": "9ren gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۹ را یاد بگیر.",
+    "fi": "Opi yhdeksän yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 9.",
+    "ga": "Foghlaim tábla suimiúcháin 9.",
+    "gl": "Aprende a táboa de sumar do 9.",
+    "gu": "9 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 9.",
+    "hr": "Nauči tablicu zbrajanja brojem 9.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 9.",
+    "it": "Impara la tavola dell'addizione di 9.",
+    "ja": "9のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 9-ის დამატების ცხრილი.",
+    "kn": "9-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 9.",
+    "lv": "Apgūsti saskaitīšanu ar 9.",
+    "mk": "Собирање со 9.",
+    "ml": "9-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 9 leren.",
+    "nn": "Lær å leggja til talet 9",
+    "pl": "Naucz się tabliczki dodawania do 9.",
+    "pt": "Aprende a tabela de adições do 9.",
+    "pt_BR": "Aprender a tabuada de adição de 9.",
+    "ro": "Învață tabla adunării cu 9.",
+    "ru": "Таблица сложения 9.",
+    "sa": "9 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 9.",
+    "sl": "Nauči tabelo seštevanja števila 9.",
+    "sq": "Mësoni tabelën e mbledhjeve të 9-s.",
+    "sv": "Lär dig additionstabellen för 9.",
+    "sw": "Jifunze jedwali la nyongeza la 9.",
+    "ta": "9-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "9’un toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 9.",
+    "zh_CN": "学习9的加法表。",
+    "zh_TW": "學習 9 的加法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 9,
+          "second": 1
+        },
+        {
+          "first": 9,
+          "second": 2
+        },
+        {
+          "first": 9,
+          "second": 3
+        },
+        {
+          "first": 9,
+          "second": 4
+        },
+        {
+          "first": 9,
+          "second": 5
+        },
+        {
+          "first": 9,
+          "second": 6
+        },
+        {
+          "first": 9,
+          "second": 7
+        },
+        {
+          "first": 9,
+          "second": 8
+        },
+        {
+          "first": 9,
+          "second": 9
+        },
+        {
+          "first": 9,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

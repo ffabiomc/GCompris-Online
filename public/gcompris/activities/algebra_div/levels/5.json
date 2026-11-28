@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn division table of 5.",
+    "ar": "تَعَلّم قَوَاسِم العَدَد 5.",
+    "az": "5-ə bölmə cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу дзялення ліку 5.",
+    "bg": "Научи таблицата за деление с 5.",
+    "br": "Taolenn rannañ dre 5.",
+    "ca": "Aprendre la taula de divisió del 5.",
+    "ca@valencia": "Aprendre la taula de divisió del 5.",
+    "cs": "Nauč se tabulku dělení 5.",
+    "de": "Divisionstabelle mit 5.",
+    "el": "Μαθαίνω τον πίνακα διαίρεσης του 5.",
+    "eo": "Lernu dividan tabelon de 5.",
+    "es": "Aprende la tabla de dividir del 5.",
+    "et": "Õppige 5. jaotustabelit.",
+    "eu": "5ekin zatitzeko taula ikastea.",
+    "fa": "جدول تقسیم عدد ۵ را یاد بگیر.",
+    "fi": "Opi 5:n jakotaulukko.",
+    "fr": "Apprendre la table de division de 5.",
+    "ga": "Foghlaim tábla roinnte 5.",
+    "gl": "Aprende a dividir entre 5.",
+    "gu": "૫ નો ભાગાકારનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חילוק של 5.",
+    "hr": "Nauči tablicu dijeljenja brojem 5.",
+    "hu": "5-es benfoglaló tábla gyakorlása.",
+    "id": "Belajar tabel pembagian 5.",
+    "it": "Impara la tabella della divisione di 5.",
+    "ja": "5の割り算を学びます。",
+    "ka": "ისწავლეთ 5-ზე გაყოფის ცხრილი.",
+    "kn": "5-ರ ಭಾಗಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok dalybos iš 5 lentelę.",
+    "lv": "Apgūsti dalīšanu ar 5.",
+    "mk": "Делење на броеви со 5.",
+    "ml": "5-ന്റെ ഹരണപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met delen door 5 leren.",
+    "nn": "Lær å dela på talet 5",
+    "pl": "Naucz się tabliczki dzielenia do 5.",
+    "pt": "Aprende a tabela de divisões do 5.",
+    "pt_BR": "Aprender a tabuada de divisão de 5.",
+    "ro": "Învață tabla împărțirii cu 5.",
+    "ru": "Таблица деления на 5.",
+    "sa": "5 इत्यस्य विभागसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku delenia 5.",
+    "sl": "Deljenje števila 5.",
+    "sq": "Mësoni tabelën e pjesëtimeve me 5.",
+    "sv": "Lär dig divisionstabellen för 5.",
+    "sw": "Jifunze jedwali la mgawanyiko la 5.",
+    "ta": "5-ஆம் வகுத்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "5’in bölme tablosunu öğren.",
+    "uk": "Вивчення таблиці ділення на 5.",
+    "zh_CN": "学习5的除法表。",
+    "zh_TW": "學習 5 的除法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 5,
+          "second": 5
+        },
+        {
+          "first": 10,
+          "second": 5
+        },
+        {
+          "first": 15,
+          "second": 5
+        },
+        {
+          "first": 20,
+          "second": 5
+        },
+        {
+          "first": 25,
+          "second": 5
+        },
+        {
+          "first": 30,
+          "second": 5
+        },
+        {
+          "first": 35,
+          "second": 5
+        },
+        {
+          "first": 40,
+          "second": 5
+        },
+        {
+          "first": 45,
+          "second": 5
+        },
+        {
+          "first": 50,
+          "second": 5
+        }
+      ]
+    }
+  ]
+}

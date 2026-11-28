@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 2.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 3.",
+    "az": "2-yə toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 2.",
+    "bg": "Научи таблица за събиране с 2.",
+    "br": "Taolenn sammañ gant 2.",
+    "ca": "Aprendre la taula de sumar del 2.",
+    "ca@valencia": "Aprendre la taula de sumar del 2.",
+    "cs": "Nauč se tabulku sčítání 2.",
+    "de": "Additionstabelle mit 2.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 2.",
+    "eo": "Lernu adicitabelon de 2.",
+    "es": "Aprende la tabla de sumar del 2.",
+    "et": "Õppige liitmist, kus üks liidetav on 2.",
+    "eu": "2ren gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۲ را یاد بگیر.",
+    "fi": "Opi kahden yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 2.",
+    "ga": "Foghlaim tábla suimiúcháin 2.",
+    "gl": "Aprende a táboa de sumar do 2.",
+    "gu": "2 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 2.",
+    "hr": "Nauči tablicu zbrajanja brojem 2.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 2.",
+    "it": "Impara la tavola dell'addizione di 2.",
+    "ja": "2のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 2-ის დამატების ცხრილი.",
+    "kn": "2-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 2.",
+    "lv": "Apgūsti saskaitīšanu ar 2.",
+    "mk": "Собирање со 2.",
+    "ml": "2-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 2 leren.",
+    "nn": "Lær å leggja til talet 2",
+    "pl": "Naucz się tabliczki dodawania do 2.",
+    "pt": "Aprende a tabela de adições do 2.",
+    "pt_BR": "Aprender a tabuada de adição de 2.",
+    "ro": "Învață tabla adunării cu 2.",
+    "ru": "Таблица сложения 2.",
+    "sa": "2 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 2.",
+    "sl": "Nauči tabelo seštevanja števila 2.",
+    "sq": "Mësoni tabelën e mbledhjeve të 2-shit.",
+    "sv": "Lär dig additionstabellen för 2.",
+    "sw": "Jifunze jedwali la nyongeza la 2.",
+    "ta": "2-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "2’nin toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 2.",
+    "zh_CN": "学习2的加法表。",
+    "zh_TW": "學習 2 的加法表。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 2,
+          "second": 1
+        },
+        {
+          "first": 2,
+          "second": 2
+        },
+        {
+          "first": 2,
+          "second": 3
+        },
+        {
+          "first": 2,
+          "second": 4
+        },
+        {
+          "first": 2,
+          "second": 5
+        },
+        {
+          "first": 2,
+          "second": 6
+        },
+        {
+          "first": 2,
+          "second": 7
+        },
+        {
+          "first": 2,
+          "second": 8
+        },
+        {
+          "first": 2,
+          "second": 9
+        },
+        {
+          "first": 2,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

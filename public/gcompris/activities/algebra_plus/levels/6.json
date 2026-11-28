@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 6.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 6.",
+    "az": "6-ya toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 6.",
+    "bg": "Научи таблица за събиране с 6.",
+    "br": "Taolenn sammañ gant 6.",
+    "ca": "Aprendre la taula de sumar del 6.",
+    "ca@valencia": "Aprendre la taula de sumar del 6.",
+    "cs": "Nauč se tabulku sčítání 6.",
+    "de": "Additionstabelle mit 6.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 6.",
+    "eo": "Lernu adicitabelon de 6.",
+    "es": "Aprende la tabla de sumar del 6.",
+    "et": "Õppige liitmist, kus üks liidetav on 6.",
+    "eu": "6ren gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۶ را یاد بگیر.",
+    "fi": "Opi kuuden yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 6.",
+    "ga": "Foghlaim tábla suimiúcháin 6.",
+    "gl": "Aprende a táboa de sumar do 6.",
+    "gu": "6 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 6.",
+    "hr": "Nauči tablicu zbrajanja brojem 6.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 6.",
+    "it": "Impara la tavola dell'addizione di 6.",
+    "ja": "6のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 6-ის დამატების ცხრილი.",
+    "kn": "6-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 6.",
+    "lv": "Apgūsti saskaitīšanu ar 6.",
+    "mk": "Собирање со 6.",
+    "ml": "6-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 6 leren.",
+    "nn": "Lær å leggja til talet 6",
+    "pl": "Naucz się tabliczki dodawania do 6.",
+    "pt": "Aprende a tabela de adições do 6.",
+    "pt_BR": "Aprender a tabuada de adição de 6.",
+    "ro": "Învață tabla adunării cu 6.",
+    "ru": "Таблица сложения 6.",
+    "sa": "6 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 6.",
+    "sl": "Nauči tabelo seštevanja števila 6.",
+    "sq": "Mësoni tabelën e mbledhjeve të 6-s.",
+    "sv": "Lär dig additionstabellen för 6.",
+    "sw": "Jifunze jedwali la nyongeza la 6.",
+    "ta": "6-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "6’nın toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 6.",
+    "zh_CN": "学习6的加法表。",
+    "zh_TW": "學習 6 的加法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 6,
+          "second": 1
+        },
+        {
+          "first": 6,
+          "second": 2
+        },
+        {
+          "first": 6,
+          "second": 3
+        },
+        {
+          "first": 6,
+          "second": 4
+        },
+        {
+          "first": 6,
+          "second": 5
+        },
+        {
+          "first": 6,
+          "second": 6
+        },
+        {
+          "first": 6,
+          "second": 7
+        },
+        {
+          "first": 6,
+          "second": 8
+        },
+        {
+          "first": 6,
+          "second": 9
+        },
+        {
+          "first": 6,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

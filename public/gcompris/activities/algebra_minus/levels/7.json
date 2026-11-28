@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn subtraction table of 7.",
+    "ar": "تَعَلّم جَدْوَل الطَّرْح لِلعَدَد 7.",
+    "az": "7-dən çıxma əməlini öyrənin.",
+    "be": "Вывучыце табліцу адымання ліку 7.",
+    "bg": "Научи таблицата за изваждане с 7.",
+    "br": "Taolenn lemel gant 7.",
+    "ca": "Aprendre la taula de restar del 7.",
+    "ca@valencia": "Aprendre la taula de restar del 7.",
+    "cs": "Nauč se tabulku odčítání 7.",
+    "de": "Subtraktionstabelle mit 7.",
+    "el": "Μαθαίνω τον πίνακα αφαίρεσης του 7.",
+    "eo": "Lernu subtrahotabelon de 7.",
+    "es": "Aprende la tabla de restar del 7.",
+    "et": "Õppige lahutamist, kus lahutatav on 7.",
+    "eu": "7ren kentzeko taula ikastea.",
+    "fa": "جدول تفریق عدد ۷ را یاد بگیر.",
+    "fi": "Opi 7:n vähennystaulukko.",
+    "fr": "Apprendre la table de soustraction de 7.",
+    "ga": "Foghlaim tábla dealaithe 7.",
+    "gl": "Aprende a táboa de restar do 7.",
+    "gu": "૭ નો બાદબાકીનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חיסור של 7.",
+    "hr": "Nauči tablicu oduzimanja brojem 7.",
+    "hu": "A kivonás tanulása.",
+    "id": "Belajar tabel pengurangan 7.",
+    "it": "Impara la tavola della sottrazione di 7.",
+    "ja": "7の引き算をまなぶ。",
+    "ka": "ისწავლეთ 7-ის გამოკლების ცხრილი.",
+    "kn": "7-ರ ವ್ಯವಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok atimti skaičių 7.",
+    "lv": "Apgūsti atņemšanu ar 7.",
+    "mk": "Одземање со 7.",
+    "ml": "7-ന്റെ കുറയ്ക്കൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met aftrekken met 7 leren.",
+    "nn": "Lær å trekkja frå talet 7",
+    "pl": "Naucz się tabliczki odejmowania do 7.",
+    "pt": "Aprende a tabela de subtracções do 7.",
+    "pt_BR": "Aprender a tabuada de subtração de 7.",
+    "ro": "Învață tabla scăderii cu 7.",
+    "ru": "Таблица вычитания 7.",
+    "sa": "7 इत्यस्य घटावसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku odčítania 7.",
+    "sl": "Nauči se tabelo odštevanja števila 7.",
+    "sq": "Mësoni tabelën e zbritjeve të 7-s.",
+    "sv": "Lär dig subtraktionstabellen för 7.",
+    "sw": "Jifunze jedwali la kutoa 7.",
+    "ta": "7-ஆம் கழித்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "7’nin çıkarma tablosunu öğren.",
+    "uk": "Вивчення таблиці віднімання 7.",
+    "zh_CN": "学习7的减法表。",
+    "zh_TW": "學習 7 的減法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 7,
+          "second": 7
+        },
+        {
+          "first": 8,
+          "second": 7
+        },
+        {
+          "first": 9,
+          "second": 7
+        },
+        {
+          "first": 10,
+          "second": 7
+        },
+        {
+          "first": 11,
+          "second": 7
+        },
+        {
+          "first": 12,
+          "second": 7
+        },
+        {
+          "first": 13,
+          "second": 7
+        },
+        {
+          "first": 14,
+          "second": 7
+        },
+        {
+          "first": 15,
+          "second": 7
+        },
+        {
+          "first": 16,
+          "second": 7
+        }
+      ]
+    }
+  ]
+}

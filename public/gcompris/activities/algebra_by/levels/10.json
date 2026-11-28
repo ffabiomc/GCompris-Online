@@ -1,0 +1,105 @@
+{
+  "objective": {
+    "en": "Learn multiplication table of 10.",
+    "ar": "تَعَلَّم جَدْوَل ضَرْب العَدَد 10.",
+    "az": "10-a vurma cədvəlini öyrənin",
+    "be": "Вывучыце табліцу множання ліку 10.",
+    "bg": "Научи таблицата за умножение до 10.",
+    "br": "Taolenn liesaat gant 10.",
+    "ca": "Aprendre la taula de multiplicar del 10.",
+    "ca@valencia": "Aprendre la taula de multiplicar del 10.",
+    "cs": "Nauč se tabulku násobení 10.",
+    "de": "Multiplikationstabelle mit 10.",
+    "el": "Μαθαίνω τον πίνακα πολλαπλασιασμού του 10.",
+    "eo": "Lernu multipliktabelon de 10.",
+    "es": "Aprende la tabla de multiplicar del 10.",
+    "et": "Õpi 10ga jaguvaid arve.",
+    "eu": "10en biderkatzeko taula ikastea.",
+    "fa": "جدول ضرب عدد ۱۰ را یاد بگیر.",
+    "fi": "Opi 1:n kertotaulu.",
+    "fr": "Apprendre la table de multiplication de 10.",
+    "ga": "Foghlaim tábla iolrúcháin 10.",
+    "gl": "Aprende a táboa de multiplicar do 10.",
+    "gu": "૧૦ નો ઘડિયો શીખો.",
+    "he": "טבלאות כפל של 10.",
+    "hi": "10 की गुणन सारणी (पहाड़ा)",
+    "hr": "Nauči tablicu množenja brojem 10.",
+    "hu": "Tízes szorzótábla.",
+    "id": "Belajar tabel perkalian 10.",
+    "it": "Impara la tavola della moltiplicazione del 10.",
+    "ja": "10の段のかけ算を学びます。",
+    "ka": "ისწავლეთ 10-ზე გამრავლების ცხრილი.",
+    "kn": "10-ರ ಗುಣಾಕಾರ ಪಟ್ಟಿಯನ್ನು  ಕಲಿಯೋಣ.",
+    "lt": "Išmok daugybos iš 10 lentelę.",
+    "lv": "Apgūsti reizināšanu ar 10.",
+    "mk": "Таблица за множење со 10.",
+    "ml": "10-ന്റെ ഗുണനപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel van vermenigvuldiging van 10 leren.",
+    "nn": "Lær gongetabellen for talet 10",
+    "pl": "Naucz się tabliczki mnożenia do 10.",
+    "pt": "Aprende a tabuada do 10.",
+    "pt_BR": "Aprender a tabuada de multiplicação de 10.",
+    "ro": "Învață tabla înmulțirii cu 10.",
+    "ru": "Таблица умножения на 10.",
+    "sa": "10 इत्यस्य गुणनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku násobkov 10.",
+    "sl": "Uči se poštevanko za množenje števila 10.",
+    "sq": "Mësoni tabelën e shumëzimeve me 10.",
+    "sv": "Lär dig multiplikationstabellen för 10.",
+    "sw": "Jifunze jedwali la kuzidisha la 10.",
+    "ta": "10-ஆம் பெருக்கல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "10’lar çarpım tablosunu öğren.",
+    "uk": "Вивчення таблиці множення на 10.",
+    "zh_CN": "学习10的乘法表。",
+    "zh_TW": "學習 10 的乘法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 10,
+          "second": 1
+        },
+        {
+          "first": 10,
+          "second": 2
+        },
+        {
+          "first": 10,
+          "second": 3
+        },
+        {
+          "first": 10,
+          "second": 4
+        },
+        {
+          "first": 10,
+          "second": 5
+        },
+        {
+          "first": 10,
+          "second": 6
+        },
+        {
+          "first": 10,
+          "second": 7
+        },
+        {
+          "first": 10,
+          "second": 8
+        },
+        {
+          "first": 10,
+          "second": 9
+        },
+        {
+          "first": 10,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

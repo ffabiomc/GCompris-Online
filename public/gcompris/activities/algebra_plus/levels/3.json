@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 3.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 4.",
+    "az": "3-ə toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 3.",
+    "bg": "Научи таблица за събиране с 3.",
+    "br": "Taolenn sammañ gant 3.",
+    "ca": "Aprendre la taula de sumar del 3.",
+    "ca@valencia": "Aprendre la taula de sumar del 3.",
+    "cs": "Nauč se tabulku sčítání 3.",
+    "de": "Additionstabelle mit 3.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 3.",
+    "eo": "Lernu adicitabelon de 3.",
+    "es": "Aprende la tabla de sumar del 3.",
+    "et": "Õppige liitmist, kus üks liidetav on 3.",
+    "eu": "3ren gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۳ را یاد بگیر.",
+    "fi": "Opi kolmen yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 3.",
+    "ga": "Foghlaim tábla suimiúcháin 3.",
+    "gl": "Aprende a táboa de sumar do 3.",
+    "gu": "3 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 3.",
+    "hr": "Nauči tablicu zbrajanja brojem 3.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 3.",
+    "it": "Impara la tavola dell'addizione di 3.",
+    "ja": "3のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 3-ის დამატების ცხრილი.",
+    "kn": "3-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 3.",
+    "lv": "Apgūsti saskaitīšanu ar 3.",
+    "mk": "Собирање со 3.",
+    "ml": "3-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 3 leren.",
+    "nn": "Lær å leggja til talet 3",
+    "pl": "Naucz się tabliczki dodawania do 3.",
+    "pt": "Aprende a tabela de adições do 3.",
+    "pt_BR": "Aprender a tabuada de adição de 3.",
+    "ro": "Învață tabla adunării cu 3.",
+    "ru": "Таблица сложения 3.",
+    "sa": "3 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 3.",
+    "sl": "Nauči tabelo seštevanja števila 3.",
+    "sq": "Mësoni tabelën e mbledhjeve të 3-shit.",
+    "sv": "Lär dig additionstabellen för 3.",
+    "sw": "Jifunze jedwali la nyongeza la 3.",
+    "ta": "3-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "3’ün toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 3.",
+    "zh_CN": "学习3的加法表。",
+    "zh_TW": "學習 3 的加法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 3,
+          "second": 1
+        },
+        {
+          "first": 3,
+          "second": 2
+        },
+        {
+          "first": 3,
+          "second": 3
+        },
+        {
+          "first": 3,
+          "second": 4
+        },
+        {
+          "first": 3,
+          "second": 5
+        },
+        {
+          "first": 3,
+          "second": 6
+        },
+        {
+          "first": 3,
+          "second": 7
+        },
+        {
+          "first": 3,
+          "second": 8
+        },
+        {
+          "first": 3,
+          "second": 9
+        },
+        {
+          "first": 3,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

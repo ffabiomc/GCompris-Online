@@ -1,0 +1,105 @@
+{
+  "objective": {
+    "en": "Learn multiplication table of 5.",
+    "ar": "تَعَلَّم جَدْوَل ضَرْب العَدَد 5.",
+    "az": "5-ə vurma cədvəlini öyrənin",
+    "be": "Вывучыце табліцу множання ліку 5.",
+    "bg": "Научи таблицата за умножение с 5.",
+    "br": "Taolenn liesaat gant 5.",
+    "ca": "Aprendre la taula de multiplicar del 5.",
+    "ca@valencia": "Aprendre la taula de multiplicar del 5.",
+    "cs": "Nauč se tabulku násobení 5.",
+    "de": "Multiplikationstabelle mit 5.",
+    "el": "Μαθαίνω τον πίνακα πολλαπλασιασμού του 5.",
+    "eo": "Lernu multipliktabelon de 5.",
+    "es": "Aprende la tabla de multiplicar del 5.",
+    "et": "Õpi 5ga jaguvaid arve.",
+    "eu": "5en biderkatzeko taula ikastea.",
+    "fa": "جدول ضرب عدد ۵ را یاد بگیر.",
+    "fi": "Opi 5:n kertotaulu.",
+    "fr": "Apprendre la table de multiplication de 5.",
+    "ga": "Foghlaim tábla iolrúcháin 5.",
+    "gl": "Aprende a táboa de multiplicar do 5.",
+    "gu": "૫ નો ઘડિયો શીખો.",
+    "he": "טבלאות כפל של 5.",
+    "hi": "5 की गुणन सारणी (पहाड़ा)",
+    "hr": "Nauči tablicu množenja brojem 5.",
+    "hu": "Ötös szorzótábla.",
+    "id": "Belajar tabel perkalian 5.",
+    "it": "Impara la tavola della moltiplicazione di 5.",
+    "ja": "5の段のかけ算を学びます。",
+    "ka": "ისწავლეთ 5-ზე გამრავლების ცხრილი.",
+    "kn": "5-ರ ಗುಣಾಕಾರ ಪಟ್ಟಿಯನ್ನು  ಕಲಿಯೋಣ.",
+    "lt": "Išmok daugybos iš 5 lentelę.",
+    "lv": "Apgūsti reizināšanu ar 5.",
+    "mk": "Таблица за множење со 5.",
+    "ml": "5-ന്റെ ഗുണനപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel van vermenigvuldiging van 5 leren.",
+    "nn": "Lær gongetabellen for talet 5",
+    "pl": "Naucz się tabliczki mnożenia do 5.",
+    "pt": "Aprende a tabuada do 5.",
+    "pt_BR": "Aprender a tabuada de multiplicação de 5.",
+    "ro": "Învață tabla înmulțirii cu 5.",
+    "ru": "Таблица умножения на 5.",
+    "sa": "5 इत्यस्य गुणनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku násobkov 5.",
+    "sl": "Uči se poštevanko za množenje števila 5.",
+    "sq": "Mësoni tabelën e shumëzimeve me 5.",
+    "sv": "Lär dig multiplikationstabellen för 5.",
+    "sw": "Jifunze jedwali la kuzidisha la 5.",
+    "ta": "5-ஆம் பெருக்கல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "5’ler çarpım tablosunu öğren.",
+    "uk": "Вивчення таблиці множення на 5.",
+    "zh_CN": "学习5的乘法表。",
+    "zh_TW": "學習 5 的乘法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 5,
+          "second": 1
+        },
+        {
+          "first": 5,
+          "second": 2
+        },
+        {
+          "first": 5,
+          "second": 3
+        },
+        {
+          "first": 5,
+          "second": 4
+        },
+        {
+          "first": 5,
+          "second": 5
+        },
+        {
+          "first": 5,
+          "second": 6
+        },
+        {
+          "first": 5,
+          "second": 7
+        },
+        {
+          "first": 5,
+          "second": 8
+        },
+        {
+          "first": 5,
+          "second": 9
+        },
+        {
+          "first": 5,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 10.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 2.",
+    "az": "10-a toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 10.",
+    "bg": "Научи таблица за сбиране с 10.",
+    "br": "Taolenn sammañ gant 10.",
+    "ca": "Aprendre la taula de sumar del 10.",
+    "ca@valencia": "Aprendre la taula de sumar del 10.",
+    "cs": "Nauč se tabulku sčítání 10.",
+    "de": "Additionstabelle mit 10.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 10.",
+    "eo": "Lernu adicitabelon de 10.",
+    "es": "Aprende la tabla de sumar del 10.",
+    "et": "Õppige liitmist, kus üks liidetav on 10.",
+    "eu": "10en gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۱۰ را یاد بگیر.",
+    "fi": "Opi kymmenen yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 10.",
+    "ga": "Foghlaim tábla suimiúcháin 10.",
+    "gl": "Aprende a táboa de sumar do 10.",
+    "gu": "10 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 10.",
+    "hr": "Nauči tablicu zbrajanja brojem 10.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 10.",
+    "it": "Impara la tavola dell'addizione di 10.",
+    "ja": "10のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 10-ის დამატების ცხრილი.",
+    "kn": "10-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 10.",
+    "lv": "Apgūsti saskaitīšanu ar 10.",
+    "mk": "Собирање со 10.",
+    "ml": "10-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 10 leren.",
+    "nn": "Lær å leggja til talet 10",
+    "pl": "Naucz się tabliczki dodawania do 10.",
+    "pt": "Aprende a tabela de adições do 10.",
+    "pt_BR": "Aprender a tabuada de adição de 10.",
+    "ro": "Învață tabla adunării cu 10.",
+    "ru": "Таблица сложения 10.",
+    "sa": "10 स्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 10.",
+    "sl": "Nauči tabelo seštevanja števila 10.",
+    "sq": "Mësoni tabelën e mbledhjeve të 10-s.",
+    "sv": "Lär dig additionstabellen för 10.",
+    "sw": "Jifunze jedwali la nyongeza la 10.",
+    "ta": "10-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "10’un toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 10.",
+    "zh_CN": "学习10的加法表。",
+    "zh_TW": "學習 10 的加法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 10,
+          "second": 1
+        },
+        {
+          "first": 10,
+          "second": 2
+        },
+        {
+          "first": 10,
+          "second": 3
+        },
+        {
+          "first": 10,
+          "second": 4
+        },
+        {
+          "first": 10,
+          "second": 5
+        },
+        {
+          "first": 10,
+          "second": 6
+        },
+        {
+          "first": 10,
+          "second": 7
+        },
+        {
+          "first": 10,
+          "second": 8
+        },
+        {
+          "first": 10,
+          "second": 9
+        },
+        {
+          "first": 10,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

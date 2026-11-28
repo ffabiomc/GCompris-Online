@@ -1,0 +1,105 @@
+{
+  "objective": {
+    "en": "Learn multiplication table of 2.",
+    "ar": "تَعَلَّم جَدْوَل ضَرْب العَدَد 2.",
+    "az": "2-yə vurma cədvəlini öyrənin",
+    "be": "Вывучыце табліцу множання ліку 2.",
+    "bg": "Научи таблицата за умножение с 2.",
+    "br": "Taolenn liesaat gant 2.",
+    "ca": "Aprendre la taula de multiplicar del 2.",
+    "ca@valencia": "Aprendre la taula de multiplicar del 2.",
+    "cs": "Nauč se tabulku násobení 2.",
+    "de": "Multiplikationstabelle mit 2.",
+    "el": "Μαθαίνω τον πίνακα πολλαπλασιασμού του 2.",
+    "eo": "Lernu multipliktabelon de 2.",
+    "es": "Aprende la tabla de multiplicar del 2.",
+    "et": "Õpi 2ga jaguvaid arve.",
+    "eu": "2ren biderkatzeko taula ikastea.",
+    "fa": "جدول ضرب عدد ۲ را یاد بگیر.",
+    "fi": "Opi 2:n kertotaulu.",
+    "fr": "Apprendre la table de multiplication de 2.",
+    "ga": "Foghlaim tábla iolrúcháin 2.",
+    "gl": "Aprende a táboa de multiplicar do 2.",
+    "gu": "૨ નો ઘડિયો શીખો.",
+    "he": "טבלאות כפל של 2.",
+    "hi": "2 की गुणन सारणी (पहाड़ा)",
+    "hr": "Nauči tablicu množenja brojem 2.",
+    "hu": "Kettes szorzótábla.",
+    "id": "Belajar tabel perkalian 2.",
+    "it": "Impara la tavola della moltiplicazione di 2.",
+    "ja": "2の段のかけ算を学びます。",
+    "ka": "ისწავლეთ 2-ზე გამრავლების ცხრილი.",
+    "kn": "2-ರ ಗುಣಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok daugybos iš 2 lentelę.",
+    "lv": "Apgūsti reizināšanu ar 2.",
+    "mk": "Таблица за множење со 2.",
+    "ml": "2-ന്റെ ഗുണനപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel van vermenigvuldiging van 2 leren",
+    "nn": "Lær gongetabellen for talet 2",
+    "pl": "Naucz się tabliczki mnożenia do 2.",
+    "pt": "Aprende a tabuada do 2.",
+    "pt_BR": "Aprender a tabuada de multiplicação de 2.",
+    "ro": "Învață tabla înmulțirii cu 2.",
+    "ru": "Таблица умножения на 2.",
+    "sa": "2 इत्यस्य गुणनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku násobkov 2.",
+    "sl": "Uči se poštevanko za množenje števila 2.",
+    "sq": "Mësoni tabelën e shumëzimeve me 2.",
+    "sv": "Lär dig multiplikationstabellen för 2.",
+    "sw": "Jifunze jedwali la kuzidisha la 2.",
+    "ta": "2-ஆம் பெருக்கல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "2’ler çarpım tablosunu öğren.",
+    "uk": "Вивчення таблиці множення на 2.",
+    "zh_CN": "学习2的乘法表。",
+    "zh_TW": "學習 2 的乘法表。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 2,
+          "second": 1
+        },
+        {
+          "first": 2,
+          "second": 2
+        },
+        {
+          "first": 2,
+          "second": 3
+        },
+        {
+          "first": 2,
+          "second": 4
+        },
+        {
+          "first": 2,
+          "second": 5
+        },
+        {
+          "first": 2,
+          "second": 6
+        },
+        {
+          "first": 2,
+          "second": 7
+        },
+        {
+          "first": 2,
+          "second": 8
+        },
+        {
+          "first": 2,
+          "second": 9
+        },
+        {
+          "first": 2,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "gcompris-online",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web port of GCompris, the educational software suite for children",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "import": "node tools/import-gcompris.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 5.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 5.",
+    "az": "5-ə toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 5.",
+    "bg": "Научи таблица за събиране с 5.",
+    "br": "Taolenn sammañ gant 5.",
+    "ca": "Aprendre la taula de sumar del 5.",
+    "ca@valencia": "Aprendre la taula de sumar del 5.",
+    "cs": "Nauč se tabulku sčítání 5.",
+    "de": "Additionstabelle mit 5.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 5.",
+    "eo": "Lernu adicitabelon de 5.",
+    "es": "Aprende la tabla de sumar del 5.",
+    "et": "Õppige liitmist, kus üks liidetav on 5.",
+    "eu": "5en gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۵ را یاد بگیر.",
+    "fi": "Opi viiden yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 5.",
+    "ga": "Foghlaim tábla suimiúcháin 5.",
+    "gl": "Aprende a táboa de sumar do 5.",
+    "gu": "5 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 5.",
+    "hr": "Nauči tablicu zbrajanja brojem 5.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 5.",
+    "it": "Impara la tavola dell'addizione di 5.",
+    "ja": "5のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 5-ის დამატების ცხრილი.",
+    "kn": "5-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 5.",
+    "lv": "Apgūsti saskaitīšanu ar 5.",
+    "mk": "Собирање со 5.",
+    "ml": "5-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 5 leren.",
+    "nn": "Lær å leggja til talet 5",
+    "pl": "Naucz się tabliczki dodawania do 5.",
+    "pt": "Aprende a tabela de adições do 5.",
+    "pt_BR": "Aprender a tabuada de adição de 5.",
+    "ro": "Învață tabla adunării cu 5.",
+    "ru": "Таблица сложения 5.",
+    "sa": "5 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 5.",
+    "sl": "Nauči tabelo seštevanja števila 5.",
+    "sq": "Mësoni tabelën e mbledhjeve të 5-s.",
+    "sv": "Lär dig additionstabellen för 5.",
+    "sw": "Jifunze jedwali la nyongeza la 5.",
+    "ta": "5-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "5’in toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 5.",
+    "zh_CN": "学习5的加法表。",
+    "zh_TW": "學習 5 的加法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 5,
+          "second": 1
+        },
+        {
+          "first": 5,
+          "second": 2
+        },
+        {
+          "first": 5,
+          "second": 3
+        },
+        {
+          "first": 5,
+          "second": 4
+        },
+        {
+          "first": 5,
+          "second": 5
+        },
+        {
+          "first": 5,
+          "second": 6
+        },
+        {
+          "first": 5,
+          "second": 7
+        },
+        {
+          "first": 5,
+          "second": 8
+        },
+        {
+          "first": 5,
+          "second": 9
+        },
+        {
+          "first": 5,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

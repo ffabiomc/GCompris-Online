@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn division table of 6.",
+    "ar": "تَعَلّم قَوَاسِم العَدَد 6.",
+    "az": "6-ya bölmə cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу дзялення ліку 6.",
+    "bg": "Научи таблицата за деление с 6.",
+    "br": "Taolenn rannañ dre 6.",
+    "ca": "Aprendre la taula de divisió del 6.",
+    "ca@valencia": "Aprendre la taula de divisió del 6.",
+    "cs": "Nauč se tabulku dělení 6.",
+    "de": "Divisionstabelle mit 6.",
+    "el": "Μαθαίνω τον πίνακα διαίρεσης του 6.",
+    "eo": "Lernu dividan tabelon de 6.",
+    "es": "Aprende la tabla de dividir del 6.",
+    "et": "Õppige jagamistabelit 6.",
+    "eu": "6rekin zatitzeko taula ikastea.",
+    "fa": "جدول تقسیم عدد ۶ را یاد بگیر.",
+    "fi": "Opi 6:n jakotaulukko.",
+    "fr": "Apprendre la table de division de 6.",
+    "ga": "Foghlaim tábla roinnte 6.",
+    "gl": "Aprende a dividir entre 6.",
+    "gu": "૬ નો ભાગાકારનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חילוק של 6.",
+    "hr": "Nauči tablicu dijeljenja brojem 6.",
+    "hu": "6-os benfoglaló tábla gyakorlása.",
+    "id": "Belajar tabel pembagian 6.",
+    "it": "Impara la tabella della divisione di 6.",
+    "ja": "6の割り算を学びます。",
+    "ka": "ისწავლეთ 6-ზე გაყოფის ცხრილი.",
+    "kn": "6-ರ ಭಾಗಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok dalybos iš 6 lentelę.",
+    "lv": "Apgūsti dalīšanu ar 6.",
+    "mk": "Делење на броеви со 6.",
+    "ml": "6-ന്റെ ഹരണപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met delen door 6 leren.",
+    "nn": "Lær å dela på talet 6",
+    "pl": "Naucz się tabliczki dzielenia do 6.",
+    "pt": "Aprende a tabela de divisões do 6.",
+    "pt_BR": "Aprender a tabuada de divisão de 6.",
+    "ro": "Învață tabla împărțirii cu 6.",
+    "ru": "Таблица деления на 6.",
+    "sa": "6 इत्यस्य विभागसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku delenia 6.",
+    "sl": "Deljenje števila 6.",
+    "sq": "Mësoni tabelën e pjesëtimeve me 6.",
+    "sv": "Lär dig divisionstabellen för 6.",
+    "sw": "Jifunze jedwali la mgawanyiko la 6.",
+    "ta": "6-ஆம் வகுத்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "6’nın bölme tablosunu öğren.",
+    "uk": "Вивчення таблиці ділення на 6.",
+    "zh_CN": "学习6的除法表。",
+    "zh_TW": "學習 6 的除法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 6,
+          "second": 6
+        },
+        {
+          "first": 12,
+          "second": 6
+        },
+        {
+          "first": 18,
+          "second": 6
+        },
+        {
+          "first": 24,
+          "second": 6
+        },
+        {
+          "first": 30,
+          "second": 6
+        },
+        {
+          "first": 36,
+          "second": 6
+        },
+        {
+          "first": 42,
+          "second": 6
+        },
+        {
+          "first": 48,
+          "second": 6
+        },
+        {
+          "first": 54,
+          "second": 6
+        },
+        {
+          "first": 60,
+          "second": 6
+        }
+      ]
+    }
+  ]
+}

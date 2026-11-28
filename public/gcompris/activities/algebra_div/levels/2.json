@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn division table of 2.",
+    "ar": "تَعَلّم قَوَاسِم العَدَد 2.",
+    "az": "2-yə bölmə cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу дзялення ліку 2.",
+    "bg": "Научи таблицата за деление с 2.",
+    "br": "Taolenn rannañ dre 2.",
+    "ca": "Aprendre la taula de divisió del 2.",
+    "ca@valencia": "Aprendre la taula de divisió del 2.",
+    "cs": "Nauč se tabulku dělení 2.",
+    "de": "Divisionstabelle mit 2.",
+    "el": "Μαθαίνω τον πίνακα διαίρεσης του 2.",
+    "eo": "Lernu dividan tabelon de 2.",
+    "es": "Aprende la tabla de dividir del 2.",
+    "et": "Õppige jagamistabelit 2.",
+    "eu": "2rekin zatitzeko taula ikastea.",
+    "fa": "جدول تقسیم عدد ۲ را یاد بگیر.",
+    "fi": "Opi lukujen jakolasku.",
+    "fr": "Apprendre la table de division de 2.",
+    "ga": "Foghlaim tábla roinnte 2.",
+    "gl": "Aprende a dividir entre 2.",
+    "gu": "૨ નો ભાગાકારનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חילוק של 2.",
+    "hr": "Nauči tablicu dijeljenja brojem 2.",
+    "hu": "2-es benfoglaló tábla gyakorlása.",
+    "id": "Belajar tabel pembagian 2.",
+    "it": "Impara la tabella della divisione di 2.",
+    "ja": "2の割り算を学びます。",
+    "ka": "ისწავლეთ 2-ზე გაყოფის ცხრილი.",
+    "kn": "2-ರ ಭಾಗಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok dalybos iš 2 lentelę.",
+    "lv": "Apgūsti dalīšanu ar 2.",
+    "mk": "Делење на броеви со 2.",
+    "ml": "2-ന്റെ ഹരണപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met delen door 2 leren.",
+    "nn": "Lær å dela på talet 2",
+    "pl": "Naucz się tabliczki dzielenia do 2.",
+    "pt": "Aprende a tabela de divisões do 2.",
+    "pt_BR": "Aprender a tabuada de divisão de 2.",
+    "ro": "Învață tabla împărțirii cu 2.",
+    "ru": "Таблица деления на 2.",
+    "sa": "2 इत्यस्य विभागसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku delenia 2.",
+    "sl": "Deljenje števila 2.",
+    "sq": "Mësoni tabelën e pjesëtimeve me 2.",
+    "sv": "Lär dig divisionstabellen för 2.",
+    "sw": "Jifunze jedwali la mgawanyiko la 2.",
+    "ta": "2-ஆம் வகுத்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "2’nin bölme tablosunu öğren.",
+    "uk": "Вивчення таблиці ділення на 2.",
+    "zh_CN": "学习2的除法表。",
+    "zh_TW": "學習 2 的除法表。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 2,
+          "second": 2
+        },
+        {
+          "first": 4,
+          "second": 2
+        },
+        {
+          "first": 6,
+          "second": 2
+        },
+        {
+          "first": 8,
+          "second": 2
+        },
+        {
+          "first": 10,
+          "second": 2
+        },
+        {
+          "first": 12,
+          "second": 2
+        },
+        {
+          "first": 14,
+          "second": 2
+        },
+        {
+          "first": 16,
+          "second": 2
+        },
+        {
+          "first": 18,
+          "second": 2
+        },
+        {
+          "first": 20,
+          "second": 2
+        }
+      ]
+    }
+  ]
+}

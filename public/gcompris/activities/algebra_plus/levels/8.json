@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 8.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 8.",
+    "az": "8-ə toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 8.",
+    "bg": "Научи таблица за събиране с 8.",
+    "br": "Taolenn sammañ gant 8.",
+    "ca": "Aprendre la taula de sumar del 8.",
+    "ca@valencia": "Aprendre la taula de sumar del 8.",
+    "cs": "Nauč se tabulku sčítání 8.",
+    "de": "Additionstabelle mit 8.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 8.",
+    "eo": "Lernu adicitabelon de 8.",
+    "es": "Aprende la tabla de sumar del 8.",
+    "et": "Õppige liitmist, kus üks liidetav on 8.",
+    "eu": "8ren gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۸ را یاد بگیر.",
+    "fi": "Opi kahdeksan yhteenlaskutaulu.",
+    "fr": "Apprendre la table d'addition de 8.",
+    "ga": "Foghlaim tábla suimiúcháin 8.",
+    "gl": "Aprende a táboa de sumar do 8.",
+    "gu": "8 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 8.",
+    "hr": "Nauči tablicu zbrajanja brojem 8.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 8.",
+    "it": "Impara la tavola dell'addizione di 8.",
+    "ja": "8のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 8-ის დამატების ცხრილი.",
+    "kn": "8-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 8.",
+    "lv": "Apgūsti saskaitīšanu ar 8.",
+    "mk": "Собирање со 8.",
+    "ml": "8-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 8 leren.",
+    "nn": "Lær å leggja til talet 8",
+    "pl": "Naucz się tabliczki dodawania do 8.",
+    "pt": "Aprende a tabela de adições do 8.",
+    "pt_BR": "Aprender a tabuada de adição de 8.",
+    "ro": "Învață tabla adunării cu 8.",
+    "ru": "Таблица сложения 8.",
+    "sa": "8 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 8.",
+    "sl": "Nauči tabelo seštevanja števila 8.",
+    "sq": "Mësoni tabelën e mbledhjeve të 8-s.",
+    "sv": "Lär dig additionstabellen för 8.",
+    "sw": "Jifunze jedwali la nyongeza la 8.",
+    "ta": "8-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "8’in toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 8.",
+    "zh_CN": "学习8的加法表。",
+    "zh_TW": "學習 8 的加法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 8,
+          "second": 1
+        },
+        {
+          "first": 8,
+          "second": 2
+        },
+        {
+          "first": 8,
+          "second": 3
+        },
+        {
+          "first": 8,
+          "second": 4
+        },
+        {
+          "first": 8,
+          "second": 5
+        },
+        {
+          "first": 8,
+          "second": 6
+        },
+        {
+          "first": 8,
+          "second": 7
+        },
+        {
+          "first": 8,
+          "second": 8
+        },
+        {
+          "first": 8,
+          "second": 9
+        },
+        {
+          "first": 8,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

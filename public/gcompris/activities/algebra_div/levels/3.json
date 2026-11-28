@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn division table of 3.",
+    "ar": "تَعَلّم قَوَاسِم العَدَد 3.",
+    "az": "3-ə bölmə cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу дзялення ліку 3.",
+    "bg": "Научи таблицата за деление с 3.",
+    "br": "Taolenn rannañ dre 3.",
+    "ca": "Aprendre la taula de divisió del 3.",
+    "ca@valencia": "Aprendre la taula de divisió del 3.",
+    "cs": "Nauč se tabulku dělení 3.",
+    "de": "Divisionstabelle mit 3.",
+    "el": "Μαθαίνω τον πίνακα διαίρεσης του 3.",
+    "eo": "Lernu dividan tabelon de 3.",
+    "es": "Aprende la tabla de dividir del 3.",
+    "et": "Õppige jagamistabelit 3.",
+    "eu": "3rekin zatitzeko taula ikastea.",
+    "fa": "جدول تقسیم عدد ۳ را یاد بگیر.",
+    "fi": "Opi lukujen jakolasku.",
+    "fr": "Apprendre la table de division de 3.",
+    "ga": "Foghlaim tábla roinnte 3.",
+    "gl": "Aprende a dividir entre 3.",
+    "gu": "૩ નો ભાગાકારનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חילוק של 3.",
+    "hr": "Nauči tablicu dijeljenja brojem 3.",
+    "hu": "3-es benfoglaló tábla gyakorlása.",
+    "id": "Belajar tabel pembagian 3.",
+    "it": "Impara la tabella della divisione di 3.",
+    "ja": "3の割り算を学びます。",
+    "ka": "ისწავლეთ 3-ზე გაყოფის ცხრილი.",
+    "kn": "3-ರ ಭಾಗಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok dalybos iš 3 lentelę.",
+    "lv": "Apgūsti dalīšanu ar 3.",
+    "mk": "Делење на броеви со 3.",
+    "ml": "3-ന്റെ ഹരണപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met delen door 3 leren.",
+    "nn": "Lær å dela på talet 3",
+    "pl": "Naucz się tabliczki dzielenia do 3.",
+    "pt": "Aprende a tabela de divisões do 3.",
+    "pt_BR": "Aprender a tabuada de divisão de 3.",
+    "ro": "Învață tabla împărțirii cu 3.",
+    "ru": "Таблица деления на 3.",
+    "sa": "3 इत्यस्य विभागसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku delenia 3.",
+    "sl": "Deljenje števila 3.",
+    "sq": "Mësoni tabelën e pjesëtimeve me 3.",
+    "sv": "Lär dig divisionstabellen för 3.",
+    "sw": "Jifunze jedwali la mgawanyiko la 3.",
+    "ta": "3-ஆம் வகுத்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "3’ün bölme tablosunu öğren.",
+    "uk": "Вивчення таблиці ділення на 3.",
+    "zh_CN": "学习3的除法表。",
+    "zh_TW": "學習 3 的除法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 3,
+          "second": 3
+        },
+        {
+          "first": 6,
+          "second": 3
+        },
+        {
+          "first": 9,
+          "second": 3
+        },
+        {
+          "first": 12,
+          "second": 3
+        },
+        {
+          "first": 15,
+          "second": 3
+        },
+        {
+          "first": 18,
+          "second": 3
+        },
+        {
+          "first": 21,
+          "second": 3
+        },
+        {
+          "first": 24,
+          "second": 3
+        },
+        {
+          "first": 27,
+          "second": 3
+        },
+        {
+          "first": 30,
+          "second": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "activities": [
+    {
+      "id": "algebra_plus",
+      "engine": "algebra",
+      "options": {
+        "operator": "+"
+      },
+      "assets": [
+        {
+          "from": "src/activities/algebra_by/resource/background.svg",
+          "to": "activities/algebra/background.svg"
+        }
+      ]
+    },
+    {
+      "id": "algebra_minus",
+      "engine": "algebra",
+      "options": {
+        "operator": "−"
+      }
+    },
+    {
+      "id": "algebra_by",
+      "engine": "algebra",
+      "options": {
+        "operator": "×"
+      }
+    },
+    {
+      "id": "algebra_div",
+      "engine": "algebra",
+      "options": {
+        "operator": "∕"
+      }
+    }
+  ],
+  "coreAssets": [
+    "src/core/resource/tuxballoon.svg",
+    "src/core/resource/bar_home.svg",
+    "src/core/resource/bar_help.svg",
+    "src/core/resource/bar_next.svg",
+    "src/core/resource/bar_previous.svg",
+    "src/core/resource/bar_ok.svg",
+    "src/core/resource/bar_activity_config.svg",
+    "src/core/resource/bar_exit.svg",
+    "src/core/resource/bonus/smiley_good.svg",
+    "src/core/resource/bonus/smiley_bad.svg",
+    "src/core/resource/sounds/completetask.wav",
+    "src/core/resource/sounds/crash.wav",
+    "src/core/resource/sounds/bonus.wav",
+    "src/core/resource/fonts/Andika-R.ttf",
+    "src/activities/menu/resource/background.svg"
+  ],
+  "uiStrings": {
+    "ready": {
+      "ctx": "ReadyButton",
+      "msgid": "I am Ready"
+    },
+    "goal": {
+      "ctx": "DialogHelp",
+      "msgid": "Goal:"
+    },
+    "prerequisite": {
+      "ctx": "DialogHelp",
+      "msgid": "Prerequisite:"
+    },
+    "manual": {
+      "ctx": "DialogHelp",
+      "msgid": "Manual:"
+    },
+    "credit": {
+      "ctx": "DialogHelp",
+      "msgid": "Credit:"
+    },
+    "speed": {
+      "ctx": "ActivityConfig",
+      "msgid": "Speed"
+    },
+    "author": {
+      "ctx": "DialogHelp",
+      "msgid": "Author:"
+    }
+  }
+}

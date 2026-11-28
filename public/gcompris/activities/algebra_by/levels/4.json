@@ -1,0 +1,105 @@
+{
+  "objective": {
+    "en": "Learn multiplication table of 4.",
+    "ar": "تَعَلَّم جَدْوَل ضَرْب العَدَد 4.",
+    "az": "4-ə vurma cədvəlini öyrənin",
+    "be": "Вывучыце табліцу множання ліку 4.",
+    "bg": "Научи таблицата за умножение с 4.",
+    "br": "Taolenn liesaat gant 4.",
+    "ca": "Aprendre la taula de multiplicar del 4.",
+    "ca@valencia": "Aprendre la taula de multiplicar del 4.",
+    "cs": "Nauč se tabulku násobení 4.",
+    "de": "Multiplikationstabelle mit 4.",
+    "el": "Μαθαίνω τον πίνακα πολλαπλασιασμού του 4.",
+    "eo": "Lernu multipliktabelon de 4.",
+    "es": "Aprende la tabla de multiplicar del 4.",
+    "et": "Õpi 4ga jaguvaid arve.",
+    "eu": "4ren biderkatzeko taula ikastea.",
+    "fa": "جدول ضرب عدد ۴ را یاد بگیر.",
+    "fi": "Opi 4:n kertotaulu.",
+    "fr": "Apprendre la table de multiplication de 4.",
+    "ga": "Foghlaim tábla iolrúcháin 4.",
+    "gl": "Aprende a táboa de multiplicar do 4.",
+    "gu": "૪ નો ઘડિયો શીખો.",
+    "he": "טבלאות כפל של 4.",
+    "hi": "4 की गुणन सारणी (पहाड़ा)",
+    "hr": "Nauči tablicu množenja brojem 4.",
+    "hu": "Négyes szorzótábla.",
+    "id": "Belajar tabel perkalian 4.",
+    "it": "Impara la tavola della moltiplicazione di 4.",
+    "ja": "4の段のかけ算を学びます。",
+    "ka": "ისწავლეთ 4-ზე გამრავლების ცხრილი.",
+    "kn": "4-ರ ಗುಣಾಕಾರ ಪಟ್ಟಿಯನ್ನು  ಕಲಿಯೋಣ.",
+    "lt": "Išmok daugybos iš 4 lentelę.",
+    "lv": "Apgūsti reizināšanu ar 4.",
+    "mk": "Таблица за множење со 4.",
+    "ml": "4-ന്റെ ഗുണനപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel van vermenigvuldiging van 4 leren.",
+    "nn": "Lær gongetabellen for talet 4",
+    "pl": "Naucz się tabliczki mnożenia do 4.",
+    "pt": "Aprende a tabuada do 4.",
+    "pt_BR": "Aprender a tabuada de multiplicação de 4.",
+    "ro": "Învață tabla înmulțirii cu 4.",
+    "ru": "Таблица умножения на 4.",
+    "sa": "4 इत्यस्य गुणनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku násobkov 4.",
+    "sl": "Uči se poštevanko za množenje števila 4.",
+    "sq": "Mësoni tabelën e shumëzimeve me 4.",
+    "sv": "Lär dig multiplikationstabellen för 4.",
+    "sw": "Jifunze jedwali la kuzidisha la 4.",
+    "ta": "4-ஆம் பெருக்கல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "4’ler çarpım tablosunu öğren.",
+    "uk": "Вивчення таблиці множення на 4.",
+    "zh_CN": "学习4的乘法表。",
+    "zh_TW": "學習 4 的乘法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 4,
+          "second": 4
+        },
+        {
+          "first": 4,
+          "second": 2
+        },
+        {
+          "first": 4,
+          "second": 3
+        },
+        {
+          "first": 4,
+          "second": 4
+        },
+        {
+          "first": 4,
+          "second": 5
+        },
+        {
+          "first": 4,
+          "second": 6
+        },
+        {
+          "first": 4,
+          "second": 7
+        },
+        {
+          "first": 4,
+          "second": 8
+        },
+        {
+          "first": 4,
+          "second": 9
+        },
+        {
+          "first": 4,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn division table of 10.",
+    "ar": "تَعَلّم قَوَاسِم العَدَد 10.",
+    "az": "10-a bölmə cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу дзялення ліку 10.",
+    "bg": "Научи таблицата на делене до 10.",
+    "br": "Taolenn rannañ dre 10.",
+    "ca": "Aprendre la taula de divisió del 10.",
+    "ca@valencia": "Aprendre la taula de divisió del 10.",
+    "cs": "Nauč se tabulku dělení 10.",
+    "de": "Divisionstabelle mit 10.",
+    "el": "Μαθαίνω τον πίνακα διαίρεσης του 10.",
+    "eo": "Lernu dividan tabelon de 10.",
+    "es": "Aprende la tabla de dividir del 10.",
+    "et": "Jagamistabeli harjutamine 10.",
+    "eu": "10ekin zatitzeko taula ikastea.",
+    "fa": "جدول تقسیم عدد ۱۰ را یاد بگیر.",
+    "fi": "Opi lukujen jakolasku.",
+    "fr": "Apprendre la table de division de 10.",
+    "ga": "Foghlaim tábla roinnte 10.",
+    "gl": "Aprende a dividir entre 10.",
+    "gu": "૧૦ નો ભાગાકાર શીખો.",
+    "he": "ללמוד טבלאות חילוק של 10.",
+    "hr": "Nauči tablicu dijeljenja brojem 10.",
+    "hu": "10-es benfoglaló tábla gyakorlása.",
+    "id": "Belajar tabel pembagian 10.",
+    "it": "Impara la tabella della divisione di 10.",
+    "ja": "10の割り算を学びます。",
+    "ka": "ისწავლეთ 10-ზე გაყოფის ცხრილი.",
+    "kn": "10-ರ ಭಾಗಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ",
+    "lt": "Išmok dalybos iš 10 lentelę.",
+    "lv": "Apgūsti dalīšanu ar 10.",
+    "mk": "Делење на броеви со 10.",
+    "ml": "10-ന്റെ ഹരണപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met delen door 10 leren.",
+    "nn": "Lær å dela på talet 10",
+    "pl": "Naucz się tabliczki dzielenia do 10.",
+    "pt": "Aprende a tabela de divisões do 10.",
+    "pt_BR": "Aprender a tabuada de divisão de 10.",
+    "ro": "Învață tabla împărțirii cu 10.",
+    "ru": "Таблица деления на 10.",
+    "sa": "10 इत्यस्य विभागसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku delenia 10.",
+    "sl": "Deljenje števila 10.",
+    "sq": "Mësoni tabelën e pjesëtimeve me 10.",
+    "sv": "Lär dig divisionstabellen för 10.",
+    "sw": "Jifunze jedwali la mgawanyiko la 10.",
+    "ta": "10-ஆம் வகுத்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "10’un bölme tablosunu öğren.",
+    "uk": "Вивчення таблиці ділення на 10.",
+    "zh_CN": "学习10的除法表。",
+    "zh_TW": "學習 10 的除法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 10,
+          "second": 10
+        },
+        {
+          "first": 20,
+          "second": 10
+        },
+        {
+          "first": 30,
+          "second": 10
+        },
+        {
+          "first": 40,
+          "second": 10
+        },
+        {
+          "first": 50,
+          "second": 10
+        },
+        {
+          "first": 60,
+          "second": 10
+        },
+        {
+          "first": 70,
+          "second": 10
+        },
+        {
+          "first": 80,
+          "second": 10
+        },
+        {
+          "first": 90,
+          "second": 10
+        },
+        {
+          "first": 100,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn subtraction table of 6.",
+    "ar": "تَعَلّم جَدْوَل الطَّرْح لِلعَدَد 6.",
+    "az": "6-dan çıxma əməlini öyrənin.",
+    "be": "Вывучыце табліцу адымання ліку 6.",
+    "bg": "Научи таблицата за изваждане с 6.",
+    "br": "Taolenn lemel gant 6.",
+    "ca": "Aprendre la taula de restar del 6.",
+    "ca@valencia": "Aprendre la taula de restar del 6.",
+    "cs": "Nauč se tabulku odčítání 6.",
+    "de": "Subtraktionstabelle mit 6.",
+    "el": "Μαθαίνω τον πίνακα αφαίρεσης του 6.",
+    "eo": "Lernu subtrahotabelon de 6.",
+    "es": "Aprende la tabla de restar del 6.",
+    "et": "Õppige lahutamist, kus lahutatav on 6.",
+    "eu": "6ren kentzeko taula ikastea.",
+    "fa": "جدول تفریق عدد ۶ را یاد بگیر.",
+    "fi": "Opi 6:n vähennystaulukko.",
+    "fr": "Apprendre la table de soustraction de 6.",
+    "ga": "Foghlaim tábla dealaithe 6.",
+    "gl": "Aprende a táboa de restar do 6.",
+    "gu": "૬ નો બાદબાકીનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חיסור של 6.",
+    "hr": "Nauči tablicu oduzimanja brojem 6.",
+    "hu": "A kivonás tanulása.",
+    "id": "Belajar tabel pengurangan 6.",
+    "it": "Impara la tavola della sottrazione di 6.",
+    "ja": "6の引き算をまなぶ。",
+    "ka": "ისწავლეთ 6-ის გამოკლების ცხრილი.",
+    "kn": "6-ರ ವ್ಯವಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok atimti skaičių 6.",
+    "lv": "Apgūsti atņemšanu ar 6.",
+    "mk": "Одземање со 6.",
+    "ml": "6-ന്റെ കുറയ്ക്കൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met aftrekken met 6 leren.",
+    "nn": "Lær å trekkja frå talet 6",
+    "pl": "Naucz się tabliczki odejmowania do 6.",
+    "pt": "Aprende a tabela de subtracções do 6.",
+    "pt_BR": "Aprender a tabuada de subtração de 6.",
+    "ro": "Învață tabla scăderii cu 6.",
+    "ru": "Таблица вычитания 6.",
+    "sa": "6 इत्यस्य घटावसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku odčítania 6.",
+    "sl": "Nauči se tabelo odštevanja števila 6.",
+    "sq": "Mësoni tabelën e zbritjeve të 6-s.",
+    "sv": "Lär dig subtraktionstabellen för 6.",
+    "sw": "Jifunze jedwali la kutoa 6.",
+    "ta": "6-ஆம் கழித்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "6’nın çıkarma tablosunu öğren.",
+    "uk": "Вивчення таблиці віднімання 6.",
+    "zh_CN": "学习6的减法表。",
+    "zh_TW": "學習 6 的減法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 6,
+          "second": 6
+        },
+        {
+          "first": 7,
+          "second": 6
+        },
+        {
+          "first": 8,
+          "second": 6
+        },
+        {
+          "first": 9,
+          "second": 6
+        },
+        {
+          "first": 10,
+          "second": 6
+        },
+        {
+          "first": 11,
+          "second": 6
+        },
+        {
+          "first": 12,
+          "second": 6
+        },
+        {
+          "first": 13,
+          "second": 6
+        },
+        {
+          "first": 14,
+          "second": 6
+        },
+        {
+          "first": 15,
+          "second": 6
+        }
+      ]
+    }
+  ]
+}

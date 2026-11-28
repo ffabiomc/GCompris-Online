@@ -1,0 +1,121 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.algebra .balloon {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--unit) * -60);
+  width: 40%;
+  max-width: calc(var(--unit) * 55);
+  pointer-events: none;
+}
+
+.algebra .balloon-img {
+  display: block;
+  width: 100%;
+  transform-origin: 50% 0;
+}
+
+.algebra-objective {
+  position: absolute;
+  top: calc(var(--unit) * 1.5);
+  left: 50%;
+  translate: -50%;
+  max-width: 70%;
+  margin: 0;
+  padding: calc(var(--unit) * 0.6) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: var(--light-bg);
+  font-size: max(16px, calc(var(--unit) * 2.4));
+  text-align: center;
+}
+
+.algebra-operation,
+.algebra-controls {
+  position: absolute;
+  left: 25%;
+  display: none;
+}
+
+.algebra.playing .algebra-operation,
+.algebra.playing .algebra-controls {
+  display: flex;
+}
+
+.algebra-operation {
+  top: 14%;
+  max-width: 50%;
+  flex-wrap: wrap;
+  gap: calc(var(--unit) * 1.5);
+  padding: 0 calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: var(--light-bg);
+  font-size: max(40px, calc(var(--unit) * 9));
+  font-weight: bold;
+  color: #fff;
+  -webkit-text-stroke: calc(var(--unit) * 0.35) var(--text);
+  paint-order: stroke fill;
+  direction: ltr;
+}
+
+.algebra-answer {
+  min-width: 1ch;
+}
+
+.algebra-operation.error {
+  animation: algebra-error 1200ms ease-in-out;
+}
+
+@keyframes algebra-error {
+  0%, 100% { background: var(--light-bg); }
+  15%, 45%, 75% { background: rgba(255, 60, 60, 0.8); }
+  30%, 60% { background: var(--light-bg); }
+}
+
+.algebra-controls {
+  top: calc(14% + max(40px, calc(var(--unit) * 9)) * 1.6);
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.algebra-ok {
+  width: calc(var(--bar) * 1.3);
+  height: calc(var(--bar) * 1.3);
+  min-width: 56px;
+  min-height: 56px;
+  padding: 0;
+  border: none;
+  background: none;
+  transition: transform 80ms, opacity 150ms;
+}
+
+.algebra-ok img {
+  width: 100%;
+  height: 100%;
+}
+
+.algebra-ok:active {
+  transform: scale(0.9);
+}
+
+.algebra-ok:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.algebra .ready-button[hidden] {
+  display: none;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .algebra-operation,
+  .algebra-controls {
+    left: max(56px, calc(var(--unit) * 10));
+  }
+  .algebra-operation {
+    max-width: calc(100% - 2 * max(56px, calc(var(--unit) * 10)));
+  }
+  .algebra .balloon {
+    left: 35%;
+    width: 50%;
+  }
+}

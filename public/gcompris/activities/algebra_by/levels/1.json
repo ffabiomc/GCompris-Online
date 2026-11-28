@@ -1,0 +1,105 @@
+{
+  "objective": {
+    "en": "Learn multiplication table of 1.",
+    "ar": "تَعَلَّم جَدْوَل ضَرْب العَدَد 1.",
+    "az": "1-ə vurma cədvəlini öyrənin",
+    "be": "Вывучыце табліцу множання ліку 1.",
+    "bg": "Научи таблицата за умножение с 1.",
+    "br": "Taolenn liesaat gant 1.",
+    "ca": "Aprendre la taula de multiplicar de l'1.",
+    "ca@valencia": "Aprendre la taula de multiplicar de l'1.",
+    "cs": "Nauč se tabulku násobení 1.",
+    "de": "Multiplikationstabelle mit 1.",
+    "el": "Μαθαίνω τον πίνακα πολλαπλασιασμού του 1.",
+    "eo": "Lernu multipliktabelon de 1.",
+    "es": "Aprende la tabla de multiplicar del 1.",
+    "et": "Õpi 1ga jaguvaid arve.",
+    "eu": "1en biderkatzeko taula ikastea.",
+    "fa": "جدول ضرب عدد ۱ را یاد بگیر.",
+    "fi": "Opi 1:n kertotaulu.",
+    "fr": "Apprendre la table de multiplication de 1.",
+    "ga": "Foghlaim tábla iolrúcháin 1.",
+    "gl": "Aprende a táboa de multiplicar do 1.",
+    "gu": "૧ નો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות כפל של 1.",
+    "hi": "1 की गुणन सारणी (पहाड़ा)",
+    "hr": "Nauči tablicu množenja brojem 1.",
+    "hu": "Egyes szorzótábla.",
+    "id": "Belajar tabel perkalian 1.",
+    "it": "Impara la tavola della moltiplicazione di 1.",
+    "ja": "1の段のかけ算を学びます。",
+    "ka": "ისწავლეთ 1-ზე გამრავლების ცხრილი.",
+    "kn": "1-ರ ಗುಣಾಕಾರ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok daugybos iš 1 lentelę.",
+    "lv": "Apgūsti reizināšanu ar 1.",
+    "mk": "Таблица за множење со 1.",
+    "ml": "1-ന്റെ ഗുണനപ്പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel van vermenigvuldiging van 1 leren",
+    "nn": "Lær gongetabellen for talet 1",
+    "pl": "Naucz się tabliczki mnożenia do 1.",
+    "pt": "Aprende a tabuada do 1.",
+    "pt_BR": "Aprender a tabuada de multiplicação de 1.",
+    "ro": "Învață tabla înmulțirii cu 1.",
+    "ru": "Таблица умножения на 1.",
+    "sa": "1 इत्यस्य गुणनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku násobkov 1.",
+    "sl": "Uči se poštevanko za množenje števila 1.",
+    "sq": "Mësoni tabelën e shumëzimeve me 1.",
+    "sv": "Lär dig multiplikationstabellen för 1.",
+    "sw": "Jifunze jedwali la kuzidisha la 1.",
+    "ta": "1- ஆம் பெருக்கல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "1’ler çarpım tablosunu öğren.",
+    "uk": "Вивчення таблиці множення на 1.",
+    "zh_CN": "学习1的乘法表。",
+    "zh_TW": "學習 1 的乘法表。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 1,
+          "second": 1
+        },
+        {
+          "first": 1,
+          "second": 2
+        },
+        {
+          "first": 1,
+          "second": 3
+        },
+        {
+          "first": 1,
+          "second": 4
+        },
+        {
+          "first": 1,
+          "second": 5
+        },
+        {
+          "first": 1,
+          "second": 6
+        },
+        {
+          "first": 1,
+          "second": 7
+        },
+        {
+          "first": 1,
+          "second": 8
+        },
+        {
+          "first": 1,
+          "second": 9
+        },
+        {
+          "first": 1,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}

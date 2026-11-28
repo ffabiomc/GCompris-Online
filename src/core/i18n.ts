@@ -1,0 +1,93 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Translations come from upstream GCompris .po files (see tools/import-gcompris.mjs).
+
+import type { Translated } from "./types";
+import { load, save } from "./storage";
+
+const RTL = new Set(["ar", "fa", "he", "ug", "ur"]);
+
+/** Strings that exist only in this port (not in upstream .po files). */
+const LOCAL: Record<string, Translated> = {
+  home: { en: "Home", pt_BR: "Início", pt: "Início", es: "Inicio", fr: "Accueil" },
+  help: { en: "Help", pt_BR: "Ajuda", pt: "Ajuda", es: "Ayuda", fr: "Aide" },
+  config: { en: "Settings", pt_BR: "Configurações", pt: "Definições", es: "Configuración", fr: "Paramètres" },
+  previous: { en: "Previous level", pt_BR: "Nível anterior", pt: "Nível anterior", es: "Nivel anterior", fr: "Niveau précédent" },
+  next: { en: "Next level", pt_BR: "Próximo nível", pt: "Nível seguinte", es: "Nivel siguiente", fr: "Niveau suivant" },
+  ok: { en: "OK", pt_BR: "OK" },
+  close: { en: "Close", pt_BR: "Fechar", pt: "Fechar", es: "Cerrar", fr: "Fermer" },
+  language: { en: "Language", pt_BR: "Idioma", pt: "Idioma", es: "Idioma", fr: "Langue" },
+  backspace: { en: "Delete", pt_BR: "Apagar", pt: "Apagar", es: "Borrar", fr: "Effacer" },
+  loading: { en: "Loading…", pt_BR: "Carregando…", pt: "A carregar…", es: "Cargando…", fr: "Chargement…" },
+};
+
+let strings: Record<string, Translated> = { ...LOCAL };
+let locales: string[] = ["en"];
+let current = "en";
+
+export async function initI18n(base: string): Promise<void> {
+  const res = await fetch(`${base}ui-strings.json`);
+  const json = (await res.json()) as { locales: string[]; strings: Record<string, Translated> };
+  locales = json.locales;
+  strings = { ...json.strings, ...LOCAL };
+  setLocale(load<string | null>("locale", null) ?? detectLocale());
+}
+
+/** Maps browser languages ("pt-BR", "zh-Hans-CN") onto GCompris locale codes ("pt_BR", "zh_CN"). */
+export function matchLocale(wanted: readonly string[], available: readonly string[]): string {
+  for (const w of wanted) {
+    const norm = w.replace("-", "_");
+    const exact = available.find((a) => a.toLowerCase() === norm.toLowerCase());
+    if (exact) return exact;
+    const [lang, region] = norm.split("_");
+    if (lang === "zh") {
+      const zh = /TW|HK|Hant/i.test(w) ? "zh_TW" : "zh_CN";
+      if (available.includes(zh)) return zh;
+    }
+    const base = available.find((a) => a.toLowerCase() === lang.toLowerCase());
+    if (base) return base;
+    const sibling = available.find((a) => a.split("_")[0] === lang && (!region || a !== lang));
+    if (sibling) return sibling;
+  }
+  return "en";
+}
+
+function detectLocale(): string {
+  return matchLocale(navigator.languages?.length ? navigator.languages : [navigator.language], locales);
+}
+
+export function getLocale(): string {
+  return current;
+}
+
+export function getLocales(): string[] {
+  return locales;
+}
+
+export function setLocale(locale: string): void {
+  current = locales.includes(locale) ? locale : "en";
+  save("locale", current);
+  const lang = current.split("@")[0].replace("_", "-");
+  document.documentElement.lang = lang;
+  document.documentElement.dir = RTL.has(lang.split("-")[0]) ? "rtl" : "ltr";
+}
+
+/** Picks the current locale's text, falling back to the base language, then English. */
+export function tr(value: Translated | undefined): string {
+  if (!value) return "";
+  return value[current] ?? value[current.split(/[_@]/)[0]] ?? value.en ?? "";
+}
+
+export function t(key: string): string {
+  return tr(strings[key]) || key;
+}
+
+export function localeName(locale: string): string {
+  const tag = locale.split("@")[0].replace("_", "-");
+  try {
+    const name = new Intl.DisplayNames([tag], { type: "language" }).of(tag);
+    const suffix = locale.includes("@") ? ` (${locale.split("@")[1]})` : "";
+    return name ? name.charAt(0).toLocaleUpperCase(tag) + name.slice(1) + suffix : locale;
+  } catch {
+    return locale;
+  }
+}

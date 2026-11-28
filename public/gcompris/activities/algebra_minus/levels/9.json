@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn subtraction table of 9.",
+    "ar": "تَعَلّم جَدْوَل الطَّرْح لِلعَدَد 9.",
+    "az": "9-dan çıxma əməlini öyrənin.",
+    "be": "Вывучыце табліцу адымання ліку 9.",
+    "bg": "Научи таблицата за изваждане с 9.",
+    "br": "Taolenn lemel gant 9.",
+    "ca": "Aprendre la taula de restar del 9.",
+    "ca@valencia": "Aprendre la taula de restar del 9.",
+    "cs": "Nauč se tabulku odčítání 9.",
+    "de": "Subtraktionstabelle mit 9.",
+    "el": "Μαθαίνω τον πίνακα αφαίρεσης του 9.",
+    "eo": "Lernu subtrahotabelon de 9.",
+    "es": "Aprende la tabla de restar del 9.",
+    "et": "Õppige lahutamist, kus lahutatav on 9.",
+    "eu": "9ren kentzeko taula ikastea.",
+    "fa": "جدول تفریق عدد ۹ را یاد بگیر.",
+    "fi": "Opi 9:n vähennystaulukko.",
+    "fr": "Apprendre la table de soustraction de 9.",
+    "ga": "Foghlaim tábla dealaithe 9.",
+    "gl": "Aprende a táboa de restar do 9.",
+    "gu": "૯ નો બાદબાકીનો ઘડિયો શીખો.",
+    "he": "ללמוד טבלאות חיסור של 9.",
+    "hr": "Nauči tablicu oduzimanja brojem 9.",
+    "hu": "A kivonás tanulása.",
+    "id": "Belajar tabel pengurangan 9.",
+    "it": "Impara la tavola della sottrazione di 9.",
+    "ja": "9の引き算をまなぶ。",
+    "ka": "ისწავლეთ 9-ის გამოკლების ცხრილი.",
+    "kn": "9-ರ ವ್ಯವಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok atimti skaičių 9.",
+    "lv": "Apgūsti atņemšanu ar 9.",
+    "mk": "Одземање со 9.",
+    "ml": "9-ന്റെ കുറയ്ക്കൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met aftrekken met 9 leren.",
+    "nn": "Lær å trekkja frå talet 9",
+    "pl": "Naucz się tabliczki odejmowania do 9.",
+    "pt": "Aprende a tabela de subtracções do 9.",
+    "pt_BR": "Aprender a tabuada de subtração de 9.",
+    "ro": "Învață tabla scăderii cu 9.",
+    "ru": "Таблица вычитания 9.",
+    "sa": "9 इत्यस्य घटावसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku odčítania 9.",
+    "sl": "Nauči se tabelo odštevanja števila 9.",
+    "sq": "Mësoni tabelën e zbritjeve të 9-s.",
+    "sv": "Lär dig subtraktionstabellen för 9.",
+    "sw": "Jifunze jedwali la kutoa 9.",
+    "ta": "9-ஆம் கழித்தல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "9’un çıkarma tablosunu öğren.",
+    "uk": "Вивчення таблиці віднімання 9.",
+    "zh_CN": "学习9的减法表。",
+    "zh_TW": "學習 9 的減法表。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 9,
+          "second": 9
+        },
+        {
+          "first": 10,
+          "second": 9
+        },
+        {
+          "first": 11,
+          "second": 9
+        },
+        {
+          "first": 12,
+          "second": 9
+        },
+        {
+          "first": 13,
+          "second": 9
+        },
+        {
+          "first": 14,
+          "second": 9
+        },
+        {
+          "first": 15,
+          "second": 9
+        },
+        {
+          "first": 16,
+          "second": 9
+        },
+        {
+          "first": 17,
+          "second": 9
+        },
+        {
+          "first": 18,
+          "second": 9
+        }
+      ]
+    }
+  ]
+}

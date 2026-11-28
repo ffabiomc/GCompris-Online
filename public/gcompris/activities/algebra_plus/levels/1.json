@@ -1,0 +1,104 @@
+{
+  "objective": {
+    "en": "Learn addition table of 1.",
+    "ar": "تعلّم عملية الجّمع لِلعَدَد 1.",
+    "az": "1-ə toplama cədvəlini öyrənin.",
+    "be": "Вывучыце табліцу складання ліку 1.",
+    "bg": "Научи таблица за събиране с 1.",
+    "br": "Taolenn sammañ gant 1.",
+    "ca": "Aprendre la taula de sumar de l'1.",
+    "ca@valencia": "Aprendre la taula de sumar de l'1.",
+    "cs": "Nauč se tabulku sčítání 1.",
+    "de": "Additionstabelle mit 1.",
+    "el": "Εκμάθηση πίνακα πρόσθεσης του 1.",
+    "eo": "Lernu adicitabelon de 1.",
+    "es": "Aprende la tabla de sumar del 1.",
+    "et": "Õppige liitmist, kus üks liidetav on 1.",
+    "eu": "1en gehitzeko taula ikastea.",
+    "fa": "جدول جمع عدد ۱ را یاد بگیر.",
+    "fi": "Opi yhden yhteenlaskutaulu,.",
+    "fr": "Apprendre la table d'addition de 1.",
+    "ga": "Foghlaim tábla suimiúcháin 1.",
+    "gl": "Aprende a táboa de sumar do 1.",
+    "gu": "1 ના સરવાળાનો કોષ્ટક શીખો.",
+    "he": "ללמוד טבלאות חיבּור של 1.",
+    "hr": "Nauči tablicu zbrajanja brojem 1.",
+    "hu": "Összeadás megtanulása.",
+    "id": "Belajar tabel penambahan 1.",
+    "it": "Impara la tavola dell'addizione di 1.",
+    "ja": "1のたしざんをまなぶ。",
+    "ka": "ისწავლეთ 1-ის დამატების ცხრილი.",
+    "kn": "1-ರ  ಸಂಕಲನ ಪಟ್ಟಿಯನ್ನು ಕಲಿಯೋಣ.",
+    "lt": "Išmok pridėti skaičių 1.",
+    "lv": "Apgūsti saskaitīšanu ar 1",
+    "mk": "Собирање со 1.",
+    "ml": "1-ന്റെ കൂട്ടൽ പട്ടിക പഠിക്കാം.",
+    "nl": "Tafel met optellen met 1 leren.",
+    "nn": "Lær å leggja til talet 1",
+    "pl": "Naucz się tabliczki dodawania do 1.",
+    "pt": "Aprende a tabela de adições do 1.",
+    "pt_BR": "Aprender a tabuada de adição de 1.",
+    "ro": "Învață tabla adunării cu 1.",
+    "ru": "Таблица сложения 1.",
+    "sa": "1 इत्यस्य योजनसारणीं ज्ञातव्यम्।",
+    "sk": "Naučte sa tabuľku sčítania 1.",
+    "sl": "Nauči tabelo seštevanja števila 1.",
+    "sq": "Mësoni tabelën e mbledhjeve të 1-shit.",
+    "sv": "Lär dig additionstabellen för 1.",
+    "sw": "Jifunze jedwali la nyongeza la 1.",
+    "ta": "1-ஆம் கூட்டல் வாய்ப்பாட்டைக் கற்போம்.",
+    "tr": "1’in toplama tablosunu öğren.",
+    "uk": "Вивчення таблиці додавання до 1.",
+    "zh_CN": "学习1的加法表。",
+    "zh_TW": "學習 1 的加法表。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "randomOperands": false,
+      "shuffle": true,
+      "operands": [
+        {
+          "first": 1,
+          "second": 1
+        },
+        {
+          "first": 1,
+          "second": 2
+        },
+        {
+          "first": 1,
+          "second": 3
+        },
+        {
+          "first": 1,
+          "second": 4
+        },
+        {
+          "first": 1,
+          "second": 5
+        },
+        {
+          "first": 1,
+          "second": 6
+        },
+        {
+          "first": 1,
+          "second": 7
+        },
+        {
+          "first": 1,
+          "second": 8
+        },
+        {
+          "first": 1,
+          "second": 9
+        },
+        {
+          "first": 1,
+          "second": 10
+        }
+      ]
+    }
+  ]
+}
