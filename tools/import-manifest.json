@@ -674,6 +674,40 @@
           "to": "activities/smallnumbers2/resource"
         }
       ]
+    },
+    {
+      "id": "learn_decimals",
+      "engine": "learn_decimals",
+      "options": {
+        "mode": "decimal"
+      },
+      "assets": [
+        {
+          "from": "src/activities/learn_decimals/resource",
+          "to": "activities/learn_decimals/resource"
+        }
+      ]
+    },
+    {
+      "id": "learn_decimals_additions",
+      "engine": "learn_decimals",
+      "options": {
+        "mode": "addition"
+      }
+    },
+    {
+      "id": "learn_decimals_subtractions",
+      "engine": "learn_decimals",
+      "options": {
+        "mode": "subtraction"
+      }
+    },
+    {
+      "id": "learn_quantities",
+      "engine": "learn_decimals",
+      "options": {
+        "mode": "quantity"
+      }
     }
   ],
   "coreAssets": [
@@ -881,6 +915,26 @@
     "dominoRepresentation": {
       "ctx": "ActivityConfig",
       "msgid": "Select Domino Representation"
+    },
+    "decimalQuestion": {
+      "ctx": "Learn_decimals",
+      "msgid": "Display the number: %1"
+    },
+    "additionQuestion": {
+      "ctx": "Learn_decimals",
+      "msgid": "Display the result of: %1 + %2"
+    },
+    "subtractionQuestion": {
+      "ctx": "Learn_decimals",
+      "msgid": "Display the result of: %1 - %2"
+    },
+    "quantityQuestion": {
+      "ctx": "Learn_decimals",
+      "msgid": "Represent the quantity: %1"
+    },
+    "resultText": {
+      "ctx": "Learn_decimals",
+      "msgid": "Enter the result: %1"
     }
   },
   "voices": [

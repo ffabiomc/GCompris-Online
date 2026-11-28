@@ -1,0 +1,86 @@
+{
+  "objective": {
+    "en": "Between 0.1 and 1.",
+    "ar": "خمّن عددًا بين 0٫1 و 1.",
+    "az": "0.1 ilə 1 arasında.",
+    "be": "Паміж 0,1 і 1.",
+    "bg": "Между 0,1 и 1.",
+    "br": "Niveroù etre 0.1 hag 1.",
+    "ca": "Entre el 0,1 i l'1.",
+    "ca@valencia": "Entre el 0,1 i l'1.",
+    "cs": "Mezi 0,1 a 1.",
+    "de": "Zwischen 0,1 und 1.",
+    "el": "Μεταξύ 0.1 και 1.",
+    "eo": "Inter 0.1 kaj 1.",
+    "es": "Entre 0,1 y 1.",
+    "et": "Vahemikus 0,1 kuni 1.",
+    "eu": "0,1 eta 1 artean.",
+    "fa": "بین ۰.۱ تا ۱.",
+    "fi": "0,1 ja 1 väliltä.",
+    "fr": "Entre 0,1 et 1.",
+    "gl": "Entre 0,1 e 1.",
+    "gu": "0.1 અને 1 ની વચ્ચે.",
+    "he": "בין 0.1 ל־1.",
+    "hr": "Između 0,1 i 1.",
+    "hu": "0.1 és 1 között.",
+    "id": "Antara 0 dan 1.",
+    "it": "Tra 0.1 e 1.",
+    "ka": "შუალედიდან 0.1-1.",
+    "kn": "0.1-ಮತ್ತು 1-ರ ಎಡೆಯಲ್ಲಿ.",
+    "lt": "Skaičiai tarp 0,1 ir 1.",
+    "lv": "Starp 0,1 un 1.",
+    "mk": "Помеѓу 0.1 и 1.",
+    "ml": "0.1-നും 1-നും ഇടയിൽ.",
+    "nl": "Tussen 0,1 en 1.",
+    "nn": "Mellom 0,1 og 1",
+    "pl": "Pomiędzy 0,1 a 1.",
+    "pt": "Entre 0,1 e 1.",
+    "pt_BR": "Entre 0,1 e 1.",
+    "ro": "Între  0,1 și 1.",
+    "ru": "Между 0,1 и 1.",
+    "sa": "०.१ तः १ पर्यन्तं ।",
+    "sk": "Medzi 0.1 a 1.",
+    "sl": "Med 0,1 in 1.",
+    "sq": "Mes 0.1 dhe 1.",
+    "sv": "Mellan 0,1 och 1.",
+    "sw": "Kati ya 0.1 na 1.",
+    "ta": "0.1 க்கும் 1 க்கும் இடையில்.",
+    "tr": "0,1 ve 1 arasında.",
+    "uk": "Від 0,1 до 1.",
+    "zh_CN": "介于0.1和1之间。",
+    "zh_TW": "0.1 到 1 之間的數字。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        }
+      ]
+    }
+  ]
+}

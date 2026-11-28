@@ -11,6 +11,7 @@
 //   ordering     ← ordering_numbers, ordering_alphabets, ordering_sentences
 //   gnumch       ← gnumch-equality, -inequality, -factors, -multiples, -primes
 //   gletters     ← gletters, wordsgame, smallnumbers, smallnumbers2
+//   learn_decimals ← learn_decimals, learn_decimals_additions, learn_decimals_subtractions, learn_quantities
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -25,5 +26,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   ordering: () => import("./ordering/view").then((m) => m.orderingEngine),
   gnumch: () => import("./gnumch/view").then((m) => m.gnumchEngine),
   gletters: () => import("./gletters/view").then((m) => m.glettersEngine),
+  learn_decimals: () => import("./learn_decimals/view").then((m) => m.learnDecimalsEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

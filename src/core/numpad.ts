@@ -15,7 +15,8 @@ export interface NumPad {
   key(e: KeyboardEvent): boolean;
 }
 
-export function createNumPad(onChange: (answer: string) => void): NumPad {
+/** `decimal`: adds a key for the decimal separator (e.g. ","), also typed with "," or ".". */
+export function createNumPad(onChange: (answer: string) => void, options: { decimal?: string } = {}): NumPad {
   const pad: NumPad = {
     element: el("div", { className: "numpad" }),
     answer: "",
@@ -30,6 +31,10 @@ export function createNumPad(onChange: (answer: string) => void): NumPad {
         type(e.key);
         return true;
       }
+      if (options.decimal && (e.key === "," || e.key === ".")) {
+        type(options.decimal);
+        return true;
+      }
       if (e.key === "Backspace") {
         backspace();
         return true;
@@ -40,6 +45,7 @@ export function createNumPad(onChange: (answer: string) => void): NumPad {
 
   function type(digit: string) {
     if (!pad.enabled || pad.answer.length >= pad.maxDigits) return;
+    if (digit === options.decimal && pad.answer.includes(digit)) return;
     pad.answer += digit;
     onChange(pad.answer);
   }
@@ -62,6 +68,12 @@ export function createNumPad(onChange: (answer: string) => void): NumPad {
   const back = el("button", { type: "button", className: "numpad-key backspace", textContent: "⌫" });
   back.setAttribute("aria-label", t("backspace"));
   back.addEventListener("click", backspace);
-  pad.element.append(column([0, 1, 2, 3, 4]), column([5, 6, 7, 8, 9], back));
+  let sep: HTMLElement | undefined;
+  if (options.decimal) {
+    const decimal = options.decimal;
+    sep = el("button", { type: "button", className: "numpad-key decimal", textContent: decimal });
+    sep.addEventListener("click", () => type(decimal));
+  }
+  pad.element.append(column([0, 1, 2, 3, 4], sep), column([5, 6, 7, 8, 9], back));
   return pad;
 }

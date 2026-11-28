@@ -2507,6 +2507,15 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/imagename/imagename.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/learn_additions/learn_additions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/learn_decimals.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/resource/arrow.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/resource/cross.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/resource/rectDark.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/resource/rectFill.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/resource/rectWhite.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals/resource/redArrow.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals_additions/learn_decimals_additions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_decimals_subtractions/learn_decimals_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/learn_digits.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/resource/dots-0.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/resource/dots-1.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
@@ -2528,6 +2537,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-7.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/resource/hands-8.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/memory-case-association-tux/memory-case-association-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-case-association/memory-case-association.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |

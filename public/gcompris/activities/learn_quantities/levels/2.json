@@ -1,0 +1,87 @@
+{
+  "objective": {
+    "en": "Between 1 and 4.",
+    "ar": "بين 1 و 4.",
+    "az": "1 ilə 4 arasında.",
+    "be": "Паміж 1 і 8.",
+    "bg": "Между 1 и 4.",
+    "br": "Etre 1 ha 4.",
+    "ca": "Entre l'1 i el 4.",
+    "ca@valencia": "Entre l'1 i el 4.",
+    "cs": "Mezi 1 a 4.",
+    "de": "Zwischen 1 und 4.",
+    "el": "Μεταξύ 1 και 4.",
+    "eo": "Inter 1 kaj 4.",
+    "es": "Entre 1 y 4.",
+    "et": "1 ja 4 vahel.",
+    "eu": "1 eta 4 artean.",
+    "fa": "بین ۱ و ۴.",
+    "fi": "Numerot väliltä 1–4.",
+    "fr": "Entre 1 et 4.",
+    "gl": "Entre 1 e 4.",
+    "gu": "1 અને 4 ની વચ્ચે.",
+    "he": "בין 1 ל־4.",
+    "hr": "Između 1 i 4.",
+    "hu": "1 és 4 között!",
+    "id": "Antara 1 dan 4.",
+    "it": "Tra 1 e 4.",
+    "ka": "1-სა და 4-ს შორის.",
+    "kab": "Gar 1 d 4.",
+    "kn": "1-ಮತ್ತು 4-ರ ಎಡೆಯಲ್ಲಿ.",
+    "lt": "Skaičiai tarp 1 ir 4.",
+    "lv": "Starp 1 un 4.",
+    "mk": "Помеѓу 1 и 4.",
+    "ml": "1-നും 4-നും ഇടയിൽ.",
+    "nl": "Tussen 1 en 4.",
+    "nn": "Mellom 1 og 4",
+    "pl": "Pomiędzy 1 a 4.",
+    "pt": "Entre 1 e 4.",
+    "pt_BR": "Entre 1 e 4.",
+    "ro": "Între 1 și 4.",
+    "ru": "От 1 до 4.",
+    "sa": "१ तः ४ पर्यन्तं ।",
+    "sk": "Medzi 1 a 4.",
+    "sl": "Med 1 in 4.",
+    "sq": "Mes 1 dhe 4.",
+    "sv": "Mellan 1 och 4.",
+    "sw": "Kati ya 1 na 4.",
+    "ta": "1 க்கும் 4 க்கும் இடையில்.",
+    "tr": "1 ile 4 arasında.",
+    "uk": "Від 1 до 4.",
+    "zh_CN": "介于1和4之间。",
+    "zh_TW": "1 到 4 之間。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 4
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 4
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 4
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 4
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 4
+        }
+      ]
+    }
+  ]
+}

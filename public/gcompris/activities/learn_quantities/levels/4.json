@@ -1,0 +1,87 @@
+{
+  "objective": {
+    "en": "Between 1 and 6.",
+    "ar": "بين 1 و 6.",
+    "az": "1 ilə 6 arasında.",
+    "be": "Паміж 1 і 6.",
+    "bg": "Между 1 и 6.",
+    "br": "Etre 1 ha 6.",
+    "ca": "Entre l'1 i el 6.",
+    "ca@valencia": "Entre l'1 i el 6.",
+    "cs": "Mezi 1 a 6.",
+    "de": "Zwischen 1 und 6.",
+    "el": "Μεταξύ 1 και 6.",
+    "eo": "Inter 1 kaj 6.",
+    "es": "Entre 1 y 6.",
+    "et": "1 ja 6 vahel.",
+    "eu": "1 eta 6 artean.",
+    "fa": "بین ۱ و ۶.",
+    "fi": "Numerot väliltä 1–6.",
+    "fr": "Entre 1 et 6.",
+    "gl": "Entre 1 e 6.",
+    "gu": "1 અને 6 ની વચ્ચે.",
+    "he": "בין 1 ל־6.",
+    "hr": "Između 1 i 6.",
+    "hu": "1 és 6 között!",
+    "id": "Antara 1 dan 6.",
+    "it": "Tra 1 e 6.",
+    "ka": "1-სა და 6-ს შორის.",
+    "kab": "Gar 1 d 6.",
+    "kn": "1-ಮತ್ತು 6-ರ ಎಡೆಯಲ್ಲಿ.",
+    "lt": "Skaičiai tarp 1 ir 6.",
+    "lv": "Starp 1 un 6.",
+    "mk": "Помеѓу 1 и 6.",
+    "ml": "1-നും 6-നും ഇടയിൽ.",
+    "nl": "Tussen 1 en 6.",
+    "nn": "Mellom 1 og 6",
+    "pl": "Pomiędzy 1 a 6.",
+    "pt": "Entre 1 e 6.",
+    "pt_BR": "Entre 1 e 6.",
+    "ro": "Între 1 și 6.",
+    "ru": "От 1 до 6.",
+    "sa": "१ तः ६ पर्यन्तं ।",
+    "sk": "Medzi 1 a 6.",
+    "sl": "Med 1 in 6.",
+    "sq": "Mes 1 dhe 6.",
+    "sv": "Mellan 1 och 6.",
+    "sw": "Kati ya 1 na 6.",
+    "ta": "1 க்கும் 6 க்கும் இடையில்.",
+    "tr": "1 ile 6 arasında.",
+    "uk": "Від 1 до 6.",
+    "zh_CN": "介于1和6之间。",
+    "zh_TW": "1 到 6 之間。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 6
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 6
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 6
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 6
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 6
+        }
+      ]
+    }
+  ]
+}

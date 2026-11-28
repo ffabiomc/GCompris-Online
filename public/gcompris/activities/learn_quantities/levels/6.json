@@ -1,0 +1,87 @@
+{
+  "objective": {
+    "en": "Between 10 and 20.",
+    "ar": "بين 10 و 20.",
+    "az": "10 ilə 20 arasında.",
+    "be": "Паміж 10 і 20.",
+    "bg": "Между 10 и 20.",
+    "br": "Etre 10 hag 20.",
+    "ca": "Entre el 10 i el 20.",
+    "ca@valencia": "Entre el 10 i el 20.",
+    "cs": "Mezi 10 a 20.",
+    "de": "Zwischen 10 und 20.",
+    "el": "Μεταξύ 10 και 20.",
+    "eo": "Inter 10 kaj 20.",
+    "es": "Entre 10 y 20.",
+    "et": "10 ja 20 vahel.",
+    "eu": "10 eta 20 artean.",
+    "fa": "بین ۱۰ و ۲۰.",
+    "fi": "Luvut väliltä 10–20.",
+    "fr": "Entre 10 et 20.",
+    "gl": "Entre 10 e 20.",
+    "gu": "10 અને 20 ની વચ્ચે.",
+    "he": "בין 10 ל־20.",
+    "hr": "Između 10 i 20.",
+    "hu": "10 és 20 között!",
+    "id": "Antara 10 dan 20.",
+    "it": "Tra 10 e 20.",
+    "ka": "10-სა და 20-ს შორის.",
+    "kab": "Gar 10 d 20.",
+    "kn": "10-ಮತ್ತು 20-ರ ಎಡೆಯಲ್ಲಿ.",
+    "lt": "Skaičiai tarp 10 ir 20.",
+    "lv": "Starp 10 un 20.",
+    "mk": "Помеѓу 10 и 20.",
+    "ml": "10-നും 20-നും ഇടയിൽ.",
+    "nl": "Tussen 10 en 20.",
+    "nn": "Mellom 10 og 20",
+    "pl": "Pomiędzy 10 a 20.",
+    "pt": "Entre 10 e 20.",
+    "pt_BR": "Entre 10 e 20.",
+    "ro": "Între 10 și 20.",
+    "ru": "От 10 до 20.",
+    "sa": "१० तः २० पर्यन्तं ।",
+    "sk": "Medzi 10 a 20.",
+    "sl": "Med 10 in 20.",
+    "sq": "Mes 10 dhe 20.",
+    "sv": "Mellan 10 och 20.",
+    "sw": "Kati ya 10 na 20.",
+    "ta": "10 க்கும் 20 க்கும் இடையில்.",
+    "tr": "10 ile 20 arasında.",
+    "uk": "Від 10 до 20.",
+    "zh_CN": "介于10和20之间。",
+    "zh_TW": "10 到 20 之間。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 10,
+          "maxValue": 20
+        },
+        {
+          "inputType": "range",
+          "minValue": 10,
+          "maxValue": 20
+        },
+        {
+          "inputType": "range",
+          "minValue": 10,
+          "maxValue": 20
+        },
+        {
+          "inputType": "range",
+          "minValue": 10,
+          "maxValue": 20
+        },
+        {
+          "inputType": "range",
+          "minValue": 10,
+          "maxValue": 20
+        }
+      ]
+    }
+  ]
+}

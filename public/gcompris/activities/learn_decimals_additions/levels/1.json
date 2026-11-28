@@ -1,0 +1,69 @@
+{
+  "objective": {
+    "en": "Add decimal numbers up to 1.",
+    "ar": "أضف أعداد عشرية حتى 1.",
+    "az": "1-ə qədər onluq ədədləri toplayın.",
+    "be": "Складанне дзесятковых дробаў да 1.",
+    "bg": "Събиране на десетични дроби до 1.",
+    "br": "Ouzhpenn niveroù degel betek 1.",
+    "ca": "Suma nombres decimals fins a 1.",
+    "ca@valencia": "Suma nombres decimals fins a 1.",
+    "cs": "Sčítat čísla desítkové soustavy až po 1.",
+    "de": "Addiere Dezimalzahlen bis 1.",
+    "el": "Πρόσθεση δεκαδικών αριθμών μέχρι το 1.",
+    "eo": "Aldonu dekumajn nombrojn ĝis 1.",
+    "es": "Sumar números decimales hasta 1.",
+    "et": "Kümnendarvude liitmine kuni 1ni.",
+    "eu": "Gehitu zenbaki hamartarrak, 1 arte.",
+    "fi": "Lisää desimaalilukuja 1:een asti.",
+    "fr": "Additionne des nombres décimaux jusqu'à 1.",
+    "gl": "Sumar números decimais ata o 1.",
+    "gu": "1 સુધીની દશાંશ સંખ્યાઓનો સરવાળો કરો.",
+    "he": "לחבר מספרים עשרוניים עד 1.",
+    "hr": "Zbroji decimalne brojeve do 1.",
+    "hu": "Tizedes számok összeadása 1-ig,",
+    "id": "Penambahan angka desimal sampai 1.",
+    "it": "Somma i numeri decimali fino a 1.",
+    "ka": "მიუმატეთ ათობითი რიცხვები 1-მდე.",
+    "kn": "1 ರ ವರೆಗಿರುವ ದಶಮಾಂಶ ಸಂಖ್ಯೆಗಳನ್ನು ಕೂಡಿಸೋಣ.",
+    "lt": "Sudėti dešimtainius skaičius iki 1.",
+    "lv": "Saskaiti decimālskaitļus līdz 1.",
+    "mk": "Собирање на децимални броеви до 1.",
+    "ml": "1 വരെയുള്ള ദശാംശസംഖ്യകൾ കൂട്ടുക.",
+    "nl": "Decimale getallen optellen tot 1.",
+    "nn": "Legg saman desimaltal opptil 1",
+    "pl": "Dodawanie liczb dziesiętnych do 1.",
+    "pt": "Adicionar números decimais até 1.",
+    "pt_BR": "Adição de números decimais até 1.",
+    "ro": "Adună fracții zecimale până la 1.",
+    "ru": "Сложение десятичных чисел до 1.",
+    "sa": "1 पर्यन्तं दशमलवसङ्ख्याः योजयन्तु ।",
+    "sk": "Pridávanie desatinných čísel do 1.",
+    "sl": "Dodajte decimalna števila do 1.",
+    "sq": "Shtoni numra dhjetorë deri në 1.",
+    "sv": "Addera decimaltal upp till 1.",
+    "sw": "Ongeza nambari za desimali hadi 1.",
+    "ta": "1 வரையுள்ள தசம எண்களைக் கூட்டவும்.",
+    "tr": "1’e kadar olan ondalık sayıları topla.",
+    "uk": "Додавання десяткових чисел, які є меншими 1.",
+    "zh_TW": "小數加法，最多到 1。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 0.6
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        }
+      ]
+    }
+  ]
+}

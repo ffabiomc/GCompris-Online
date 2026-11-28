@@ -1,0 +1,84 @@
+{
+  "objective": {
+    "en": "Add decimal numbers up to 5.",
+    "ar": "أضف أعداد عشرية حتى 5.",
+    "az": "5-ə qədər onluq ədədləri əlavə edin.",
+    "be": "Складанне дзесятковых дробаў да 5.",
+    "bg": "Събиране на десетични дроби до 5.",
+    "br": "Ouzhpenn niveroù degel betek 5.",
+    "ca": "Suma nombres decimals fins a 5.",
+    "ca@valencia": "Suma nombres decimals fins a 5.",
+    "cs": "Sčítat čísla desítkové soustavy až po 5.",
+    "de": "Addiere Dezimalzahlen bis 5.",
+    "el": "Πρόσθεση δεκαδικών αριθμών μέχρι το 5.",
+    "eo": "Aldonu dekumajn nombrojn ĝis 5.",
+    "es": "Sumar números decimales hasta 5.",
+    "et": "Kümnendarvude liitmine kuni 5ni.",
+    "eu": "Gehitu zenbaki hamartarrak, 5 arte.",
+    "fi": "Lisää desimaalilukuja viiteen asti.",
+    "fr": "Additionne des nombres décimaux jusqu'à 5.",
+    "gl": "Sumar números decimais ata o 5.",
+    "gu": "5 સુધીની દશાંશ સંખ્યાઓનો સરવાળો કરો.",
+    "he": "לחבר מספרים עשרוניים עד 5.",
+    "hr": "Zbroji decimalne brojeve do 5.",
+    "hu": "Tizedes számok összeadása 5-ig,",
+    "id": "Penambahan angka desimal sampai 5.",
+    "it": "Somma i numeri decimali fino a 5.",
+    "ka": "მიუმატეთ ათობითი რიცხვები 5-მდე.",
+    "kn": "5 ರ ವರೆಗಿರುವ ದಶಮಾಂಶ ಸಂಖ್ಯೆಗಳನ್ನು ಕೂಡಿಸೋಣ.",
+    "lt": "Sudėti dešimtainius skaičius iki 5.",
+    "lv": "Saskaiti decimālskaitļus līdz 5.",
+    "mk": "Собирање на децимални броеви до 5.",
+    "ml": "5 വരെയുള്ള ദശാംശസംഖ്യകൾ കൂട്ടുക.",
+    "nl": "Decimale getallen optellen tot 5.",
+    "nn": "Legg saman desimaltal opptil 5",
+    "pl": "Dodawanie liczb dziesiętnych do 5.",
+    "pt": "Adicionar números decimais até 5.",
+    "pt_BR": "Adição de números decimais até 5.",
+    "ro": "Adună fracții zecimale până la 5.",
+    "ru": "Сложение десятичных чисел до 5.",
+    "sa": "५ पर्यन्तं दशमलवसङ्ख्याः योजयन्तु ।",
+    "sk": "Pridávanie desatinných čísel do 5.",
+    "sl": "Dodajte decimalna števila do 5.",
+    "sq": "Shtoni numra dhjetorë deri në 5.",
+    "sv": "Addera decimaltal upp till 5.",
+    "sw": "Ongeza nambari za desimali hadi 5.",
+    "ta": "5 வரையுள்ள தசம எண்களைக் கூட்டவும்.",
+    "tr": "5’e kadar olan ondalık sayıları topla.",
+    "uk": "Додавання десяткових чисел, які є меншими 5.",
+    "zh_TW": "小數加法，最多到 5。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 0.6,
+          "maxValue": 2.5
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 3
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 3.5
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 4
+        },
+        {
+          "inputType": "range",
+          "minValue": 2,
+          "maxValue": 4.5
+        }
+      ]
+    }
+  ]
+}

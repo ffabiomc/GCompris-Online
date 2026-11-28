@@ -1,0 +1,84 @@
+{
+  "objective": {
+    "en": "Subtract decimal numbers up to 5.",
+    "ar": "اطرح أعدادًا عشرية حتى 5.",
+    "az": "5-ə qədər onluq ədədləri çıxmaq.",
+    "be": "Адыманне дзесятковых дробаў да 5.",
+    "bg": "Изваждане на десетични дроби до 5.",
+    "br": "Lam niveroù degel betek 5.",
+    "ca": "Resta nombres decimals fins a 5.",
+    "ca@valencia": "Resta nombres decimals fins a 5.",
+    "cs": "Odčítej desetinná čísla až do 5.",
+    "de": "Dezimalzahlen bis 5 subtrahieren.",
+    "el": "Αφαίρεση δεκαδικών αριθμών μέχρι το 5.",
+    "eo": "Subtrahi dekumajn nombrojn ĝis 5.",
+    "es": "Restar números decimales hasta 5.",
+    "et": "Lahutage kümnendarve kuni 5ni.",
+    "eu": "Kendu zenbaki hamartarrak, 5 arte.",
+    "fi": "Vähennä desimaalilukuja 5:een asti.",
+    "fr": "Soustrais des nombres décimaux jusqu'à 5.",
+    "gl": "Restar números decimais ata o 5.",
+    "gu": "5 સુધીની દશાંશ સંખ્યાઓની બાદબાકી કરો.",
+    "he": "לחסר מספרים עשרוניים עד 5.",
+    "hr": "Oduzmi decimalne brojeve do 5.",
+    "hu": "Tizedes számok kivonása 5-ig,",
+    "id": "Pengurangan angka desimal sampai 5.",
+    "it": "Sottrai i numeri decimali fino a 5.",
+    "ka": "გამოაკელით ათობითი რიცხვები 5-მდე.",
+    "kn": "5 ರ ವರೆಗಿರುವ ದಶಮಾಂಶ ಸಂಖ್ಯೆಗಳನ್ನು ಕಳೆಯಿರಿ.",
+    "lt": "Dešimtainių skaičių atimtis. Skaičiai iki 5.",
+    "lv": "Decimālskaitļu atņemšana līdz 5.",
+    "mk": "Одземање на децимални броеви до 5.",
+    "ml": "5 വരെയുള്ള ദശാംശസംഖ്യകൾ കുറയ്ക്കുക.",
+    "nl": "Decimale getallen aftrekken tot 5.",
+    "nn": "Trekkja frå desimaltal opptil 5",
+    "pl": "Odejmowanie liczb dziesiętnych do 5.",
+    "pt": "Subtrair os números decimais até 5.",
+    "pt_BR": "Subtração de números decimais até 5.",
+    "ro": "Scade fracții zecimale până la 5.",
+    "ru": "Вычитание десятичных чисел до 5.",
+    "sa": "५ पर्यन्तं दशमलवसङ्ख्याः घटयन्तु ।",
+    "sk": "Odčítavanie desatinných čísel do 5.",
+    "sl": "Odštevajte decimalna števila do 5.",
+    "sq": "Bëni zbritje numrash dhjetorë deri në 5.",
+    "sv": "Subtrahera decimaltal upp till 5.",
+    "sw": "Ondoa nambari za desimali hadi 5.",
+    "ta": "5 வரையுள்ள தசம எண்களைக் கழிக்கவும்.",
+    "tr": "5’e kadar olan ondalık sayıları çıkar.",
+    "uk": "Віднімання десяткових чисел, які є меншими 5.",
+    "zh_TW": "小數減法，最多到 5。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 0.5,
+          "maxValue": 2
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 2
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 3
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 4
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 5
+        }
+      ]
+    }
+  ]
+}

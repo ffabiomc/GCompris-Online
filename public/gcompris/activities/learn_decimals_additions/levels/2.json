@@ -1,0 +1,83 @@
+{
+  "objective": {
+    "en": "Add decimal numbers up to 3.",
+    "ar": "أضف أعداد عشرية حتى 3.",
+    "az": "3-ə qədər onluq ədədləri əlavə edin.",
+    "be": "Складанне дзесятковых дробаў да 3.",
+    "bg": "Събиране на десетични дроби до 3.",
+    "br": "Ouzhpenn niveroù degel betek 3.",
+    "ca": "Suma nombres decimals fins a 3.",
+    "ca@valencia": "Suma nombres decimals fins a 3.",
+    "cs": "Sčítat čísla desítkové soustavy až po 3.",
+    "de": "Addiere Dezimalzahlen bis 3.",
+    "el": "Πρόσθεση δεκαδικών αριθμών μέχρι το 3.",
+    "eo": "Aldonu dekumajn nombrojn ĝis 3.",
+    "es": "Sumar números decimales hasta 3.",
+    "et": "Kümnendarvude liitmine kuni 3ni.",
+    "eu": "Gehitu zenbaki hamartarrak, 3 arte.",
+    "fi": "Lisää desimaalilukuja 3:een asti.",
+    "fr": "Additionne des nombres décimaux jusqu'à 3.",
+    "gl": "Sumar números decimais ata o 3.",
+    "gu": "3 સુધીની દશાંશ સંખ્યાઓનો સરવાળો કરો.",
+    "he": "לחבר מספרים עשרוניים עד 3.",
+    "hr": "Zbroji decimalne brojeve do 3.",
+    "hu": "Tizedes számok összeadása 3-ig,",
+    "id": "Penambahan angka desimal sampai 3.",
+    "it": "Somma i numeri decimali fino a 3.",
+    "ka": "მიუმატეთ ათობითი რიცხვები 3-მდე.",
+    "lt": "Sudėti dešimtainius skaičius iki 3.",
+    "lv": "Saskaiti decimālskaitļus līdz 3.",
+    "mk": "Собирање на децимални броеви до 3.",
+    "ml": "3 വരെയുള്ള ദശാംശസംഖ്യകൾ കൂട്ടുക.",
+    "nl": "Decimale getallen optellen tot 3.",
+    "nn": "Legg saman desimaltal opptil 3",
+    "pl": "Dodawanie liczb dziesiętnych do 3.",
+    "pt": "Adicionar números decimais até 3.",
+    "pt_BR": "Adição de números decimais até 3.",
+    "ro": "Adună fracții zecimale până la 3.",
+    "ru": "Сложение десятичных чисел до 3.",
+    "sa": "३ पर्यन्तं दशमलवसङ्ख्याः योजयन्तु ।",
+    "sk": "Pridávanie desatinných čísel do 3.",
+    "sl": "Dodajte decimalna števila do 3.",
+    "sq": "Shtoni numra dhjetorë deri në 3.",
+    "sv": "Addera decimaltal upp till 3.",
+    "sw": "Ongeza nambari za desimali hadi 3.",
+    "ta": "3 வரையுள்ள தசம எண்களைக் கூட்டவும்.",
+    "tr": "3’e kadar olan ondalık sayıları topla.",
+    "uk": "Додавання десяткових чисел, які є меншими 3.",
+    "zh_TW": "小數加法，最多到 3。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 1
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.3,
+          "maxValue": 1.5
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 2
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 2.5
+        },
+        {
+          "inputType": "range",
+          "minValue": 0.1,
+          "maxValue": 3
+        }
+      ]
+    }
+  ]
+}

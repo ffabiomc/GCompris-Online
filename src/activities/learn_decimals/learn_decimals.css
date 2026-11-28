@@ -1,0 +1,186 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.learn-decimals {
+  --cell: max(24px, min(calc(var(--unit) * 5.5), 7vw));
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1.2);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.4);
+  background-position: center bottom;
+}
+
+.dec-top {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.dec-question {
+  flex: 1;
+  margin: 0;
+  padding: calc(var(--unit) * 0.8) calc(var(--unit) * 2);
+  border: 2px solid #4b9fd5;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(18px, calc(var(--unit) * 3.2));
+  font-weight: 600;
+  text-align: center;
+}
+
+.dec-work {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.dec-source {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 0.8);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1) calc(var(--unit) * 2.5);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.55);
+  overflow-y: auto;
+}
+
+.ld-mode-subtraction .dec-work {
+  grid-template-rows: 1fr;
+}
+
+.dec-bar {
+  position: relative;
+  display: flex;
+  flex: none;
+}
+
+.dec-cell {
+  position: relative;
+  width: var(--cell);
+  height: var(--cell);
+  background: center / 100% 100% no-repeat;
+  touch-action: none;
+}
+
+.dec-cell img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.dec-bar.pick .dec-cell,
+.dec-bar.subtract .dec-cell {
+  cursor: pointer;
+}
+
+.ld-mode-quantity .dec-cell {
+  border: 1px dashed rgba(55, 55, 55, 0.35);
+  border-radius: 20%;
+  margin: 1px;
+}
+
+.ld-mode-quantity .dec-cell.filled {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.dec-arrow {
+  position: absolute;
+  top: 100%;
+  width: calc(var(--cell) * 0.8);
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.dec-answer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: calc(var(--unit) * 0.8);
+  min-height: calc(var(--cell) * 2);
+  padding: calc(var(--unit) * 1.2);
+  border: 2px dashed rgba(55, 55, 55, 0.5);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.4);
+  overflow-y: auto;
+  cursor: pointer;
+}
+
+.dec-answer.hover {
+  background: rgba(144, 238, 144, 0.55);
+}
+
+.dec-answer[hidden] {
+  display: none;
+}
+
+.dec-bar.dropped {
+  cursor: pointer;
+}
+
+.dec-bar.ghost {
+  position: absolute;
+  z-index: 30;
+  pointer-events: none;
+  opacity: 0.85;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.dec-ok {
+  position: absolute;
+  right: calc(var(--unit) * 2);
+  bottom: calc(var(--bar) * 1.5);
+  width: max(60px, calc(var(--bar) * 1.3));
+  height: max(60px, calc(var(--bar) * 1.3));
+  padding: 0;
+  border: none;
+  background: none;
+  z-index: 5;
+}
+
+.dec-ok img {
+  width: 100%;
+  height: 100%;
+}
+
+.dec-typing {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  translate: -50% -50%;
+  z-index: 6;
+  margin: 0;
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 3);
+  border: 2px solid #373737;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.97);
+  font-size: max(22px, calc(var(--unit) * 4.5));
+  font-weight: bold;
+  position: absolute;
+}
+
+.learn-decimals.typing .dec-typing {
+  display: block;
+}
+
+.dec-numpad {
+  display: none;
+}
+
+.learn-decimals.typing .dec-numpad {
+  display: flex;
+}
+
+/* While typing, keep the question and OK clear of the numpad columns. */
+.learn-decimals.typing .dec-top {
+  margin-inline: calc(max(48px, calc(var(--unit) * 8)) + var(--unit));
+}
+
+.learn-decimals.typing .dec-ok {
+  right: calc(max(48px, calc(var(--unit) * 8)) + var(--unit) * 2);
+}

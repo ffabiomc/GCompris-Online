@@ -1,0 +1,111 @@
+{
+  "objective": {
+    "en": "Between 1 and 5.",
+    "ar": "خمّن عددًا بين 1 و 5.",
+    "az": "1 və 5 arasında.",
+    "be": "Паміж 1 і 5.",
+    "bg": "Между 1 и 5.",
+    "br": "Niveroù etre 1 hag 5.",
+    "ca": "Entre l'1 i el 5.",
+    "ca@valencia": "Entre l'1 i el 5.",
+    "cs": "Mezi 1 a 5.",
+    "de": "Zwischen 1 und 5.",
+    "el": "Μεταξύ 1 και 5.",
+    "eo": "Inter 1 kaj 5.",
+    "es": "Entre 1 y 5.",
+    "et": "1 ja 5 vahel.",
+    "eu": "1 eta 5 artean.",
+    "fa": "بین ۱ و ۵.",
+    "fi": "1 ja 5 väliltä.",
+    "fr": "Entre 1 et 5.",
+    "gl": "Entre 1 e 5.",
+    "gu": "1 અને 5 ની વચ્ચે.",
+    "he": "בין 1 ל־5.",
+    "hr": "Između 1 i 5.",
+    "hu": "1 és 5 között.",
+    "id": "Antara 1 dan 5.",
+    "it": "Tra 1 e 5.",
+    "ka": "შუალედიდან 1-5.",
+    "kn": "1-ಮತ್ತು 5-ರ ಎಡೆಯಲ್ಲಿ.",
+    "lt": "Skaičiai tarp 1 ir 5.",
+    "lv": "Starp 1 un 5.",
+    "mk": "Помеѓу 1 и 5.",
+    "ml": "1-നും 5-നും ഇടയിൽ.",
+    "nl": "Tussen 1 en 5.",
+    "nn": "Mellom 1 og 5",
+    "pl": "Pomiędzy 1 a 5.",
+    "pt": "Entre 1 e 5.",
+    "pt_BR": "Entre 1 e 5.",
+    "ro": "Între 1 și 5.",
+    "ru": "Между 1 и 5.",
+    "sa": "१ तः ५ पर्यन्तं ।",
+    "sk": "Medzi 1 a 5.",
+    "sl": "Med 1 in 5.",
+    "sq": "Mes 1 dhe 5.",
+    "sv": "Mellan 1 och 5.",
+    "sw": "Kati ya 1 na 5.",
+    "ta": "1 க்கும் 5 க்கும் இடையில்.",
+    "tr": "1 ile 5 arasında.",
+    "uk": "Від 1 до 5.",
+    "zh_CN": "介于1和5之间。",
+    "zh_TW": "1 到 5 之間的數字。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 5
+        }
+      ]
+    }
+  ]
+}

@@ -8923,6 +8923,69 @@
     ]
   },
   {
+    "file": "activities/learn_decimals/learn_decimals.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals/resource/arrow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals/resource/cross.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals/resource/rectDark.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals/resource/rectFill.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals/resource/rectWhite.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals/resource/redArrow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals_additions/learn_decimals_additions.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_decimals_subtractions/learn_decimals_subtractions.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/learn_digits/learn_digits.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -9064,6 +9127,13 @@
   },
   {
     "file": "activities/learn_digits/resource/hands-9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_quantities/learn_quantities.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2020-2021 Timothée Giet"

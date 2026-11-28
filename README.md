@@ -30,7 +30,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `ordering_numbers`, `ordering_alphabets`, `ordering_sentences`: pôr números, letras e palavras em ordem (arrastando ou tocando) | ✅ 3 atividades, 16 níveis (+ sentenças por idioma) |
 | `gnumch-equality`, `-inequality`, `-factors`, `-multiples`, `-primes`: o comilão que come os números certos fugindo dos monstros | ✅ 5 atividades |
 | `gletters`, `wordsgame`, `smallnumbers`, `smallnumbers2`: letras, palavras, dados e dominós caindo para digitar (teclado físico ou na tela) | ✅ 4 atividades, listas de palavras em 47 idiomas |
-| outras ~147 atividades | a portar |
+| `learn_decimals`, `learn_decimals_additions`, `learn_decimals_subtractions`, `learn_quantities`: representar decimais e quantidades com barras de 10, somar e subtrair decimais | ✅ 4 atividades, 15 níveis |
+| outras ~143 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
 
@@ -101,6 +102,7 @@ src/
     ordering/             port de ordering_numbers/ (ordenar; usada por 3 atividades)
     gnumch/               port de gnumch-equality/ (comilão e monstros; usada por 5 atividades)
     gletters/             port de gletters/ (digitar o que cai; usada por 4 atividades)
+    learn_decimals/       port de learn_decimals/ (decimais com barras; usada por 4 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

@@ -1,0 +1,112 @@
+{
+  "objective": {
+    "en": "Between 1 and 10.",
+    "ar": "بين 1 و 10.",
+    "az": "1 ilə 10 arasında.",
+    "be": "Паміж 1 і 10.",
+    "bg": "Между 1 и 10.",
+    "br": "Etre 1 ha 10.",
+    "ca": "Entre l'1 i el 10.",
+    "ca@valencia": "Entre l'1 i el 10.",
+    "cs": "Mezi 1 a 10.",
+    "de": "Zwischen 1 und 10.",
+    "el": "Μεταξύ 1 και 10.",
+    "eo": "Inter 1 kaj 10.",
+    "es": "Entre 1 y 10.",
+    "et": "1 ja 10 vahel.",
+    "eu": "1 eta 10 artean.",
+    "fa": "بین ۱ و ۱۰.",
+    "fi": "Numerot väliltä 1–10.",
+    "fr": "Entre 1 et 10.",
+    "gl": "Entre 1 e 10.",
+    "gu": "1 અને 10 ની વચ્ચે.",
+    "he": "בין 1 ל־10.",
+    "hr": "Između 1 i 10.",
+    "hu": "1 és 10 között!",
+    "id": "Antara 1 dan 10.",
+    "it": "Tra 1 e 10.",
+    "ka": "1-სა და 10-ს შორის.",
+    "kab": "Gar 1 d 10.",
+    "kn": "1-ಮತ್ತು 10-ರ ಎಡೆಯಲ್ಲಿ.",
+    "lt": "Skaičiai tarp 1 ir 10.",
+    "lv": "Starp 1 un 10.",
+    "mk": "Помеѓу 1 и 10.",
+    "ml": "1-നും 10-നും ഇടയിൽ.",
+    "nl": "Tussen 1 en 10.",
+    "nn": "Mellom 1 og 10",
+    "pl": "Pomiędzy 1 a 10.",
+    "pt": "Entre 1 e 10.",
+    "pt_BR": "Entre 1 e 10.",
+    "ro": "Între 1 și 10.",
+    "ru": "От 1 до 10.",
+    "sa": "१ तः १० पर्यन्तं ।",
+    "sk": "Uhádnuť číslo medzi 1 a 10.",
+    "sl": "Med 1 in 10.",
+    "sq": "Mes 1 dhe 10.",
+    "sv": "Mellan 1 och 10.",
+    "sw": "Kati ya 1 na 10.",
+    "ta": "1 க்கும் 10 க்கும் இடையில்.",
+    "tr": "1 ile 10 arasında.",
+    "uk": "Від 1 до 10.",
+    "zh_CN": "介于1和10之间。",
+    "zh_TW": "1 到 10 之間。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        },
+        {
+          "inputType": "range",
+          "minValue": 1,
+          "maxValue": 10
+        }
+      ]
+    }
+  ]
+}
