@@ -4644,6 +4644,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/readingh/readingh.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
+| `activities/readingh/resource/reading-bg.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
+| `activities/readingv/readingv.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/reversecount/resource/flower0.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower1.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower2.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |

@@ -1602,6 +1602,26 @@
           "to": "activities/sudoku/resource"
         }
       ]
+    },
+    {
+      "id": "readingh",
+      "engine": "reading",
+      "options": {
+        "mode": "readingh"
+      },
+      "assets": [
+        {
+          "from": "src/activities/readingh/resource",
+          "to": "activities/readingh/resource"
+        }
+      ]
+    },
+    {
+      "id": "readingv",
+      "engine": "reading",
+      "options": {
+        "mode": "readingv"
+      }
     }
   ],
   "coreAssets": [
@@ -2234,6 +2254,18 @@
     "hgAudioHint": {
       "ctx": "ActivityConfig",
       "msgid": "Speak the words to find (if available) when three attempts are remaining"
+    },
+    "rdCheck": {
+      "ctx": "Readingh",
+      "msgid": "<font color=\"#373737\">Check if the word<br/></font><b><font color=\"#315AAA\">%1</font></b><br/><font color=\"#373737\">is displayed</font>"
+    },
+    "rdYes": {
+      "ctx": "Readingh",
+      "msgid": "Yes, I saw it!"
+    },
+    "rdNo": {
+      "ctx": "Readingh",
+      "msgid": "No, it was not there!"
     }
   },
   "voices": [
