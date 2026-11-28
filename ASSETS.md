@@ -770,6 +770,11 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/explore_world_music/resource/music/orchestra.webp` | Unlicense | 2009 ABC Informática (Source: https://commons.wikimedia.org/wiki/File:Orchestra_of_the_18th_Century.jpg) |
 | `activities/explore_world_music/resource/music/suitcase.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/family/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/fifteen/fifteen.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
+| `activities/fifteen/resource/Coastal_Path.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
+| `activities/fifteen/resource/Fishing_Boat_Scene.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
+| `activities/fifteen/resource/background.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
+| `activities/fifteen/resource/blueframe.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
@@ -4198,6 +4203,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/scalesboard/scalesboard.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard_weight/scalesboard_weight.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard_weight_avoirdupois/scalesboard_weight_avoirdupois.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/sixteen/sixteen.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
@@ -4268,10 +4274,12 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bar_activity_config.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_exit.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_help.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `core/resource/bar_hint.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_home.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_next.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_ok.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_previous.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `core/resource/bar_reload.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_repeat.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bonus/flower_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/flower_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

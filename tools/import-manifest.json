@@ -1234,6 +1234,32 @@
       "options": {
         "mode": "plus"
       }
+    },
+    {
+      "id": "fifteen",
+      "engine": "fifteen",
+      "options": {
+        "mode": "fifteen"
+      },
+      "assets": [
+        {
+          "from": "src/activities/fifteen/resource",
+          "to": "activities/fifteen/resource"
+        }
+      ]
+    },
+    {
+      "id": "sixteen",
+      "engine": "fifteen",
+      "options": {
+        "mode": "sixteen"
+      },
+      "assets": [
+        {
+          "from": "src/activities/path_encoding/resource/arrow.svg",
+          "to": "activities/path_encoding/resource/arrow.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -1276,7 +1302,9 @@
     "src/core/resource/bonus/tux_bad.svg",
     "src/core/resource/sounds/brick.wav",
     "src/core/resource/player_1.svg",
-    "src/core/resource/player_2.svg"
+    "src/core/resource/player_2.svg",
+    "src/core/resource/bar_hint.svg",
+    "src/core/resource/bar_reload.svg"
   ],
   "uiStrings": {
     "ready": {

@@ -5745,6 +5745,41 @@
     ]
   },
   {
+    "file": "activities/fifteen/fifteen.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/fifteen/resource/Coastal_Path.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/fifteen/resource/Fishing_Boat_Scene.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/fifteen/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/fifteen/resource/blueframe.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2026 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/fractions_create/fractions_create.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -15990,6 +16025,13 @@
     ]
   },
   {
+    "file": "activities/sixteen/sixteen.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/smallnumbers/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -16481,6 +16523,13 @@
     ]
   },
   {
+    "file": "core/resource/bar_hint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
     "file": "core/resource/bar_home.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -16503,6 +16552,13 @@
   },
   {
     "file": "core/resource/bar_previous.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_reload.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2017 Timothée Giet"

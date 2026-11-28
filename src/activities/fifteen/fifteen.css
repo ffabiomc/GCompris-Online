@@ -1,0 +1,174 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.fifteen {
+  display: flex;
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #5b8fc7;
+}
+
+.ff-area {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.ff-board {
+  --s: min(100cqw, 100cqh);
+  position: relative;
+  width: var(--s);
+  height: var(--s);
+}
+
+.sixteen .ff-board {
+  --s: min(100cqw, 100cqh) * 0.72;
+  width: calc(var(--s));
+  height: calc(var(--s));
+}
+
+.ff-frame {
+  position: absolute;
+  inset: 0;
+  padding: 5.5%;
+  background: center / 100% 100% no-repeat;
+}
+
+.ff-grid {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.ff-tile {
+  position: absolute;
+  width: 25%;
+  height: 25%;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  background: 0 0 / 400% 400% no-repeat;
+  transition: left 250ms ease-in-out, top 250ms ease-in-out;
+  cursor: pointer;
+}
+
+.ff-tile.jump {
+  transition: none;
+}
+
+.ff-tile span {
+  font-size: calc(var(--s) * 0.07);
+  font-weight: 700;
+  color: #e9f0fb;
+  -webkit-text-stroke: 1.5px #1c4788;
+  text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.5);
+}
+
+.ff-arrows {
+  position: absolute;
+  display: flex;
+}
+
+.ff-arrows.T,
+.ff-arrows.B {
+  left: 5.5%;
+  right: 5.5%;
+  height: 22%;
+}
+
+.ff-arrows.T {
+  bottom: 100%;
+}
+
+.ff-arrows.B {
+  top: 100%;
+}
+
+.ff-arrows.L,
+.ff-arrows.R {
+  top: 5.5%;
+  bottom: 5.5%;
+  width: 22%;
+  flex-direction: column;
+}
+
+.ff-arrows.L {
+  right: 100%;
+}
+
+.ff-arrows.R {
+  left: 100%;
+}
+
+.ff-arrow {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  /* Not in %: those would be relative to the whole strip's width. */
+  margin: calc(var(--s) * 0.01);
+  padding: calc(var(--s) * 0.025);
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: 12%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ff-arrow.hint {
+  background: rgba(66, 128, 255, 0.5);
+  border-color: #fff;
+}
+
+.ff-arrow img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* arrow.svg points right. */
+.T .ff-arrow img {
+  rotate: -90deg;
+}
+
+.B .ff-arrow img {
+  rotate: 90deg;
+}
+
+.L .ff-arrow img {
+  rotate: 180deg;
+}
+
+.ff-tools {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.ff-tools[hidden] {
+  display: none;
+}
+
+.ff-tool {
+  width: max(52px, calc(var(--unit) * 8));
+  height: max(52px, calc(var(--unit) * 8));
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: none;
+}
+
+.ff-tool.on {
+  box-shadow: 0 0 0 4px #fff;
+}
+
+.ff-tool img {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .fifteen {
+    flex-direction: column;
+  }
+  .ff-tools {
+    flex-direction: row;
+  }
+}
