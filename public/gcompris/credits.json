@@ -1816,7 +1816,154 @@
     "comment": "Base on Kabel font"
   },
   {
+    "file": "activities/chess/chess.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/chess/resource/background-wood.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/bb.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/bk.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/bn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/bp.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/bq.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/br.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/captured.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/chess-black.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/chess-white.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/redo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/turn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/undo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/wb.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/wk.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/wn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/wp.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/wq.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess/resource/wr.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess_2players/chess_2players.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/chess_partyend/chess_partyend.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2016-2018 Timothée Giet"

@@ -256,7 +256,28 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/categorization/resource/images/alphabets/upperX.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperY.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperZ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/chess/chess.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
 | `activities/chess/resource/background-wood.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/bb.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/bk.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/bn.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/bp.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/bq.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/br.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/captured.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/chess-black.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/chess-white.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/redo.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/turn.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/undo.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/wb.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/wk.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/wn.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/wp.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/wq.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess/resource/wr.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess_2players/chess_2players.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
+| `activities/chess_partyend/chess_partyend.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
 | `activities/chronos/chronos.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/ader_eole.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/benz_motorwagen.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |

@@ -106,9 +106,13 @@ function qmlProperties(file) {
 
 // Evaluates an expression such as qsTr("a") + ("<br>") + qsTr("b") once in
 // English and once per locale. Upstream QML is the only input here.
+// QML string literals may span lines (the newline is part of the string).
+function jsLiterals(expr) {
+  return expr.replace(/"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'/gs, (m) => m.replace(/\r?\n/g, "\\n"));
+}
 function evalTr(expr, ctx, locale) {
   const qsTr = (s) => (locale ? lookup(locale, ctx, s) ?? s : s);
-  return new Function("qsTr", `"use strict"; return (${expr});`)(qsTr);
+  return new Function("qsTr", `"use strict"; return (${jsLiterals(expr)});`)(qsTr);
 }
 function translated(expr, ctx) {
   if (!expr || !/qsTr/.test(expr)) return expr ? { en: evalTr(expr, ctx) } : undefined;

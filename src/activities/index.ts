@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   chess        ← chess, chess_partyend, chess_2players
 //   braille      ← braille_alphabets, braille_fun, louis-braille
 //   explore      ← explore_farm_animals, explore_world_animals, explore_monuments, explore_world_music
 // Engines are loaded lazily so each one becomes its own chunk.
@@ -41,6 +42,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  chess: () => import("./chess/view").then((m) => m.chessEngine),
   braille: () => import("./braille/view").then((m) => m.brailleEngine),
   explore: () => import("./explore/view").then((m) => m.exploreEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
