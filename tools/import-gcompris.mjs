@@ -199,10 +199,26 @@ function evalMemoryJs(rel) {
   const value = new Function("qsTr", "Memory", "GCompris", "Core", `${code}\nreturn get();`)(s.qsTr, s.Memory, s.GCompris, s.Core);
   return memoryValue(value, path.basename(rel, ".js"));
 }
+/** Top-level `var`s of an upstream .pragma library JS file, as an object. */
+function evalJsLibrary(file) {
+  const code = fs
+    .readFileSync(file, "utf8")
+    .split("\n")
+    .filter((l) => !/^\s*\.(pragma|import)\b/.test(l))
+    .join("\n");
+  const names = [...code.matchAll(/^var\s+(\w+)/gm)].map((m) => m[1]);
+  const s = memoryStubs;
+  return new Function("qsTr", "Memory", "GCompris", "Core", `${code}\nreturn { ${names.join(", ")} };`)(s.qsTr, s.Memory, s.GCompris, s.Core);
+}
 function evalMemoryDataQml(file) {
   const props = qmlProperties(file);
   const scope = {};
   const s = memoryStubs;
+  // `import "../../../money/moneyConstants.js" as MoneyConstants` (Memory stays a stub).
+  for (const m of fs.readFileSync(file, "utf8").matchAll(/^import\s+"([^"]+\.js)"\s+as\s+(\w+)/gm)) {
+    if (m[2] in s || m[1].startsWith("qrc:")) continue;
+    scope[m[2]] = evalJsLibrary(path.resolve(path.dirname(file), m[1]));
+  }
   for (const [key, expr] of Object.entries(props)) {
     if (key === "objective") continue;
     // `with` gives later properties access to earlier ones (texts.slice(0, 2)).
@@ -314,7 +330,7 @@ for (const act of manifest.activities) {
   }
   for (const level of plain(p.levels) ?? []) {
     const levelFile = path.join(dir, "resource", level, "Data.qml");
-    const d = act.engine === "memory" ? null : qmlProperties(levelFile);
+    const d = act.engine === "memory" || act.evalData ? null : qmlProperties(levelFile);
     const data = d
       ? { objective: translated(d.objective, "Data"), difficulty: plain(d.difficulty), data: plain(d.data) }
       : evalMemoryDataQml(levelFile);

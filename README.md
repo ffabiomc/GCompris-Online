@@ -26,7 +26,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `algebra_div`: Divisão de números | ✅ 11 níveis |
 | `memory` e 21 variantes: jogo da memória com imagens, letras, números por extenso, sons, quantidades e tabuadas (+, −, ×, ÷ e combinações); sozinho, contra o Tux ou com 2 jogadores | ✅ 22 atividades, 189 níveis |
 | `number_sequence`, `clickanddraw`, `drawletters`, `drawnumbers`: ligue os pontos (números, desenhos, letras e algarismos) | ✅ 4 atividades, 54 níveis |
-| outras ~163 atividades | a portar |
+| `money`, `money_cents`, `money_back`, `money_back_cents`: pagar na loja e dar troco ao Tux, com e sem centavos | ✅ 4 atividades, 12 níveis |
+| outras ~159 atividades | a portar |
 
 Os títulos acima vêm das traduções oficiais e podem variar um pouco conforme o idioma.
 
@@ -91,6 +92,7 @@ src/
     babymatch/            port de babymatch/ (arrastar e soltar; usada por 8 atividades)
     memory/               port de memory/ (jogo da memória; usada por 22 atividades)
     number_sequence/      port de number_sequence/ (ligue os pontos; usada por 4 atividades)
+    money/                port de money/ (dinheiro e troco; usada por 4 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

@@ -1,0 +1,432 @@
+{
+  "objective": {
+    "en": "Amount up to 10 units.",
+    "ar": "مبلغ يصل إلى 10 وحدات.",
+    "az": "10 vahidə qədər olan miqdar.",
+    "be": "Колькасць за 10 адзінак.",
+    "bg": "Сума до 10 единици.",
+    "br": "Kementad betek 10 unanenn.",
+    "ca": "Import fins a 10 unitats.",
+    "ca@valencia": "Import fins a 10 unitats.",
+    "cs": "Částka až do 10 jednotek.",
+    "de": "Betrag bis zu 10 Einheiten.",
+    "el": "Ποσό έως 10 μονάδες.",
+    "eo": "Kvanto ĝis 10 ekzempleroj.",
+    "es": "Importe hasta 10 unidades.",
+    "et": "Kuni 10 ühikuga maksma õppimine.",
+    "eu": "Zenbatekoa, 10 unitate artekoa.",
+    "fi": "Määrät kymmeneen yksikköön asti.",
+    "fr": "Quantités jusqu'à 10 unités.",
+    "ga": "Méid suas go 10 n-aonad",
+    "gl": "Cantidade ata 10 unidades.",
+    "gu": "10 એકમ સુધીની રકમ.",
+    "he": "כמות עד 10 יחידות.",
+    "hr": "Količina do 10 jedinica.",
+    "hu": "Mennyiség 10 egységig.",
+    "id": "Jumlahnya hingga 10 unit.",
+    "it": "Importo fino a 10 unità.",
+    "ka": "რაოდენობა 10-მდე ერთეულის.",
+    "kn": "10 ಘಟಕಗಳವರೆಗಿನ ಮೊತ್ತ.",
+    "lt": "Suma iki 10 € ar kt. pinigų.",
+    "lv": "Summa līdz 10 vienībām.",
+    "mk": "Износ до 10 единици.",
+    "ml": "10 യൂണിറ്റ് വരെയുള്ള തുക.",
+    "nl": "Hoeveelheid tot 10 eenheden.",
+    "nn": "Beløp opptil 10",
+    "pl": "Liczby do 10 jednostek.",
+    "pt": "Montantes até 10 unidades.",
+    "pt_BR": "Quantia até 10 unidades.",
+    "ro": "Învață să plătești până la 10 unități.",
+    "ru": "Количество до 10 единиц.",
+    "sa": "१० यूनिट् यावत् राशिः।",
+    "sk": "Množstvo do 10 jednotiek.",
+    "sl": "Znesek do 10 enot.",
+    "sq": "Mblidhni deri në 10 njësi.",
+    "sv": "Belopp upp till 10 enheter.",
+    "sw": "Kiasi cha hadi vitengo 10.",
+    "ta": "10 அலகுகள் வரையுள்ள தொகை.",
+    "tr": "10 birime kadar olan miktar.",
+    "uk": "Сума до 10 гривень.",
+    "zh_TW": "最多到 10 單位。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "numberOfItem": 1,
+      "minPrice": 1,
+      "maxPrice": 4,
+      "pocket": [
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    },
+    {
+      "numberOfItem": 1,
+      "minPrice": 1,
+      "maxPrice": 5,
+      "pocket": [
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    },
+    {
+      "numberOfItem": 2,
+      "minPrice": 1,
+      "maxPrice": 6,
+      "pocket": [
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    },
+    {
+      "numberOfItem": 3,
+      "minPrice": 1,
+      "maxPrice": 7,
+      "pocket": [
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    },
+    {
+      "numberOfItem": 4,
+      "minPrice": 1,
+      "maxPrice": 8,
+      "pocket": [
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    },
+    {
+      "numberOfItem": 4,
+      "minPrice": 1,
+      "maxPrice": 9,
+      "pocket": [
+        {
+          "img": "activities/money/resource/n5e.svg",
+          "val": 5
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    },
+    {
+      "numberOfItem": 4,
+      "minPrice": 1,
+      "maxPrice": 10,
+      "pocket": [
+        {
+          "img": "activities/money/resource/n5e.svg",
+          "val": 5
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c2e.svg",
+          "val": 2
+        },
+        {
+          "img": "activities/money/resource/c1e.svg",
+          "val": 1
+        },
+        {
+          "img": "activities/money/resource/c50c.svg",
+          "val": 0.5
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c20c.svg",
+          "val": 0.2
+        },
+        {
+          "img": "activities/money/resource/c10c.svg",
+          "val": 0.1
+        },
+        {
+          "img": "activities/money/resource/c5c.svg",
+          "val": 0.05
+        },
+        {
+          "img": "activities/money/resource/c2c.svg",
+          "val": 0.02
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        },
+        {
+          "img": "activities/money/resource/c1c.svg",
+          "val": 0.01
+        }
+      ]
+    }
+  ]
+}

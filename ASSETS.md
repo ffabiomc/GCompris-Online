@@ -422,6 +422,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/drawnumbers/resource/three.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawnumbers/resource/two.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawnumbers/resource/zero.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/family/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geo-country/resource/argentina/argentina.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet (
   All the maps (except romania-historical and lithuania-cultural) were created based on data from OpenStreetMap (downloaded with https://osm-boundaries.com/), converted to country-specific projections using reproject (https://www.npmjs.com/package/reproject), converted to svg with geojson-to-svg (https://www.npmjs.com/package/geojson-to-svg), and then heavily edited in Inkscape.
@@ -2551,6 +2552,29 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/menu/resource/reading.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/sciences.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/strategy.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/money/money.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c10c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c1c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c1e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c20c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c2c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c2e-base.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c2e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c50c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/c5c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/money1.wav` | CC0-1.0 | 2008 florian_reinke (Source: https://www.freesound.org/people/florian_reinke/sounds/63523/) |
+| `activities/money/resource/money2.wav` | CC0-1.0 | 2013 keweldog (Source: https://www.freesound.org/people/keweldog/sounds/181761/) |
+| `activities/money/resource/n100e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/n10e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/n200e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/n20e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/n500e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/n50e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money/resource/n5e.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money_back/money_back.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money_back_cents/money_back_cents.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/money_cents/money_cents.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/mosaic/resource/tux.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/number_sequence/number_sequence.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/number_sequence/resource/bear1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/bear2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |

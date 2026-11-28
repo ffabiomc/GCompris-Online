@@ -3186,6 +3186,13 @@
     ]
   },
   {
+    "file": "activities/family/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/geo-country/geo-country.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -9258,6 +9265,169 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/money.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c10c.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c1c.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c1e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c20c.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c2c.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c2e-base.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c2e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c50c.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/c5c.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/money1.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2008 florian_reinke"
+    ],
+    "comment": "Source: https://www.freesound.org/people/florian_reinke/sounds/63523/"
+  },
+  {
+    "file": "activities/money/resource/money2.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 keweldog"
+    ],
+    "comment": "Source: https://www.freesound.org/people/keweldog/sounds/181761/"
+  },
+  {
+    "file": "activities/money/resource/n100e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/n10e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/n200e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/n20e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/n500e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/n50e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money/resource/n5e.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money_back/money_back.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money_back_cents/money_back_cents.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/money_cents/money_cents.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mosaic/resource/tux.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
     ]
   },
   {

@@ -439,6 +439,116 @@
           "to": "activities/drawnumbers/resource"
         }
       ]
+    },
+    {
+      "id": "money",
+      "engine": "money",
+      "evalData": true,
+      "options": {
+        "cents": false,
+        "back": false
+      },
+      "assets": [
+        {
+          "from": "src/activities/babymatch/resource/images/apple.svg",
+          "to": "activities/babymatch/resource/images/apple.svg"
+        },
+        {
+          "from": "src/activities/babyshapes/resource/food/orange.svg",
+          "to": "activities/babyshapes/resource/food/orange.svg"
+        },
+        {
+          "from": "src/activities/babyshapes/resource/food/banana.svg",
+          "to": "activities/babyshapes/resource/food/banana.svg"
+        },
+        {
+          "from": "src/activities/babyshapes/resource/food/grapefruit.svg",
+          "to": "activities/babyshapes/resource/food/grapefruit.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/carrot.svg",
+          "to": "activities/babymatch/resource/images/carrot.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/flower.svg",
+          "to": "activities/babymatch/resource/images/flower.svg"
+        },
+        {
+          "from": "src/activities/babyshapes/resource/food/chocolate_cake.svg",
+          "to": "activities/babyshapes/resource/food/chocolate_cake.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/flowerpot.svg",
+          "to": "activities/babymatch/resource/images/flowerpot.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/pencil.svg",
+          "to": "activities/babymatch/resource/images/pencil.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/bottle.svg",
+          "to": "activities/babymatch/resource/images/bottle.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/light.svg",
+          "to": "activities/babymatch/resource/images/light.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/eggpot.svg",
+          "to": "activities/babymatch/resource/images/eggpot.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/lamp.svg",
+          "to": "activities/babymatch/resource/images/lamp.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/minivan.svg",
+          "to": "activities/babymatch/resource/images/minivan.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/images/bicycle.svg",
+          "to": "activities/babymatch/resource/images/bicycle.svg"
+        },
+        {
+          "from": "src/activities/money/resource",
+          "to": "activities/money/resource"
+        },
+        {
+          "from": "src/activities/family/resource/background.svg",
+          "to": "activities/money/background.svg"
+        },
+        {
+          "from": "src/activities/mosaic/resource/tux.svg",
+          "to": "activities/money/tux.svg"
+        }
+      ]
+    },
+    {
+      "id": "money_cents",
+      "engine": "money",
+      "evalData": true,
+      "options": {
+        "cents": true,
+        "back": false
+      }
+    },
+    {
+      "id": "money_back",
+      "engine": "money",
+      "evalData": true,
+      "options": {
+        "cents": false,
+        "back": true
+      }
+    },
+    {
+      "id": "money_back_cents",
+      "engine": "money",
+      "evalData": true,
+      "options": {
+        "cents": true,
+        "back": true
+      }
     }
   ],
   "coreAssets": [
@@ -533,6 +643,22 @@
     "mode": {
       "ctx": "ActivityConfig",
       "msgid": "Select your mode"
+    },
+    "moneyPay": {
+      "ctx": "money",
+      "msgid": "Click on the coins or on the notes at the bottom of the screen to pay. If you want to remove a coin or a note, click on it on the upper screen area."
+    },
+    "moneyBack": {
+      "ctx": "money",
+      "msgid": "Tux just bought some items in your shop.\nHe gives you %1, please give back his change."
+    },
+    "automatic": {
+      "ctx": "ActivityConfig",
+      "msgid": "Automatic"
+    },
+    "okButton": {
+      "ctx": "ActivityConfig",
+      "msgid": "OK button"
     }
   },
   "voices": [
