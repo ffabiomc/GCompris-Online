@@ -1543,6 +1543,53 @@
           "to": "activities/roman_numerals/resource"
         }
       ]
+    },
+    {
+      "id": "hangman",
+      "engine": "hangman",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/hangman/resource",
+          "to": "activities/hangman/resource"
+        },
+        {
+          "from": "src/activities/lang/resource",
+          "to": "activities/lang/resource"
+        },
+        {
+          "from": "src/activities/lang/resource/words_sample",
+          "to": "activities/lang/resource/words_sample"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower0.svg",
+          "to": "activities/reversecount/resource/flower0.svg"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower1.svg",
+          "to": "activities/reversecount/resource/flower1.svg"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower2.svg",
+          "to": "activities/reversecount/resource/flower2.svg"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower3.svg",
+          "to": "activities/reversecount/resource/flower3.svg"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower4.svg",
+          "to": "activities/reversecount/resource/flower4.svg"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower5.svg",
+          "to": "activities/reversecount/resource/flower5.svg"
+        },
+        {
+          "from": "src/activities/reversecount/resource/flower6.svg",
+          "to": "activities/reversecount/resource/flower6.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -1590,7 +1637,8 @@
     "src/core/resource/bar_reload.svg",
     "src/core/resource/arrow_left.svg",
     "src/core/resource/arrow_right.svg",
-    "src/core/resource/cancel.svg"
+    "src/core/resource/cancel.svg",
+    "src/core/resource/apply.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -2160,12 +2208,25 @@
     "rnArabicValue": {
       "ctx": "RomanNumerals",
       "msgid": "Arabic value: %1"
+    },
+    "hgAttempted": {
+      "ctx": "hangman",
+      "msgid": "Attempted: %1"
+    },
+    "hgImageHint": {
+      "ctx": "ActivityConfig",
+      "msgid": "Display the image to find as hint"
+    },
+    "hgAudioHint": {
+      "ctx": "ActivityConfig",
+      "msgid": "Speak the words to find (if available) when three attempts are remaining"
     }
   },
   "voices": [
     "alphabet/U003?",
     "geography/*",
     "alphabet/*",
-    "colors/*"
+    "colors/*",
+    "words/*"
   ]
 }

@@ -12589,6 +12589,27 @@
     ]
   },
   {
+    "file": "activities/hangman/hangman.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/hangman/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/hangman/resource/fog.png",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Rajdeep Kaur"
+    ]
+  },
+  {
     "file": "activities/hanoi/hanoi.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -13024,6 +13045,1457 @@
     "copyright": [
       "2023 Timothée Giet"
     ]
+  },
+  {
+    "file": "activities/lang/resource/content-ar.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Zayed Al-Saidi"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-az.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Kheyyam Gojayev"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-be.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Antoś Vaclaŭski"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-bg.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Mincho Kondarev"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-br.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Envel Kervoas"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ca.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Antoni Bella Pérez",
+      "2019 Josep M. Ferrer"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ca@valencia.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Antoni Bella Pérez",
+      "2019 Josep M. Ferrer"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-cs.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Vit Pelcak"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-da.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 schlander"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-de.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Burkhard Lück",
+      "2021 Frederik Schwarzer"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-el.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Stelios",
+      "2020 Yannis Kaskamanidis"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-en.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Siddhesh Suthar"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-en_GB.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Steve Allewell"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-eo.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Oliver Kellogg"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-es.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Antoni Bella Pérez",
+      "2020 Eloy Cuadra"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-et.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Tõnis Piirits"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-eu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Iñigo Salvador Azurmendi",
+      "2019 Alexander Gabilondo"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-fi.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Tommi Nieminen",
+      "2022 Lasse Liehu"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-fr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Jazeix Johnny",
+      "2019 Simon Depiets",
+      "2020 Xavier Besnard"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ga.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Seamusandy"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-gd.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Jazeix Johnny"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-gl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Adrián Chaves",
+      "2023 Pablo"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-gu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2026 Samyak Vidhan"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-he.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 amihaygal"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-hi.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 G Karunakar",
+      "2021 Raashi Saigal",
+      "2021 Sameer Singh",
+      "2021 Raghavendra Kamath"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-hr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Igor Dobrača"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-hu.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 István Lipták"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-id.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Iwan S Tahari",
+      "2019 Rania Amina",
+      "2017 Andika Triwidada"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-it.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Vincenzo Reale"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ka.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Temuri Doghonadze"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-kn.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Priya C H and Praveen Kumar"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-lt.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2021 Rolandas Jakštys"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-lv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Toms Trasūns"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-mk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Sofre Garevski",
+      "2021 Igor Risteski"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ml.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Aiswarya KK"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-nl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Freek de Kruijf"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-nn.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Karl Ove Hufthammer"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-pl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Łukasz Wojniłowicz"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-pt.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 José Nuno Coelho Pires"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-pt_BR.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Luiz Fernando Ranghetti",
+      "2019 Frederico Gonçalves Guimarães"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ro.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Horia PELLE",
+      "2020 Sergiu Bivol"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ru.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Alexander Potashev",
+      "2019 Alexey Loginov"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-sa.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 kali"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-sk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Roman Paholík",
+      "2020 Matej Mrenica"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-sl.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Matjaž Jeran"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-sq.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Besnik Bleta"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-sv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Stefan Asserhäll"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-sw.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Godlove Kyando"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-ta.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Prasad Ramalingam"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-tr.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Filiz Alver",
+      "2022 Emir SARI"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-uk.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Yuri Chornoivan"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-zh_CN.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 guoyunhe"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/content-zh_TW.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 pan93412",
+      "2020 Franklin Weng"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/words.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/words_sample.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/lang/resource/words_sample/animal.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/apple.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/apricot.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/arm.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/back.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/bear.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/bee.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/beetle.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/bird.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/black.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/blue.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/boy.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/brain.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/brother.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/brown.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/bug.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/bull.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/butterfly.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/camel.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/cat.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/chicken.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/child.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/coconut.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/color.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/cow.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/dad.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/dog.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/dolphin.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/dragon.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/duck.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/ear.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/eight.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/eleven.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/eyes.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/face.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/family.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/finger.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/fish.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/five.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/flies.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/foot.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/four.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/fox.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/friend.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/frog.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/fruit.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/giraffe.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/girl.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/gorilla.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/grandmother.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/gray.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/green.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/hair.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/hand.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/head.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/hedgehog.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/hippopotamus.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/horse.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/kangaroo.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/kiwi.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/knee.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/leg.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/lemon.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/lizard.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/man.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/mauve.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/melon.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/mosquito.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/mother.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/mouse.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/mouth.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/neck.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/nine.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/nose.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/one.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/orange-color.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/orange.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/owl.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/panda.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/peach.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/pear.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/pig.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/pink.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/plum.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/rabbit.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/raspberry.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/red.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/reptile.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/rhinoceros.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/seven.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/shark.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/sheep.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/sister.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/six.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/sixteen.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/skin.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/snail.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/snake.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/son.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/spider.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/strawberry.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/teeth.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/ten.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/three.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/thumb.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/tongue.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/turkey.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/turtle.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/twelve.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/two.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/whale.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/white.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/wolf.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/woman.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/yellow.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
+  },
+  {
+    "file": "activities/lang/resource/words_sample/zero.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012 art4apps.org",
+      "2022 Timothée Giet"
+    ],
+    "comment": "\n  Originally released by art4apps.org under the CC-BY-SA 3.0 license (https://web.archive.org/web/20120908214126/http://www.art4apps.org/). Upscaled and smoothed images."
   },
   {
     "file": "activities/learn_additions/learn_additions.svg",
@@ -17120,6 +18592,55 @@
     ]
   },
   {
+    "file": "activities/reversecount/resource/flower0.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/reversecount/resource/flower1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/reversecount/resource/flower2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/reversecount/resource/flower3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/reversecount/resource/flower4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/reversecount/resource/flower5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/reversecount/resource/flower6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2019 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/roman_numerals/resource/arabian-building.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -17877,6 +19398,13 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/apply.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
     ]
   },
   {
