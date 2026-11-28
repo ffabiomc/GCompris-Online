@@ -1,0 +1,247 @@
+{
+  "objective": {
+    "en": "Up to 16 items, on multiple lines.",
+    "ar": "حتى 16 شيئًا، على أسطر متعددة.",
+    "az": "Bir sətirdə 16 hissəyə qədər.",
+    "be": "Да 16 элементаў у некалькі радкоў.",
+    "bg": "До 16 елемента, на няколко реда.",
+    "br": "Betek 16 traoù, war veur a linenn.",
+    "ca": "Fins a 16 elements en múltiples línies.",
+    "ca@valencia": "Fins a 16 elements en múltiples línies.",
+    "cs": "Až 16 věcí na více řádcích.",
+    "de": "Bis zu 16 Gegenständen in mehreren Zeile.",
+    "el": "Ως 16 αντικείμενα σε πολλές σειρές.",
+    "eo": "Ĝis 16 eroj, sur pluraj linioj.",
+    "es": "Hasta 16 elementos en múltiples líneas.",
+    "et": "Kuni 16 kaupa mitmel real.",
+    "eu": "16 elementu arte, lerro anizkoitzetan.",
+    "fi": "16 kohteeseen asti monella rivillä.",
+    "fr": "Jusqu'à 16 éléments sur plusieurs lignes.",
+    "ga": "Suas go 16 mhír, ar líne amháin.",
+    "gl": "Ata 16 elementos en varias filas.",
+    "gu": "બહુવિધ લીટીઓ પર 16 વસ્તુઓ સુધી.",
+    "he": "עד 16 פריטים, על מספר קווים.",
+    "hr": "Do 16 stavki, u više redaka.",
+    "hu": "Max 16 tárgy több sorban.",
+    "id": "Hingga 16 benda, pada beberapa baris.",
+    "it": "Fino a 16 elementi, su più linee.",
+    "ka": "16 ელემენტამდე ერთზე მეტ ხაზზე.",
+    "kn": "ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಾಲುಗಳಲ್ಲಿ , 16 ವಸ್ತುಗಳವರೆಗೆ.",
+    "lt": "Iki 16 daiktų, kelios eilutės.",
+    "lv": "Līdz 16 vienumiem vienā līnijā.",
+    "mk": "До 16 ставки, на повеќе линии.",
+    "ml": "ഒന്നിലധികം വരികളിൽ, 16 ഇനങ്ങൾ വരെ.",
+    "nl": "Tot 16 items, op een meerdere lijnen.",
+    "nn": "Opptil 16 gjenstandar, på fleire linjer",
+    "pl": "Do 16 elementów na wielu liniach.",
+    "pt": "São colocados até 16 itens em várias linhas.",
+    "pt_BR": "Até 16 itens, em várias linhas.",
+    "ro": "Până la 16 articole, pe linii multiple.",
+    "ru": "До 16 предметов в несколько линий.",
+    "sa": "१६ वस्तूनि यावत्, बहुपङ्क्तौ।",
+    "sk": "Do 16 položiek vo viacerých radoch.",
+    "sl": "Do 16 elementov v več vrsticah.",
+    "sq": "Deri në 16 elemente, në disa rreshta.",
+    "sv": "Upp till 16 föremål, på flera rader.",
+    "sw": "Hadi vipengee 16, kwenye mistari mingi.",
+    "ta": "பல வரிசைகளில், 16 பொருட்கள் வரை.",
+    "tr": "Birden çok satırda 16 adede kadar öge.",
+    "uk": "До 16 об'єктів у декількох рядках.",
+    "zh_TW": "最多 16 個項目，多行。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "nbOfCells": 8,
+      "layout": [
+        [
+          4,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "oil_paint.svg",
+        "tux.svg",
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg"
+      ]
+    },
+    {
+      "nbOfCells": 8,
+      "layout": [
+        [
+          4,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "tux.svg",
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg"
+      ]
+    },
+    {
+      "nbOfCells": 8,
+      "layout": [
+        [
+          4,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg"
+      ]
+    },
+    {
+      "nbOfCells": 8,
+      "layout": [
+        [
+          4,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg",
+        "dice_3.svg"
+      ]
+    },
+    {
+      "nbOfCells": 16,
+      "layout": [
+        [
+          8,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg",
+        "dice_3.svg",
+        "dice_4.svg",
+        "dice_5.svg",
+        "dice_6.svg",
+        "dice_7.svg",
+        "dice_0.svg",
+        "digital_dice0.svg",
+        "digital_dice1.svg",
+        "digital_dice2.svg",
+        "digital_dice3.svg"
+      ]
+    },
+    {
+      "nbOfCells": 16,
+      "layout": [
+        [
+          8,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg",
+        "dice_3.svg",
+        "dice_4.svg",
+        "dice_5.svg",
+        "dice_6.svg",
+        "dice_7.svg",
+        "dice_0.svg",
+        "digital_dice0.svg",
+        "digital_dice1.svg",
+        "digital_dice2.svg",
+        "digital_dice3.svg",
+        "digital_dice4.svg"
+      ]
+    },
+    {
+      "nbOfCells": 16,
+      "layout": [
+        [
+          8,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg",
+        "dice_3.svg",
+        "dice_4.svg",
+        "dice_5.svg",
+        "dice_6.svg",
+        "dice_7.svg",
+        "dice_0.svg",
+        "digital_dice0.svg",
+        "digital_dice1.svg",
+        "digital_dice2.svg",
+        "digital_dice3.svg",
+        "digital_dice4.svg",
+        "digital_dice5.svg"
+      ]
+    },
+    {
+      "nbOfCells": 16,
+      "layout": [
+        [
+          8,
+          2
+        ]
+      ],
+      "modelDisplayLayout": "sameSize",
+      "images": [
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg",
+        "dice_3.svg",
+        "dice_4.svg",
+        "dice_5.svg",
+        "dice_6.svg",
+        "dice_7.svg",
+        "dice_0.svg",
+        "digital_dice0.svg",
+        "digital_dice1.svg"
+      ]
+    }
+  ]
+}

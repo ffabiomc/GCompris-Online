@@ -1665,6 +1665,18 @@
       ]
     },
     {
+      "id": "mosaic",
+      "engine": "mosaic",
+      "evalData": true,
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/mosaic/resource",
+          "to": "activities/mosaic/resource"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,

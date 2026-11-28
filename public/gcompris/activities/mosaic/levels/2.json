@@ -1,0 +1,112 @@
+{
+  "objective": {
+    "en": "Up to 8 items, on a single line.",
+    "ar": "حتى 8 أشياء، على سطر واحد.",
+    "az": "Bir sətirdə 8 hissəyə qədər.",
+    "be": "Да 8 элементаў у адзін радок.",
+    "bg": "До 8 елемента на един ред.",
+    "br": "Betek 8 traoù, war un linenn hepken.",
+    "ca": "Fins a 8 elements en una sola línia.",
+    "ca@valencia": "Fins a 8 elements en una sola línia.",
+    "cs": "Až 8 věcí na jednom řádku.",
+    "de": "Bis zu 8 Gegenstände in einer Zeile.",
+    "el": "Ως 8 αντικείμενα σε μια σειρά.",
+    "eo": "Ĝis 8 eroj, sur unu linio.",
+    "es": "Hasta 8 elementos en una única línea.",
+    "et": "Kuni 8 üksust ühel real.",
+    "eu": "8 elementu arte, lerro bakarrean.",
+    "fi": "8 kohteeseen asti yhdellä rivillä.",
+    "fr": "Jusqu'à 8 éléments sur une seule ligne.",
+    "ga": "Suas go 8 mhír, ar líne amháin.",
+    "gl": "Ata 8 elementos nunha fila.",
+    "gu": "એક જ લીટી પર 8 વસ્તુઓ સુધી.",
+    "he": "עד 8 פריטים, על קו אחד.",
+    "hr": "Do 8 stavki, u jednom retku.",
+    "hu": "Max 8 tárgy egy sorban.",
+    "id": "Hingga 8 benda, pada satu baris.",
+    "it": "Fino a 8 elementi, su una singola linea.",
+    "ka": "8-მდე ელემენტი ერთ ხაზზე.",
+    "kn": "ಒಂದೇ ಸಾಲಿನಲ್ಲಿ, 8 ವಸ್ತುಗಳವರೆಗೆ.",
+    "lt": "Iki 8 daiktų, viena eilutė.",
+    "lv": "Līdz astoņiem vienumiem vienā līnijā.",
+    "mk": "До 8 ставки, на една линија.",
+    "ml": "ഒറ്റ വരിയിൽ, 8 ഇനങ്ങൾ വരെ.",
+    "nl": "Tot 8 items, op een enkele lijn.",
+    "nn": "Opptil 8 gjenstandar, på éi linje",
+    "pl": "Do 8 elementów, na pojedynczej linii.",
+    "pt": "São colocados até 8 itens numa única linha.",
+    "pt_BR": "Até 8 itens, em uma única linha.",
+    "ro": "Până la 8 articole, pe o singură linie.",
+    "ru": "До 8 предметов в одну линию.",
+    "sa": "८ वस्तूनि यावत्, एकस्मिन् पङ्क्तौ।",
+    "sk": "Do 8 položiek v jednom rade.",
+    "sl": "Do 8 elementov v eno vrstico.",
+    "sq": "Deri në 8 elemente, në një rresht të vetëm.",
+    "sv": "Upp till 8 föremål, på en enda rad.",
+    "sw": "Hadi vipengee 8, kwenye mstari mmoja.",
+    "ta": "ஒரு வரிசையில், 8 பொருட்கள் வரை.",
+    "tr": "Tek bir satırda 8 adede kadar öge.",
+    "uk": "До 8 об'єктів в одному рядку.",
+    "zh_TW": "最多 8 個項目，一行。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "nbOfCells": 6,
+      "layout": [
+        [
+          6,
+          1
+        ]
+      ],
+      "modelDisplayLayout": "smaller",
+      "images": [
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg"
+      ]
+    },
+    {
+      "nbOfCells": 7,
+      "layout": [
+        [
+          7,
+          1
+        ]
+      ],
+      "modelDisplayLayout": "smaller",
+      "images": [
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg"
+      ]
+    },
+    {
+      "nbOfCells": 8,
+      "layout": [
+        [
+          8,
+          1
+        ]
+      ],
+      "modelDisplayLayout": "smaller",
+      "images": [
+        "pencils_paper.svg",
+        "pencils.svg",
+        "orange.svg",
+        "dice_1.svg",
+        "dice_2.svg",
+        "dice_3.svg",
+        "dice_4.svg",
+        "dice_5.svg"
+      ]
+    }
+  ]
+}

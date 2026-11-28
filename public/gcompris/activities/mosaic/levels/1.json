@@ -1,0 +1,103 @@
+{
+  "objective": {
+    "en": "Up to 5 items, on a single line.",
+    "ar": "حتى 5 أشياء، على سطر واحد.",
+    "az": "Bir sətirdə 5 hissəyə qədər.",
+    "be": "Да 5 элементаў у адзін радок.",
+    "bg": "До 5 елемента на един ред.",
+    "br": "Betek 5 traoù, war un linenn hepken.",
+    "ca": "Fins a 5 elements en una sola línia.",
+    "ca@valencia": "Fins a 5 elements en una sola línia.",
+    "cs": "Až 5 věcí na jednom řádku.",
+    "de": "Bis zu 5 Gegenstände in einer Zeile.",
+    "el": "Ως 5 αντικείμενα σε μια σειρά.",
+    "eo": "Ĝis 5 eroj, sur unu linio.",
+    "es": "Hasta 5 elementos en una única línea.",
+    "et": "Kuni 5 üksust ühel real.",
+    "eu": "5 elementu arte, lerro bakarrean.",
+    "fi": "5 kohteeseen asti yhdellä rivillä.",
+    "fr": "Jusqu'à 5 éléments sur une seule ligne.",
+    "ga": "Suas go 5 mhír, ar líne amháin.",
+    "gl": "Ata 5 elementos nunha fila.",
+    "gu": "એક જ લીટી પર 5 વસ્તુઓ સુધી.",
+    "he": "עד 5 פריטים, על קו אחד.",
+    "hr": "Do 5 stavki, u jednom retku.",
+    "hu": "Max 5 tárgy egy sorban.",
+    "id": "Hingga 5 benda, pada satu baris.",
+    "it": "Fino a 5 elementi, su una singola linea.",
+    "ka": "5-მდე ელემენტი ერთ ხაზზე.",
+    "kn": "ಒಂದೇ ಸಾಲಿನಲ್ಲಿ, 5 ವಸ್ತುಗಳವರೆಗೆ.",
+    "lt": "Iki 5 daiktų, viena eilutė.",
+    "lv": "Līdz pieciem vienumiem vienā līnijā.",
+    "mk": "До 5 ставки, на една линија.",
+    "ml": "ഒറ്റ വരിയിൽ, 5 ഇനങ്ങൾ വരെ.",
+    "nl": "Tot 5 items, op een enkele lijn.",
+    "nn": "Opptil 5 gjenstandar, på éi linje",
+    "pl": "Do 5 elementów, na pojedynczej linii.",
+    "pt": "São colocados até 5 itens numa única linha.",
+    "pt_BR": "Até 5 itens, em uma única linha.",
+    "ro": "Până la 5 articole, pe o singură linie.",
+    "ru": "До 5 предметов в одну линию.",
+    "sa": "५ वस्तूनि यावत्, एकस्मिन् पङ्क्तौ।",
+    "sk": "Do 5 položiek v jednom rade.",
+    "sl": "Do 5 elementov v eno vrstico.",
+    "sq": "Deri në 5 elemente, në një rresht të vetëm.",
+    "sv": "Upp till 5 föremål, på en enda rad.",
+    "sw": "Hadi vipengee 5, kwenye mstari mmoja.",
+    "ta": "ஒரு வரிசையில், 5 பொருட்கள் வரை.",
+    "tr": "Tek bir satırda 5 adede kadar öge.",
+    "uk": "До 5 об'єктів в одному рядку.",
+    "zh_TW": "最多 5 個項目，一行。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "nbOfCells": 3,
+      "layout": [
+        [
+          3,
+          1
+        ]
+      ],
+      "modelDisplayLayout": "smaller",
+      "images": [
+        "oil_paint.svg",
+        "tux.svg",
+        "pencil.svg"
+      ]
+    },
+    {
+      "nbOfCells": 4,
+      "layout": [
+        [
+          4,
+          1
+        ]
+      ],
+      "modelDisplayLayout": "smaller",
+      "images": [
+        "tux.svg",
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg"
+      ]
+    },
+    {
+      "nbOfCells": 5,
+      "layout": [
+        [
+          5,
+          1
+        ]
+      ],
+      "modelDisplayLayout": "smaller",
+      "images": [
+        "pencil.svg",
+        "banana.svg",
+        "mushroom.svg",
+        "pencils_paper.svg",
+        "pencils.svg"
+      ]
+    }
+  ]
+}
