@@ -65,6 +65,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `missing-letter`: escolher a letra que falta na palavra sob a imagem (palavras do lang, uma lição por nível, mais letras de distração a cada nível) | ✅ 6 níveis |
 | `letter-in-word`: o avião traz uma letra; selecionar todas as palavras ilustradas que a contêm (as 10 letras mais frequentes da lição). Configurações: todas as palavras ou só 5, e letras maiúsculas, minúsculas ou misturadas | ✅ 6 níveis |
 | `lightsoff`: apagar todas as luzes do prédio — cada janela troca ela e as vizinhas; o céu escurece e o sol desce com as luzes acesas; o Tux mostra a solução. Grades de 5×5 a 9×9 | ✅ 99 níveis |
+| `superbrain`: senha (mastermind) com cores ou formas, de 3 peças/5 cores a 5 peças/7 cores com repetição; pinos pretos (lugar certo) e brancos (lugar errado), com ajuda por peça nos 4 primeiros níveis | ✅ 8 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -178,6 +179,7 @@ src/
     missing_letter/       port de missing-letter/
     letter_in_word/       port de letter-in-word/
     lightsoff/            port de lightsoff/
+    superbrain/           port de superbrain/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

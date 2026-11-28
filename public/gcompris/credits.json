@@ -12603,6 +12603,69 @@
     ]
   },
   {
+    "file": "activities/graph-coloring/resource/shapes/circle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/cross.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/diamond.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/heart.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/hexagon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/ring.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/star.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/star_simple.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graph-coloring/resource/shapes/triangle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/guesscount/resource/backgroundW01.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -19241,6 +19304,13 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/superbrain/superbrain.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Bruno Coudoin"
     ]
   },
   {

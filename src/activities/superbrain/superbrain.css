@@ -1,0 +1,236 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.superbrain {
+  --piece: min(max(44px, calc(var(--unit) * 7)), calc((100vw - 110px) / (var(--pieces, 5) + 2)));
+  position: relative;
+  display: flex;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #8fd3f4;
+}
+
+.sb-legend {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: calc(var(--unit) * 0.6);
+  flex: none;
+}
+
+.sb-legend .sb-piece {
+  width: max(26px, calc(var(--unit) * 4.5));
+  height: max(26px, calc(var(--unit) * 4.5));
+}
+
+.sb-board {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: calc(var(--unit) * 1);
+  border-radius: calc(var(--unit) * 1);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.sb-history {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: calc(var(--unit) * 0.5);
+  padding-bottom: calc(var(--unit) * 0.5);
+}
+
+.sb-history > :first-child {
+  margin-top: auto;
+}
+
+.sb-row,
+.sb-current-row {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+}
+
+.sb-pieces,
+.sb-current {
+  display: flex;
+  gap: calc(var(--unit) * 0.5);
+}
+
+.sb-cell {
+  display: grid;
+  place-items: center;
+  width: var(--piece);
+  height: var(--piece);
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+/* Well placed: black frame; misplaced: white frame (with help levels). */
+.sb-cell.s2 {
+  background: #000;
+  border-color: #fff;
+  cursor: help;
+}
+
+.sb-cell.s1 {
+  background: #fff;
+  border-color: #000;
+  cursor: help;
+}
+
+.sb-piece {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 86%;
+  height: 86%;
+  border: 1px solid #373737;
+  border-radius: 4px;
+}
+
+.sb-piece img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.sb-piece:has(img) {
+  border: 0;
+}
+
+.sb-piece.acked::after {
+  content: "✔";
+  position: absolute;
+  color: #fff;
+  font-size: calc(var(--piece) * 0.4);
+  text-shadow: 0 0 3px #000;
+}
+
+.sb-slot {
+  cursor: pointer;
+}
+
+.sb-slot:hover .sb-piece,
+.sb-slot.cursor .sb-piece {
+  scale: 1.1;
+  box-shadow: 0 0 0 3px #ffd54a;
+}
+
+.sb-pegs {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: calc(var(--pieces, 5) * 13px);
+}
+
+.sb-peg-row {
+  display: flex;
+  gap: 3px;
+  min-height: 10px;
+}
+
+.peg {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.peg.correct {
+  background: #000;
+  border: 1px solid #fff;
+}
+
+.peg.misplaced {
+  background: #fff;
+  border: 1px solid #000;
+}
+
+.sb-current-row {
+  padding-top: calc(var(--unit) * 0.8);
+  border-top: 2px solid rgba(0, 0, 0, 0.3);
+}
+
+.sb-ok {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.sb-ok img {
+  width: max(44px, calc(var(--unit) * 7.5));
+}
+
+.sb-ok:disabled {
+  opacity: 0.5;
+}
+
+.superbrain > .score {
+  align-self: flex-end;
+}
+
+.sb-chooser {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: calc(var(--piece) * 5.5);
+  gap: 4px;
+  padding: 6px;
+  border-radius: 6px;
+  background: darkgray;
+}
+
+.sb-chooser[hidden],
+.sb-tooltip[hidden] {
+  display: none;
+}
+
+.sb-choice {
+  display: grid;
+  place-items: center;
+  width: var(--piece);
+  height: var(--piece);
+  padding: 0;
+  border: 2px solid transparent;
+  background: none;
+  cursor: pointer;
+}
+
+.sb-choice.selected {
+  border-color: #373737;
+}
+
+.sb-tooltip {
+  position: absolute;
+  z-index: 5;
+  margin: 0;
+  padding: 0.3em 0.6em;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #373737;
+  font-weight: 600;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .superbrain {
+    flex-direction: column;
+  }
+
+  .sb-legend {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .superbrain > .score {
+    position: absolute;
+    top: calc(var(--unit) * 1.2);
+    right: calc(var(--unit) * 1.2);
+  }
+}

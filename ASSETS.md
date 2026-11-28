@@ -3010,6 +3010,15 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/grammar_classes/resource/grammar_classes-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
 | `activities/grammar_classes/resource/grammar_classes-ml.json` | CC-BY-SA-4.0 | 2024 Divakaran Payyan Kandanchirakkal; 2024 Aiswarya Kaitheri Kandoth |
 | `activities/grammar_classes/resource/grammar_classes-ro.json` | CC-BY-SA-4.0 | 2024 Horia Pelle |
+| `activities/graph-coloring/resource/shapes/circle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/cross.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/diamond.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/heart.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/hexagon.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/ring.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/star.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/star_simple.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graph-coloring/resource/shapes/triangle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guessnumber/guessnumber.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
@@ -4736,6 +4745,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/sudoku/resource/star.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/triangle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/sudoku.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/superbrain/superbrain.svg` | CC-BY-SA-4.0 | 2015 Bruno Coudoin |
 | `activities/tangram/resource/m-tangram/p0.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/resource/m-tangram/p1.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/resource/m-tangram/p2.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |

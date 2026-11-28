@@ -1638,6 +1638,17 @@
       ]
     },
     {
+      "id": "superbrain",
+      "engine": "superbrain",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/graph-coloring/resource/shapes",
+          "to": "activities/graph-coloring/resource/shapes"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2456,6 +2467,22 @@
     "lwLower": {
       "ctx": "ActivityConfig",
       "msgid": "Lower Case"
+    },
+    "sbColors": {
+      "ctx": "ActivityConfig",
+      "msgid": "Colors"
+    },
+    "sbShapes": {
+      "ctx": "ActivityConfig",
+      "msgid": "Shapes"
+    },
+    "sbCorrect": {
+      "ctx": "Superbrain",
+      "msgid": "This item is well placed."
+    },
+    "sbMisplaced": {
+      "ctx": "Superbrain",
+      "msgid": "This item is misplaced."
     }
   },
   "voices": [
