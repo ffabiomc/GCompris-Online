@@ -52,6 +52,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `graduated_line_read`, `graduated_line_use`: ler o número de um traço da reta numérica (inteiros e decimais) e levar a seta até o número pedido | ✅ 2 atividades, 10 níveis cada |
 | `calendar`: encontrar dias, dias da semana, meses e datas num calendário (nomes de meses e dias no idioma do navegador) | ✅ 7 níveis |
 | `family`, `family_find_relative`: árvore genealógica — dizer o parentesco entre "Eu" e "?", ou escolher o par de pessoas com o parentesco pedido | ✅ 2 atividades, 18 árvores |
+| `grammar_analysis`, `grammar_classes`: classes gramaticais com os símbolos Montessori — escolher a classe e marcar as palavras. Frases nos 13 idiomas do original; em português (não existe no original) usa as frases em inglês | ✅ 2 atividades |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -145,6 +146,7 @@ src/
     graduated_line/       port de graduated_line_read/ (usada por graduated_line_read e graduated_line_use)
     calendar/             port de calendar/
     family/               port de family/ (usada por family e family_find_relative)
+    grammar/              port de grammar_analysis/ (usada por grammar_analysis e grammar_classes)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

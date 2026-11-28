@@ -2888,6 +2888,58 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/graduated_line_read/graduated_line_read.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/graduated_line_read/resource/arrow.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/graduated_line_use/graduated_line_use.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/grammar_analysis/grammar_analysis.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/grammar_analysis-ar.json` | CC-BY-SA-4.0 | 2024 Taha Zerrouki |
+| `activities/grammar_analysis/resource/grammar_analysis-br.json` | CC-BY-SA-4.0 | 2024 Envel Kervoas |
+| `activities/grammar_analysis/resource/grammar_analysis-ca.json` | CC-BY-SA-4.0 | 2024 Josep M. Ferrer |
+| `activities/grammar_analysis/resource/grammar_analysis-cs.json` | CC-BY-SA-4.0 | 2024 Jan Papež |
+| `activities/grammar_analysis/resource/grammar_analysis-el.json` | CC-BY-SA-4.0 | 2024 Yannis Kaskamanidis |
+| `activities/grammar_analysis/resource/grammar_analysis-en.json` | CC-BY-SA-4.0 | 2023 Emmanuel Charruau |
+| `activities/grammar_analysis/resource/grammar_analysis-fr.json` | CC-BY-SA-4.0 | 2024 Emmanuel Charruau |
+| `activities/grammar_analysis/resource/grammar_analysis-hr.json` | CC-BY-SA-4.0 | 2023 Igor Dobrača |
+| `activities/grammar_analysis/resource/grammar_analysis-hu.json` | CC-BY-SA-4.0 | 2024 István Lipták |
+| `activities/grammar_analysis/resource/grammar_analysis-lt.json` | CC-BY-SA-4.0 | 2024 Rolandas Jakštys; 2024 Bernardas Liukaitis |
+| `activities/grammar_analysis/resource/grammar_analysis-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
+| `activities/grammar_analysis/resource/grammar_analysis-ml.json` | CC-BY-SA-4.0 | 2024 Divakaran Payyan Kandanchirakkal; 2024 Aiswarya Kaitheri Kandoth |
+| `activities/grammar_analysis/resource/grammar_analysis-ro.json` | CC-BY-SA-4.0 | 2024 Horia Pelle |
+| `activities/grammar_analysis/resource/svg/1.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/10.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/11.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/12.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/13.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/14.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/15.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/16.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/17.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/18.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/19.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/2.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/20.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/21.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/22.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/23.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/24.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/3.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/4.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/5.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/6.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/7.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/8.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_analysis/resource/svg/9.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_classes/grammar_classes.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/grammar_classes/resource/grammar_classes-ar.json` | CC-BY-SA-4.0 | 2024 Taha Zerrouki; 2024 Zayed Al-Saidi |
+| `activities/grammar_classes/resource/grammar_classes-br.json` | CC-BY-SA-4.0 | 2024 Envel Kervoas |
+| `activities/grammar_classes/resource/grammar_classes-ca.json` | CC-BY-SA-4.0 | 2024 Josep M. Ferrer |
+| `activities/grammar_classes/resource/grammar_classes-cs.json` | CC-BY-SA-4.0 | 2024 Jan Papež |
+| `activities/grammar_classes/resource/grammar_classes-el.json` | CC-BY-SA-4.0 | 2024 Yannis Kaskamanidis |
+| `activities/grammar_classes/resource/grammar_classes-en.json` | CC-BY-SA-4.0 | 2023 Emmanuel Charruau |
+| `activities/grammar_classes/resource/grammar_classes-fr.json` | CC-BY-SA-4.0 | 2024 Emmanuel Charruau |
+| `activities/grammar_classes/resource/grammar_classes-hr.json` | CC-BY-SA-4.0 | 2023 Igor Dobrača |
+| `activities/grammar_classes/resource/grammar_classes-hu.json` | CC-BY-SA-4.0 | 2024 István Lipták |
+| `activities/grammar_classes/resource/grammar_classes-lt.json` | CC-BY-SA-4.0 | 2024 Rolandas Jakštys; 2024 Bernardas Liukaitis |
+| `activities/grammar_classes/resource/grammar_classes-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
+| `activities/grammar_classes/resource/grammar_classes-ml.json` | CC-BY-SA-4.0 | 2024 Divakaran Payyan Kandanchirakkal; 2024 Aiswarya Kaitheri Kandoth |
+| `activities/grammar_classes/resource/grammar_classes-ro.json` | CC-BY-SA-4.0 | 2024 Horia Pelle |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/hanoi/hanoi.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet; 2017 Harpreet S |
@@ -4324,6 +4376,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bonus/smiley_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/tux_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/tux_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/cancel.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/fonts/Andika-R.ttf` | OFL-1.1 | 2006 SIL NRSI team |
 | `core/resource/player_1.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/player_2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

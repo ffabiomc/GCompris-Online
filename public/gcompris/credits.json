@@ -11712,6 +11712,375 @@
     ]
   },
   {
+    "file": "activities/grammar_analysis/grammar_analysis.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-ar.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Taha Zerrouki"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-br.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Envel Kervoas"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-ca.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Josep M. Ferrer"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-cs.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Jan Papež"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-el.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Yannis Kaskamanidis"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-en.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Emmanuel Charruau"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-fr.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Emmanuel Charruau"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-hr.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Igor Dobrača"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-hu.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 István Lipták"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-lt.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Rolandas Jakštys",
+      "2024 Bernardas Liukaitis"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-lv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Toms Trasūns"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-ml.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Divakaran Payyan Kandanchirakkal",
+      "2024 Aiswarya Kaitheri Kandoth"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/grammar_analysis-ro.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Horia Pelle"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/10.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/11.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/12.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/13.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/14.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/15.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/16.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/17.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/18.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/19.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/20.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/21.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/22.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/23.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/24.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/7.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/8.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_analysis/resource/svg/9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/grammar_classes.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-ar.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Taha Zerrouki",
+      "2024 Zayed Al-Saidi"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-br.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Envel Kervoas"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-ca.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Josep M. Ferrer"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-cs.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Jan Papež"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-el.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Yannis Kaskamanidis"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-en.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Emmanuel Charruau"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-fr.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Emmanuel Charruau"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-hr.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Igor Dobrača"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-hu.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 István Lipták"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-lt.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Rolandas Jakštys",
+      "2024 Bernardas Liukaitis"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-lv.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2024 Toms Trasūns"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-ml.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Divakaran Payyan Kandanchirakkal",
+      "2024 Aiswarya Kaitheri Kandoth"
+    ]
+  },
+  {
+    "file": "activities/grammar_classes/resource/grammar_classes-ro.json",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Horia Pelle"
+    ]
+  },
+  {
     "file": "activities/guesscount/resource/backgroundW01.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -16870,6 +17239,13 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/cancel.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
     ]
   },
   {

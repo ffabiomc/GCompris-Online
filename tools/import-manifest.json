@@ -1334,6 +1334,36 @@
         "file": "src/activities/family/FamilyDataset.qml",
         "property": "levelElements"
       }
+    },
+    {
+      "id": "grammar_analysis",
+      "engine": "grammar",
+      "options": {
+        "mode": "_analysis"
+      },
+      "assets": [
+        {
+          "from": "src/activities/grammar_analysis/resource",
+          "to": "activities/grammar_analysis/resource"
+        },
+        {
+          "from": "src/activities/grammar_analysis/resource/svg",
+          "to": "activities/grammar_analysis/resource/svg"
+        }
+      ]
+    },
+    {
+      "id": "grammar_classes",
+      "engine": "grammar",
+      "options": {
+        "mode": "_classes"
+      },
+      "assets": [
+        {
+          "from": "src/activities/grammar_classes/resource",
+          "to": "activities/grammar_classes/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -1380,7 +1410,8 @@
     "src/core/resource/bar_hint.svg",
     "src/core/resource/bar_reload.svg",
     "src/core/resource/arrow_left.svg",
-    "src/core/resource/arrow_right.svg"
+    "src/core/resource/arrow_right.svg",
+    "src/core/resource/cancel.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -1842,6 +1873,10 @@
     "faSelectPair": {
       "ctx": "Family",
       "msgid": "Select one of the pairs corresponding to: %1"
+    },
+    "grEmpty": {
+      "ctx": "grammar_analysis",
+      "msgid": "Empty"
     }
   },
   "voices": [

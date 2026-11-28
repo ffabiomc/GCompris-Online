@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   grammar      ← grammar_analysis, grammar_classes
 //   family       ← family, family_find_relative
 //   calendar     ← calendar
 //   graduated_line ← graduated_line_read, graduated_line_use
@@ -54,6 +55,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  grammar: () => import("./grammar/view").then((m) => m.grammarEngine),
   family: () => import("./family/view").then((m) => m.familyEngine),
   calendar: () => import("./calendar/view").then((m) => m.calendarEngine),
   graduated_line: () => import("./graduated_line/view").then((m) => m.graduatedLineEngine),
