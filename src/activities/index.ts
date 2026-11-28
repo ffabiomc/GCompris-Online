@@ -34,6 +34,7 @@
 //   guesscount   ← guesscount
 //   categorization ← categorization
 //   guess24      ← guess24
+//   calcudoku    ← calcudoku
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -90,6 +91,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  calcudoku: () => import("./calcudoku/view").then((m) => m.calcudokuEngine),
   guess24: () => import("./guess24/view").then((m) => m.guess24Engine),
   categorization: () => import("./categorization/view").then((m) => m.categorizationEngine),
   guesscount: () => import("./guesscount/view").then((m) => m.guesscountEngine),

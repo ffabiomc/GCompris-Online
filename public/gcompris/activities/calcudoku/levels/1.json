@@ -1,0 +1,70 @@
+{
+  "objective": {
+    "en": "Small grids with + operator.",
+    "ar": "شَبَكَات صَغِيرَة مع عملية +.",
+    "az": "Kiçik torlar \"+\" əməli ilə.",
+    "be": "Малыя табліцы з аперацыяй +.",
+    "bg": "Малки мрежи с оператор +.",
+    "br": "Kaelioù bihan gant an arouez jediñ +.",
+    "ca": "Quadrícules petites amb l'operador +.",
+    "ca@valencia": "Quadrícules xicotetes amb l'operador +.",
+    "cs": "Malé mřížky s operátorem +.",
+    "el": "Μικρά πλέγματα με προσθέσεις.",
+    "eo": "Malgrandaj kradoj kun operatoro +.",
+    "es": "Cuadrículas pequeñas con el operador +.",
+    "eu": "Sareta txikiak + eragilearekin.",
+    "fi": "Pienet ruudukot plus-operaattorilla.",
+    "fr": "Grilles de petite taille avec +.",
+    "gl": "Grades pequenas co operador +.",
+    "gu": "સરવાળાવાળી નાની ગ્રીડ.",
+    "he": "רשתות קטנות עם סימן +.",
+    "hr": "Mala mreža s operatorom +.",
+    "hu": "Kis négyzetek + művelettel.",
+    "id": "Kisi kecil dengan operasi +.",
+    "it": "Griglie piccole con l'operatore +.",
+    "ka": "პატარა ბადეები ოპერატორით +.",
+    "lt": "Maža lentelė (3×3) su sudėtimi (+).",
+    "lv": "Mazi režģi ar + operatoru.",
+    "ml": "+ ക്രിയയുള്ള ചെറിയ ഗ്രിഡുകൾ.",
+    "nl": "Kleine rasters met + operator.",
+    "nn": "Små rutenett og +-operator",
+    "pl": "Małe siatki ze znakami +.",
+    "pt": "Grelhas pequenas com o operador '+'.",
+    "pt_BR": "Pequenas grades com operador +.",
+    "ro": "Grile mici cu operatorul + .",
+    "ru": "Маленькие сетки со знаком «+».",
+    "sa": "+ संचालकेन सह लघुजालम्।",
+    "sk": "Malé mriežky s operátorom +.",
+    "sl": "Drobne mreže z operatorjem +.",
+    "sq": "Rrjeta të vogla me veprimin +.",
+    "sv": "Små rutnät med + operator.",
+    "sw": "Gridi ndogo zilizo na + opereta.",
+    "tr": "+ işleciyle küçük ızgaralar.",
+    "uk": "Малі таблиці з оператором «+»."
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "random": true,
+      "length": 20,
+      "symbols": [
+        {
+          "imgName": "1.svg",
+          "text": "1"
+        },
+        {
+          "imgName": "2.svg",
+          "text": "2"
+        },
+        {
+          "imgName": "3.svg",
+          "text": "3"
+        }
+      ],
+      "size": 3,
+      "operators": [
+        "+"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "objective": {
+    "en": "Small grids with +, − and × operators.",
+    "ar": "شَبَكَات صَغِيرَة مع عمليات + و − و ×.",
+    "az": "Kiçik torlar \"+\", \"-\" və × əməlləri ilə.",
+    "be": "Малыя табліцы з аперацыямі +, − і ×.",
+    "bg": "Малки решетки с оператори +, - и ×.",
+    "br": "Kaelioù bihan gant an arouezioù jediñ +, - ha x.",
+    "ca": "Quadrícules petites amb els operadors +, − i ×.",
+    "ca@valencia": "Quadrícules xicotetes amb els operadors +, − i ×.",
+    "cs": "Malé mřížky s operátory +, - a ×.",
+    "el": "Μικρά πλέγματα με προσθέσεις, αφαιρέσεις και πολλαπλασιασμούς.",
+    "eo": "Malgrandaj kradoj kun operatoroj +, − kaj ×.",
+    "es": "Cuadrículas pequeñas con los operadores +, - y ×.",
+    "eu": "Sareta txikiak +, - eta × eragileekin.",
+    "fi": "Pienet ruudukot plus-, miinus- ja kertaa-operaattoreilla.",
+    "fr": "Grilles de petite taille avec +, − et ×.",
+    "gl": "Grades pequenas cos operadores +, - e ×.",
+    "gu": "સરવાળા, બાદબાકી અને ગુણાકારવાળી નાની ગ્રીડ.",
+    "he": "רשתות קטנות עם הסימנים +, - ו־×.",
+    "hr": "Mala mreža s operatorima +, − i ×.",
+    "hu": "Kis rácsok + és x műveletekkel.",
+    "id": "Kisi kecil dengan operasi +, − dan ×.",
+    "it": "Griglie piccole con operatori +, − e ×.",
+    "ka": "პატარა ბადეები ოპერატორებით +, - და ×.",
+    "lt": "Maža lentelė (3×3) su sudėtimi (+), atimtimi (-) ir daugyba (×).",
+    "lv": "Mazi režģi ar +, − un × operatoru.",
+    "ml": "+, -, × ക്രിയകളുള്ള ചെറിയ ഗ്രിഡുകൾ.",
+    "nl": "Kleine rasters met +, - en * operators.",
+    "nn": "Små rutenett og +-, −- og ×-operatorar",
+    "pl": "Małe siatki ze znakami +, - oraz ×.",
+    "pt": "Grelhas pequenas com os operadores '+', '-' e 'x'.",
+    "pt_BR": "Grades pequenas com operadores +, − e ×,.",
+    "ro": "Grile mici cu operatorii + , − și × .",
+    "ru": "Маленькие сетки со знаками «+», «-» и «×».",
+    "sa": "+, − तथा × ऑपरेटर् युक्ताः लघुजालाः ।",
+    "sk": "Malé mriežky s operátormi +, - a ×.",
+    "sl": "Drobne mreže z operatorji +, - in ×.",
+    "sq": "Rrjeta të vogla me veprimet +, − dhe ×.",
+    "sv": "Små rutnät med +, - och x operatorer.",
+    "sw": "Gridi ndogo zenye waendeshaji +, − na ×.",
+    "tr": "+, − ve × işleçleriyle küçük ızgaralar.",
+    "uk": "Малі таблиці з операторами «+», «−» та «×»."
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "random": true,
+      "length": 20,
+      "symbols": [
+        {
+          "imgName": "1.svg",
+          "text": "1"
+        },
+        {
+          "imgName": "2.svg",
+          "text": "2"
+        },
+        {
+          "imgName": "3.svg",
+          "text": "3"
+        }
+      ],
+      "size": 3,
+      "operators": [
+        "+",
+        "-",
+        "*"
+      ]
+    }
+  ]
+}

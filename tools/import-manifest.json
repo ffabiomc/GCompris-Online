@@ -1765,6 +1765,12 @@
       ]
     },
     {
+      "id": "calcudoku",
+      "engine": "calcudoku",
+      "evalData": true,
+      "options": {}
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,

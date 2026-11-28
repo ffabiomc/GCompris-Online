@@ -1,0 +1,76 @@
+{
+  "objective": {
+    "en": "Medium grids with +, − and × operators.",
+    "ar": "شَبَكَات مُتوسّطة مع عمليات + و − و ×.",
+    "az": "Orta ölçülü torlar \"+\", \"-\" və × əməlləri ilə.",
+    "be": "Сярэднія табліцы з аперацыямі +, − і ×.",
+    "bg": "Средни решетки с оператори +, - и ×.",
+    "br": "Kaelioù krenn gant an arouezioù jediñ +, -, ha x.",
+    "ca": "Quadrícules mitjanes amb els operadors +, − i ×.",
+    "ca@valencia": "Quadrícules mitjanes amb els operadors +, − i ×.",
+    "cs": "Střední mřížky s operátory +, - a ×.",
+    "el": "Μεσαία πλέγματα με προσθέσεις, αφαιρέσεις και πολλαπλασιασμούς.",
+    "eo": "Mezaj kradoj kun operatoroj +, − kaj ×.",
+    "es": "Cuadrículas medianas con los operadores +, - y ×.",
+    "eu": "Sareta ertainak +, - eta × eragileekin.",
+    "fi": "Keskikokoiset ruudukot plus-, miinus- ja kertaa-operaattoreilla.",
+    "fr": "Grilles de taille moyenne avec +, − et ×.",
+    "gl": "Grades medianas cos operadores +, - e ×.",
+    "gu": "સરવાળા, બાદબાકી અને ગુણાકારવાળી મધ્યમ ગ્રીડ.",
+    "he": "רשתות בינוניות עם הסימנים +, - ו־×.",
+    "hr": "Srednja mreža s operatorima +, − i ×.",
+    "hu": "Közepes rácsok + és - műveletekkel.",
+    "id": "Kisi sedang dengan operasi +, − dan ×.",
+    "it": "Griglie medie con operatori +, - e *.",
+    "ka": "საშუალო ბადეები ოპერატორებით +, - და ×.",
+    "lt": "Vidutinė lentelė (4×4) su sudėtimi (+), atimtimi (-) ir daugyba (×).",
+    "lv": "Vidēji režģi ar +, − un × operatoru.",
+    "ml": "+, -, × ക്രിയകളുള്ള ഇടത്തരം ഗ്രിഡുകൾ.",
+    "nl": "Middel rasters met +, - en × operators.",
+    "nn": "Mellomstore rutenett og +-, −- og ×-operatorar",
+    "pl": "Średnie siatki ze znakami +, - oraz ×.",
+    "pt": "Grelhas médias com os operadores '+', '-' e 'x'.",
+    "pt_BR": "Grades médias com operadores +, − e  ×.",
+    "ro": "Grile medii cu operatorii + , − și × .",
+    "ru": "Средние сетки со знаками «+», «-» и «×».",
+    "sa": "+, − तथा × संचालकैः सह मध्यमजालम् ।",
+    "sk": "Stredne veľké mriežky s operátormi +, - a ×.",
+    "sl": "Srednje mreže z operatorji +, - in ×.",
+    "sq": "Rrjeta mesatare me veprimet +, − dhe ×.",
+    "sv": "Medelstora rutnät med +, - och x operatorer.",
+    "sw": "Gridi za wastani zenye waendeshaji +, − na ×.",
+    "tr": "+, − ve × işleçleriyle orta boy ızgaralar.",
+    "uk": "Середні таблиці з операторами «+», «−» та «×»."
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "random": true,
+      "length": 20,
+      "symbols": [
+        {
+          "imgName": "1.svg",
+          "text": "1"
+        },
+        {
+          "imgName": "2.svg",
+          "text": "2"
+        },
+        {
+          "imgName": "3.svg",
+          "text": "3"
+        },
+        {
+          "imgName": "4.svg",
+          "text": "4"
+        }
+      ],
+      "size": 4,
+      "operators": [
+        "+",
+        "-",
+        "*"
+      ]
+    }
+  ]
+}

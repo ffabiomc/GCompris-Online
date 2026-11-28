@@ -1,0 +1,133 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.calcudoku {
+  display: flex;
+  gap: calc(var(--unit) * 2);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #f4f0e0;
+}
+
+.cd-area {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.cd-grid {
+  --cell: calc(min(100cqw, 100cqh) / var(--n));
+  display: grid;
+  grid-template-columns: repeat(var(--n), var(--cell));
+  grid-auto-rows: var(--cell);
+  background: #fff;
+}
+
+.cd-cell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: calc(var(--cell) * 0.2) calc(var(--cell) * 0.12) calc(var(--cell) * 0.08);
+  border: 1px solid #bbb;
+  background: #d6f2fc;
+  cursor: pointer;
+  transition: background 200ms;
+}
+
+.cd-cell.wall-top {
+  border-top: 3px solid #373737;
+}
+
+.cd-cell.wall-bottom {
+  border-bottom: 3px solid #373737;
+}
+
+.cd-cell.wall-left {
+  border-left: 3px solid #373737;
+}
+
+.cd-cell.wall-right {
+  border-right: 3px solid #373737;
+}
+
+.cd-cell:hover,
+.cd-cell.cursor {
+  background: #78b4eb;
+}
+
+.cd-cell.error {
+  background: #eb7878;
+}
+
+.cd-cell:disabled {
+  cursor: default;
+}
+
+.cd-label {
+  position: absolute;
+  top: 2px;
+  left: 4px;
+  color: #373737;
+  font-size: max(11px, calc(var(--cell) * 0.17));
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.cd-value {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cd-value[hidden] {
+  display: none;
+}
+
+.cd-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.cd-list {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 0.6);
+}
+
+.cd-symbol {
+  width: max(48px, calc(var(--unit) * 8));
+  height: max(48px, calc(var(--unit) * 8));
+  padding: 4px;
+  border: 3px solid transparent;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.cd-symbol img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cd-symbol.selected {
+  border-color: #2a6f97;
+  background: #fff;
+  scale: 1.08;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .calcudoku {
+    flex-direction: column;
+  }
+
+  .cd-side,
+  .cd-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

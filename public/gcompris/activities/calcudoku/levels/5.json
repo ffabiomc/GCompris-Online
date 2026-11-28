@@ -1,0 +1,81 @@
+{
+  "objective": {
+    "en": "Large grids with +, −, × and ∕ operators.",
+    "ar": "شَبَكَات كبيرة مع عمليات + و − و × و /.",
+    "az": "Geniş torlar. \"+\", \"-\" və \"/\" əməlləri ilə.",
+    "be": "Вялікія табліцы з аперацыямі +, −, × and ∕.",
+    "bg": "Големи решетки с оператори +, -, × и ∕.",
+    "br": "Kaelioù bras gant an arouezioù jediñ +, -, x ha /.",
+    "ca": "Quadrícules grans amb els operadors +, −, × i ∕.",
+    "ca@valencia": "Quadrícules grans amb els operadors +, −, × i ∕.",
+    "cs": "Velké mřížky s operátory +, -, × a /.",
+    "el": "Μεγάλα πλέγματα με τις τέσσερις πράξεις.",
+    "eo": "Grandaj kradoj kun operatoroj +, − kaj ×.",
+    "es": "Cuadrículas grandes con los operadores +, -, × y /.",
+    "eu": "Sareta handiak +, -, × eta ∕ eragileekin.",
+    "fi": "Suuret ruudukot plus-, miinus-, kertaa- ja jaettuna-operaattoreilla.",
+    "fr": "Grilles de grande taille avec +, −, × et ∕.",
+    "gl": "Grades grandes cos operadores +, -, × e /.",
+    "gu": "સરવાળા, બાદબાકી, ગુણાકાર અને ભાગાકારવાળી મોટી ગ્રીડ.",
+    "he": "רשתות גדולות עם הסימנים +, -, × ו־/.",
+    "hr": "Velika mreža s operatorima +, −, × i /.",
+    "hu": "Nagy rácsok +,- , x és / műveletekkel.",
+    "id": "Kisi besar dengan operasi +, −, × dan ∕.",
+    "it": "Griglie grandi con operatori +, - , * e ∕.",
+    "ka": "საშუალო ბადეები ოპერატორებით +, -, × და /.",
+    "lt": "Didelė lentelė (5×5) su sudėtimi (+), atimtimi (-), daugyba (×) ir dalyba (/).",
+    "lv": "Lieli režģi ar +, −, × un ÷ operatoru.",
+    "ml": "+, -, ×, / ക്രിയകളുള്ള വലിയ ഗ്രിഡുകൾ.",
+    "nl": "Grote rasters met +, - en × operator.",
+    "nn": "Store rutenett og +-, −-, ×- og ∕-operatorar",
+    "pl": "Duże siatki ze znakami +, -, × oraz /.",
+    "pt": "Grelhas grandes com os operadores '+', '-', 'x' e '/'.",
+    "pt_BR": "Grades grandes com operadores +, −, × e /.",
+    "ro": "Grile mari cu operatorii + , − , × și ÷ .",
+    "ru": "Большие сетки со знаками «+», «-», «×» и «∕».",
+    "sa": "+, −, × तथा ∕ ऑपरेटर् सहित बृहत् जालम् ।",
+    "sk": "Veľké mriežky s operátormi +, - × a /.",
+    "sl": "Velike mreže z operatorji +, -, × in /.",
+    "sq": "Rrjeta të mëdha me veprimet +, − dhe ×.",
+    "sv": "Stora rutnät med +, - och x operatorer.",
+    "sw": "Gridi kubwa zenye waendeshaji +, −, × na ∕.",
+    "tr": "+, −, × ve ∕ işleçleriyle büyük ızgaralar.",
+    "uk": "Великі таблиці з операторами «+», «−», «×» та «∕»."
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "random": true,
+      "length": 20,
+      "symbols": [
+        {
+          "imgName": "1.svg",
+          "text": "1"
+        },
+        {
+          "imgName": "2.svg",
+          "text": "2"
+        },
+        {
+          "imgName": "3.svg",
+          "text": "3"
+        },
+        {
+          "imgName": "4.svg",
+          "text": "4"
+        },
+        {
+          "imgName": "5.svg",
+          "text": "5"
+        }
+      ],
+      "size": 5,
+      "operators": [
+        "+",
+        "-",
+        "*",
+        ":"
+      ]
+    }
+  ]
+}
