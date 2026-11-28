@@ -1,0 +1,37 @@
+{
+  "objective": {
+    "en": "Guess a number between 1 and 100.",
+    "ar": "خمّن عددًا بين  1 و 100.",
+    "bg": "Отгатни число между 1 и 100.",
+    "ca": "Endevina un nombre entre 1 i 100.",
+    "ca@valencia": "Endevina un nombre entre 1 i 100.",
+    "cs": "Uhodni číslo mezi 1 a 100.",
+    "de": "Errate eine Zahl zwischen 1 und 100.",
+    "es": "Adivina un número entre 1 y 100.",
+    "he": "לנחש מספר בין 1 ל־100.",
+    "hr": "Pogodi broj između 1 i 100.",
+    "ia": "Divina un numero inter 1 e 100.",
+    "it": "Indovina un numero tra 1 e 100.",
+    "ka": "გამოიცანით რიცხვი შუალედიდან 1-100.",
+    "lv": "Uzmini skaitli starp 1 un 100.",
+    "nl": "Raad een getal tussen 1 en 100.",
+    "pt_BR": "Adivinhar um número entre 1 e 100.",
+    "ru": "Угадай число между 1 и 100.",
+    "sk": "Uhádnuť číslo medzi 1 a 100.",
+    "sl": "Uganite število med 1 in 100.",
+    "sv": "Gissa ett tal mellan 1 och 100.",
+    "tr": "1 ile 100 arasında bir sayı tahmin et.",
+    "uk": "Вгадайте число від 1 до 100."
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "minNumber": 1,
+      "maxNumber": 50
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 100
+    }
+  ]
+}

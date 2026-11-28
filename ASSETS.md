@@ -3008,6 +3008,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/grammar_classes/resource/grammar_classes-ro.json` | CC-BY-SA-4.0 | 2024 Horia Pelle |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/guessnumber/guessnumber.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/guessnumber/resource/cave.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/guessnumber/resource/helicopter.wav` | CC-BY-3.0 | 2013 fridobeck (original source from https://web.archive.org/web/20180316105002/https://freesound.org/people/fridobeck/sounds/194250/ - https://freesound.org/people/deleted_user_3544904/sounds/194250/) |
 | `activities/hangman/hangman.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/hangman/resource/background.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/hangman/resource/fog.png` | CC-BY-SA-4.0 | 2015 Rajdeep Kaur |

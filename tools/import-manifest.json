@@ -1640,6 +1640,17 @@
       "options": {
         "symmetry": true
       }
+    },
+    {
+      "id": "guessnumber",
+      "engine": "guessnumber",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/guessnumber/resource",
+          "to": "activities/guessnumber/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2284,6 +2295,22 @@
     "rdNo": {
       "ctx": "Readingh",
       "msgid": "No, it was not there!"
+    },
+    "gnBetween": {
+      "ctx": "Guessnumber",
+      "msgid": "Guess a number between %1 and %2."
+    },
+    "gnHigh": {
+      "ctx": "guessnumber",
+      "msgid": "Your number is too high."
+    },
+    "gnLow": {
+      "ctx": "guessnumber",
+      "msgid": "Your number is too low."
+    },
+    "gnFound": {
+      "ctx": "guessnumber",
+      "msgid": "You found the number!"
     }
   },
   "voices": [

@@ -1,0 +1,41 @@
+{
+  "objective": {
+    "en": "Guess a number between 1 and 20.",
+    "ar": "خمّن عددًا بين  1 و 20.",
+    "bg": "Отгатни число между 1 и 20.",
+    "ca": "Endevina un nombre entre 1 i 20.",
+    "ca@valencia": "Endevina un nombre entre 1 i 20.",
+    "cs": "Uhodni číslo mezi 1 a 20.",
+    "de": "Errate eine Zahl zwischen 1 und 20.",
+    "es": "Adivina un número entre 1 y 20.",
+    "he": "לנחש מספר בין 1 ל־20.",
+    "hr": "Pogodi broj između 1 i 20.",
+    "ia": "Divina un numero inter 1 e 20.",
+    "it": "Indovina un numero tra 1 e 20.",
+    "ka": "გამოიცანით რიცხვი შუალედიდან 1-20.",
+    "lv": "Uzmini skaitli starp 1 un 20.",
+    "nl": "Raad een getal tussen 1 en 20.",
+    "pt_BR": "Adivinhar um número entre 1 e 20.",
+    "ru": "Угадай число между 1 и 20.",
+    "sk": "Uhádnuť číslo medzi 1 a 20.",
+    "sl": "Uganite število med 1 in 20.",
+    "sv": "Gissa ett tal mellan 1 och 20.",
+    "tr": "1 ile 20 arasında bir sayı tahmin et.",
+    "uk": "Вгадайте число від 1 до 20."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "minNumber": 1,
+      "maxNumber": 10
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 15
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 20
+    }
+  ]
+}

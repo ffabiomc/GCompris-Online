@@ -1,0 +1,80 @@
+{
+  "objective": {
+    "en": "Guess a number between 1 and 1,000,000.",
+    "ar": "خمّن عددًا بين  1 و 1,000,000.",
+    "az": "Guess a number between 1 and 1.000.000.",
+    "be": "Guess a number between 1 and 1 000 000.",
+    "bg": "Отгатни число между 1 и 1 000 000.",
+    "br": "Guess a number between 1 and 1 000 000.",
+    "bs": "Guess a number between 1 and 1.000.000.",
+    "ca": "Endevina un nombre entre 1 i 1.000.000.",
+    "ca@valencia": "Endevina un nombre entre 1 i 1.000.000.",
+    "cs": "Uhodni číslo mezi 1 a 1 000 000.",
+    "da": "Guess a number between 1 and 1.000.000.",
+    "de": "Errate eine Zahl zwischen 1 und 1.000.000.",
+    "el": "Guess a number between 1 and 1.000.000.",
+    "eo": "Guess a number between 1 and 1 000 000.",
+    "es": "Adivina un número entre 1 y 1.000.000.",
+    "et": "Guess a number between 1 and 1 000 000.",
+    "eu": "Guess a number between 1 and 1.000.000.",
+    "fa": "Guess a number between 1 and ۱٬۰۰۰٬۰۰۰.",
+    "fi": "Guess a number between 1 and 1 000 000.",
+    "fr": "Guess a number between 1 and 1 000 000.",
+    "gl": "Guess a number between 1 and 1.000.000.",
+    "gu": "Guess a number between 1 and 10,00,000.",
+    "he": "לנחש מספר בין 1 ל־1,000,000.",
+    "hi": "Guess a number between 1 and 10,00,000.",
+    "hr": "Pogodi broj između 1 i 1.000.000.",
+    "hu": "Guess a number between 1 and 1 000 000.",
+    "ia": "Divina un numero inter 1 e 1.000.000.",
+    "id": "Guess a number between 1 and 1.000.000.",
+    "it": "Indovina un numero tra 1 e 1.000.000.",
+    "ka": "გამოიცანით რიცხვი შუალედიდან 1-1 000 000.",
+    "kab": "Guess a number between 1 and 1 000 000.",
+    "lt": "Guess a number between 1 and 1 000 000.",
+    "lv": "Uzmini skaitli starp 1 un 1 000 000.",
+    "mk": "Guess a number between 1 and 1.000.000.",
+    "ml": "Guess a number between 1 and 10,00,000.",
+    "nb": "Guess a number between 1 and 1 000 000.",
+    "nl": "Raad een getal tussen 1 en 1.000.000.",
+    "nn": "Guess a number between 1 and 1 000 000.",
+    "pa": "Guess a number between 1 and 10,00,000.",
+    "pl": "Guess a number between 1 and 1 000 000.",
+    "pt": "Guess a number between 1 and 1.000.000.",
+    "pt_BR": "Adivinhar um número entre 1 e 1.000.000.",
+    "ro": "Guess a number between 1 and 1.000.000.",
+    "ru": "Угадай число между 1 и 1 000 000.",
+    "sa": "Guess a number between 1 and १०,००,०००.",
+    "sk": "Uhádnuť číslo medzi 1 a 1 000 000.",
+    "sl": "Uganite število med 1 in 1.000.000.",
+    "sq": "Guess a number between 1 and 1 000 000.",
+    "sv": "Gissa ett tal mellan 1 och 1 000 000.",
+    "ta": "Guess a number between 1 and 10,00,000.",
+    "tg": "Guess a number between 1 and 1 000 000.",
+    "tr": "1 ile 1.000.000 arasında bir sayı tahmin et.",
+    "uk": "Вгадайте число від 1 до 1 000 000."
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "minNumber": 1,
+      "maxNumber": 200000
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 300000
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 500000
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 800000
+    },
+    {
+      "minNumber": 1,
+      "maxNumber": 1000000
+    }
+  ]
+}

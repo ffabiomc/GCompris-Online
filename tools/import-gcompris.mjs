@@ -124,7 +124,18 @@ function jsLiterals(expr) {
 }
 function evalTr(expr, ctx, locale) {
   const qsTr = (s) => (locale ? lookup(locale, ctx, s) ?? s : s);
-  return new Function("qsTr", `"use strict"; return (${jsLiterals(expr)});`)(qsTr);
+  // core.js helpers used in some objectives.
+  const tag = (locale ?? "en").split("@")[0].replace("_", "-");
+  const Core = {
+    convertNumberToLocaleString: (n) => {
+      try {
+        return new Intl.NumberFormat(tag).format(n);
+      } catch {
+        return String(n);
+      }
+    },
+  };
+  return new Function("qsTr", "Core", `"use strict"; return (${jsLiterals(expr)});`)(qsTr, Core);
 }
 function translated(expr, ctx) {
   if (!expr || !/qsTr/.test(expr)) return expr ? { en: evalTr(expr, ctx) } : undefined;
