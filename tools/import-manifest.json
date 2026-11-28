@@ -1306,6 +1306,34 @@
       "engine": "calendar",
       "options": {},
       "datasetJs": "src/activities/calendar/calendar_dataset.js"
+    },
+    {
+      "id": "family",
+      "engine": "family",
+      "options": {
+        "mode": "family"
+      },
+      "datasetQml": {
+        "file": "src/activities/family/FamilyDataset.qml",
+        "property": "levelElements"
+      },
+      "assets": [
+        {
+          "from": "src/activities/family/resource",
+          "to": "activities/family/resource"
+        }
+      ]
+    },
+    {
+      "id": "family_find_relative",
+      "engine": "family",
+      "options": {
+        "mode": "find_relative"
+      },
+      "datasetQml": {
+        "file": "src/activities/family/FamilyDataset.qml",
+        "property": "levelElements"
+      }
     }
   ],
   "coreAssets": [
@@ -1802,6 +1830,18 @@
     "glUse": {
       "ctx": "GraduatedLineUse",
       "msgid": "Place the given number on the graduated line."
+    },
+    "faMe": {
+      "ctx": "Family",
+      "msgid": "Me"
+    },
+    "faQuestion": {
+      "ctx": "Family",
+      "msgid": "?"
+    },
+    "faSelectPair": {
+      "ctx": "Family",
+      "msgid": "Select one of the pairs corresponding to: %1"
     }
   },
   "voices": [

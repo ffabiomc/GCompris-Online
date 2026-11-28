@@ -778,7 +778,26 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/explore_world_music/resource/music/middleeast.webp` | CC0-1.0 | 2014 Metropolitan Museum of Art (Source: https://commons.wikimedia.org/wiki/File:Dut%C4%81r_MET_DP703859.jpg) |
 | `activities/explore_world_music/resource/music/orchestra.webp` | Unlicense | 2009 ABC Informática (Source: https://commons.wikimedia.org/wiki/File:Orchestra_of_the_18th_Century.jpg) |
 | `activities/explore_world_music/resource/music/suitcase.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/family/family.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/babyBoy.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/babyGirl.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/family/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/boy1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/boy2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/girl1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/girl2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/man1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/man2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/man3.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/oldMan1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/oldMan2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/oldWoman1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/oldWoman2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/rings.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/woman1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/woman2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family/resource/woman3.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/family_find_relative/family_find_relative.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/fifteen/fifteen.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fifteen/resource/Coastal_Path.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fifteen/resource/Fishing_Boat_Scene.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |

@@ -51,6 +51,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `checkers`, `checkers_2players`: damas internacionais (10 × 10, captura obrigatória) contra o Tux (5 níveis) ou entre duas pessoas; mostra destinos e peças capturáveis, desfazer/refazer | ✅ 2 atividades |
 | `graduated_line_read`, `graduated_line_use`: ler o número de um traço da reta numérica (inteiros e decimais) e levar a seta até o número pedido | ✅ 2 atividades, 10 níveis cada |
 | `calendar`: encontrar dias, dias da semana, meses e datas num calendário (nomes de meses e dias no idioma do navegador) | ✅ 7 níveis |
+| `family`, `family_find_relative`: árvore genealógica — dizer o parentesco entre "Eu" e "?", ou escolher o par de pessoas com o parentesco pedido | ✅ 2 atividades, 18 árvores |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -143,6 +144,7 @@ src/
     checkers/             port de checkers/ com o mesmo motor draughts.js (MPL-2.0); usada por 2 atividades
     graduated_line/       port de graduated_line_read/ (usada por graduated_line_read e graduated_line_use)
     calendar/             port de calendar/
+    family/               port de family/ (usada por family e family_find_relative)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

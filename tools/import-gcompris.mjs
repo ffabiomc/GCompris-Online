@@ -382,6 +382,24 @@ for (const act of manifest.activities) {
   };
   copy(`src/activities/${plain(p.icon)}`, info.icon);
 
+  if (act.datasetQml) {
+    // A QtObject dataset (e.g. family/FamilyDataset.qml): one level per entry
+    // of one of its list properties.
+    const file = path.join(src, act.datasetQml.file);
+    const props = qmlProperties(file);
+    const scope = {};
+    const st = memoryStubs;
+    for (const [key, expr] of Object.entries(props)) {
+      if (key.startsWith("$fn")) continue;
+      scope[key] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${jsLiterals(expr)}); }`)(scope, st.qsTr, st.Memory, st.GCompris, st.Core);
+    }
+    memoryValue(scope[act.datasetQml.property], path.basename(file, ".qml")).forEach((entry, i) => {
+      const rel = `activities/${act.id}/levels/${i + 1}.json`;
+      fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
+      fs.writeFileSync(path.join(out, rel), JSON.stringify({ data: [entry] }) + "\n");
+      info.levels.push({ id: String(i + 1), file: rel });
+    });
+  }
   if (act.datasetJs) {
     // One level per dataset entry (upstream: activity.dataset from a JS file).
     // datasetSingle: the whole dataset is one level (a story, not levels).
