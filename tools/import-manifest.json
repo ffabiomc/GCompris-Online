@@ -1074,6 +1074,26 @@
       "engine": "scalesboard",
       "evalData": true,
       "options": {}
+    },
+    {
+      "id": "hanoi_real",
+      "engine": "hanoi",
+      "options": {
+        "mode": "real"
+      },
+      "assets": [
+        {
+          "from": "src/activities/hanoi_real/resource",
+          "to": "activities/hanoi_real/resource"
+        }
+      ]
+    },
+    {
+      "id": "hanoi",
+      "engine": "hanoi",
+      "options": {
+        "mode": "simplified"
+      }
     }
   ],
   "coreAssets": [
@@ -1436,6 +1456,14 @@
     "chNo": {
       "ctx": "Chess",
       "msgid": "No"
+    },
+    "hnReal": {
+      "ctx": "HanoiReal",
+      "msgid": "Move the entire stack to the right peg, one disc at a time."
+    },
+    "hnSimplified": {
+      "ctx": "HanoiReal",
+      "msgid": "Build the same tower in the empty area as the one you see on the right-hand side"
     }
   },
   "voices": [

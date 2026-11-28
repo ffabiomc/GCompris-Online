@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   hanoi        ← hanoi_real, hanoi
 //   scalesboard  ← scalesboard, scalesboard_weight, scalesboard_weight_avoirdupois
 //   chess        ← chess, chess_partyend, chess_2players
 //   braille      ← braille_alphabets, braille_fun, louis-braille
@@ -43,6 +44,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  hanoi: () => import("./hanoi/view").then((m) => m.hanoiEngine),
   scalesboard: () => import("./scalesboard/view").then((m) => m.scalesEngine),
   chess: () => import("./chess/view").then((m) => m.chessEngine),
   braille: () => import("./braille/view").then((m) => m.brailleEngine),

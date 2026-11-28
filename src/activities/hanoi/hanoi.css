@@ -1,0 +1,101 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.hanoi {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.4);
+  background: center / cover no-repeat #8fc6e0;
+}
+
+.hn-instruction {
+  margin: 0;
+  padding: calc(var(--unit) * 0.8) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(15px, calc(var(--unit) * 2.5));
+  text-align: center;
+}
+
+.hn-row {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: calc(100% / (var(--towers) * 1.6 + 0.6) * 0.6);
+  container-type: size;
+  --tw: calc(100cqw / (var(--towers) * 1.6 + 0.6));
+}
+
+.hn-tower {
+  position: relative;
+  width: var(--tw);
+  height: 100%;
+  padding: 0;
+  border: none;
+  border-radius: calc(var(--unit) * 1);
+  background: none;
+}
+
+.hn-tower > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hn-tower.cursor {
+  outline: 4px solid #fff;
+  outline-offset: 4px;
+}
+
+.hn-tower.can-drop {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.hn-stack {
+  position: absolute;
+  /* Discs rest on the support's base (the lowest 12% of the image). */
+  inset: 0 0 12%;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.hn-disc {
+  --w: 1;
+  flex: none;
+  width: calc(var(--tw) * var(--w));
+  height: calc(88cqh / (var(--slots) + 1));
+  display: grid;
+  place-items: center;
+  border: 3px solid color-mix(in srgb, var(--c), black 20%);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c), white 20%);
+  color: #222;
+  font-size: min(calc(100cqh / (var(--slots) + 1) * 0.6), calc(var(--tw) * 0.5));
+  font-weight: 700;
+  line-height: 1;
+  transition: translate 150ms;
+}
+
+.hn-disc.top:not(.dragging) {
+  cursor: pointer;
+}
+
+.hn-disc.selected {
+  translate: 0 -12%;
+  box-shadow: 0 0 0 4px #fff, 0 6px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hn-disc.dragging {
+  position: relative;
+  z-index: 10;
+  transition: none;
+  touch-action: none;
+}
+
+.hn-disc.top {
+  touch-action: none;
+}

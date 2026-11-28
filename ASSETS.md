@@ -2804,6 +2804,12 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/gnumch-primes/gnumch-primes.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/hanoi/hanoi.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet; 2017 Harpreet S |
+| `activities/hanoi_real/hanoi_real.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet; 2017 Harpreet S |
+| `activities/hanoi_real/resource/background.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
+| `activities/hanoi_real/resource/disc_support-green.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
+| `activities/hanoi_real/resource/disc_support-red.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
+| `activities/hanoi_real/resource/disc_support.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
 | `activities/imagename/imagename.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/instruments/instruments.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/instruments/resource/accordion.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |

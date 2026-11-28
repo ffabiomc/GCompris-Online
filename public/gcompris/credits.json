@@ -11143,6 +11143,50 @@
     ]
   },
   {
+    "file": "activities/hanoi/hanoi.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet",
+      "2017 Harpreet S"
+    ]
+  },
+  {
+    "file": "activities/hanoi_real/hanoi_real.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet",
+      "2017 Harpreet S"
+    ]
+  },
+  {
+    "file": "activities/hanoi_real/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/hanoi_real/resource/disc_support-green.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/hanoi_real/resource/disc_support-red.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/hanoi_real/resource/disc_support.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017-2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/imagename/imagename.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

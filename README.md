@@ -41,6 +41,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `braille_alphabets`, `braille_fun`, `louis-braille`: formar letras, números e símbolos em braille (com tabela de referência), escrever as palavras do avião e a história de Louis Braille para pôr em ordem | ✅ 3 atividades |
 | `chess`, `chess_partyend`, `chess_2players`: xadrez contra o Tux (mais forte a cada nível), 14 finais de partida e partida entre duas pessoas; mostra as casas possíveis, desfazer/refazer, peças capturadas | ✅ 3 atividades |
 | `scalesboard`, `scalesboard_weight`, `scalesboard_weight_avoirdupois`: equilibrar a balança arrastando pesos (ou tocando neles), depois adivinhar o peso do presente; gramas e libras/onças | ✅ 3 atividades, 20 arquivos de nível |
+| `hanoi_real`, `hanoi`: Torre de Hanói (3 a 5 discos) e a versão simplificada (copiar uma torre de símbolos) | ✅ 2 atividades, 9 níveis |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -123,6 +124,7 @@ src/
     braille/              port de braille_alphabets/, braille_fun/ e louis-braille/ (célula braille compartilhada)
     chess/                port de chess/ com o mesmo motor p4wn (domínio público); usada por 3 atividades
     scalesboard/          port de scalesboard/ (balança; usada por 3 atividades)
+    hanoi/                port de hanoi_real/ (usada por hanoi_real e hanoi)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão
