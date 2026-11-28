@@ -1,0 +1,162 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.graduated {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #6b4423;
+}
+
+.graduated.tick2number {
+  padding-left: calc(max(48px, calc(var(--unit) * 8)) + var(--unit) * 2);
+  padding-right: calc(max(48px, calc(var(--unit) * 8)) + var(--unit) * 2);
+}
+
+.gl-instruction {
+  align-self: stretch;
+  margin: 0;
+  padding: calc(var(--unit) * 0.8) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  text-align: center;
+}
+
+.gl-ruler {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-end;
+  gap: calc(var(--unit) * 1);
+  height: max(110px, calc(var(--unit) * 20));
+  padding: calc(var(--unit) * 1);
+  background: #e9e9e9;
+}
+
+.gl-ruler.rtl {
+  flex-direction: row-reverse;
+}
+
+.gl-limit {
+  min-width: 3ch;
+  padding-bottom: calc(var(--unit) * 0.5);
+  font-size: max(18px, calc(var(--unit) * 3));
+  font-weight: 700;
+  text-align: center;
+}
+
+.gl-scale {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.gl-cursors,
+.gl-ticks {
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+}
+
+.rtl .gl-cursors,
+.rtl .gl-ticks {
+  direction: rtl;
+}
+
+.gl-cursors {
+  flex: 4;
+}
+
+.gl-ticks {
+  flex: 6;
+  /* The horizontal line joins the first and the last tick. */
+  background: linear-gradient(#333, #333) center bottom / calc(100% - 100% / var(--n)) 3px no-repeat;
+}
+
+.gl-slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.gl-slot img {
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.gl-input {
+  position: absolute;
+  min-width: max(60px, calc(var(--unit) * 10));
+  min-height: 80%;
+  display: grid;
+  place-items: center;
+  padding: 0 0.3em;
+  border: 2px solid #633e0c;
+  background: #fff;
+  font-size: max(18px, calc(var(--unit) * 3.2));
+  font-weight: 700;
+}
+
+.gl-tick {
+  justify-self: center;
+  width: calc(var(--t) * max(2px, calc(var(--unit) * 0.3)));
+  height: calc(40% + var(--t) * 20%);
+  align-self: end;
+  background: #333;
+}
+
+.gl-mover {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.gl-mover[hidden],
+.gl-ok[hidden] {
+  display: none;
+}
+
+.gl-move {
+  width: max(52px, calc(var(--unit) * 8));
+  height: max(52px, calc(var(--unit) * 8));
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.gl-move img {
+  width: 100%;
+  height: 100%;
+}
+
+.gl-box {
+  min-width: max(80px, calc(var(--unit) * 12));
+  padding: calc(var(--unit) * 0.8) calc(var(--unit) * 1.5);
+  border-radius: calc(var(--unit) * 1);
+  background: #fff;
+  font-size: max(22px, calc(var(--unit) * 4));
+  font-weight: 700;
+  text-align: center;
+}
+
+.gl-ok {
+  width: max(56px, calc(var(--unit) * 9));
+  height: max(56px, calc(var(--unit) * 9));
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.gl-ok img {
+  width: 100%;
+  height: 100%;
+}
+
+.gl-score {
+  position: absolute;
+  right: calc(var(--unit) * 1.5);
+  bottom: calc(var(--bar) * 0.15);
+}

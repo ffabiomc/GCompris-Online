@@ -2865,6 +2865,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/gnumch-inequality/gnumch-inequality.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/gnumch-multiples/gnumch-multiples.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/gnumch-primes/gnumch-primes.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/graduated_line_read/graduated_line_read.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/graduated_line_read/resource/arrow.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/graduated_line_use/graduated_line_use.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/hanoi/hanoi.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet; 2017 Harpreet S |
@@ -4279,6 +4282,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/wordsgame/resource/default-tr.json` | CC0-1.0 | 2023 Emir SARI |
 | `activities/wordsgame/resource/default-uk.json` | CC0-1.0 | 2014 Yuri Chornoivan |
 | `activities/wordsgame/wordsgame.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `core/resource/arrow_left.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `core/resource/arrow_right.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_activity_config.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_exit.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_help.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

@@ -1278,6 +1278,28 @@
       "options": {
         "twoPlayers": true
       }
+    },
+    {
+      "id": "graduated_line_read",
+      "engine": "graduated_line",
+      "evalData": true,
+      "options": {
+        "mode": "tick2number"
+      },
+      "assets": [
+        {
+          "from": "src/activities/graduated_line_read/resource/arrow.svg",
+          "to": "activities/graduated_line_read/arrow.svg"
+        }
+      ]
+    },
+    {
+      "id": "graduated_line_use",
+      "engine": "graduated_line",
+      "evalData": true,
+      "options": {
+        "mode": "number2tick"
+      }
     }
   ],
   "coreAssets": [
@@ -1322,7 +1344,9 @@
     "src/core/resource/player_1.svg",
     "src/core/resource/player_2.svg",
     "src/core/resource/bar_hint.svg",
-    "src/core/resource/bar_reload.svg"
+    "src/core/resource/bar_reload.svg",
+    "src/core/resource/arrow_left.svg",
+    "src/core/resource/arrow_right.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -1764,6 +1788,14 @@
     "ckBlackWins": {
       "ctx": "checkers",
       "msgid": "Black wins"
+    },
+    "glRead": {
+      "ctx": "GraduatedLineRead",
+      "msgid": "Find the requested number."
+    },
+    "glUse": {
+      "ctx": "GraduatedLineUse",
+      "msgid": "Place the given number on the graduated line."
     }
   },
   "voices": [

@@ -259,6 +259,8 @@ function evalMemoryDataQml(file) {
     const name = js.match(/function\s+(\w+)/)[1];
     scope[name] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${js}); }`)(scope, s.qsTr, s.Memory, s.GCompris, s.Core);
   }
+  // Data entries may refer to the objective ("title": objective): give them a marker.
+  if (props.objective) scope.objective = new Function("qsTr", `return (${jsLiterals(props.objective)});`)(s.qsTr);
   for (const [key, expr] of Object.entries(props)) {
     if (key === "objective" || key.startsWith("$fn")) continue;
     // `with` gives later properties access to earlier ones (texts.slice(0, 2)).

@@ -49,6 +49,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `magic-hat-minus`, `magic-hat-plus`: o chapéu mágico — as estrelas entram no chapéu, algumas saem (ou outras entram) e a criança acende as que ficaram; níveis com 3 tipos de estrelas e com coeficientes (1, 5, 10…) | ✅ 2 atividades, 9 níveis cada |
 | `fifteen`, `sixteen`: jogo do 15 (deslizar as peças) e a variação de girar linhas e colunas, com dica e recomeço | ✅ 2 atividades, 14 níveis cada |
 | `checkers`, `checkers_2players`: damas internacionais (10 × 10, captura obrigatória) contra o Tux (5 níveis) ou entre duas pessoas; mostra destinos e peças capturáveis, desfazer/refazer | ✅ 2 atividades |
+| `graduated_line_read`, `graduated_line_use`: ler o número de um traço da reta numérica (inteiros e decimais) e levar a seta até o número pedido | ✅ 2 atividades, 10 níveis cada |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -139,6 +140,7 @@ src/
     magic_hat/            port de magic-hat-minus/ (usada por magic-hat-minus e magic-hat-plus)
     fifteen/              port de fifteen/ (usada por fifteen e sixteen)
     checkers/             port de checkers/ com o mesmo motor draughts.js (MPL-2.0); usada por 2 atividades
+    graduated_line/       port de graduated_line_read/ (usada por graduated_line_read e graduated_line_use)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

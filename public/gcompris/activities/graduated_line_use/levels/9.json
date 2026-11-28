@@ -1,0 +1,212 @@
+{
+  "objective": {
+    "en": "Graduation to find between 0 and 1 000 000.",
+    "ar": "التدرج المطلوب ما بين 0 و 1,000,000.",
+    "bg": "Намиране на градация между 0 и 1 000 000.",
+    "br": "Dereziadur da gavout etre 0 ha 1 000 000.",
+    "ca": "Graduació a trobar entre el 0 i el 1.000.000.",
+    "ca@valencia": "Graduació que s'ha de trobar entre el 0 i el 1.000.000.",
+    "cs": "Najdi umístění mezi 0 a 1 000 000.",
+    "el": "Κλιμάκωση αριθμών μεταξύ 0 και 1.000.000.",
+    "eo": "Gradigo trovi inter 0 kaj 1 000 000.",
+    "es": "Graduación que se debe encontrar entre 1 y 1.000.000.",
+    "eu": "Aurkitu beharreko graduazioa 0 eta 1 000 000 artekoa.",
+    "fr": "Graduation à trouver entre 0 et 1 000 000.",
+    "gl": "Gradación para atopar entre o 0 e o 1 000 000.",
+    "gu": "0 થી 1 000 000 ની વચ્ચે શોધવાનું ગ્રેજ્યુએશન.",
+    "he": "מקום לאיתור בקו המספרים בין 0 ל־‎1 000 000.",
+    "hr": "Pronađi broj između 0 i 1.000.000.",
+    "hu": "0 és 1000 000 közötti értékek megtalálása.",
+    "id": "Garis bertingkat untuk menemukan antara 0 dan 1 000 000.",
+    "it": "Graduazione da trovare tra 0 e 1 000 000.",
+    "ka": "ძებნა შკალაზე შუალედით 0-1 000 000.",
+    "lt": "Skalė nuo 0 iki 1 000 000.",
+    "lv": "Jāatrod iedaļas starp 0 un 1 000 000.",
+    "ml": "അടയാളങ്ങൾ 0-നും 1 000 000-നും ഇടയിൽ.",
+    "nl": "Te vinden verdeling tussen 0 en 1 000 000.",
+    "nn": "Tal frå 0 til 1 000 000",
+    "pl": "Wynik do znalezienia na linijce pomiędzy 0 a 1 000 000.",
+    "pt": "Escala para encontrares números entre 0 e 1 000 000.",
+    "pt_BR": "A régua vai de 0 a 1.000.000.",
+    "ro": "De găsit gradație între 0 și 1 000 000.",
+    "ru": "Поиск на шкале от 0 до 1000000.",
+    "sa": "0 तः 1 000 000 पर्यन्तं अन्वेष्टुं स्नातकपदवी।",
+    "sl": "Poiščite stopnje med 0 in 1 000 000.",
+    "sq": "Shkallëzim për t’u gjetur mes 0 dhe 1000000.",
+    "sv": "Gradering att hitta mellan 0 och 1 000 000.",
+    "sw": "Kuhitimu kupata kati ya 0 na 1 000 000.",
+    "tr": "0 ve 1.000.000 arasında bulunacak derece.",
+    "uk": "Пошук каліброваного значення від 0 до 1000000."
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "title": {
+        "en": "Graduation to find between 0 and 1 000 000.",
+        "ar": "التدرج المطلوب ما بين 0 و 1,000,000.",
+        "bg": "Намиране на градация между 0 и 1 000 000.",
+        "br": "Dereziadur da gavout etre 0 ha 1 000 000.",
+        "ca": "Graduació a trobar entre el 0 i el 1.000.000.",
+        "ca@valencia": "Graduació que s'ha de trobar entre el 0 i el 1.000.000.",
+        "cs": "Najdi umístění mezi 0 a 1 000 000.",
+        "el": "Κλιμάκωση αριθμών μεταξύ 0 και 1.000.000.",
+        "eo": "Gradigo trovi inter 0 kaj 1 000 000.",
+        "es": "Graduación que se debe encontrar entre 1 y 1.000.000.",
+        "eu": "Aurkitu beharreko graduazioa 0 eta 1 000 000 artekoa.",
+        "fr": "Graduation à trouver entre 0 et 1 000 000.",
+        "gl": "Gradación para atopar entre o 0 e o 1 000 000.",
+        "gu": "0 થી 1 000 000 ની વચ્ચે શોધવાનું ગ્રેજ્યુએશન.",
+        "he": "מקום לאיתור בקו המספרים בין 0 ל־‎1 000 000.",
+        "hr": "Pronađi broj između 0 i 1.000.000.",
+        "hu": "0 és 1000 000 közötti értékek megtalálása.",
+        "id": "Garis bertingkat untuk menemukan antara 0 dan 1 000 000.",
+        "it": "Graduazione da trovare tra 0 e 1 000 000.",
+        "ka": "ძებნა შკალაზე შუალედით 0-1 000 000.",
+        "lt": "Skalė nuo 0 iki 1 000 000.",
+        "lv": "Jāatrod iedaļas starp 0 un 1 000 000.",
+        "ml": "അടയാളങ്ങൾ 0-നും 1 000 000-നും ഇടയിൽ.",
+        "nl": "Te vinden verdeling tussen 0 en 1 000 000.",
+        "nn": "Tal frå 0 til 1 000 000",
+        "pl": "Wynik do znalezienia na linijce pomiędzy 0 a 1 000 000.",
+        "pt": "Escala para encontrares números entre 0 e 1 000 000.",
+        "pt_BR": "A régua vai de 0 a 1.000.000.",
+        "ro": "De găsit gradație între 0 și 1 000 000.",
+        "ru": "Поиск на шкале от 0 до 1000000.",
+        "sa": "0 तः 1 000 000 पर्यन्तं अन्वेष्टुं स्नातकपदवी।",
+        "sl": "Poiščite stopnje med 0 in 1 000 000.",
+        "sq": "Shkallëzim për t’u gjetur mes 0 dhe 1000000.",
+        "sv": "Gradering att hitta mellan 0 och 1 000 000.",
+        "sw": "Kuhitimu kupata kati ya 0 na 1 000 000.",
+        "tr": "0 ve 1.000.000 arasında bulunacak derece.",
+        "uk": "Пошук каліброваного значення від 0 до 1000000."
+      },
+      "rules": {
+        "nbOfQuestions": 10,
+        "fitLimits": true,
+        "range": [
+          0,
+          1000000
+        ],
+        "steps": [
+          50000,
+          100000
+        ],
+        "segments": []
+      }
+    },
+    {
+      "title": {
+        "en": "Graduation to find between 0 and 1 000 000.",
+        "ar": "التدرج المطلوب ما بين 0 و 1,000,000.",
+        "bg": "Намиране на градация между 0 и 1 000 000.",
+        "br": "Dereziadur da gavout etre 0 ha 1 000 000.",
+        "ca": "Graduació a trobar entre el 0 i el 1.000.000.",
+        "ca@valencia": "Graduació que s'ha de trobar entre el 0 i el 1.000.000.",
+        "cs": "Najdi umístění mezi 0 a 1 000 000.",
+        "el": "Κλιμάκωση αριθμών μεταξύ 0 και 1.000.000.",
+        "eo": "Gradigo trovi inter 0 kaj 1 000 000.",
+        "es": "Graduación que se debe encontrar entre 1 y 1.000.000.",
+        "eu": "Aurkitu beharreko graduazioa 0 eta 1 000 000 artekoa.",
+        "fr": "Graduation à trouver entre 0 et 1 000 000.",
+        "gl": "Gradación para atopar entre o 0 e o 1 000 000.",
+        "gu": "0 થી 1 000 000 ની વચ્ચે શોધવાનું ગ્રેજ્યુએશન.",
+        "he": "מקום לאיתור בקו המספרים בין 0 ל־‎1 000 000.",
+        "hr": "Pronađi broj između 0 i 1.000.000.",
+        "hu": "0 és 1000 000 közötti értékek megtalálása.",
+        "id": "Garis bertingkat untuk menemukan antara 0 dan 1 000 000.",
+        "it": "Graduazione da trovare tra 0 e 1 000 000.",
+        "ka": "ძებნა შკალაზე შუალედით 0-1 000 000.",
+        "lt": "Skalė nuo 0 iki 1 000 000.",
+        "lv": "Jāatrod iedaļas starp 0 un 1 000 000.",
+        "ml": "അടയാളങ്ങൾ 0-നും 1 000 000-നും ഇടയിൽ.",
+        "nl": "Te vinden verdeling tussen 0 en 1 000 000.",
+        "nn": "Tal frå 0 til 1 000 000",
+        "pl": "Wynik do znalezienia na linijce pomiędzy 0 a 1 000 000.",
+        "pt": "Escala para encontrares números entre 0 e 1 000 000.",
+        "pt_BR": "A régua vai de 0 a 1.000.000.",
+        "ro": "De găsit gradație între 0 și 1 000 000.",
+        "ru": "Поиск на шкале от 0 до 1000000.",
+        "sa": "0 तः 1 000 000 पर्यन्तं अन्वेष्टुं स्नातकपदवी।",
+        "sl": "Poiščite stopnje med 0 in 1 000 000.",
+        "sq": "Shkallëzim për t’u gjetur mes 0 dhe 1000000.",
+        "sv": "Gradering att hitta mellan 0 och 1 000 000.",
+        "sw": "Kuhitimu kupata kati ya 0 na 1 000 000.",
+        "tr": "0 ve 1.000.000 arasında bulunacak derece.",
+        "uk": "Пошук каліброваного значення від 0 до 1000000."
+      },
+      "rules": {
+        "nbOfQuestions": 10,
+        "fitLimits": false,
+        "range": [
+          0,
+          1000000
+        ],
+        "steps": [
+          10000,
+          100000
+        ],
+        "segments": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Graduation to find between 0 and 1 000 000.",
+        "ar": "التدرج المطلوب ما بين 0 و 1,000,000.",
+        "bg": "Намиране на градация между 0 и 1 000 000.",
+        "br": "Dereziadur da gavout etre 0 ha 1 000 000.",
+        "ca": "Graduació a trobar entre el 0 i el 1.000.000.",
+        "ca@valencia": "Graduació que s'ha de trobar entre el 0 i el 1.000.000.",
+        "cs": "Najdi umístění mezi 0 a 1 000 000.",
+        "el": "Κλιμάκωση αριθμών μεταξύ 0 και 1.000.000.",
+        "eo": "Gradigo trovi inter 0 kaj 1 000 000.",
+        "es": "Graduación que se debe encontrar entre 1 y 1.000.000.",
+        "eu": "Aurkitu beharreko graduazioa 0 eta 1 000 000 artekoa.",
+        "fr": "Graduation à trouver entre 0 et 1 000 000.",
+        "gl": "Gradación para atopar entre o 0 e o 1 000 000.",
+        "gu": "0 થી 1 000 000 ની વચ્ચે શોધવાનું ગ્રેજ્યુએશન.",
+        "he": "מקום לאיתור בקו המספרים בין 0 ל־‎1 000 000.",
+        "hr": "Pronađi broj između 0 i 1.000.000.",
+        "hu": "0 és 1000 000 közötti értékek megtalálása.",
+        "id": "Garis bertingkat untuk menemukan antara 0 dan 1 000 000.",
+        "it": "Graduazione da trovare tra 0 e 1 000 000.",
+        "ka": "ძებნა შკალაზე შუალედით 0-1 000 000.",
+        "lt": "Skalė nuo 0 iki 1 000 000.",
+        "lv": "Jāatrod iedaļas starp 0 un 1 000 000.",
+        "ml": "അടയാളങ്ങൾ 0-നും 1 000 000-നും ഇടയിൽ.",
+        "nl": "Te vinden verdeling tussen 0 en 1 000 000.",
+        "nn": "Tal frå 0 til 1 000 000",
+        "pl": "Wynik do znalezienia na linijce pomiędzy 0 a 1 000 000.",
+        "pt": "Escala para encontrares números entre 0 e 1 000 000.",
+        "pt_BR": "A régua vai de 0 a 1.000.000.",
+        "ro": "De găsit gradație între 0 și 1 000 000.",
+        "ru": "Поиск на шкале от 0 до 1000000.",
+        "sa": "0 तः 1 000 000 पर्यन्तं अन्वेष्टुं स्नातकपदवी।",
+        "sl": "Poiščite stopnje med 0 in 1 000 000.",
+        "sq": "Shkallëzim për t’u gjetur mes 0 dhe 1000000.",
+        "sv": "Gradering att hitta mellan 0 och 1 000 000.",
+        "sw": "Kuhitimu kupata kati ya 0 na 1 000 000.",
+        "tr": "0 ve 1.000.000 arasında bulunacak derece.",
+        "uk": "Пошук каліброваного значення від 0 до 1000000."
+      },
+      "rules": {
+        "nbOfQuestions": 15,
+        "fitLimits": false,
+        "range": [
+          0,
+          1000000
+        ],
+        "steps": [
+          10000,
+          100000
+        ],
+        "segments": [
+          4,
+          12
+        ]
+      }
+    }
+  ]
+}

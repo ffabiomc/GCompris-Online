@@ -1,0 +1,140 @@
+{
+  "objective": {
+    "en": "Decimal number to find between 0 and 4.",
+    "ar": "العدد العشري المطلوب ما بين 0 و 20.",
+    "be": "Дзсятковы лік для пошуку паміж 0 і 4.",
+    "bg": "Намери десетично число между 0 и 4",
+    "br": "Niver degel da gavout etre 0 hag 4.",
+    "ca": "Nombre decimal a trobar entre el 0 i el 4.",
+    "ca@valencia": "Nombre decimal a trobar entre el 0 i el 4.",
+    "cs": "Najdi desetinné číslo mezi 0 a 4.",
+    "el": "Δεκαδικός αριθμός που πρέπει να βρεθεί μεταξύ 0 και 4.",
+    "es": "Número decimal que se debe encontrar entre 0 y 4.",
+    "eu": "0 eta 4 artean aurkitu beharreko zenbaki hamartarra.",
+    "fr": "Nombre décimal à trouver entre 0 et 4.",
+    "gu": "0 થી 4 ની વચ્ચે શોધવાની દશાંશ સંખ્યા.",
+    "he": "המספר העשרוני לאיתור הוא בין 0 ל־4.",
+    "hr": "Decimalni broj koji treba pronaći između 0 i 4.",
+    "ia": "Numero decimal a trovar inter 0 e 4.",
+    "it": "Numero decimale da trovare tra 0 e 4.",
+    "ka": "ათობითი რიცხვი შუალედიდან 0-4.",
+    "lt": "Rask dešimtainį skaičių tarp 0 ir 4.",
+    "lv": "Jāatrod skaitlis starp 0 un 4.",
+    "ml": "0-നും 4-നും ഇടയിലുള്ള ദശാംശസംഖ്യകൾ.",
+    "nl": "Te vinden decimaal getal tussen 0 en 4.",
+    "pl": "Liczby dziesiętna do znalezienia spomiędzy 0 oraz 4.",
+    "pt": "Encontrar um número decimal entre 0 e 4.",
+    "pt_BR": "Número decimal a ser encontrado entre 0 e 4.",
+    "ru": "Десятичное число для поиска от 0 до 4.",
+    "sk": "Desatinné číslo na nájdenie medzi 0 a 4.",
+    "sl": "Najdite decimalno število med 0 in 4.",
+    "sq": "Numër dhjetor t’u gjetur mes 0 dhe 4.",
+    "sv": "Decimaltal att hitta mellan 0 och 4.",
+    "tr": "0 ve 4 arasında bulunacak ondalık sayı.",
+    "uk": "Десяткове число для пошуку від 0 до 4."
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "Decimal number to find between 0 and 4.",
+        "ar": "العدد العشري المطلوب ما بين 0 و 20.",
+        "be": "Дзсятковы лік для пошуку паміж 0 і 4.",
+        "bg": "Намери десетично число между 0 и 4",
+        "br": "Niver degel da gavout etre 0 hag 4.",
+        "ca": "Nombre decimal a trobar entre el 0 i el 4.",
+        "ca@valencia": "Nombre decimal a trobar entre el 0 i el 4.",
+        "cs": "Najdi desetinné číslo mezi 0 a 4.",
+        "el": "Δεκαδικός αριθμός που πρέπει να βρεθεί μεταξύ 0 και 4.",
+        "es": "Número decimal que se debe encontrar entre 0 y 4.",
+        "eu": "0 eta 4 artean aurkitu beharreko zenbaki hamartarra.",
+        "fr": "Nombre décimal à trouver entre 0 et 4.",
+        "gu": "0 થી 4 ની વચ્ચે શોધવાની દશાંશ સંખ્યા.",
+        "he": "המספר העשרוני לאיתור הוא בין 0 ל־4.",
+        "hr": "Decimalni broj koji treba pronaći između 0 i 4.",
+        "ia": "Numero decimal a trovar inter 0 e 4.",
+        "it": "Numero decimale da trovare tra 0 e 4.",
+        "ka": "ათობითი რიცხვი შუალედიდან 0-4.",
+        "lt": "Rask dešimtainį skaičių tarp 0 ir 4.",
+        "lv": "Jāatrod skaitlis starp 0 un 4.",
+        "ml": "0-നും 4-നും ഇടയിലുള്ള ദശാംശസംഖ്യകൾ.",
+        "nl": "Te vinden decimaal getal tussen 0 en 4.",
+        "pl": "Liczby dziesiętna do znalezienia spomiędzy 0 oraz 4.",
+        "pt": "Encontrar um número decimal entre 0 e 4.",
+        "pt_BR": "Número decimal a ser encontrado entre 0 e 4.",
+        "ru": "Десятичное число для поиска от 0 до 4.",
+        "sk": "Desatinné číslo na nájdenie medzi 0 a 4.",
+        "sl": "Najdite decimalno število med 0 in 4.",
+        "sq": "Numër dhjetor t’u gjetur mes 0 dhe 4.",
+        "sv": "Decimaltal att hitta mellan 0 och 4.",
+        "tr": "0 ve 4 arasında bulunacak ondalık sayı.",
+        "uk": "Десяткове число для пошуку від 0 до 4."
+      },
+      "rules": {
+        "nbOfQuestions": 5,
+        "fitLimits": true,
+        "range": [
+          0,
+          40
+        ],
+        "steps": [
+          1
+        ],
+        "segments": [],
+        "denominator": 10
+      }
+    },
+    {
+      "title": {
+        "en": "Decimal number to find between 0 and 4.",
+        "ar": "العدد العشري المطلوب ما بين 0 و 20.",
+        "be": "Дзсятковы лік для пошуку паміж 0 і 4.",
+        "bg": "Намери десетично число между 0 и 4",
+        "br": "Niver degel da gavout etre 0 hag 4.",
+        "ca": "Nombre decimal a trobar entre el 0 i el 4.",
+        "ca@valencia": "Nombre decimal a trobar entre el 0 i el 4.",
+        "cs": "Najdi desetinné číslo mezi 0 a 4.",
+        "el": "Δεκαδικός αριθμός που πρέπει να βρεθεί μεταξύ 0 και 4.",
+        "es": "Número decimal que se debe encontrar entre 0 y 4.",
+        "eu": "0 eta 4 artean aurkitu beharreko zenbaki hamartarra.",
+        "fr": "Nombre décimal à trouver entre 0 et 4.",
+        "gu": "0 થી 4 ની વચ્ચે શોધવાની દશાંશ સંખ્યા.",
+        "he": "המספר העשרוני לאיתור הוא בין 0 ל־4.",
+        "hr": "Decimalni broj koji treba pronaći između 0 i 4.",
+        "ia": "Numero decimal a trovar inter 0 e 4.",
+        "it": "Numero decimale da trovare tra 0 e 4.",
+        "ka": "ათობითი რიცხვი შუალედიდან 0-4.",
+        "lt": "Rask dešimtainį skaičių tarp 0 ir 4.",
+        "lv": "Jāatrod skaitlis starp 0 un 4.",
+        "ml": "0-നും 4-നും ഇടയിലുള്ള ദശാംശസംഖ്യകൾ.",
+        "nl": "Te vinden decimaal getal tussen 0 en 4.",
+        "pl": "Liczby dziesiętna do znalezienia spomiędzy 0 oraz 4.",
+        "pt": "Encontrar um número decimal entre 0 e 4.",
+        "pt_BR": "Número decimal a ser encontrado entre 0 e 4.",
+        "ru": "Десятичное число для поиска от 0 до 4.",
+        "sk": "Desatinné číslo na nájdenie medzi 0 a 4.",
+        "sl": "Najdite decimalno število med 0 in 4.",
+        "sq": "Numër dhjetor t’u gjetur mes 0 dhe 4.",
+        "sv": "Decimaltal att hitta mellan 0 och 4.",
+        "tr": "0 ve 4 arasında bulunacak ondalık sayı.",
+        "uk": "Десяткове число для пошуку від 0 до 4."
+      },
+      "rules": {
+        "nbOfQuestions": 5,
+        "fitLimits": false,
+        "range": [
+          0,
+          40
+        ],
+        "steps": [
+          1
+        ],
+        "segments": [
+          10,
+          10
+        ],
+        "denominator": 10
+      }
+    }
+  ]
+}

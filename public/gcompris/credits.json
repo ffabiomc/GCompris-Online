@@ -11551,6 +11551,27 @@
     ]
   },
   {
+    "file": "activities/graduated_line_read/graduated_line_read.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graduated_line_read/resource/arrow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/graduated_line_use/graduated_line_use.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/guesscount/resource/backgroundW01.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -16555,6 +16576,20 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/arrow_left.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/arrow_right.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
     ]
   },
   {
