@@ -8,11 +8,17 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 
 | Atividade original | Status |
 |---|---|
+| `clickgame`: Clique em mim | ✅ 6 níveis |
+| `learn_digits`: Aprenda dígitos | ✅ 9 níveis, com algarismos, pontos ou dedos |
+| `learn_additions`: Aprenda adição | ✅ 3 níveis |
+| `learn_subtractions`: Aprenda subtração | ✅ 5 níveis |
 | `algebra_plus`: Adição de números | ✅ 13 níveis |
 | `algebra_minus`: Subtração de números | ✅ 13 níveis |
 | `algebra_by`: Multiplicação de números | ✅ 11 níveis |
 | `algebra_div`: Divisão de números | ✅ 11 níveis |
-| outras ~200 atividades | a portar |
+| outras ~195 atividades | a portar |
+
+Ainda não há vozes. No original elas são um pacote baixado à parte, e o `learn_digits` usa vozes para falar o número.
 
 O núcleo já faz o seguinte:
 - menu de atividades
@@ -51,17 +57,21 @@ src/
     score.ts              Score.qml
     dialog.ts             DialogHelp.qml e configurações
     i18n.ts               traduções (.po do GCompris → JSON)
+    error.ts              ErrorRectangle.qml
     core.ts               core.js (níveis, shuffle)
     types.ts              contratos entre núcleo e atividades
   activities/
     index.ts              registro de engines (carregadas sob demanda)
-    algebra/              port de algebra_by/algebra.js + Algebra.qml
+    algebra/              port de algebra_by/ (usada pelas 4 atividades de álgebra)
       engine.ts           lógica pura, sem DOM
       engine.test.ts      testes
       view.ts             interface
+    clickgame/            port de clickgame/
+    learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão
   activities.json         metadados de todas as atividades portadas
   ui-strings.json         textos do núcleo em todos os idiomas
+  credits.json            licença e autoria de cada asset
   activities/<id>/levels  níveis (Data.qml → JSON)
   core/resource/...       imagens, sons e fonte
 tools/
@@ -75,8 +85,8 @@ tools/
    ```bash
    git clone --depth 1 https://invent.kde.org/education/gcompris.git ../gcompris
    ```
-2. Adicione a atividade em `tools/import-manifest.json`, com o `id` (nome da pasta em `src/activities/`), o `engine` e os assets extras que ela usa.
-3. Rode `npm run import -- ../gcompris`. Isso gera os metadados, os níveis e as traduções.
+2. Adicione a atividade em `tools/import-manifest.json`, com o `id` (nome da pasta em `src/activities/`), o `engine`, as `options` e os `assets` que ela usa. Um asset pode ser um arquivo ou uma pasta; no caso de pasta, só os arquivos do primeiro nível são copiados.
+3. Rode `npm run import -- ../gcompris`. Isso gera os metadados, os níveis, as traduções, o `ASSETS.md` com a licença de cada arquivo (lida do `REUSE.toml` do original) e a pasta `LICENSES/`.
 4. Crie `src/activities/<engine>/` com:
    - `engine.ts`: port do `.js` original, sem DOM, com testes
    - `view.ts`: exporta um `Engine` (veja `src/core/types.ts`) e monta a tela a partir do `.qml`
@@ -86,12 +96,6 @@ Atividades que compartilham código no original compartilham a engine aqui. É o
 
 ## Licença
 
-O código é **GPL-3.0-or-later**, a mesma licença do GCompris. Os assets importados mantêm a licença de origem:
-
-- Imagens: CC-BY-SA-4.0, © Timothée Giet e colaboradores do GCompris
-- Sons `completetask.wav` e `crash.wav`: CC0-1.0
-- Fonte Andika: SIL OFL-1.1
-
-Os textos das licenças estão em `LICENSES/`. Os detalhes por arquivo estão no `REUSE.toml` do projeto original.
+O código é **GPL-3.0-or-later**, a mesma licença do GCompris. Os assets importados mantêm a licença de origem (CC-BY-SA-4.0, CC0-1.0, GPL, OFL-1.1 e outras). A lista arquivo por arquivo, com autoria, está em [`ASSETS.md`](ASSETS.md), e os textos das licenças em `LICENSES/`.
 
 GCompris é © Bruno Coudoin, Timothée Giet e a comunidade KDE. Este projeto não é afiliado ao KDE.

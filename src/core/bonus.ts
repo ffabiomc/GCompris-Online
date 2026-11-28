@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Port of upstream core/Bonus.qml: a big smiley shown when a level is won or lost.
 
-import type { Bonus, Sounds } from "./types";
+import type { Bonus, BonusKind, Sounds } from "./types";
 import { el } from "./core";
 
 export function createBonus(host: HTMLElement, sounds: Sounds, asset: (p: string) => string): Bonus {
@@ -9,9 +9,9 @@ export function createBonus(host: HTMLElement, sounds: Sounds, asset: (p: string
   host.append(img);
   let timer = 0;
 
-  function show(kind: "good" | "bad", onDone: () => void) {
+  function show(kind: "good" | "bad", onDone: () => void, image: BonusKind = "smiley") {
     clearTimeout(timer);
-    img.src = asset(`core/resource/bonus/smiley_${kind}.svg`);
+    img.src = asset(`core/resource/bonus/${image}_${kind}.svg`);
     img.classList.remove("show");
     void img.offsetWidth; // restart the CSS animation
     img.classList.add("show");
@@ -23,7 +23,11 @@ export function createBonus(host: HTMLElement, sounds: Sounds, asset: (p: string
   }
 
   return {
-    good: (onDone) => show("good", onDone),
-    bad: (onDone) => show("bad", onDone),
+    good: (onDone, kind) => show("good", onDone, kind),
+    bad: (onDone, kind) => show("bad", onDone, kind),
+    cancel() {
+      clearTimeout(timer);
+      img.classList.remove("show");
+    },
   };
 }

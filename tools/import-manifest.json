@@ -33,6 +33,47 @@
       "options": {
         "operator": "∕"
       }
+    },
+    {
+      "id": "clickgame",
+      "engine": "clickgame",
+      "assets": [
+        {
+          "from": "src/activities/clickgame/resource",
+          "to": "activities/clickgame/resource"
+        }
+      ]
+    },
+    {
+      "id": "learn_digits",
+      "engine": "learn_digits",
+      "options": {
+        "operationMode": false
+      },
+      "assets": [
+        {
+          "from": "src/activities/learn_digits/resource",
+          "to": "activities/learn_digits/resource"
+        },
+        {
+          "from": "src/activities/braille_fun/resource/hillside.svg",
+          "to": "activities/learn_digits/hillside.svg"
+        }
+      ]
+    },
+    {
+      "id": "learn_additions",
+      "engine": "learn_digits",
+      "options": {
+        "operationMode": true
+      }
+    },
+    {
+      "id": "learn_subtractions",
+      "engine": "learn_digits",
+      "options": {
+        "operationMode": true
+      }
     }
   ],
   "coreAssets": [
@@ -50,7 +91,9 @@
     "src/core/resource/sounds/crash.wav",
     "src/core/resource/sounds/bonus.wav",
     "src/core/resource/fonts/Andika-R.ttf",
-    "src/activities/menu/resource/background.svg"
+    "src/activities/menu/resource/background.svg",
+    "src/core/resource/bonus/flower_good.svg",
+    "src/core/resource/bonus/flower_bad.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -80,6 +123,22 @@
     "author": {
       "ctx": "DialogHelp",
       "msgid": "Author:"
+    },
+    "digitsRepresentation": {
+      "ctx": "ActivityConfig",
+      "msgid": "Digits representation"
+    },
+    "arabicNumerals": {
+      "ctx": "ActivityConfig",
+      "msgid": "Arabic numerals"
+    },
+    "dots": {
+      "ctx": "ActivityConfig",
+      "msgid": "Dots"
+    },
+    "fingers": {
+      "ctx": "ActivityConfig",
+      "msgid": "Fingers"
     }
   }
 }

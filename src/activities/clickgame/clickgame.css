@@ -1,0 +1,55 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.clickgame {
+  background-position: center;
+}
+
+.clickgame-water {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.clickgame-score {
+  position: absolute;
+  top: calc(var(--unit) * 1.5);
+  inset-inline-end: calc(var(--unit) * 1.5);
+  z-index: 2;
+}
+
+.fish {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  transform-origin: 50% 50%;
+  cursor: crosshair;
+  touch-action: none;
+  will-change: transform;
+}
+
+.fish.caught {
+  opacity: 0;
+  transition: opacity 500ms;
+  pointer-events: none;
+}
+
+.clickgame .star {
+  position: absolute;
+  translate: -50% -50%;
+  color: #ffe14d;
+  font-size: calc(var(--unit) * 2.5);
+  pointer-events: none;
+  animation: star-burst 700ms ease-out forwards;
+}
+
+@keyframes star-burst {
+  to {
+    translate: calc(-50% + var(--dx)) calc(-50% + var(--dy));
+    opacity: 0;
+    scale: 0.4;
+  }
+}

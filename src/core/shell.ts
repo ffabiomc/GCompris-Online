@@ -37,7 +37,8 @@ export async function openActivity(
   const sounds = createSounds(asset);
   const bonus = createBonus(overlay, sounds, asset);
   const settingsKey = `settings:${info.id}`;
-  const defaults = Object.fromEntries((engine.settings ?? []).map((s) => [s.key, s.default]));
+  const settingList = engine.settings?.(info) ?? [];
+  const defaults = Object.fromEntries(settingList.map((s) => [s.key, s.default]));
   const settings: Record<string, number> = { ...defaults, ...load(settingsKey, {}) };
 
   let level = 0;
@@ -45,6 +46,7 @@ export async function openActivity(
   let instance: ActivityInstance;
 
   const setLevel = (n: number) => {
+    bonus.cancel();
     level = n;
     save(`level:${info.id}`, level);
     bar.setLevel(level + 1);
@@ -57,12 +59,12 @@ export async function openActivity(
       help: () => (dialog = openHelp(overlay, info, () => (dialog = null))),
       previous: () => setLevel(getPreviousLevel(level, instance.levelCount)),
       next: () => setLevel(getNextLevel(level, instance.levelCount)),
-      config: engine.settings?.length
+      config: settingList.length
         ? () =>
             (dialog = openConfig(
               overlay,
               tr(info.title),
-              engine.settings!,
+              settingList,
               settings,
               (values) => {
                 Object.assign(settings, values);

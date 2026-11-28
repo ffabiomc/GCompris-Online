@@ -4,13 +4,14 @@
 import "./algebra.css";
 import { createBalloon } from "../../core/balloon";
 import { el } from "../../core/core";
+import { flashError } from "../../core/error";
 import { createNumPad } from "../../core/numpad";
 import { createScore } from "../../core/score";
 import type { ActivityContext, Engine, LevelFile } from "../../core/types";
 import { AlgebraRound, buildQuestions, Operator, type AlgebraDataset } from "./engine";
 
 export const algebraEngine: Engine = {
-  settings: [{ key: "speed", label: "speed", min: 1, max: 10, default: 5 }],
+  settings: () => [{ type: "range", key: "speed", label: "speed", min: 1, max: 10, default: 5 }],
 
   create(ctx: ActivityContext, levelFiles: LevelFile[]) {
     const op = (ctx.info.options.operator as Operator) ?? Operator.PLUS;
@@ -22,7 +23,7 @@ export const algebraEngine: Engine = {
 
     let round: AlgebraRound;
     let blocked = true;
-    let errorTimer = 0;
+    let cancelError = () => {};
 
     const operation = el("div", { className: "algebra-operation" });
     operation.setAttribute("aria-live", "polite");
@@ -55,8 +56,7 @@ export const algebraEngine: Engine = {
     };
 
     function setLevel(index: number) {
-      clearTimeout(errorTimer);
-      operation.classList.remove("error");
+      cancelError();
       round = new AlgebraRound(op, buildQuestions(datasets[index], op));
       objective.textContent = ctx.tr(levelFiles[index]?.objective);
       score.set(0, round.total);
@@ -87,14 +87,15 @@ export const algebraEngine: Engine = {
       if (round.submit(parseInt(numpad.answer, 10))) {
         score.set(round.solved, round.total);
         ctx.sounds.play("good");
-        score.win(() => (round.done ? ctx.bonus.good(() => ctx.nextLevel()) : run()));
+        const current = round;
+        score.win(() => {
+          if (current !== round) return; // level changed meanwhile
+          if (round.done) ctx.bonus.good(() => ctx.nextLevel());
+          else run();
+        });
       } else {
         ctx.sounds.play("bad");
-        operation.classList.add("error");
-        errorTimer = window.setTimeout(() => {
-          operation.classList.remove("error");
-          run();
-        }, 1200);
+        cancelError = flashError(operation, run);
       }
     }
 
@@ -115,7 +116,7 @@ export const algebraEngine: Engine = {
         return !blocked && numpad.key(e);
       },
       destroy() {
-        clearTimeout(errorTimer);
+        cancelError();
         balloon.destroy();
       },
     };

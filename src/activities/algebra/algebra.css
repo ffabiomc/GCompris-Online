@@ -61,16 +61,6 @@
   min-width: 1ch;
 }
 
-.algebra-operation.error {
-  animation: algebra-error 1200ms ease-in-out;
-}
-
-@keyframes algebra-error {
-  0%, 100% { background: var(--light-bg); }
-  15%, 45%, 75% { background: rgba(255, 60, 60, 0.8); }
-  30%, 60% { background: var(--light-bg); }
-}
-
 .algebra-controls {
   top: calc(14% + max(40px, calc(var(--unit) * 9)) * 1.6);
   align-items: center;

@@ -28,7 +28,9 @@ export function renderMenu(
 
   const header = el("header", { className: "menu-header" }, el("h1", { textContent: "GCompris" }), select);
   const grid = el("ul", { className: "menu-grid" });
-  for (const a of activities) {
+  // Easiest first, like the difficulty filter of the upstream menu.
+  const sorted = activities.slice().sort((a, b) => a.difficulty - b.difficulty || tr(a.title).localeCompare(tr(b.title)));
+  for (const a of sorted) {
     const link = el(
       "a",
       { href: `#/${a.id}`, className: "menu-card", title: tr(a.description) },

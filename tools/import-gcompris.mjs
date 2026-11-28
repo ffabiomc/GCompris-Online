@@ -105,7 +105,9 @@ function plain(expr) {
 }
 
 // ------------------------------------------------------------------- copying
+const copied = [];
 function copy(rel, destRel = rel) {
+  copied.push(rel);
   const from = path.join(src, rel);
   const to = path.join(out, destRel);
   fs.mkdirSync(path.dirname(to), { recursive: true });
@@ -148,7 +150,15 @@ for (const act of manifest.activities) {
     fs.writeFileSync(path.join(out, rel), JSON.stringify(data, null, 2) + "\n");
     info.levels.push({ id: level, file: rel, objective: data.objective, difficulty: data.difficulty });
   }
-  for (const a of act.assets ?? []) copy(a.from, a.to);
+  for (const a of act.assets ?? []) {
+    const from = path.join(src, a.from);
+    if (fs.statSync(from).isDirectory()) {
+      // Top-level files only: level folders hold Data.qml, already converted.
+      for (const f of fs.readdirSync(from).sort()) {
+        if (fs.statSync(path.join(from, f)).isFile() && !f.endsWith(".qml")) copy(`${a.from}/${f}`, `${a.to}/${f}`);
+      }
+    } else copy(a.from, a.to);
+  }
   activities.push(info);
   console.log(`  ${act.id}: ${info.levels.length} levels`);
 }
@@ -166,4 +176,43 @@ for (const [key, { ctx, msgid }] of Object.entries(manifest.uiStrings)) {
   }
 }
 fs.writeFileSync(path.join(out, "ui-strings.json"), JSON.stringify({ locales: ["en", ...locales], strings: ui }, null, 2) + "\n");
-console.log(`Imported ${activities.length} activities, ${locales.length} locales.`);
+
+// ------------------------------------------------- asset licenses (REUSE)
+// Upstream declares asset licenses in REUSE.toml; the last matching
+// annotation wins, as in the REUSE specification.
+function parseReuse(file) {
+  const annotations = [];
+  let cur = null;
+  for (const line of fs.readFileSync(file, "utf8").split("\n")) {
+    if (line.trim() === "[[annotations]]") annotations.push((cur = {}));
+    const m = cur && line.match(/^(\S+)\s*=\s*(.+)$/);
+    if (m) cur[m[1]] = JSON.parse(m[2]);
+  }
+  return annotations.map((a) => ({ ...a, path: [a.path].flat() }));
+}
+function globToRegExp(glob) {
+  const re = glob.replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*\*/g, "\0").replace(/\*/g, "[^/]*").replace(/\0/g, ".*");
+  return new RegExp(`^${re}$`);
+}
+const reuse = parseReuse(path.join(src, "REUSE.toml")).map((a) => ({ ...a, re: a.path.map(globToRegExp) }));
+const credits = [];
+const licensesUsed = new Set(["GPL-3.0-or-later"]);
+for (const rel of [...new Set(copied)].sort()) {
+  const match = reuse.filter((a) => a.re.some((r) => r.test(rel))).pop();
+  if (!match) {
+    console.warn(`  ! no license found for ${rel}`);
+    continue;
+  }
+  const copyright = [match["SPDX-FileCopyrightText"]].flat().filter(Boolean);
+  credits.push({ file: rel.replace(/^src\//, ""), license: match["SPDX-License-Identifier"], copyright, comment: match["SPDX-FileComment"] });
+  for (const id of match["SPDX-License-Identifier"].split(/\s+(?:AND|OR)\s+/)) licensesUsed.add(id);
+}
+fs.writeFileSync(path.join(out, "credits.json"), JSON.stringify(credits, null, 2) + "\n");
+const licDir = path.join(root, "LICENSES");
+fs.rmSync(licDir, { recursive: true, force: true });
+fs.mkdirSync(licDir);
+for (const id of [...licensesUsed].sort()) fs.copyFileSync(path.join(src, "LICENSES", `${id}.txt`), path.join(licDir, `${id}.txt`));
+const md = ["# Créditos dos assets", "", "Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Não edite à mão.", "", "| Arquivo | Licença | Autoria |", "|---|---|---|"];
+for (const c of credits) md.push(`| \`${c.file}\` | ${c.license} | ${c.copyright.join("; ")}${c.comment ? ` (${c.comment})` : ""} |`);
+fs.writeFileSync(path.join(root, "ASSETS.md"), md.join("\n") + "\n");
+console.log(`Imported ${activities.length} activities, ${locales.length} locales, ${credits.length} credited assets.`);

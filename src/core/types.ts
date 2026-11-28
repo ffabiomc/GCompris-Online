@@ -36,6 +36,7 @@ export interface LevelFile<T = unknown> {
 }
 
 export interface RangeSetting {
+  type: "range";
   key: string;
   label: string; // ui-strings key
   min: number;
@@ -43,13 +44,30 @@ export interface RangeSetting {
   default: number;
 }
 
+export interface ChoiceSetting {
+  type: "choice";
+  key: string;
+  label: string; // ui-strings key
+  choices: { value: number; label: string }[];
+  default: number;
+}
+
+export type Setting = RangeSetting | ChoiceSetting;
+
+/** Images from upstream core/resource/bonus/. */
+export type BonusKind = "smiley" | "flower";
+
 export interface Bonus {
-  good(onDone: () => void): void;
-  bad(onDone: () => void): void;
+  good(onDone: () => void, kind?: BonusKind): void;
+  bad(onDone: () => void, kind?: BonusKind): void;
+  /** Hides a bonus in progress without calling its onDone. */
+  cancel(): void;
 }
 
 export interface Sounds {
   play(name: "good" | "bad" | "bonus"): void;
+  /** Plays a sound file shipped with an activity (path relative to public/gcompris/). */
+  playFile(path: string): void;
 }
 
 /** What the shell gives an activity. */
@@ -79,6 +97,7 @@ export interface ActivityInstance {
 }
 
 export interface Engine {
-  settings?: RangeSetting[];
+  /** Settings shown in the config dialog for this activity (may depend on its options). */
+  settings?(info: ActivityInfo): Setting[];
   create(ctx: ActivityContext, levels: LevelFile[]): ActivityInstance;
 }

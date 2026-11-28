@@ -391,3 +391,32 @@ input:focus-visible {
   0%, 100% { scale: 1; }
   30% { scale: 1.35; background: #b9f0a0; }
 }
+
+.config-row.choice {
+  grid-template-columns: auto 1fr;
+}
+
+.config-select {
+  font: inherit;
+  padding: 0.4em 0.6em;
+  border-radius: calc(var(--radius) * 0.6);
+  border: 2px solid #c9d3da;
+  background: #fff;
+}
+
+/* Port of upstream ErrorRectangle.qml: red blinking over the wrong answer.
+   The target must be positioned (relative or absolute). */
+.error-flash::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(255, 50, 50, 0.7);
+  pointer-events: none;
+  animation: error-flash 1200ms linear forwards;
+}
+
+@keyframes error-flash {
+  0%, 25%, 50%, 75% { opacity: 1; }
+  12.5%, 37.5%, 62.5%, 100% { opacity: 0; }
+}

@@ -3,7 +3,7 @@
 
 import { el } from "./core";
 import { t, tr } from "./i18n";
-import type { ActivityInfo, RangeSetting } from "./types";
+import type { ActivityInfo, Setting } from "./types";
 
 export interface Dialog {
   close(): void;
@@ -61,22 +61,35 @@ export function openHelp(host: HTMLElement, info: ActivityInfo, onClose?: () => 
 export function openConfig(
   host: HTMLElement,
   title: string,
-  settings: RangeSetting[],
+  settings: Setting[],
   values: Record<string, number>,
   onChange: (values: Record<string, number>) => void,
   onClose?: () => void,
 ): Dialog {
   const body = el("form", { className: "config" });
   body.addEventListener("submit", (e) => e.preventDefault());
+  const set = (key: string, value: number) => {
+    values = { ...values, [key]: value };
+    onChange(values);
+  };
   for (const s of settings) {
-    const output = el("output", { textContent: String(values[s.key]) });
-    const input = el("input", { type: "range", min: String(s.min), max: String(s.max), value: String(values[s.key]) });
-    input.addEventListener("input", () => {
-      output.textContent = input.value;
-      onChange({ ...values, [s.key]: Number(input.value) });
-      values = { ...values, [s.key]: Number(input.value) };
-    });
-    body.append(el("label", { className: "config-row" }, el("span", { textContent: t(s.label) }), input, output));
+    const label = el("span", { textContent: t(s.label) });
+    if (s.type === "range") {
+      const output = el("output", { textContent: String(values[s.key]) });
+      const input = el("input", { type: "range", min: String(s.min), max: String(s.max), value: String(values[s.key]) });
+      input.addEventListener("input", () => {
+        output.textContent = input.value;
+        set(s.key, Number(input.value));
+      });
+      body.append(el("label", { className: "config-row" }, label, input, output));
+    } else {
+      const select = el("select", { className: "config-select" });
+      for (const c of s.choices) {
+        select.append(el("option", { value: String(c.value), textContent: t(c.label), selected: c.value === values[s.key] }));
+      }
+      select.addEventListener("change", () => set(s.key, Number(select.value)));
+      body.append(el("label", { className: "config-row choice" }, label, select));
+    }
   }
   return openDialog(host, title, body, onClose);
 }

@@ -1,0 +1,623 @@
+[
+  {
+    "file": "activities/algebra_by/algebra_by.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/algebra_by/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/algebra_div/algebra_div.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/algebra_minus/algebra_minus.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/algebra_plus/algebra_plus.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_fun/resource/hillside.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clickgame/clickgame.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clickgame/resource/QueenAngel.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/blueking2.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/bubble.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clickgame/resource/bubble.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "File from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
+    "file": "activities/clickgame/resource/butfish.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/cichlid1.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/cichlid4.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/collaris.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/discus2.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/discus3.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/drip.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "File from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/magic/sounds/)"
+  },
+  {
+    "file": "activities/clickgame/resource/f00.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f01.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f02.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f03.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f04.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f05.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f06.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f07.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f08.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f09.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f10.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f11.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f12.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/f13.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/manta.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/newf1.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/sea1.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Ruthven"
+    ],
+    "comment": "https://commons.wikimedia.org/wiki/File:Parco_archeologico_di_Baia_-_via_herculanea_2.jpg"
+  },
+  {
+    "file": "activities/clickgame/resource/sea2.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Ruthven"
+    ],
+    "comment": "https://commons.wikimedia.org/wiki/File:Parco_archeologico_di_Baia_-_portus_Julius_4.jpg"
+  },
+  {
+    "file": "activities/clickgame/resource/sea3.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 SolarSurfer"
+    ],
+    "comment": "https://commons.wikimedia.org/wiki/File:Finding_Nemo_Porthole.JPG"
+  },
+  {
+    "file": "activities/clickgame/resource/sea4.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2016 Pseudopanax"
+    ],
+    "comment": "https://commons.wikimedia.org/wiki/File:Black_coral_at_Milford_Sound_Underwater_Observatory.jpg"
+  },
+  {
+    "file": "activities/clickgame/resource/sea5.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Rita Segantini"
+    ],
+    "comment": "https://commons.wikimedia.org/wiki/File:DSCN1716.JPG"
+  },
+  {
+    "file": "activities/clickgame/resource/sea6.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2013 U.S. Fish and Wildlife Service"
+    ],
+    "comment": "https://commons.wikimedia.org/wiki/File:Basket_starfish_underwater_astrophyton_muriatum.jpg"
+  },
+  {
+    "file": "activities/clickgame/resource/shark1.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/six_barred.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/clickgame/resource/teeth.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
+    ],
+    "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/learn_additions/learn_additions.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/learn_digits.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-0.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-7.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-8.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/dots-9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-0.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-7.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-8.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_digits/resource/hands-9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/learn_subtractions/learn_subtractions.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/menu/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_activity_config.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_exit.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_help.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_home.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_next.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_ok.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_previous.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/flower_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/flower_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/smiley_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/smiley_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/fonts/Andika-R.ttf",
+    "license": "OFL-1.1",
+    "copyright": [
+      "2006 SIL NRSI team"
+    ]
+  },
+  {
+    "file": "core/resource/sounds/bonus.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 stormystock",
+      "2023 Timothée Giet"
+    ],
+    "comment": "extract from https://freesound.org/people/stormystock/sounds/677804/"
+  },
+  {
+    "file": "core/resource/sounds/completetask.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Brandon Morris"
+    ],
+    "comment": "Source: https://opengameart.org/content/completion-sound"
+  },
+  {
+    "file": "core/resource/sounds/crash.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Jacco18",
+      "2023 Timothée Giet"
+    ],
+    "comment": "remastered version of https://freesound.org/people/Jacco18/sounds/419023/"
+  },
+  {
+    "file": "core/resource/tuxballoon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  }
+]
