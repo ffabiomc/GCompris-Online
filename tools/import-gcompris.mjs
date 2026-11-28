@@ -88,8 +88,20 @@ function qmlProperties(file) {
   const end = body.lastIndexOf("}");
   const inner = body.slice(start + 1, end);
   const props = {};
-  let depth = 0, key = null, buf = "";
+  let depth = 0, key = null, buf = "", fn = 0;
   for (const line of inner.split("\n")) {
+    // QML functions (Data.qml helpers such as `function g(value: int) : string`)
+    // are kept as "$fn<n>" entries.
+    if (depth === 0 && /^\s*function\s/.test(line)) {
+      if (key) props[key] = buf.trim();
+      key = `$fn${fn++}`;
+      buf = line;
+      for (const ch of line.replace(/"(?:[^"\\]|\\.)*"/g, "")) {
+        if (ch === "[" || ch === "{" || ch === "(") depth++;
+        if (ch === "]" || ch === "}" || ch === ")") depth--;
+      }
+      continue;
+    }
     const m = depth === 0 && line.match(/^\s*(?:readonly\s+)?(?:property\s+[\w<>]+\s+)?([A-Za-z_]\w*)\s*:\s?(.*)$/);
     if (m) {
       if (key) props[key] = buf.trim();
@@ -167,7 +179,12 @@ function copy(rel, destRel = rel) {
 // marker (tables are generated at runtime so their order stays random),
 // GCompris.ApplicationInfo.getAudioFilePath → identity.
 const memoryStubs = {
-  qsTr: (s) => ({ $tr: s }),
+  // .arg() on a translation marker is applied to every locale's text.
+  qsTr: (s) => {
+    const marker = { $tr: s, args: [] };
+    Object.defineProperty(marker, "arg", { value: (v) => { const m = memoryStubs.qsTr(s); m.args = [...marker.args, v]; return m; } });
+    return marker;
+  },
   Memory: new Proxy({}, { get: (_, name) => (table) => ({ $gen: name, table }) }),
   GCompris: { ApplicationInfo: { getAudioFilePath: (s) => s } },
   Core: {
@@ -190,17 +207,18 @@ function memoryValue(v, ctx) {
     return v;
   }
   if (v && typeof v === "object") {
-    if (typeof v.$tr === "string") return translateMarker(v.$tr, ctx);
+    if (typeof v.$tr === "string") return translateMarker(v.$tr, ctx, v.args);
     if (v.$gen) return { generator: v.$gen, table: v.table };
     return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, memoryValue(x, ctx)]));
   }
   return v;
 }
-function translateMarker(msgid, ctx) {
-  const t = { en: msgid };
+function translateMarker(msgid, ctx, args = []) {
+  const fill = (x) => args.reduce((acc, a) => acc.arg(a), x);
+  const t = { en: fill(msgid) };
   for (const l of locales) {
     const x = lookup(l, ctx, msgid);
-    if (x && x !== msgid) t[l] = x;
+    if (x && x !== msgid) t[l] = fill(x);
   }
   return t;
 }
@@ -235,7 +253,14 @@ function evalMemoryDataQml(file) {
     scope[m[2]] = evalJsLibrary(path.resolve(path.dirname(file), m[1]));
   }
   for (const [key, expr] of Object.entries(props)) {
-    if (key === "objective") continue;
+    if (!key.startsWith("$fn")) continue;
+    // `function g(value: int) : string { … }` → plain JS, defined in the scope.
+    const js = expr.replace(/\(([^)]*)\)\s*(?::\s*[\w<>]+)?\s*\{/, (_, params) => `(${params.replace(/:\s*[\w<>]+/g, "")}) {`);
+    const name = js.match(/function\s+(\w+)/)[1];
+    scope[name] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${js}); }`)(scope, s.qsTr, s.Memory, s.GCompris, s.Core);
+  }
+  for (const [key, expr] of Object.entries(props)) {
+    if (key === "objective" || key.startsWith("$fn")) continue;
     // `with` gives later properties access to earlier ones (texts.slice(0, 2)).
     scope[key] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${expr}); }`)(scope, s.qsTr, s.Memory, s.GCompris, s.Core);
   }

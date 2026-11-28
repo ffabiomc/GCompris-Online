@@ -4115,6 +4115,20 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/scalesboard/resource/background.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/gift.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/masse1.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/masse2.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/masse3.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/masse4.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/masse5.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/metal_hit.wav` | CC-BY-4.0 | 2012 jorickhoofd (Source: https://www.freesound.org/people/jorickhoofd/sounds/160045/) |
+| `activities/scalesboard/resource/needle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/plate.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/resource/scale.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard/scalesboard.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard_weight/scalesboard_weight.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/scalesboard_weight_avoirdupois/scalesboard_weight_avoirdupois.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

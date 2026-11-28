@@ -1010,6 +1010,70 @@
       "options": {
         "twoPlayers": true
       }
+    },
+    {
+      "id": "scalesboard",
+      "engine": "scalesboard",
+      "evalData": true,
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/scalesboard/resource/background.svg",
+          "to": "activities/scalesboard/resource/background.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/gift.svg",
+          "to": "activities/scalesboard/resource/gift.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/masse1.svg",
+          "to": "activities/scalesboard/resource/masse1.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/masse2.svg",
+          "to": "activities/scalesboard/resource/masse2.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/masse3.svg",
+          "to": "activities/scalesboard/resource/masse3.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/masse4.svg",
+          "to": "activities/scalesboard/resource/masse4.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/masse5.svg",
+          "to": "activities/scalesboard/resource/masse5.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/metal_hit.wav",
+          "to": "activities/scalesboard/resource/metal_hit.wav"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/needle.svg",
+          "to": "activities/scalesboard/resource/needle.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/plate.svg",
+          "to": "activities/scalesboard/resource/plate.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/scale.svg",
+          "to": "activities/scalesboard/resource/scale.svg"
+        }
+      ]
+    },
+    {
+      "id": "scalesboard_weight",
+      "engine": "scalesboard",
+      "evalData": true,
+      "options": {}
+    },
+    {
+      "id": "scalesboard_weight_avoirdupois",
+      "engine": "scalesboard",
+      "evalData": true,
+      "options": {}
     }
   ],
   "coreAssets": [

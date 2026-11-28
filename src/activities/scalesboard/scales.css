@@ -1,0 +1,220 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.scales {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 12) calc(var(--bar) * 1.3) calc(var(--unit) * 1.2);
+  background: center / cover no-repeat #c9dbe6;
+}
+
+.scales.asking {
+  padding-left: calc(max(48px, calc(var(--unit) * 8)) + var(--unit) * 2);
+  padding-right: calc(max(48px, calc(var(--unit) * 8)) + var(--unit) * 12);
+}
+
+.sb-message,
+.sb-question {
+  margin: 0;
+  padding: calc(var(--unit) * 0.7) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(15px, calc(var(--unit) * 2.5));
+  text-align: center;
+  white-space: pre-line;
+}
+
+.sb-message[hidden],
+.sb-question[hidden],
+.numpad[hidden] {
+  display: none;
+}
+
+.sb-question {
+  border: 2px solid #1a87b8;
+  font-weight: 600;
+}
+
+.sb-area {
+  flex: 1;
+  min-height: 0;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+/* Scene units: the scale is 100cqw wide and H = 48.7cqw high. */
+.sb-scene {
+  position: relative;
+  width: min(100cqw, 100cqh / 1.16, 900px);
+  aspect-ratio: 1 / 1.16;
+  container-type: inline-size;
+  --tilt: 0;
+}
+
+.sb-scale {
+  position: absolute;
+  left: 0;
+  top: 48.7cqw;
+  width: 100cqw;
+  z-index: 2;
+}
+
+
+.sb-needle {
+  position: absolute;
+  left: 12.5cqw;
+  width: 75cqw;
+  top: calc(65.7cqw - 11.8cqw);
+  transform-origin: 50% 90%;
+  rotate: calc(var(--tilt) * -7deg);
+  transition: rotate 500ms ease-in-out;
+  z-index: 1;
+}
+
+.sb-plate {
+  position: absolute;
+  width: 35cqw;
+  top: calc(71.6cqw - 13.8cqw);
+  z-index: 1;
+  transition: translate 500ms ease-in-out;
+}
+
+.sb-plate.left {
+  left: 2.5cqw;
+  translate: 0 calc(var(--tilt) * 4cqw);
+}
+
+.sb-plate.right {
+  right: 2.5cqw;
+  translate: 0 calc(var(--tilt) * -4cqw);
+}
+
+.sb-stack {
+  position: absolute;
+  bottom: calc(100% - 71.6cqw + 9cqw);
+  width: 37cqw;
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 0.6cqw;
+  z-index: 4;
+  transition: translate 500ms ease-in-out;
+}
+
+.sb-stack.left {
+  left: 1.5cqw;
+  translate: 0 calc(var(--tilt) * 4cqw);
+}
+
+.sb-stack.right {
+  right: 1.5cqw;
+  translate: 0 calc(var(--tilt) * -4cqw);
+}
+
+.sb-tray {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 99cqw;
+  display: flex;
+  justify-content: center;
+  gap: 1.5cqw;
+  z-index: 4;
+}
+
+.sb-mass,
+.sb-slot {
+  position: relative;
+  width: 11.5cqw;
+  aspect-ratio: 370 / 506;
+  flex: none;
+}
+
+.sb-mass {
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: grab;
+  touch-action: none;
+}
+
+.sb-mass.gift {
+  aspect-ratio: 122 / 170;
+  cursor: default;
+}
+
+.sb-mass img {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.sb-mass span {
+  position: absolute;
+  inset: 45% 0 auto;
+  font-size: 3.4cqw;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.sb-mass.gift span {
+  top: 55%;
+  color: #fff;
+  text-shadow: 0 0 3px #000;
+}
+
+.sb-mass.dragging {
+  z-index: 20;
+  cursor: grabbing;
+  filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.4));
+}
+
+.sb-ok {
+  position: absolute;
+  right: calc(var(--unit) * 1.5);
+  top: 50%;
+  width: max(56px, calc(var(--unit) * 9));
+  height: max(56px, calc(var(--unit) * 9));
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.sb-ok:disabled {
+  opacity: 0.3;
+}
+
+.sb-ok img {
+  width: 100%;
+  height: 100%;
+}
+
+.sb-score {
+  position: absolute;
+  right: calc(var(--unit) * 1.5);
+  bottom: calc(var(--bar) * 0.15);
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .scales {
+    padding-right: calc(var(--unit) * 1.2);
+    padding-bottom: calc(var(--bar) * 1.4 + max(56px, calc(var(--unit) * 9)));
+  }
+  .sb-ok {
+    top: auto;
+    right: auto;
+    left: 50%;
+    translate: -50% 0;
+    bottom: calc(var(--bar) * 1.3);
+  }
+  .scales.asking {
+    padding-right: calc(max(48px, calc(var(--unit) * 8)) + var(--unit) * 2);
+  }
+}

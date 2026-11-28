@@ -1,0 +1,398 @@
+{
+  "objective": {
+    "en": "Balance up to 5.",
+    "ar": "وازن إلى 5.",
+    "az": "Buna qədər tarazlayın: 5",
+    "be": "Раўнавага да 5.",
+    "bg": "Претегли до 5.",
+    "br": "Kempouezañ betek 5.",
+    "ca": "Equilibra fins a 5.",
+    "ca@valencia": "Equilibra fins a 5.",
+    "cs": "Vyvažování až do 5.",
+    "de": "Wiege bis zu 5.",
+    "el": "Ισορροπία μέχρι το 5.",
+    "eo": "Ekvilibro ĝis 5.",
+    "es": "Equilibra hasta 5.",
+    "et": "Kasti kallutamine kuni 5.",
+    "eu": "Orekatzea, 5 arte.",
+    "fi": "Tasapainota 5 asti.",
+    "fr": "Équilibre jusqu'à 5.",
+    "gl": "Equilibrio ata 5.",
+    "gu": "5 સુધી સંતુલિત કરો.",
+    "he": "איזון עד 5.",
+    "hr": "Stanje do 5.",
+    "hu": "Legyen 5 mindkét oldalon!",
+    "ia": "Balancia usque 5.",
+    "id": "Menyeimbangkan hingga 5.",
+    "it": "Pesa fino a 5.",
+    "ka": "ბალანსი 5-მდე.",
+    "kn": "5 ವರೆಗೆ ತೂಗಬೇಕು.",
+    "lt": "Sverk iki 5.",
+    "lv": "Līdzsvarošana līdz 5.",
+    "mk": "Баланс до 5.",
+    "ml": "5 വരെ തൂക്കുക.",
+    "nl": "Breng de weegschaal in evenwicht tot aan 5.",
+    "nn": "Vektskål med vekt opptil 5",
+    "pl": "Zrównoważ do 5.",
+    "pt": "Balança até 5.",
+    "pt_BR": "Equilibre até 5.",
+    "ro": "Echilibrează până la 5.",
+    "ru": "Баланс вплоть до 5.",
+    "sa": "5 पर्यन्तं शेषः ।",
+    "sk": "Vyvažovanie do 5.",
+    "sl": "Ravnotežje do 5.",
+    "sq": "Baraspeshoni deri në 5.",
+    "sv": "Balansera upp till 5.",
+    "sw": "Linganisha hadi 5.",
+    "ta": "5 வரை எடை போடவும்.",
+    "tr": "5 değerine kadar dengele.",
+    "uk": "Рівновага до 5.",
+    "zh_TW": "最多到 5 的天平。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "masses": [
+        [
+          1,
+          "1"
+        ],
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "2"
+        ]
+      ],
+      "targets": [
+        [
+          3,
+          "3"
+        ],
+        [
+          4,
+          "4"
+        ],
+        [
+          5,
+          "5"
+        ]
+      ],
+      "rightDrop": false,
+      "message": {
+        "en": "Drop weights on the left side to balance the scales.",
+        "ar": "ضع الأوزان على الجانب الأيسر لموازنة الكيل.",
+        "az": "Çəki daşını sol tərəfə yerini dəyişin ki, tərəzi tarazlansın.",
+        "be": "Пастаўце вагачкі злева, каб ураўнаважыць шалі.",
+        "bg": "Сложи тежести от лявата страна, за да балансираш везните.",
+        "br": "Rikl ha laosk pouezioù a-gleiz evit kempouezañ ar bouezerez.",
+        "ca": "Deixa anar els pesos al plat esquerre per a equilibrar la balança.",
+        "ca@valencia": "Deixa anar els pesos al plat esquerre per a equilibrar la balança.",
+        "cs": "Vyvaž váhu přesouváním závaží na levou stranu váhy.",
+        "de": "Stelle Gewichte auf der linken Seite zusammen, um die Waage auszugleichen.",
+        "el": "Μετακίνησε και τοποθέτησε τα σταθμά στην αριστερή πλευρά για να ισορροπήσει η ζυγαριά.",
+        "eo": "Faligi pezojn sur la maldekstra flanko por ekvilibrigi la pesilon.",
+        "es": "Suelta pesos en el lado izquierdo para equilibrar la balanza.",
+        "et": "Lohista kaaluvihte, et kaal tasakaalu saada.",
+        "eu": "Jaregin pisuak ezkerreko aldean balantza orekatzeko.",
+        "fi": "Pudota painoja vasemmalle puolelle tasapainottaaksesi vaa'at.",
+        "fr": "Répartis les poids pour équilibrer la balance.",
+        "ga": "Tarraing agus scaoil na meáchain ar an taobh clé chun na scálaí a chothromú.",
+        "gl": "Solta pesos na esquerda para equilibrar as balanzas.",
+        "gu": "ત્રાજવાને સંતુલિત કરવા માટે ડાબી બાજુએ વજન મૂકો.",
+        "he": "להניח משקולות בצד השמאלי כדי לאזן את המאזניים.",
+        "hr": "Spusti utege na lijevu stranu kako bi uravnotežili vagu.",
+        "hu": "Találd meg a megfelelő súlyokat, hogy egyensúlyban legyen a mérleg!",
+        "id": "Jatuhkan beban di sisi kiri untuk menyeimbangkan berat.",
+        "it": "Rilascia i pesi sul lato sinistro della bilancia per allineare i piatti.",
+        "ka": "დაყარეთ სიმძიმეები სასწორის მარცხენა მხარეს მის გასასწორებლად.",
+        "kn": "ಮಾಪಕಗಳನ್ನು ಸಮತೋಲನಗೊಳಿಸಲು ಎಡಭಾಗದಲ್ಲಿ ತೂಕವನ್ನು ಇರಿಸಿ.",
+        "lt": "Uždėk svorius kairėje pusėje, kad išlygintum svarstykles.",
+        "lv": "Nomet atsvarus kreisajā pusē, lai svari būtu līdzsvarā.",
+        "mk": "Ставете тегови на левата страна за да ги изедначите страните.",
+        "ml": "തൂക്കങ്ങൾ ഇടതുഭാഗത്തേക്കു വലിച്ചിട്ട് തുലാസിനെ നേരെ നിർത്തിക്കൂ.",
+        "nl": "Zet gewichten links om de weegschaal in evenwicht te brengen.",
+        "nn": "Legg lodd på venstre side av vekta slik at ho kjem i likevekt.",
+        "pl": "Upuszczaj ciężary na lewej szali wagi.",
+        "pt": "Largue pesos do lado esquerdo para equilibrar a balança.",
+        "pt_BR": "Arraste e solte pesos no prato da esquerda para equilibrar a balança.",
+        "ro": "Pune greutăți pe partea stângă pentru a echilibra balanța.",
+        "ru": "Перетаскивай гири на левую сторону, чтобы уравновесить весы.",
+        "sa": "तराजूनां सन्तुलनार्थं वामभागे भारं पातयन्तु।",
+        "sk": "Vyvážte váhy umiestňovaním závaží na ľavú stranu.",
+        "sl": "Spustite uteži na levi strani, da uravnotežite tehtnico.",
+        "sq": "Lini pesha majtas që të baraspeshoni peshoret.",
+        "sv": "Släpp vikter på vänster sida för att balansera vågen.",
+        "sw": "Weka uzito upande wa kushoto ili kusawazisha mizani.",
+        "ta": "எடைக் கற்களை இடதுபுறமாக இழுத்து வைத்து, தராசை நேராக நிறுத்தவும்.",
+        "tr": "Tartıları dengelemek için sol tarafa ağırlıkları bırak.",
+        "uk": "Скиньте гирі на ліву шальку, щоб врівноважити терези.",
+        "zh_TW": "拖放砝碼到左側讓天平平衡。"
+      }
+    },
+    {
+      "masses": [
+        [
+          6,
+          "6"
+        ],
+        [
+          9,
+          "9"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          7,
+          "7"
+        ],
+        [
+          6,
+          "6"
+        ],
+        [
+          7,
+          "7"
+        ],
+        [
+          8,
+          "8"
+        ]
+      ],
+      "targets": [
+        [
+          4,
+          "4"
+        ],
+        [
+          3,
+          "3"
+        ],
+        [
+          5,
+          "5"
+        ]
+      ],
+      "rightDrop": true,
+      "message": {
+        "en": "Take care, you can drop weights on both sides of the scales.",
+        "ar": "انتبه، يمكنك نقل الأوزان من الجانبين لموازنة الكيل.",
+        "az": "Nəzərə alın ki, hər iki tərəfə çəki daşları qoya bilərsiniz.",
+        "be": "Памятайце, што можна класці вагачкі па абодва бакі шаляў.",
+        "bg": "Внимавай, можеш да слагаш тежести и от двете страни на везната.",
+        "br": "Taol evezh, gallout a rez leuskel pouezioù war an daou du eus ar bouezerez.",
+        "ca": "Ves amb compte, pots col·locar pesos en ambdós plats de la balança.",
+        "ca@valencia": "Ves amb compte, pots col·locar pesos en ambdós plats de la balança.",
+        "cs": "Pozor, teď můžeš závaží dávat na obě strany váhy.",
+        "de": "Denk dran, du kannst Gewichte auf beide Seiten der Waage stellen.",
+        "el": "Πρόσεξε! Μπορείς να μετακινήσεις μάζες και στις δύο πλευρές της ζυγαριάς.",
+        "eo": "Zorgu, vi povas faligi pezojn ambaŭflanke de la pesilo.",
+        "es": "Ten cuidado, puedes dejar caer pesos en ambos lados de la balanza.",
+        "et": "Pane tähele, et kaaluvihte võib asetada mõlemale kaalukausile.",
+        "eu": "Kontuz, pisuak balantzaren bi aldeetan jaregin ditzakezu.",
+        "fi": "Ole varovainen, voit pudottaa painoja vaa'an molemmille puolille.",
+        "fr": "Fais attention, tu peux lâcher des poids des deux côtés de la balance.",
+        "ga": "Leid: is féidir leat meáchain a chur ar an dá thaobh den scála.",
+        "gl": "Coidado, podes botar os pesos en ambos os lados da balanza.",
+        "gu": "સાવચેત રહો, તમે ત્રાજવાની બંને બાજુ વજન મૂકી શકો છો.",
+        "he": "לשים לב, אפשר להניח משקולות על שני צידי המאזניים.",
+        "hr": "Pazi, možeš ispustiti utege s obje strane vage.",
+        "hu": "A súlyokat a mérleg bármelyik oldalára teheted.",
+        "id": "Hati-hatilah, kamu bisa meletakkan beban di kedua sisi timbangan.",
+        "it": "Attenzione, puoi rilasciare i pesi su entrambi i lati della bilancia.",
+        "ka": "ფრთხილად, თქვენ სიმძიმე სასწორის ორივე მხარეს შეგიძლიათ, დაყაროთ.",
+        "kn": "ಗಮನಿಸಿ, ಬ್ಲೋಕುಗಳನ್ನು ಎರಡೂ ಬದಿಗಳಲ್ಲಿ  ಇರಿಸಬಹುದು.",
+        "lt": "Atmink, kad svorius gali dėti į abi svarstyklių lėkštes.",
+        "lv": "Ņem vērā, ka vari likt atsvarus abās svaru pusēs.",
+        "mk": "Внимавајте, можете да ставете тегови од двете страни на вагата.",
+        "ml": "ശ്രദ്ധിക്കൂ, രണ്ട് തട്ടുകളിലും കട്ടികൾ വെയ്ക്കാവുന്നതാണ്.",
+        "nl": "Let op, je kunt gewichten op beide zijden van de weegschaal zetten.",
+        "nn": "Her kan du leggja lodd på begge sider av vektskåla.",
+        "pl": "Uważaj, możesz układać ciężarki po obu stronach wagi.",
+        "pt": "Tem cuidado, poderás colocar pesos em ambos os lados da balança.",
+        "pt_BR": "Atenção, você pode colocar os pesos em ambos os lados da balança.",
+        "ro": "Atenție, poți să pui greutăți pe ambele talere ale balanței.",
+        "ru": "Смотри, ты можешь ставить гири на обе чаши весов.",
+        "sa": "सावधानं भवतु, भवन्तः तराजूयाः उभयतः भारं पातुं शक्नुवन्ति।",
+        "sk": "Dávajte pozor, môžete umiestňovať závažia na obe strany váh.",
+        "sl": "Pazite, uteži je mogoče spustiti na obeh straneh tehtnice.",
+        "sq": "Kujdes, tani mund të lini pesha në të dy anët e peshoreve.",
+        "sv": "Var försiktig, du kan släppa vikter på båda sidor av vågen.",
+        "sw": "Jihadharini, unaweza kuacha uzito kwenye pande zote za mizani.",
+        "ta": "கவனியுங்கள், இருபுறமும் எடைக் கற்கள் வைக்கலாம்.",
+        "tr": "Dikkat et , terazinin her iki tarafına da ağırlık bırakabilirsin.",
+        "uk": "Зауважте, гирі можна класти на обидві чашки терезів.",
+        "zh_TW": "小心，您可以把砝碼放在天平的兩側。"
+      }
+    },
+    {
+      "masses": [
+        [
+          1,
+          "1"
+        ],
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "2"
+        ],
+        [
+          1,
+          "1"
+        ],
+        [
+          2,
+          "2"
+        ]
+      ],
+      "targets": [
+        [
+          4,
+          "4"
+        ],
+        [
+          3,
+          "3"
+        ],
+        [
+          5,
+          "5"
+        ]
+      ],
+      "rightDrop": false,
+      "message": {
+        "en": "Now you have to guess the weight of the gift.",
+        "ar": "عليك الآن تخمين وزن الهدية.",
+        "az": "İndi siz hədiyyənin çəkisini təxmin etməlisiniz.",
+        "be": "Цяпер вам трэба назваць вагу падарунка.",
+        "bg": "Сега трябва да познаеш теглото на подаръка.",
+        "br": "Bremañ, divin tolz ar prof.",
+        "ca": "Ara hauràs d'endevinar el pes del regal.",
+        "ca@valencia": "Ara hauràs d'endevinar el pes del regal.",
+        "cs": "Nyní odhaduj hmotnost dárku.",
+        "de": "Jetzt sollst du das Gewicht des Geschenks raten.",
+        "el": "Τώρα πρέπει να μαντέψεις το βάρος του δώρου.",
+        "eo": "Nun vi devas diveni la pezon de la donaco.",
+        "es": "Ahora tienes que adivinar el peso del regalo.",
+        "et": "Nüüd pead ära arvama kingituse raskuse.",
+        "eu": "Orain opariaren pisua igarri behar duzu.",
+        "fi": "Nyt sinun on arvattava lahjan paino.",
+        "fr": "Maintenant tu dois deviner le poids du cadeau.",
+        "ga": "Anois caithfidh tú meáchán an bhronntanais a thomhas.",
+        "gl": "Agora tes que adiviñar o peso do agasallo.",
+        "gu": "હવે તમારે ભેટનું વજન અનુમાનિત કરવાનું છે.",
+        "he": "עכשיו צריך לנחש את משקלה של המתנה.",
+        "hr": "Sada moraš pogoditi težinu dara.",
+        "hu": "Megtippelheted az ajándék súlyát.",
+        "id": "Sekarang kamu bisa menebak berat hadiah.",
+        "it": "Ora devi stimare il peso del regalo.",
+        "ka": "ახლა საჩუქრის წონა უნდა მიხვდეთ.",
+        "kn": "ಈಗ ಉಡುಗೊರೆ ಪೆಟ್ಟಿಗೆಯ ತೂಕವನ್ನು ಊಹಿಸಿ.",
+        "lt": "Dabar turi atspėti dovanos svorį.",
+        "lv": "Tagad tev ir jāuzmin dāvanas svars.",
+        "mk": "Сега мора да ја погодите тежината на подарокот.",
+        "ml": "ഇനി സമ്മാനപ്പൊതിയുടെ തൂക്കം ഊഹിക്കണം.",
+        "nl": "Nu moet je raden wat het gewicht van het cadeau is.",
+        "nn": "No må du gjetta kor tung gåva er.",
+        "pl": "Teraz musisz odgadnąć masę prezentu.",
+        "pt": "Agora terás de adivinhar o peso do presente.",
+        "pt_BR": "Agora você tem que adivinhar o peso do presente.",
+        "ro": "Acum, trebuie să ghicești greutatea cadoului.",
+        "ru": "Теперь ты должен подсчитать вес подарка.",
+        "sa": "इदानीं भवता उपहारस्य भारः अनुमानं कर्तव्यः ।",
+        "sk": "Teraz budete musieť hádať hmotnosť daru.",
+        "sl": "Zdaj morate uganiti maso darila.",
+        "sq": "Tani ju duhet të hamendësoni peshën e dhuratës.",
+        "sv": "Nu ska du gissa hur mycket presenten väger.",
+        "sw": "Sasa unapaswa nadhani uzito wa zawadi.",
+        "ta": "இனி பரிசுப்பையின் எடையை யூகிக்கவும்.",
+        "tr": "Şimdi armağanın ağırlığını tahmin etmelisin.",
+        "uk": "Тепер вам слід вгадати вагу подарунка.",
+        "zh_CN": "现在您必须猜测礼物的重量。",
+        "zh_TW": "您現在要猜測禮物的重量。"
+      },
+      "question": {
+        "en": "Enter the weight of the gift: %1",
+        "ar": "أدخل وزن الهدية: %1",
+        "az": "Həsiyyənin çəkisini daxil edin: %1",
+        "be": "Увядзіце вагу падарунка: %1",
+        "bg": "Въведи теглото на подаръка: %1",
+        "br": "Skriv tolz ar prof: %1",
+        "ca": "Introdueix el pes del regal: %1",
+        "ca@valencia": "Introduïx el pes del regal: %1",
+        "cs": "Vlož hmotnost dárku: %1",
+        "de": "Trage das Gewicht des Geschenks ein: %1",
+        "el": "Γράψε το βάρος του δώρου: %1",
+        "eo": "Enigu la pezon de la donaco: %1",
+        "es": "Introduce el peso del regalo: %1",
+        "et": "Sisesta kingituse raskus: %1",
+        "eu": "Sartu opariaren pisua: %1",
+        "fi": "Anna lahjan paino: %1",
+        "fr": "Saisis le poids du cadeau : %1",
+        "ga": "Iontráil meachán an bhronntanais: %1",
+        "gl": "Insire o peso do agasallo: %1",
+        "gu": "ભેટનું વજન દાખલ કરો: %1",
+        "he": "לרשום את משקלה של המתנה: %1",
+        "hr": "Unesi težinu dara: %1",
+        "hu": "Írd be az ajándék súlyát: %1",
+        "id": "Masukkan berat hadiah: %1",
+        "it": "Digita il peso del regalo: %1",
+        "ka": "შეიყვანეთ საჩუქრის წონა: %1",
+        "kn": "ಉಡುಗೊರೆ ಪ್ಯಾಕ್ ಎಷ್ಟು ತೂಗುತ್ತದೆ?: %1",
+        "lt": "Įrašyk dovanos svorį: %1",
+        "lv": "Ieraksti dāvanas svaru: %1",
+        "mk": "Внесете ја тежината на подарокот: %1",
+        "ml": "സമ്മാനപ്പൊതിയുടെ തൂക്കം എത്ര?: %1",
+        "nl": "Voer het gewicht van het cadeau in: %1",
+        "nn": "Skriv inn kor tung gåva er: %1",
+        "pl": "Wpisz masę prezentu w: %1",
+        "pt": "Indica o peso do presente: %1",
+        "pt_BR": "Digite o peso do presente: %1",
+        "ro": "Introdu greutatea cadoului: %1",
+        "ru": "Введи вес подарка: %1",
+        "sa": "उपहारस्य भारं प्रविशतु: %1",
+        "sk": "Zadajte váhu darčeka: %1",
+        "sl": "Vnesite maso darila: %1",
+        "sq": "Jepni peshën e dhuratës: %1",
+        "sv": "Skriv in presentens tyngd: %1",
+        "sw": "Weka uzito wa zawadi: %1",
+        "ta": "பரிசுப்பையின் எடை எவ்வளவு?:%1",
+        "tr": "Armağanın ağırlığını gir: %1",
+        "uk": "Вкажіть вагу подарунка: %1",
+        "zh_CN": "输入礼物的重量： %1",
+        "zh_TW": "輸入禮物的重量：%1"
+      }
+    }
+  ]
+}
