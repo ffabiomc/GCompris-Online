@@ -18613,6 +18613,92 @@
     ]
   },
   {
+    "file": "activities/redraw/redraw.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/black.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/blue.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/brush.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2009 acrober"
+    ],
+    "comment": "Source: https://www.freesound.org/people/acrober/sounds/86113/"
+  },
+  {
+    "file": "activities/redraw/resource/eraser.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 esperri"
+    ],
+    "comment": "Source: https://www.freesound.org/people/esperri/sounds/119143/"
+  },
+  {
+    "file": "activities/redraw/resource/green.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/orange.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/red.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/white.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw/resource/yellow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/redraw_symmetrical/redraw_symmetrical.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/reversecount/resource/flower0.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

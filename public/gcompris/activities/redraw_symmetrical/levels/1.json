@@ -1,0 +1,139 @@
+{
+  "objective": {
+    "en": "Small grids (3×3).",
+    "ar": "شَبَكَة صَغِيرَة (3×3).",
+    "az": "Kiçik torlar (3×3)",
+    "be": "Малыя табліцы (3x3).",
+    "bg": "Малки решетки (3×3).",
+    "br": "Kaelioù bihan (3x3).",
+    "ca": "Quadrícules petites (3x3).",
+    "ca@valencia": "Quadrícules xicotetes (3x3).",
+    "cs": "Malé mřížky (3×3).",
+    "de": "Kleine Gitter (3x3).",
+    "el": "Μικρά πλέγματα (3×3).",
+    "eo": "Malgrandaj kradoj (3×3).",
+    "es": "Cuadrículas pequeñas (3×3).",
+    "et": "Väikesed ruudustikud (3×3).",
+    "eu": "Sareta txikiak (3×3).",
+    "fi": "Pienet ruudukot (3 × 3).",
+    "fr": "Grilles de petite taille (3 × 3).",
+    "ga": "Greillí beaga (3×3).",
+    "gl": "Grades pequenas (3×3).",
+    "gu": "નાની ગ્રીડ (3×3).",
+    "he": "רשת קטנה (3×3).",
+    "hr": "Male rešetke (3×3).",
+    "hu": "Kis négyzetek (3x3).",
+    "id": "Kisi-kisi kecil (3 × 3).",
+    "it": "Griglie piccole (3×3).",
+    "ka": "პატარა ბადეები (3×3).",
+    "kn": "ಸಣ್ಣ ಗ್ರಿಡ್ ಗಳು (3×3).",
+    "lt": "Maža lentelė (3×3).",
+    "lv": "Mazi režģi (3×3).",
+    "mk": "Мали мрежи (3 × 3).",
+    "ml": "ചെറിയ ഗ്രിഡുകൾ (3×3).",
+    "nl": "Kleine rasters (3x3).",
+    "nn": "Små rutenett (3 × 3)",
+    "pl": "Małe siatki (3×3).",
+    "pt": "Grelhas pequenas (3×3).",
+    "pt_BR": "Grades pequenas (3×3).",
+    "ro": "Grile mici (3×3).",
+    "ru": "Маленькие сетки (3х3)",
+    "sa": "लघु जाल (3×3)।",
+    "sk": "Malé mriežky (3×3).",
+    "sl": "Drobne mreže (3x3).",
+    "sq": "Rrjeta të vogla (3×3).",
+    "sv": "Små rutnät (3 x 3).",
+    "sw": "Gridi ndogo (3×3).",
+    "ta": "சிறிய கட்டங்கள் (3×3).",
+    "tr": "Küçük ızgaralar (3 × 3).",
+    "uk": "Маленькі ґратки (3x3).",
+    "zh_TW": "小格子（3×3）。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "columns": 3,
+      "image": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": 3,
+      "image": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "columns": 3,
+      "image": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "columns": 3,
+      "image": [
+        1,
+        0,
+        2,
+        3,
+        0,
+        1,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "columns": 3,
+      "image": [
+        1,
+        0,
+        1,
+        2,
+        3,
+        2,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "columns": 3,
+      "image": [
+        1,
+        0,
+        3,
+        2,
+        3,
+        2,
+        1,
+        0,
+        3
+      ]
+    }
+  ]
+}

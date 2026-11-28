@@ -1622,6 +1622,24 @@
       "options": {
         "mode": "readingv"
       }
+    },
+    {
+      "id": "redraw",
+      "engine": "redraw",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/redraw/resource",
+          "to": "activities/redraw/resource"
+        }
+      ]
+    },
+    {
+      "id": "redraw_symmetrical",
+      "engine": "redraw",
+      "options": {
+        "symmetry": true
+      }
     }
   ],
   "coreAssets": [

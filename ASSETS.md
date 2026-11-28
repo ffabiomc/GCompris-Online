@@ -4647,6 +4647,18 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/readingh/readingh.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/readingh/resource/reading-bg.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/readingv/readingv.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
+| `activities/redraw/redraw.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/background.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/black.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/blue.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/brush.wav` | CC0-1.0 | 2009 acrober (Source: https://www.freesound.org/people/acrober/sounds/86113/) |
+| `activities/redraw/resource/eraser.wav` | CC0-1.0 | 2011 esperri (Source: https://www.freesound.org/people/esperri/sounds/119143/) |
+| `activities/redraw/resource/green.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/orange.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/red.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/white.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw/resource/yellow.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/redraw_symmetrical/redraw_symmetrical.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/reversecount/resource/flower0.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower1.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower2.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
