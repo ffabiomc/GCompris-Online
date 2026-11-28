@@ -81,6 +81,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/algebra_div/algebra_div.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_minus/algebra_minus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_plus/algebra_plus.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/algorithm/algorithm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algorithm/resource/desert_scene.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/align4/align4.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `activities/align4_2players/align4_2players.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

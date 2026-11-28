@@ -1791,6 +1791,17 @@
       ]
     },
     {
+      "id": "algorithm",
+      "engine": "algorithm",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/algorithm/resource",
+          "to": "activities/algorithm/resource"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
