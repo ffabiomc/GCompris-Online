@@ -1,0 +1,134 @@
+{
+  "objective": {
+    "en": "Find numerator and denominator (with a square).",
+    "ar": "جِدْ البسط والمقام (بالمربع)",
+    "az": "Kəsrin surətini və məxrəcini tapın (kvadrat ilə)",
+    "be": "Знайдзіце дзялімае і дзельнік (з квадратам).",
+    "bg": "Намери числителя и знаменателя (с квадрат).",
+    "br": "Kav an niverer hag an anver (gant ur c'harrez).",
+    "ca": "Troba el numerador i el denominador (amb un quadrat).",
+    "ca@valencia": "Troba el numerador i el denominador (amb un quadrat).",
+    "cs": "Najdi čitatele a jmenovatele (se čtvercem).",
+    "de": "Finde Zähler und Nenner (mit einem Quadrat).",
+    "el": "Βρες τον αριθμητή και τον παρονομαστή (με τετράγωνο).",
+    "eo": "Trovu numeratoro kaj denominatoro (kun kvadrato).",
+    "es": "Encuentra el numerador y el denominador (con un cuadrado).",
+    "et": "Leidke lugeja ja nimetaja (ruuduga).",
+    "eu": "Zenbakitzailea eta izendatzailea aurkitu (karratu bat erabiliz).",
+    "fi": "Etsi osoittaja ja nimittäjä (neliöllä).",
+    "fr": "Trouve le numérateur et le dénominateur (avec un carré).",
+    "gl": "Atopar o numerador e o denominador (cun cadrado).",
+    "gu": "અંશ અને છેદ શોધો (ચોરસ સાથે).",
+    "he": "מציאת מוֹנֶה וּמְכַנֶּה (עם ריבוע)",
+    "hr": "Pronađi brojnik i nazivnik (s kvadratom).",
+    "hu": "Számláló és nevező megtalálása (négyzettel).",
+    "id": "Temukan pembilang dan penyebut (dengan persegi panajng).",
+    "it": "Trova numeratore e denominatore (con un quadrato).",
+    "ka": "მნიშვნელის და მრიცხველის პოვნა (კვადრატით).",
+    "kn": "ಅಂಶ ಮತ್ತು ಛೇದವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ (ಚೌಕದ ಸಹಾಯದಿಂದ).",
+    "lt": "Surask skaitiklį ir vardiklį (su kvadratu).",
+    "lv": "Atrodi skaitītāju un saucēju (ar kvadrātu).",
+    "ml": "അംശവും ഛേദവു കണ്ടെത്തുക (സമചതുരം ഉപയോഗിച്ച്).",
+    "nl": "Zoek de teller en deler (met een vierkant).",
+    "nn": "Finn teljaren og nemnaren – kvadratdiagram",
+    "pl": "Znajdź licznik i mianownik (na przykładzie kwadratu).",
+    "pt": "Descobrir o numerador e o denominador (com um quadrado).",
+    "pt_BR": "Encontre o numerador e o denominador (com quadrados).",
+    "ro": "Află numărătorul și numitorul (cu un pătrat).",
+    "ru": "Нахождение числителя и знаменателя (с квадратом)",
+    "sa": "अंशकं हरं च (वर्गयुक्तं) ज्ञातव्यम् ।",
+    "sk": "Zisti čitateľa a menovateľa (so štvorcom).",
+    "sl": "Najdite števec in imenovalec (s kvadratom).",
+    "sq": "Gjeni numëruesin dhe emëruesin (me një katror).",
+    "sv": "Bestäm täljaren och nämnaren (med en kvadrat).",
+    "sw": "Tafuta nambari na denominator (iliyo na mraba).",
+    "ta": "தொகுதியை, பகுதியைக் கண்டுபிடிக்கவும் (சதுரத்தைப் பயன்படுத்தி).",
+    "tr": "Payı ve paydayı bul (kare ile).",
+    "uk": "Знайдіть чисельних і знаменник (за допомогою квадрата).",
+    "zh_CN": "找分子与分母（分正方形）。",
+    "zh_TW": "用方塊來找出分母與分子。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        }
+      ]
+    },
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        }
+      ]
+    }
+  ]
+}

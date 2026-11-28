@@ -1,0 +1,134 @@
+{
+  "objective": {
+    "en": "Find denominator (with a square).",
+    "ar": "جد المقام (بالمربّع).",
+    "az": "Məxrəci tapın (kvadrat ilə)",
+    "be": "Знайдзіце дзельнік (з квадратам).",
+    "bg": "Намери знаменателя (с квадрат).",
+    "br": "Kav an anver (gant ur c'harrez).",
+    "ca": "Troba el denominador (amb un quadrat).",
+    "ca@valencia": "Troba el denominador (amb un quadrat).",
+    "cs": "Najdi jmenovatele (se čtvercem).",
+    "de": "Finde den Nenner (mit einem Quadrat).",
+    "el": "Βρες τον παρανομαστή (με τετράγωνο).",
+    "eo": "Trovu denominatoron (kun kvadrato).",
+    "es": "Encuentra el denominador (con un cuadrado).",
+    "et": "Leia nimetaja (ruuduga).",
+    "eu": "Izendatzailea aurkitu (karratu bat erabiliz).",
+    "fi": "Etsi nimittäjä (neliöllä).",
+    "fr": "Trouve le dénominateur (avec un carré).",
+    "gl": "Atopar o denominador (cun cadrado).",
+    "gu": "છેદ શોધો (ચોરસ સાથે).",
+    "he": "מציאת מְכַנֶּה (עם ריבוע).",
+    "hr": "Pronađi nazivnik (s kvadratom).",
+    "hu": "Nevező megtalálása (négyzet segítségével)",
+    "id": "Temukan penyebut (dengan persegi panajng).",
+    "it": "Trova il denominatore (con un quadrato).",
+    "ka": "იპოვეთ მნიშვნელი (კვადრატით).",
+    "kn": "ಛೇದ ಕಂಡುಹಿಡಿಯಿರಿ (ಚೌಕವನ್ನು ಉಪಯೋಗಿಸಿ).",
+    "lt": "Surask vardiklį (su kvadratu).",
+    "lv": "Atrodi saucēju (ar kvadrātu).",
+    "ml": "ഛേദം കണ്ടെത്തുക (സമചതുരം ഉപയോഗിച്ച്).",
+    "nl": "Zoek de deler (met een vierkant).",
+    "nn": "Finn nemnaren – kvadratdiagram",
+    "pl": "Znajdź mianownik (na przykładzie kwadratu).",
+    "pt": "Descobrir o denominador (com um quadrado).",
+    "pt_BR": "Encontre o numerador (com quadrados).",
+    "ro": "Află numitorul (cu un pătrat).",
+    "ru": "Нахождение знаменателя (с квадратом)",
+    "sa": "हर (वर्ग सहित) ज्ञात कीजिए।",
+    "sk": "Zisti menovateľa (so štvorcom).",
+    "sl": "Najdite imenovalec (s kvadratom).",
+    "sq": "Gjeni emëruesin (me një katror).",
+    "sv": "Bestäm nämnaren (med en kvadrat).",
+    "sw": "Tafuta alama inayofuata kwenye orodha.",
+    "ta": "பகுதியைக் கண்டுபிடிக்கவும் (சதுரத்தைப் பயன்படுத்தி).",
+    "tr": "Paydayı bul (kare ile).",
+    "uk": "Знайдіть знаменник (за допомогою квадрата)",
+    "zh_CN": "找分母（分正方形）",
+    "zh_TW": "用方塊來找出分母。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        }
+      ]
+    },
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "rectangle",
+          "fixedNumerator": true,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        }
+      ]
+    }
+  ]
+}

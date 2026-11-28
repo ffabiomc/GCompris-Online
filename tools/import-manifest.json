@@ -1152,6 +1152,28 @@
       "options": {
         "rgb": true
       }
+    },
+    {
+      "id": "fractions_create",
+      "engine": "fractions",
+      "evalData": true,
+      "options": {
+        "mode": "selectPie"
+      },
+      "assets": [
+        {
+          "from": "src/activities/magic-hat-minus/resource/background.svg",
+          "to": "activities/fractions_create/background.svg"
+        }
+      ]
+    },
+    {
+      "id": "fractions_find",
+      "engine": "fractions",
+      "evalData": true,
+      "options": {
+        "mode": "findFraction"
+      }
     }
   ],
   "coreAssets": [
@@ -1616,6 +1638,10 @@
     "cmCyan": {
       "ctx": "ColorMix",
       "msgid": "Cyan"
+    },
+    "frFind": {
+      "ctx": "fractions_create",
+      "msgid": "Find the represented fraction."
     }
   },
   "voices": [

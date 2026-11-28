@@ -770,6 +770,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/explore_world_music/resource/music/orchestra.webp` | Unlicense | 2009 ABC Informática (Source: https://commons.wikimedia.org/wiki/File:Orchestra_of_the_18th_Century.jpg) |
 | `activities/explore_world_music/resource/music/suitcase.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/family/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geo-country/resource/argentina/argentina.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet (
   All the maps (except romania-historical and lithuania-cultural) were created based on data from OpenStreetMap (downloaded with https://osm-boundaries.com/), converted to country-specific projections using reproject (https://www.npmjs.com/package/reproject), converted to svg with geojson-to-svg (https://www.npmjs.com/package/geojson-to-svg), and then heavily edited in Inkscape.
@@ -2958,6 +2960,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/louis-braille/resource/stitching_awl.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/louis-braille/resource/teach.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/louis-braille/resource/world.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/magic-hat-minus/resource/background.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/maze/maze.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/maze/resource/door.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/maze/resource/fast-mode-button.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

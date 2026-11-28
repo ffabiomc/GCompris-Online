@@ -5745,6 +5745,20 @@
     ]
   },
   {
+    "file": "activities/fractions_create/fractions_create.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/fractions_find/fractions_find.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/geo-country/geo-country.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -12209,6 +12223,13 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/magic-hat-minus/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
     ]
   },
   {

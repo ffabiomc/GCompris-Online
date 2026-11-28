@@ -1,0 +1,134 @@
+{
+  "objective": {
+    "en": "Find numerator (with a pie).",
+    "ar": "جد البسط (بالكعكة).",
+    "az": "Kəsrin surətini tapın (piroq ilə)",
+    "be": "Знайдзіце дзялімае (з пірагом).",
+    "bg": "Намери числителя (с кръга).",
+    "br": "Kav an niverer (gant un dartezenn).",
+    "ca": "Troba el numerador (amb un pastís).",
+    "ca@valencia": "Troba el numerador (amb un pastís).",
+    "cs": "Najdi čitatele (s koláčem).",
+    "de": "Finde den Zähler (mit einem Kreis).",
+    "el": "Βρες τον αριθμητή (με πίτα).",
+    "eo": "Trovu numeratoron (kun torto).",
+    "es": "Encuentra el numerador (con una tarta).",
+    "et": "Leidke lugeja (pirukaga).",
+    "eu": "Zenbakitzailea aurkitu (tarta bat erabiliz).",
+    "fi": "Etsi osoittaja (piirakalla).",
+    "fr": "Trouve le numérateur (avec un disque).",
+    "gl": "Atopar o numerador (cun círculo).",
+    "gu": "અંશ શોધો (પાઈ સાથે).",
+    "he": "מציאת מוֹנֶה (עם עוגה).",
+    "hr": "Pronađi brojnik (s tortom).",
+    "hu": "Számláló megkeresése (pitével).",
+    "id": "Temukan pembilang (dengan lingkaran).",
+    "it": "Trova il numeratore (con una torta).",
+    "ka": "იპოვეთ მრიცხველი (წრიული გრაფიკით).",
+    "kn": "ಅಂಶ ಕಂಡುಹಿಡಿಯಿರಿ (ಪೈಯನ್ನು ಉಪಯೋಗಿಸಿ).",
+    "lt": "Surask skaitiklį (su skrituliu).",
+    "lv": "Atrodi skaitītāju (ar pīrāgu).",
+    "ml": "അംശം കണ്ടെത്തുക (പൈ ഉപയോഗിച്ച്).",
+    "nl": "Zoek de teller (met een taart).",
+    "nn": "Finn teljaren – kakediagram",
+    "pl": "Znajdź licznik (na przykładzie tortu).",
+    "pt": "Descobrir o numerador (com uma tarte).",
+    "pt_BR": "Encontre o numerador (com círculos).",
+    "ro": "Află numărătorul (cu o plăcintă).",
+    "ru": "Нахождение числителя (с пирогом)",
+    "sa": "न्युमेरेटर् (पाई सह) ज्ञातव्यम्।",
+    "sk": "Zisti čitateľa (s koláčom).",
+    "sl": "Najdite števec (s torto).",
+    "sq": "Gjeni numëruesin (me një byrek).",
+    "sv": "Bestäm täljaren (med en paj).",
+    "sw": "Tafuta nambari (na pai).",
+    "ta": "தொகுதியைக் கண்டுபிடிக்கவும் (பையைப் பயன்படுத்தி).",
+    "tr": "Payı bul (pasta ile).",
+    "uk": "Знайдіть чисельник (за допомогою пирога).",
+    "zh_CN": "找分子（分饼图）。",
+    "zh_TW": "用圓餅來找出分子。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 1,
+          "random": true
+        }
+      ]
+    },
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": true,
+          "maxFractions": 2,
+          "random": true
+        }
+      ]
+    }
+  ]
+}

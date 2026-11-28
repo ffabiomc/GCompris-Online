@@ -1,0 +1,134 @@
+{
+  "objective": {
+    "en": "Find numerator and denominator (with a pie).",
+    "ar": "جِدْ البسط والمقام (بالكعكة)",
+    "az": "Kəsrin surətini və məxrəcini tapın (piroq ilə)",
+    "be": "Знайдзіце дзялімае і дзельнік (з пірагом).",
+    "bg": "Намери числителя и знаменателя (с кръг).",
+    "br": "Kav an niverer hag an anver (gant un dartezenn).",
+    "ca": "Troba el numerador i el denominador (amb un pastís).",
+    "ca@valencia": "Troba el numerador i el denominador (amb un pastís).",
+    "cs": "Najdi čitatele a jmenovatele (s koláčem).",
+    "de": "Finde Zähler und Nenner (mit einem Kreis).",
+    "el": "Βρες τον αριθμητή και τον παρονομαστή (με πίτα).",
+    "eo": "Trovu numeratoro kaj denominatoro (kun kukaĵo).",
+    "es": "Encuentra el numerador y el denominador (con una tarta).",
+    "et": "Leidke lugeja ja nimetaja (pirukaga).",
+    "eu": "Zenbakitzailea eta izendatzailea aurkitu (tarta bat erabiliz).",
+    "fi": "Etsi osoittaja ja nimittäjä (piirakalla).",
+    "fr": "Trouve le numérateur et le dénominateur (avec un disque).",
+    "gl": "Atopar o numerador e o denominador (cun círculo).",
+    "gu": "અંશ અને છેદ શોધો (પાઈ સાથે).",
+    "he": "מציאת מוֹנֶה וּמְכַנֶּה (עם עוגה)",
+    "hr": "Pronađi brojnik i nazivnik (s tortom).",
+    "hu": "Számláló és nevező megtalálása (pitével).",
+    "id": "Temukan pembilang dan penyebut (dengan lingkaran).",
+    "it": "Trova numeratore e denominatore (con una torta).",
+    "ka": "მნიშვნელის და მრიცხველის პოვნა (წრიული გრაფიკით).",
+    "kn": "ಅಂಶ ಮತ್ತು ಛೇದವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ (ಪೈ ಯನ್ನು ಉಪಯೋಗಿಸಿ).",
+    "lt": "Surask skaitiklį ir vardiklį (su skrituliu).",
+    "lv": "Atrodi skaitītāju un saucēju (ar pīrāgu).",
+    "ml": "അംശവും ഛേദവു കണ്ടെത്തുക (പൈ ഉപയോഗിച്ച്).",
+    "nl": "Zoek de teller en deler (met een taart).",
+    "nn": "Finn teljaren og nemnaren – kakediagram",
+    "pl": "Znajdź licznik i mianownik (na przykładzie tortu).",
+    "pt": "Descobrir o numerador e o denominador (com uma tarte).",
+    "pt_BR": "Encontre o numerador e o denominador (com círculos).",
+    "ro": "Află numărătorul și numitorul (cu o plăcintă).",
+    "ru": "Нахождение числителя и знаменателя (с пирогом)",
+    "sa": "अंशकं हरं च (पाई सह) ज्ञातव्यम् ।",
+    "sk": "Zisti čitateľa a menovateľa (s koláčom).",
+    "sl": "Najdite števec in imenovalec (s torto).",
+    "sq": "Gjeni numëruesin dhe emëruesin (me një byrek).",
+    "sv": "Bestäm täljaren och nämnaren (med en paj).",
+    "sw": "Tafuta nambari na denominator (pamoja na mkate).",
+    "ta": "தொகுதியை, பகுதியைக் கண்டுபிடிக்கவும் (பையைப் பயன்படுத்தி).",
+    "tr": "Payı ve paydayı bul (pasta ile).",
+    "uk": "Знайдіть чисельних і знаменник (за допомогою пирога).",
+    "zh_CN": "找分子与分母（分饼图）。",
+    "zh_TW": "用圓餅來找出分母與分子。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 1,
+          "random": true
+        }
+      ]
+    },
+    {
+      "shuffle": true,
+      "subLevels": [
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        },
+        {
+          "chartType": "pie",
+          "fixedNumerator": false,
+          "fixedDenominator": false,
+          "maxFractions": 2,
+          "random": true
+        }
+      ]
+    }
+  ]
+}
