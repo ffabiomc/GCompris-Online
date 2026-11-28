@@ -189,7 +189,16 @@
     "src/core/resource/bonus/flower_good.svg",
     "src/core/resource/bonus/flower_bad.svg",
     "src/core/resource/bar_repeat.svg",
-    "src/core/resource/sounds/scroll.wav"
+    "src/core/resource/sounds/scroll.wav",
+    "src/activities/menu/resource/all.svg",
+    "src/activities/menu/resource/computer.svg",
+    "src/activities/menu/resource/discovery.svg",
+    "src/activities/menu/resource/sciences.svg",
+    "src/activities/menu/resource/fun.svg",
+    "src/activities/menu/resource/math.svg",
+    "src/activities/menu/resource/puzzle.svg",
+    "src/activities/menu/resource/reading.svg",
+    "src/activities/menu/resource/strategy.svg"
   ],
   "uiStrings": {
     "ready": {

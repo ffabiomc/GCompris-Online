@@ -17,6 +17,15 @@ const LOCAL: Record<string, Translated> = {
   close: { en: "Close", pt_BR: "Fechar", pt: "Fechar", es: "Cerrar", fr: "Fermer" },
   language: { en: "Language", pt_BR: "Idioma", pt: "Idioma", es: "Idioma", fr: "Langue" },
   backspace: { en: "Delete", pt_BR: "Apagar", pt: "Apagar", es: "Borrar", fr: "Effacer" },
+  "section.all": { en: "All activities", pt_BR: "Todas as atividades", pt: "Todas as atividades", es: "Todas las actividades", fr: "Toutes les activités" },
+  "section.computer": { en: "Computer", pt_BR: "Computador", pt: "Computador", es: "Ordenador", fr: "Ordinateur" },
+  "section.discovery": { en: "Discovery", pt_BR: "Descoberta", pt: "Descoberta", es: "Descubrimiento", fr: "Découverte" },
+  "section.sciences": { en: "Sciences", pt_BR: "Ciências", pt: "Ciências", es: "Ciencias", fr: "Sciences" },
+  "section.fun": { en: "Fun", pt_BR: "Diversão", pt: "Diversão", es: "Diversión", fr: "Amusement" },
+  "section.math": { en: "Mathematics", pt_BR: "Matemática", pt: "Matemática", es: "Matemáticas", fr: "Mathématiques" },
+  "section.puzzle": { en: "Puzzles", pt_BR: "Quebra-cabeças", pt: "Quebra-cabeças", es: "Rompecabezas", fr: "Puzzles" },
+  "section.reading": { en: "Reading", pt_BR: "Leitura", pt: "Leitura", es: "Lectura", fr: "Lecture" },
+  "section.strategy": { en: "Strategy", pt_BR: "Estratégia", pt: "Estratégia", es: "Estrategia", fr: "Stratégie" },
   loading: { en: "Loading…", pt_BR: "Carregando…", pt: "A carregar…", es: "Cargando…", fr: "Chargement…" },
 };
 

@@ -430,3 +430,34 @@ input:focus-visible {
   height: 1.4em;
   accent-color: var(--accent);
 }
+
+.menu-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--unit) * 1.2);
+  margin-bottom: calc(var(--unit) * 2.5);
+}
+
+.menu-section {
+  width: max(52px, calc(var(--unit) * 8));
+  height: max(52px, calc(var(--unit) * 8));
+  padding: calc(var(--unit) * 0.6);
+  border: none;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.35);
+  transition: background 120ms, transform 120ms;
+}
+
+.menu-section img {
+  width: 100%;
+  height: 100%;
+}
+
+.menu-section:hover {
+  transform: scale(1.06);
+}
+
+.menu-section[aria-pressed="true"] {
+  background: var(--panel);
+  box-shadow: 0 0 0 calc(var(--unit) * 0.4) #ffd54a;
+}

@@ -2358,7 +2358,16 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-8.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/menu/resource/all.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/background.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/computer.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/discovery.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/fun.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/math.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/puzzle.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/reading.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/sciences.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/menu/resource/strategy.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/paintings/paintings.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/paintings/resource/image/AlbrechtDurer_a1.webp` | GPL-3.0-only | 1994-2006 Nicolas Pioch; 2008 Bruno Coudoin (
   All the paintings are from the WebMuseum.

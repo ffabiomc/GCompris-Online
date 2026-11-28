@@ -3,6 +3,7 @@
 
 import { el } from "./core";
 import { getLocale, getLocales, localeName, setLocale, t, tr } from "./i18n";
+import { load, save } from "./storage";
 import type { ActivityInfo } from "./types";
 
 export function renderMenu(
@@ -27,19 +28,52 @@ export function renderMenu(
   });
 
   const header = el("header", { className: "menu-header" }, el("h1", { textContent: "GCompris" }), select);
+
+  // Section icons, like the upstream menu (only sections with activities).
+  const tags = SECTIONS.filter((s) => s === "all" || activities.some((a) => hasTag(a, s)));
+  let current = load<string>("section", "all");
+  if (!tags.includes(current)) current = "all";
+  const nav = el("nav", { className: "menu-sections" });
+  nav.setAttribute("aria-label", "GCompris");
+  const buttons = tags.map((tag) => {
+    const b = el("button", { type: "button", className: "menu-section", title: t(`section.${tag}`) }, el("img", { src: asset(`activities/menu/resource/${tag}.svg`), alt: "" }));
+    b.setAttribute("aria-label", t(`section.${tag}`));
+    b.addEventListener("click", () => {
+      current = tag;
+      save("section", tag);
+      renderGrid();
+    });
+    nav.append(b);
+    return b;
+  });
+
   const grid = el("ul", { className: "menu-grid" });
-  // Easiest first, like the difficulty filter of the upstream menu.
-  const sorted = activities.slice().sort((a, b) => a.difficulty - b.difficulty || tr(a.title).localeCompare(tr(b.title)));
-  for (const a of sorted) {
-    const link = el(
-      "a",
-      { href: `#/${a.id}`, className: "menu-card", title: tr(a.description) },
-      el("img", { src: asset(a.icon), alt: "", loading: "lazy" }),
-      el("span", { className: "menu-title", textContent: tr(a.title) }),
-      el("span", { className: "menu-stars", textContent: "★".repeat(a.difficulty) }),
-    );
-    link.setAttribute("aria-label", `${tr(a.title)}, ${a.difficulty}/6`);
-    grid.append(el("li", {}, link));
+  root.append(header, nav, grid);
+  renderGrid();
+
+  function renderGrid() {
+    buttons.forEach((b, i) => b.setAttribute("aria-pressed", String(tags[i] === current)));
+    grid.replaceChildren();
+    // Easiest first, like the difficulty filter of the upstream menu.
+    const sorted = activities
+      .filter((a) => current === "all" || hasTag(a, current))
+      .sort((a, b) => a.difficulty - b.difficulty || tr(a.title).localeCompare(tr(b.title)));
+    for (const a of sorted) {
+      const link = el(
+        "a",
+        { href: `#/${a.id}`, className: "menu-card", title: tr(a.description) },
+        el("img", { src: asset(a.icon), alt: "", loading: "lazy" }),
+        el("span", { className: "menu-title", textContent: tr(a.title) }),
+        el("span", { className: "menu-stars", textContent: "★".repeat(a.difficulty) }),
+      );
+      link.setAttribute("aria-label", `${tr(a.title)}, ${a.difficulty}/6`);
+      grid.append(el("li", {}, link));
+    }
   }
-  root.append(header, grid);
+}
+
+const SECTIONS = ["all", "computer", "discovery", "sciences", "fun", "math", "puzzle", "reading", "strategy"];
+
+function hasTag(a: ActivityInfo, tag: string): boolean {
+  return a.section.split(/\s+/).includes(tag);
 }
