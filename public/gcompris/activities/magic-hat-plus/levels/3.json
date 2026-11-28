@@ -1,0 +1,94 @@
+{
+  "objective": {
+    "en": "Add stars up to 5.",
+    "ar": "أضف النجوم حتى 5.",
+    "az": "6-ya qədər ulduzlar daxil edin.",
+    "be": "Складанне зорак да 5.",
+    "bg": "Добави звезди до 5.",
+    "br": "Ouzhpenn betek 5 steredenn.",
+    "ca": "Afegeix estels fins a 5.",
+    "ca@valencia": "Afig estreles fins a 5.",
+    "cs": "Sčítat hvězdy až do 5.",
+    "de": "Bis zu 5 Sterne hinzufügen.",
+    "el": "Πρόσθεσε μέχρι 5 αστέρια.",
+    "eo": "Aldonu stelojn ĝis 5.",
+    "es": "Suma estrellas hasta 5.",
+    "et": "Lisage tärnid kuni 5.",
+    "eu": "Gehitu izarrak, 5 arte.",
+    "fi": "Lisää tähtiä 5 asti.",
+    "fr": "Ajouter les étoiles jusqu'à 5.",
+    "gl": "Sumar estrelas ata 5.",
+    "gu": "5 સુધી તારાઓ ઉમેરો.",
+    "he": "לחבר כוכבים עד 5.",
+    "hr": "Dodaj do 5 zvjezdica.",
+    "hu": "Add össze a csillagokat 5-ig!",
+    "id": "Penambahan bintang hingga 5.",
+    "it": "Aggiungi stelle fino a 5.",
+    "ka": "ვარსკვლავების მიმატება 5-მდე.",
+    "kab": "Rnu itran alamma d 5.",
+    "kn": "5 ನಕ್ಷತ್ರಗಳವರೆಗೆ ಕೂಡಿಸಿರಿ.",
+    "lt": "Sumuoti žvaigždutes iki 5.",
+    "lv": "Saskaiti zvaigznes līdz piecām.",
+    "mk": "Додадете ѕвезди до 5.",
+    "ml": "5 നക്ഷത്രങ്ങൾ വരെ കൂട്ടുക.",
+    "nl": "Sterren tot 5 optellen.",
+    "nn": "Addera opptil 5 stjerner",
+    "pl": "Dodawanie gwiazd do 5.",
+    "pt": "Adicionar estrelas até às 5.",
+    "pt_BR": "Adição de estrelas até 5.",
+    "ro": "Adună steluțele, până la 5.",
+    "ru": "Добавить звёздочки вплоть до 5.",
+    "sa": "५ पर्यन्तं ताराणि योजयन्तु ।",
+    "sk": "Dopĺňanie hviezd do 5.",
+    "sl": "Dodajte zvezdice do 5.",
+    "sq": "Shtoni deri në 5 yje.",
+    "sv": "Addera stjärnor upp till 5.",
+    "sw": "Ongeza nyota hadi 5.",
+    "ta": "5 நட்சத்திரங்கள் வரை கூட்டவும்.",
+    "tr": "5’e kadar yıldız ekle.",
+    "uk": "Додавання зірок до 5.",
+    "zh_TW": "計算最多 5 個星星。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "maxResultPerRow": 5,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 5,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 5,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        4,
+        0,
+        0
+      ]
+    }
+  ]
+}

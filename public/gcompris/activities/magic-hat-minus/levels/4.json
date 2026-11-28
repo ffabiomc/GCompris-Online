@@ -1,0 +1,145 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 10.",
+    "ar": "احسب النجوم الباقية حتى 10.",
+    "az": "Qalan ulduzları 10-ə qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 10.",
+    "bg": "Изчисли оставащите звезди до 10.",
+    "br": "Kontañ ar stered a chom betek 10.",
+    "ca": "Calcula els estels restants fins a 10.",
+    "ca@valencia": "Calcula els estreles restants fins a 10.",
+    "cs": "Spočítat zbývající hvězdy do 10.",
+    "de": "Berechne bis zu 10 verbleibende Sterne.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 10.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 10.",
+    "es": "Calcula las estrellas que quedan hasta 10.",
+    "et": "Arvutage ülejäänud tähed 10ne piires.",
+    "eu": "Kalkulatu gelditzen diren izarrak, 10 arte.",
+    "fi": "Laske jäljellä olevat tähdet kymmeneen asti.",
+    "fr": "Calculer le nombre d'étoiles jusqu'à 10.",
+    "gl": "Calcula as estrelas que restan ata 10.",
+    "gu": "10 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 10.",
+    "hr": "Izračunaj preostale zvjezdice do 10.",
+    "hu": "Számold meg a maradék csillagokat 10-ig!",
+    "id": "Belajar cara menghitung bintang yang tersisa hingga 10.",
+    "it": "Calcola le stelle rimanenti fino a 10.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 10-მდე.",
+    "kn": "10 ನಕ್ಷತ್ರಗಳವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 10.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz desmit.",
+    "mk": "Пресметајте ги преостанатите sвезди до 10.",
+    "ml": "10 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്നവ.",
+    "nl": "Overblijvende sterren berekenen tot 10.",
+    "nn": "Rekna ut stjerner opptil 10",
+    "pl": "Oblicz pozostałe gwiazdy do 10.",
+    "pt": "Aprende a calcular as estrelas que faltam até 10.",
+    "pt_BR": "Calcule as estrelas restantes até 10.",
+    "ro": "Calculează steluțele rămase, până la 10.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 10.",
+    "sa": "10 पर्यन्तं अवशिष्टतारकाणां गणनां कुर्वन्तु।",
+    "sk": "Calculate remaining stars hore to 10.",
+    "sl": "Preračunajte preostale zvezdice do 10.",
+    "sq": "Llogaritni yjet e mbetur, deri në 10.",
+    "sv": "Beräkna återstående stjärnor upp till 10.",
+    "sw": "Hesabu nyota zilizosalia hadi 10.",
+    "ta": "மீதமுள்ள நட்சத்திரங்களை 10 வரை கணக்கிடவும்.",
+    "tr": "Kalan yıldızları 10’a kadar hesapla.",
+    "uk": "Лічба решти зірок до 10.",
+    "zh_TW": "計算最多 10 個星星。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        9,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        10,
+        0,
+        0
+      ]
+    }
+  ]
+}

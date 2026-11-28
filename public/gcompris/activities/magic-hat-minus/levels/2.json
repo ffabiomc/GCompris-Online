@@ -1,0 +1,80 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 4.",
+    "ar": "احسب النجوم الباقية حتى 3.",
+    "az": "Qalan ulduzları 4-ə qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 4.",
+    "bg": "Изчисли оставащите звезди до 4.",
+    "br": "Kontañ ar stered a chom betek 4.",
+    "ca": "Calcula els estels restants fins a 4.",
+    "ca@valencia": "Calcula els estreles restants fins a 4.",
+    "cs": "Spočítat zbývající hvězdy do 4.",
+    "de": "Berechne verbleibende Sterne bis zu 4.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 4.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 4.",
+    "es": "Calcula las estrellas que quedan hasta 4.",
+    "et": "Arvutage ülejäänud tähed 4ja piires.",
+    "eu": "Kalkulatu gelditzen diren izarrak, 4 arte.",
+    "fi": "Laske jäljellä olevat tähdet neljään asti.",
+    "fr": "Calculer le nombre d'étoiles restantes jusqu'à 4.",
+    "gl": "Calcula as estrelas que restan ata 4.",
+    "gu": "4 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 4.",
+    "hr": "Izračunaj preostale zvjezdice do 4.",
+    "hu": "Számold meg a maradék csillagokat 4-ig!",
+    "id": "Belajar cara menghitung bintang yang tersisa hingga 4.",
+    "it": "Calcola le stelle rimanenti fino a 4.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 4-მდე.",
+    "kn": "4 ನಕ್ಷತ್ರಗಳವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 4.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz četrām.",
+    "mk": "Пресметајте ги преостанатите sвезди до 4.",
+    "ml": "4 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്നവ.",
+    "nl": "Overblijvende sterren berekenen tot 4 stuks.",
+    "nn": "Rekna ut stjerner opptil 4",
+    "pl": "Oblicz pozostałe gwiazdy do 4.",
+    "pt": "Calcular as estrelas que faltam até 4.",
+    "pt_BR": "Calcule as estrelas restantes até 4.",
+    "ro": "Calculează stelele rămase, până la 4.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 4.",
+    "sa": "4 पर्यन्तं अवशिष्टतारकाणां गणनां कुर्वन्तु।",
+    "sk": "Vypočítajte zostávajúce hviezdy do 4.",
+    "sl": "Preračunajte preostale zvezdice do 4.",
+    "sq": "Llogaritni yjet e mbetur, deri në 4.",
+    "sv": "Beräkna återstående stjärnor upp till 4.",
+    "sw": "Hesabu nyota zilizosalia hadi 4.",
+    "ta": "மீதமுள்ள நட்சத்திரங்களை 4 வரை கணக்கிடவும்.",
+    "tr": "Kalan yıldızları 4’e kadar hesapla.",
+    "uk": "Лічба решти зірок до 4.",
+    "zh_TW": "計算最多 4 個星星。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "maxResultPerRow": 4,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 4,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        5,
+        0,
+        0
+      ]
+    }
+  ]
+}

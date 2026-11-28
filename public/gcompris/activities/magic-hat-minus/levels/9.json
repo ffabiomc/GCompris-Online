@@ -1,0 +1,114 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 10, with 2 or 3 different star sets.",
+    "ar": "احسب النجوم المتبقية حتى 10، مع 2 أو 3 مجموعات نجوم مختلفة.",
+    "bg": " Изчислете останалите звезди до 10, с 2 или 3 различни комплекта звезди.",
+    "ca": "Calcula els estels restants fins a 10, amb 2 o 3 conjunts d'estels diferents.",
+    "ca@valencia": "Calcula els estreles restants fins a 10, amb 2 o 3 conjunts d'estreles diferents.",
+    "cs": "Spočítat zbývající hvězdy do 10, se 2 nebo 3 různými sadami hvězd.",
+    "es": "Calcula las estrellas que quedan hasta 10 con 2 o 3 conjuntos de estrellas distintos.",
+    "eu": "Kalkulatu gelditzen diren izarrak, 10 arte, 2 edo 3 izar multzo ezberdinekin.",
+    "fi": "Laske jäljellä olevat tähdet kymmeneen asti, kahdella tai kolmella eri tähtijoukolla.",
+    "gu": "૨ અથવા ૩ અલગ-અલગ તારાઓના જૂથો સાથે, ૧૦ સુધી પહોંચવા માટે બાકી રહેતા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 10, עם 2 או 3 סדרות שונות של כוכבים.",
+    "hr": "Izračunaj preostale zvjezdice do 10, s 2 ili 3 različita skupa zvijezda.",
+    "it": "Calcola le stelle rimanenti fino a 10, con 2 o 3 insiemi diversi di stelle.",
+    "ka": "გამოთვალეთ დარჩენილი ვარსკვლავები 10-მდე, 2, ან 3 განსხვავებული ვარსკვლავის ნაკრებით.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz 10 ar divām vai trim dažādām zvaigžņu kopām.",
+    "nl": "Overblijvende sterren berekenen tot 10 met 2 of 3 verschillende sets sterren.",
+    "pt_BR": "Calcule as estrelas restantes até 10, com 2 ou 3 conjuntos de estrelas diferentes.",
+    "ru": "Сосчитать оставшиеся звёзды вплоть до 10, используя 2 или 3 разных набора звёзд.",
+    "sk": "Spočítaj koľko hviezdičiek je pod čarovným klobúkom",
+    "sl": "Izračunajte preostale zvezde do 10, z 2 ali 3 različnimi nabori zvezd.",
+    "sv": "Beräkna återstående stjärnor upp till 10, med 2 eller 3 olika stjärnuppsättningar.",
+    "tr": "2 veya 3 farklı yıldız kümesiyle 10’a kadar kalan yıldızları hesapla.",
+    "uk": "Лічба решти зірок до 10 з 2 або 3 різними наборами зірок."
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "useDifferentStars": true,
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        0
+      ],
+      "maxStars": [
+        10,
+        5,
+        0
+      ]
+    },
+    {
+      "useDifferentStars": true,
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        0
+      ],
+      "maxStars": [
+        10,
+        10,
+        0
+      ]
+    },
+    {
+      "useDifferentStars": true,
+      "maxResultPerRow": 10,
+      "minStars": [
+        5,
+        5,
+        0
+      ],
+      "maxStars": [
+        10,
+        10,
+        0
+      ]
+    },
+    {
+      "useDifferentStars": true,
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        1
+      ],
+      "maxStars": [
+        10,
+        10,
+        5
+      ]
+    },
+    {
+      "useDifferentStars": true,
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        1
+      ],
+      "maxStars": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "useDifferentStars": true,
+      "maxResultPerRow": 10,
+      "minStars": [
+        5,
+        5,
+        5
+      ],
+      "maxStars": [
+        10,
+        10,
+        10
+      ]
+    }
+  ]
+}

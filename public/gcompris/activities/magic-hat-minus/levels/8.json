@@ -1,0 +1,100 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 10000 with coefficients.",
+    "ar": "احسب النجوم الباقية حتى 10000 بمعاملات.",
+    "az": "Qalan ulduzları əmsalları ilə 10000-ə qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 10000 з каэфіцыентамі.",
+    "bg": "Изчисли оставащите звезди до 10000 с коефициенти.",
+    "br": "Kontañ ar stered a chom betek 10000 gant gwezhiaderioù.",
+    "ca": "Calcula els estels restants fins a 10.000 amb coeficients.",
+    "ca@valencia": "Calcula els estreles restants fins a 10.000 amb coeficients.",
+    "cs": "Spočítat zbývající hvězdy do 10000 s násobky.",
+    "de": "Berechne bis zu 10000 verbleibende Sterne mit Koeffizienten.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 10000 με συντελεστές.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 10000 kun koeficientoj.",
+    "es": "Calcula las estrellas que quedan hasta 10.000 con coeficientes.",
+    "et": "Arvutage ülejäänud tähed kuni 1000 (sisaldab kordajaid).",
+    "eu": "Kalkulatu gelditzen diren izarrak, 10000 arte koefizienteekin.",
+    "fi": "Laske jäljellä olevat tähdet kertoimilla 10000 asti.",
+    "fr": "Calculer le nombre d'étoiles jusqu'à 10000 en prenant en compte des coefficients.",
+    "gl": "Calcula as estrelas que restan ata 10000 con coeficientes.",
+    "gu": "ગુણાંક સાથે 10000 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 10,000 עם שארית.",
+    "hr": "Izračunaj preostale zvijezde do 10000 s koeficijentima.",
+    "hu": "Számold meg a maradék csillagokat 10000-ig együtthatókkal! ",
+    "id": "Belajar untuk menghitung bintang yang tersisa hingga 10000 dengan koefisien.",
+    "it": "Calcola le stelle rimanenti fino a 10000 con i coefficienti.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 10000-მდე, კოეფიციენტებით.",
+    "kab": "Smiḍen amḍan n yitran alamma 10000 s yimuskiren.",
+    "kn": "ಗುಣಾಂಕಗಳೊಂದಿಗೆ 10000 ನಕ್ಷತ್ರಗಳ ವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 10000, su koeficientais.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz 10000 ar koeficientiem.",
+    "mk": "Пресметајте ги преостанатите starsвезди до 10000 со коефициенти.",
+    "ml": "10000 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്ന ഗുണാങ്കങ്ങളോടെയുള്ളവ.",
+    "nl": "Overblijvende sterren berekenen tot 10000 met coëfficiënten.",
+    "nn": "Rekna ut stjerner opptil 10 000, med koeffisientar",
+    "pl": "Oblicz pozostające gwiazdy do 10000 ze współczynnikami.",
+    "pt": "Aprende a calcular as estrelas que faltam até 10000 com coeficientes.",
+    "pt_BR": "Calcule as estrelas restantes até 10000, com coeficientes.",
+    "ro": "Calculează steluțele rămase, de ordinul zecilor de mii.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 10000 с коэффициентами.",
+    "sa": "गुणांकैः सह 10000 पर्यन्तं अवशिष्टतारकाणां गणनां कुर्वन्तु।",
+    "sk": "Calculate remaining stars hore to 10000 with coefficients.",
+    "sl": "Preračunajte preostale zvezdice do 10000 s koeficienti.",
+    "sq": "Llogaritni yjet e mbetur, deri në 10000 me koeficient.",
+    "sv": "Beräkna återstående stjärnor upp till 10000 med koefficienter.",
+    "sw": "Piga hesabu ya nyota zilizosalia hadi 10000 kwa kutumia coefficients.",
+    "ta": "குணகங்களுடன் 10000 வரை மீதமுள்ள நட்சத்திரங்களைக் கணக்கிடுங்கள்.",
+    "tr": "Katsayılarla 10.000’e kadar kalan yıldızları hesapla.",
+    "uk": "Лічба решти зірок до 10000 з коефіцієнтами.",
+    "zh_TW": "計算最多 10000 個星星並帶係數。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        4,
+        4,
+        2
+      ]
+    }
+  ]
+}

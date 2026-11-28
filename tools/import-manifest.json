@@ -1174,6 +1174,66 @@
       "options": {
         "mode": "findFraction"
       }
+    },
+    {
+      "id": "magic-hat-minus",
+      "engine": "magic_hat",
+      "options": {
+        "mode": "minus"
+      },
+      "assets": [
+        {
+          "from": "src/activities/magic-hat-minus/resource/background.svg",
+          "to": "activities/magic-hat-minus/resource/background.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/hat.svg",
+          "to": "activities/magic-hat-minus/resource/hat.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/hat-point.svg",
+          "to": "activities/magic-hat-minus/resource/hat-point.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/star-1.svg",
+          "to": "activities/magic-hat-minus/resource/star-1.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/star-1-off.svg",
+          "to": "activities/magic-hat-minus/resource/star-1-off.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/star-2.svg",
+          "to": "activities/magic-hat-minus/resource/star-2.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/star-2-off.svg",
+          "to": "activities/magic-hat-minus/resource/star-2-off.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/star-3.svg",
+          "to": "activities/magic-hat-minus/resource/star-3.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/star-3-off.svg",
+          "to": "activities/magic-hat-minus/resource/star-3-off.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/minus.svg",
+          "to": "activities/magic-hat-minus/resource/minus.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/plus.svg",
+          "to": "activities/magic-hat-minus/resource/plus.svg"
+        }
+      ]
+    },
+    {
+      "id": "magic-hat-plus",
+      "engine": "magic_hat",
+      "options": {
+        "mode": "plus"
+      }
     }
   ],
   "coreAssets": [
@@ -1642,6 +1702,14 @@
     "frFind": {
       "ctx": "fractions_create",
       "msgid": "Find the represented fraction."
+    },
+    "mhStart": {
+      "ctx": "MagicHat",
+      "msgid": "Click on the hat to begin the game"
+    },
+    "mhCoef": {
+      "ctx": "StarsBar",
+      "msgid": "%1x"
     }
   },
   "voices": [

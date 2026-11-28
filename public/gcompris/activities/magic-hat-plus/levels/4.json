@@ -1,0 +1,146 @@
+{
+  "objective": {
+    "en": "Add stars up to 10.",
+    "ar": "أضف النجوم حتى 10.",
+    "az": "10-a qədər ulduzlar daxil edin.",
+    "be": "Складанне зорак да 10.",
+    "bg": "Добави звезди до 10.",
+    "br": "Ouzhpenn betek 10 steredenn.",
+    "ca": "Afegeix estels fins a 10.",
+    "ca@valencia": "Afig estreles fins a 10.",
+    "cs": "Sčítat hvězdy až do 10.",
+    "de": "Bis zu 10 Sterne hinzufügen.",
+    "el": "Πρόσθεσε μέχρι 10 αστέρια.",
+    "eo": "Aldonu stelojn ĝis 10.",
+    "es": "Suma estrellas hasta 10.",
+    "et": "Liida tähekesi 10ne piires.",
+    "eu": "Gehitu izarrak, 10 arte.",
+    "fi": "Lisää tähtiä kymmeneen asti.",
+    "fr": "Ajouter les étoiles jusqu'à 10.",
+    "gl": "Sumar estrelas ata 10.",
+    "gu": "10 સુધી તારાઓ ઉમેરો.",
+    "he": "לחבר כוכבים עד 10.",
+    "hr": "Dodaj do 10 zvjezdica.",
+    "hu": "Add össze a csillagokat 10-ig!",
+    "id": "Penambahan bintang hingga 10.",
+    "it": "Aggiungi stelle fino a 10.",
+    "ka": "ვარსკვლავების მიმატება 10-მდე.",
+    "kab": "Rnu itran alamma d 10.",
+    "kn": "10 ನಕ್ಷತ್ರಗಳವರೆಗೆ ಕೂಡಿಸಿರಿ.",
+    "lt": "Sumuoti žvaigždutes iki 10.",
+    "lv": "Saskaiti zvaigznes līdz desmit.",
+    "mk": "Додадете ѕвезди до 10.",
+    "ml": "10 നക്ഷത്രങ്ങൾ വരെ കൂട്ടുക.",
+    "nl": "Sterren tot 10 optellen.",
+    "nn": "Addera opptil 10 stjerner",
+    "pl": "Dodawanie gwiazd do 10.",
+    "pt": "Adicionar estrelas até às 10.",
+    "pt_BR": "Adição de estrelas até 10.",
+    "ro": "Adună steluțele, până la 10.",
+    "ru": "Добавить звёздочки вплоть до 10.",
+    "sa": "१० पर्यन्तं ताराणि योजयन्तु।",
+    "sk": "Sčítavanie hviezd do 10.",
+    "sl": "Dodajte zvezdice do 10.",
+    "sq": "Shtoni deri në 10 yje.",
+    "sv": "Addera stjärnor upp till 10.",
+    "sw": "Ongeza nyota hadi 10.",
+    "ta": "10 நட்சத்திரங்கள் வரை கூட்டவும்.",
+    "tr": "10’a kadar yıldız ekle.",
+    "uk": "Додавання зірок до 10.",
+    "zh_TW": "計算最多 10 個星星。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        6,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        1,
+        0,
+        0
+      ],
+      "maxStars": [
+        9,
+        0,
+        0
+      ]
+    }
+  ]
+}

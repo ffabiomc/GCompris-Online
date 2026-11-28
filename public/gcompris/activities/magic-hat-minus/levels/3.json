@@ -1,0 +1,93 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 5.",
+    "ar": "احسب النجوم الباقية حتى 5.",
+    "az": "Qalan ulduzları 5-ə qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 5.",
+    "bg": "Изчисли оставащите звезди до 5.",
+    "br": "Kontañ ar stered a chom betek 5.",
+    "ca": "Calcula els estels restants fins a 5.",
+    "ca@valencia": "Calcula els estreles restants fins a 5.",
+    "cs": "Spočítat zbývající hvězdy do 5.",
+    "de": "Berechne bis zu 5 verbleibende Sterne.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 5.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 5.",
+    "es": "Calcula las estrellas que quedan hasta 5.",
+    "et": "Arvutage ülejäänud tähed 5e piires.",
+    "eu": "Kalkulatu gelditzen diren izarrak, 5 arte.",
+    "fi": "Laske jäljellä olevat tähdet viiteen asti.",
+    "fr": "Calculer le nombre d'étoiles jusqu'à 5.",
+    "gl": "Calcula as estrelas que restan ata 5.",
+    "gu": "5 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 5.",
+    "hr": "Izračunaj preostale zvjezdice do 5.",
+    "hu": "Számold meg a maradék csillagokat 5-ig!",
+    "id": "Belajarlah untuk menghitung bintang yang tersisa hingga 5.",
+    "it": "Calcola le stelle rimanenti fino a 5.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 5-მდე.",
+    "kn": "5 ನಕ್ಷತ್ರಗಳವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 5.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz piecām.",
+    "mk": "Пресметајте ги преостанатите sвезди до 5.",
+    "ml": "5 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്നവ.",
+    "nl": "Overblijvende sterren berekenen tot 4 stuks.",
+    "nn": "Rekna ut stjerner opptil 5",
+    "pl": "Oblicz pozostałe gwiazdy do 5.",
+    "pt": "Aprende a calcular as estrelas que faltam até 5.",
+    "pt_BR": "Calcule as estrelas restantes até 5.",
+    "ro": "Calculează stelele rămase, până la 5.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 5.",
+    "sa": "5 पर्यन्तं अवशिष्टतारकाणां गणनां कुर्वन्तु।",
+    "sk": "Calculate remaining stars hore to 5.",
+    "sl": "Preračunajte preostale zvezdice do 5.",
+    "sq": "Llogaritni yjet e mbetur, deri në 5.",
+    "sv": "Beräkna återstående stjärnor upp till 5.",
+    "sw": "Hesabu nyota zilizosalia hadi 5.",
+    "ta": "மீதமுள்ள நட்சத்திரங்களை 5 வரை கணக்கிடவும்.",
+    "tr": "Kalan yıldızları 5’e kadar hesapla.",
+    "uk": "Лічба решти зірок до 5.",
+    "zh_TW": "計算最多 5 個星星。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "maxResultPerRow": 5,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 5,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 5,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        5,
+        0,
+        0
+      ]
+    }
+  ]
+}

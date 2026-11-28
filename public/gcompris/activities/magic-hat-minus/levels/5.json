@@ -1,0 +1,132 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 30.",
+    "ar": "احسب النجوم الباقية حتى 30.",
+    "az": "Qalan ulduzları 30-a qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 30.",
+    "bg": "Изчисли оставащите звезди до 30.",
+    "br": "Kontañ ar stered a chom betek 30.",
+    "ca": "Calcula els estels restants fins a 30.",
+    "ca@valencia": "Calcula els estreles restants fins a 30.",
+    "cs": "Spočítat zbývající hvězdy do 30.",
+    "de": "Berechne bis zu 30 verbleibende Sterne.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 30.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 30.",
+    "es": "Calcula las estrellas que quedan hasta 30.",
+    "et": "Arvutage ülejäänud tähed 30ne piires.",
+    "eu": "Kalkulatu gelditzen diren izarrak, 30 arte.",
+    "fi": "Laske jäljellä olevat tähdet kolmeenkymmeneen asti.",
+    "fr": "Calculer le nombre d'étoiles jusqu'à 30.",
+    "gl": "Calcula as estrelas que restan ata 30.",
+    "gu": "30 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 30.",
+    "hr": "Izračunaj preostale zvjezdice do 30.",
+    "hu": "Számold meg a maradék csillagokat 30-ig!",
+    "id": "Belajar cara menghitung bintang yang tersisa hingga 30.",
+    "it": "Calcola le stelle rimanenti fino a 30.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 30-მდე.",
+    "kn": "30 ನಕ್ಷತ್ರಗಳವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 30.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz 30.",
+    "mk": "Пресметајте ги преостанатите sвезди до 30.",
+    "ml": "30 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്നവ.",
+    "nl": "Overblijvende sterren berekenen tot 30.",
+    "nn": "Rekna ut stjerner opptil 30",
+    "pl": "Oblicz pozostałe gwiazdy do 30.",
+    "pt": "Aprende a calcular as estrelas que faltam até 30.",
+    "pt_BR": "Calcule as estrelas restantes até 30.",
+    "ro": "Calculează steluțele rămase, până la 30.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 30.",
+    "sa": "३० पर्यन्तं शेषतारकाणां गणनां कुर्वन्तु।",
+    "sk": "Calculate remaining stars hore to 30.",
+    "sl": "Preračunajte preostale zvezdice do 30.",
+    "sq": "Llogaritni yjet e mbetur, deri në 30.",
+    "sv": "Beräkna återstående stjärnor upp till 30.",
+    "sw": "Hesabu nyota zilizosalia hadi 30.",
+    "ta": "மீதமுள்ள நட்சத்திரங்களை 30 வரை கணக்கிடவும்.",
+    "tr": "Kalan yıldızları 30’a kadar hesapla.",
+    "uk": "Лічба решти зірок до 30.",
+    "zh_TW": "計算最多 30 個星星。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        0
+      ],
+      "maxStars": [
+        10,
+        5,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        0
+      ],
+      "maxStars": [
+        10,
+        10,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        1
+      ],
+      "maxStars": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        2,
+        1,
+        1
+      ],
+      "maxStars": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        3,
+        4,
+        5
+      ],
+      "maxStars": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "maxResultPerRow": 10,
+      "minStars": [
+        6,
+        7,
+        8
+      ],
+      "maxStars": [
+        10,
+        10,
+        10
+      ]
+    }
+  ]
+}

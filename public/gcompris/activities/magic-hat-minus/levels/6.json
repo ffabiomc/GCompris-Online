@@ -1,0 +1,99 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 100 with coefficients.",
+    "ar": "احسب النجوم الباقية حتى 100 بمعاملات.",
+    "az": "Qalan ulduzları əmsalları ilə 100-ə qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 100 з каэфіцыентамі.",
+    "bg": "Изчисли останалите звезди до 100 с помощта на коефициенти.",
+    "br": "Kontañ ar stered a chom betek 100 gant gwezhiaderioù.",
+    "ca": "Calcula els estels restants fins a 100 amb coeficients.",
+    "ca@valencia": "Calcula els estreles restants fins a 100 amb coeficients.",
+    "cs": "Spočítat zbývající hvězdy do 100 s násobky.",
+    "de": "Berechne bis zu 100 verbleibende Sterne mit Koeffizienten.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 100 με συντελεστές.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 100 kun koeficientoj.",
+    "es": "Calcula las estrellas que quedan hasta 100 con coeficientes.",
+    "et": "Arvutage ülejäänud tähed kuni 100 (sisaldab kordajaid).",
+    "eu": "Kalkulatu gelditzen diren izarrak, 100 arte koefizienteekin.",
+    "fi": "Laske jäljellä olevat tähdet kertoimilla 100 asti.",
+    "fr": "Calculer le nombre d'étoiles jusqu'à 100 en prenant en compte des coefficients.",
+    "gl": "Calcula as estrelas que restan ata 100 con coeficientes.",
+    "gu": "ગુણાંક સાથે 100 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 100 עם שארית.",
+    "hr": "Izračunaj preostale zvijezde do 100 s koeficijentima.",
+    "hu": "Számold meg a maradék csillagokat 100-ig együtthatókkal! ",
+    "id": "Belajar untuk menghitung bintang yang tersisa hingga 100 dengan koefisien.",
+    "it": "Calcola le stelle rimanenti fino a 100 con i coefficienti.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 100-მდე, კოეფიციენტებით.",
+    "kn": "ಗುಣಾಂಕಗಳೊಂದಿಗೆ 100 ನಕ್ಷತ್ರಗಳವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 100, su koeficientais.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz 100 ar koeficientiem.",
+    "mk": "Пресметајте ги преостанатите starsвезди до 100 со коефициенти.",
+    "ml": "100 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്ന ഗുണാങ്കങ്ങളോടെയുള്ളവ.",
+    "nl": "Overblijvende sterren berekenen tot 100 met coëfficiënten.",
+    "nn": "Rekna ut stjerner opptil 100, med koeffisientar",
+    "pl": "Oblicz pozostające gwiazdy do 100 ze współczynnikami.",
+    "pt": "Aprende a calcular as estrelas que faltam até 100 com coeficientes.",
+    "pt_BR": "Calcule as estrelas restantes até 100, com coeficientes.",
+    "ro": "Calculează steluțele rămase, de ordinul sutelor.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 100 с коэффициентами.",
+    "sa": "गुणांकैः सह १०० पर्यन्तं अवशिष्टतारकाणां गणनां कुर्वन्तु ।",
+    "sk": "Calculate remaining stars hore to 100 with coefficients.",
+    "sl": "Preračunajte preostale zvezdice do 100 s koeficienti.",
+    "sq": "Llogaritni yjet e mbetur, deri në 100 me koeficient.",
+    "sv": "Beräkna återstående stjärnor upp till 100 med koefficienter.",
+    "sw": "Piga hesabu ya nyota zilizosalia hadi 100 kwa kutumia coefficients.",
+    "ta": "குணகங்களுடன் 100 வரை மீதமுள்ள நட்சத்திரங்களைக் கணக்கிடுங்கள்.",
+    "tr": "Katsayılarla 100’e kadar kalan yıldızları hesapla.",
+    "uk": "Лічба решти зірок до 100 з коефіцієнтами.",
+    "zh_TW": "計算最多 100 個星星並帶係數。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "useCoefficients": true,
+      "multiplier": 1,
+      "rowCoefficients": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 1,
+      "rowCoefficients": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 1,
+      "rowCoefficients": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 1,
+      "rowCoefficients": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 1,
+      "rowCoefficients": [
+        4,
+        4,
+        2
+      ]
+    }
+  ]
+}

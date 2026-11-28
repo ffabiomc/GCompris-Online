@@ -1,0 +1,100 @@
+{
+  "objective": {
+    "en": "Add stars up to 10000 with coefficients.",
+    "ar": "أضف النجوم حتى 10000 بمعاملات.",
+    "az": "10000-ə qədər ulduzları əmsalları ilə daxil edin.",
+    "be": "Складанне зорак да 10000 з каэфіцыентамі.",
+    "bg": "Добави звездите до 10000 с коефициенти.",
+    "br": "Ouzhpenn betek 10000 steredenn gant gwezhiaderioù.",
+    "ca": "Afegeix estels fins a 10.000 amb coeficients.",
+    "ca@valencia": "Afig estreles fins a 10.000 amb coeficients.",
+    "cs": "Sčítat hvězdy do 10000 s násobky.",
+    "de": "Füge bis zu 10000 Sterne mit Koeffizienten hinzu.",
+    "el": "Πρόσθεσε μέχρι 10000 αστέρια με συντελεστές.",
+    "eo": "Aldonu stelojn ĝis 10000 kun koeficientoj.",
+    "es": "Suma estrellas hasta 10.000 con coeficientes.",
+    "et": "Kuni 1000 ühikuga (kaasa arvatud sendid) maksma õppimine.",
+    "eu": "Gehitu izarrak, 10000 arte koefizienteekin.",
+    "fi": "Lisää tähtiä 10000 asti kertoimilla.",
+    "fr": "Ajouter les étoiles jusqu'à 10000 avec des coefficients.",
+    "gl": "Sumar estrelas ata 10000 con coeficientes.",
+    "gu": "ગુણાંક સાથે ૧૦૦૦૦ સુધીના તારાઓ ઉમેરો.",
+    "he": "לחבר כוכבים שנשארו עד 10000 עם שארית.",
+    "hr": "Dodaj do 1000 zvjezdica s koeficijentima.",
+    "hu": "Számold meg a maradék csillagokat 10000-ig együtthatókkal! ",
+    "id": "Penambahan bintang hingga 10000 dengan koefisien.",
+    "it": "Aggiungi stelle fino a 10000 con i coefficienti.",
+    "ka": "ვარსკვლავების მიმატება 1000-მდე, კოეფიციენტებით.",
+    "kab": "Rnu itran alamma d 10000 s yimuskiren.",
+    "kn": "ಗುಣಾಂಕಗಳೊಂದಿಗೆ 10000 ನಕ್ಷತ್ರಗಳವರೆಗೆ ಕೂಡಿಸಿರಿ.",
+    "lt": "Sumuoti žvaigždutes iki 10000, su koeficientais.",
+    "lv": "Saskaiti zvaigznes līdz 10000 ar koeficientiem.",
+    "mk": "Додадете starsвезди до 10000 со коефициенти.",
+    "ml": "10000 നക്ഷത്രങ്ങൾ വരെ ഗുണാങ്കങ്ങളോടെ കൂട്ടുക.",
+    "nl": "Sterren optellen tot 10000 stuks met coëfficiënten.",
+    "nn": "Addera opptil 10 000 stjerner, med koeffisientar",
+    "pl": "Dodawaj gwiazdy do 10000 ze współczynnikami.",
+    "pt": "Adicionar estrelas até às 10000 com coeficientes.",
+    "pt_BR": "Adição de estrelas até 10000, com coeficientes.",
+    "ro": "Adună steluțele, până la ordinul zecilor de mii.",
+    "ru": "Добавить звёздочки вплоть до 10000 с коэффициентами.",
+    "sa": "गुणांकैः सह १०००० पर्यन्तं ताराणि योजयन्तु ।",
+    "sk": "Add stars hore to 10000 with coefficients.",
+    "sl": "Dodajte zvezdice do 10000 s koeficienti.",
+    "sq": "Shtoni deri në 10000 yje, me koeficient.",
+    "sv": "Addera stjärnor upp till 10000 med koefficienter.",
+    "sw": "Ongeza nyota hadi 10000 na coefficients.",
+    "ta": "10000 நட்சத்திரங்கள் வரை குணகங்களுடன் கூட்டவும்.",
+    "tr": "Katsayılarla 10.000’e kadar yıldız ekle.",
+    "uk": "Додавання зірок до 10000 з коефіцієнтами.",
+    "zh_TW": "計算最多 10000 個星星並帶係數。"
+  },
+  "difficulty": 6,
+  "data": [
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "useCoefficients": true,
+      "multiplier": 100,
+      "rowCoefficients": [
+        4,
+        4,
+        2
+      ]
+    }
+  ]
+}

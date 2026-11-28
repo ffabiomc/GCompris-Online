@@ -1,0 +1,80 @@
+{
+  "objective": {
+    "en": "Calculate remaining stars up to 3.",
+    "ar": "احسب النجوم الباقية حتى 3.",
+    "az": "Qalan ulduzları 3-ə qədər hesablayın.",
+    "be": "Падлік рэшты зорак да 3.",
+    "bg": "Изчисли оставащите звезди до 3.",
+    "br": "Kontañ ar stered a chom betek 3.",
+    "ca": "Calcula els estels restants fins a 3.",
+    "ca@valencia": "Calcula els estreles restants fins a 3.",
+    "cs": "Spočítat zbývající hvězdy do 3.",
+    "de": "Berechne verbleibende Sterne bis zu 3.",
+    "el": "Υπολογισμός των αστεριών που απομένουν μέχρι 3.",
+    "eo": "Kalkulu ceterajn stelojn ĝis 3.",
+    "es": "Calcula las estrellas que quedan hasta 3.",
+    "et": "Arvutage ülejäänud tähed 3me piires.",
+    "eu": "Kalkulatu gelditzen diren izarrak, 3 arte.",
+    "fi": "Laske jäljellä olevat tähdet kolmeen asti.",
+    "fr": "Calculer le nombre d'étoiles restantes jusqu'à 3.",
+    "gl": "Calcula as estrelas que restan ata 3.",
+    "gu": "3 સુધી બાકી રહેલા તારાઓની ગણતરી કરો.",
+    "he": "לחשב כוכבים שנשארו עד 3.",
+    "hr": "Izračunaj preostale zvjezdice do 3.",
+    "hu": "Számold meg a maradék csillagokat 3-ig!",
+    "id": "Belajar cara menghitung bintang yang tersisa hingga 3.",
+    "it": "Calcola le stelle rimanenti fino a 3.",
+    "ka": "დარჩენილი ვარსკვლავების გამოთვლა 3-მდე.",
+    "kn": "3 ನಕ್ಷತ್ರಗಳವರೆಗೆ, ಬಾಕಿ ಉಳಿದ ನಕ್ಷತ್ರಗಳನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "lt": "Suskaičiuok likusias žvaigždutes, iki 3.",
+    "lv": "Aprēķini atlikušās zvaigznes līdz trim.",
+    "mk": "Пресметајте ги преостанатите sвезди до 3.",
+    "ml": "3 നക്ഷത്രങ്ങൾ വരെ ബാക്കിവരുന്നവ.",
+    "nl": "Overblijvende sterren berekenen tot 3.",
+    "nn": "Rekna ut stjerner opptil 3",
+    "pl": "Oblicz pozostałe gwiazdy do 3.",
+    "pt": "Calcular as estrelas que faltam até 3.",
+    "pt_BR": "Calcule as estrelas restantes até 3.",
+    "ro": "Calculează steluțele rămase, până la 3.",
+    "ru": "Сосчитать оставшиеся звёздочки вплоть до 3.",
+    "sa": "3 पर्यन्तं अवशिष्टतारकाणां गणनां कुर्वन्तु।",
+    "sk": "Vypočítajte zostávajúce hviezdy do 3.",
+    "sl": "Preračunajte preostale zvezdice do 3.",
+    "sq": "Llogaritni yjet e mbetur, deri në 3.",
+    "sv": "Beräkna återstående stjärnor upp till 3.",
+    "sw": "Hesabu nyota zilizosalia hadi 3.",
+    "ta": "மீதமுள்ள நட்சத்திரங்களை 3 வரை கணக்கிடவும்.",
+    "tr": "Kalan yıldızları 3’e kadar hesapla.",
+    "uk": "Лічба решти зірок до 3.",
+    "zh_TW": "計算最多 3 個星星。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "maxResultPerRow": 3,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "maxResultPerRow": 3,
+      "minStars": [
+        2,
+        0,
+        0
+      ],
+      "maxStars": [
+        3,
+        0,
+        0
+      ]
+    }
+  ]
+}

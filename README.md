@@ -46,6 +46,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `bargame`, `bargame_2players`: jogo das bolinhas (quem preencher o último buraco perde) contra o Tux (4 níveis) ou entre duas pessoas; 3 tamanhos de tabuleiro na configuração | ✅ 2 atividades |
 | `color_mix`, `color_mix_light`: misturar tintas (magenta, amarelo, ciano) ou luzes (vermelho, verde, azul) para acertar a cor, com dicas de "falta" e "excesso" | ✅ 2 atividades, 6 níveis cada |
 | `fractions_create`, `fractions_find`: selecionar partes de círculos e quadrados (frações, decimais, porcentagens) e descobrir a fração representada (frações equivalentes aceitas) | ✅ 2 atividades, 16 níveis |
+| `magic-hat-minus`, `magic-hat-plus`: o chapéu mágico — as estrelas entram no chapéu, algumas saem (ou outras entram) e a criança acende as que ficaram; níveis com 3 tipos de estrelas e com coeficientes (1, 5, 10…) | ✅ 2 atividades, 9 níveis cada |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -133,6 +134,7 @@ src/
     bargame/              port de bargame/ (usada por bargame e bargame_2players)
     color_mix/            port de color_mix/ (usada por color_mix e color_mix_light)
     fractions/            port de fractions_create/ (usada por fractions_create e fractions_find)
+    magic_hat/            port de magic-hat-minus/ (usada por magic-hat-minus e magic-hat-plus)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão
