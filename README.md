@@ -12,13 +12,27 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `learn_digits`: Aprenda dígitos | ✅ 9 níveis, com algarismos, pontos ou dedos |
 | `learn_additions`: Aprenda adição | ✅ 3 níveis |
 | `learn_subtractions`: Aprenda subtração | ✅ 5 níveis |
+| `babymatch`: Associar itens | ✅ 7 níveis |
+| `babyshapes`: Formas simples | ✅ 7 níveis |
+| `imagename`: Nome das imagens | ✅ 7 níveis |
+| `geography`: Localize os continentes e países | ✅ 14 níveis |
+| `paintings`: Pinturas famosas | ✅ 22 níveis |
 | `algebra_plus`: Adição de números | ✅ 13 níveis |
 | `algebra_minus`: Subtração de números | ✅ 13 níveis |
 | `algebra_by`: Multiplicação de números | ✅ 11 níveis |
 | `algebra_div`: Divisão de números | ✅ 11 níveis |
-| outras ~195 atividades | a portar |
+| outras ~190 atividades | a portar |
 
-Ainda não há vozes. No original elas são um pacote baixado à parte, e o `learn_digits` usa vozes para falar o número.
+Os títulos acima vêm das traduções oficiais e podem variar um pouco conforme o idioma.
+
+### Vozes
+
+As atividades que falam (`learn_digits` e os nomes em `geography`) usam duas camadas:
+
+1. **Gravações oficiais do GCompris**, se forem importadas. Elas são um pacote separado do código; baixe e extraia o pacote de vozes em ogg e rode `npm run import -- ../gcompris --voices <pasta-extraída>`. Só os arquivos listados em `"voices"` no `tools/import-manifest.json` são copiados.
+2. **Síntese de voz do navegador** (Web Speech API), no idioma escolhido. Ela entra quando não há gravação e só funciona se o aparelho tiver uma voz instalada para o idioma.
+
+Se nenhuma das duas estiver disponível, o botão de repetir some e a atividade segue sem som.
 
 O núcleo já faz o seguinte:
 - menu de atividades
@@ -58,6 +72,7 @@ src/
     dialog.ts             DialogHelp.qml e configurações
     i18n.ts               traduções (.po do GCompris → JSON)
     error.ts              ErrorRectangle.qml
+    voices.ts             vozes gravadas + síntese de voz do navegador
     core.ts               core.js (níveis, shuffle)
     types.ts              contratos entre núcleo e atividades
   activities/
@@ -66,6 +81,7 @@ src/
       engine.ts           lógica pura, sem DOM
       engine.test.ts      testes
       view.ts             interface
+    babymatch/            port de babymatch/ (arrastar e soltar; usada por 5 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão
@@ -73,6 +89,8 @@ public/gcompris/          GERADO pelo importador, não editar à mão
   ui-strings.json         textos do núcleo em todos os idiomas
   credits.json            licença e autoria de cada asset
   activities/<id>/levels  níveis (Data.qml → JSON)
+  activities/<id>/boards  tabuleiros do babymatch (board*.qml → JSON)
+  voices.json             índice das vozes gravadas importadas
   core/resource/...       imagens, sons e fonte
 tools/
   import-gcompris.mjs     importador

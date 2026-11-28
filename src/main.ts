@@ -3,6 +3,7 @@
 import "./styles.css";
 import { engines } from "./activities";
 import { initI18n, tr } from "./core/i18n";
+import { initVoices } from "./core/voices";
 import { renderMenu } from "./core/menu";
 import { openActivity, type Shell } from "./core/shell";
 import type { ActivityInfo } from "./core/types";
@@ -43,7 +44,7 @@ async function route() {
 }
 
 async function boot() {
-  await initI18n(BASE);
+  await Promise.all([initI18n(BASE), initVoices(BASE)]);
   activities = await fetch(asset("activities.json")).then((r) => r.json());
   window.addEventListener("hashchange", route);
   await route();

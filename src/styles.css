@@ -420,3 +420,13 @@ input:focus-visible {
   0%, 25%, 50%, 75% { opacity: 1; }
   12.5%, 37.5%, 62.5%, 100% { opacity: 0; }
 }
+
+.config-row.toggle {
+  grid-template-columns: auto 1fr;
+}
+
+.config-row.toggle input {
+  width: 1.4em;
+  height: 1.4em;
+  accent-color: var(--accent);
+}

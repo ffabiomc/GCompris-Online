@@ -6,14 +6,22 @@
 // JSON, extracts the translations used from poqm/<locale>/gcompris_qt.po and
 // copies the assets the activities need.
 //
-// Usage: node tools/import-gcompris.mjs <path-to-gcompris-checkout>
+// Usage: node tools/import-gcompris.mjs <path-to-gcompris-checkout> [--voices <dir>]
+//
+// --voices: an extracted GCompris voices package (the folder holding one
+// sub-folder per locale, e.g. voices-ogg/pt_BR/alphabet/U0037.ogg). Only the
+// files listed in import-manifest.json "voices" are copied.
 
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
 
-const src = process.argv[2];
+const args = process.argv.slice(2);
+const voicesArg = args.indexOf("--voices");
+const voicesDir = voicesArg >= 0 ? args.splice(voicesArg, 2)[1] : null;
+const src = args[0];
 if (!src || !fs.existsSync(path.join(src, "src/activities"))) {
-  console.error("Usage: node tools/import-gcompris.mjs <path-to-gcompris-checkout>");
+  console.error("Usage: node tools/import-gcompris.mjs <path-to-gcompris-checkout> [--voices <dir>]");
   process.exit(1);
 }
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -71,7 +79,7 @@ function qmlProperties(file) {
   const props = {};
   let depth = 0, key = null, buf = "";
   for (const line of inner.split("\n")) {
-    const m = depth === 0 && line.match(/^\s*([A-Za-z_]\w*)\s*:\s?(.*)$/);
+    const m = depth === 0 && line.match(/^\s*(?:property\s+[\w<>]+\s+)?([A-Za-z_]\w*)\s*:\s?(.*)$/);
     if (m) {
       if (key) props[key] = buf.trim();
       key = m[1]; buf = m[2];
@@ -100,6 +108,29 @@ function translated(expr, ctx) {
   }
   return result;
 }
+// For nested data (board "levels" arrays): every qsTr("x") becomes a
+// translation map { en, pt_BR, ... } in place.
+function translatedDeep(expr, ctx) {
+  if (expr === undefined) return undefined;
+  const marker = (s) => ({ $tr: s });
+  const value = new Function("qsTr", `"use strict"; return (${expr});`)(marker);
+  const walk = (v) => {
+    if (Array.isArray(v)) return v.map(walk);
+    if (v && typeof v === "object") {
+      if (typeof v.$tr === "string") {
+        const t = { en: v.$tr };
+        for (const l of locales) {
+          const x = lookup(l, ctx, v.$tr);
+          if (x && x !== v.$tr) t[l] = x;
+        }
+        return t;
+      }
+      return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
+    }
+    return v;
+  };
+  return walk(value);
+}
 function plain(expr) {
   return expr === undefined ? undefined : new Function(`"use strict"; return (${expr});`)();
 }
@@ -112,6 +143,59 @@ function copy(rel, destRel = rel) {
   const to = path.join(out, destRel);
   fs.mkdirSync(path.dirname(to), { recursive: true });
   fs.copyFileSync(from, to);
+}
+
+// -------------------------------------------------- babymatch-style boards
+// resource/board/board<level>_<sub>.qml → activities/<id>/boards/*.json, plus
+// every image they use. .svgz is decompressed: static hosts serve it without
+// Content-Encoding, which browsers cannot display.
+function webName(file) {
+  return file.replace(/\.svgz$/, ".svg");
+}
+function copyImage(rel, destRel) {
+  copied.push(rel);
+  const to = path.join(out, webName(destRel));
+  fs.mkdirSync(path.dirname(to), { recursive: true });
+  const data = fs.readFileSync(path.join(src, rel));
+  fs.writeFileSync(to, rel.endsWith(".svgz") ? zlib.gunzipSync(data) : data);
+}
+function importBoards(act, info) {
+  const boardDir = path.join(src, "src/activities", act.id, "resource/board");
+  const imagesFrom = act.boards.imagesFrom ?? act.id;
+  const byLevel = new Map();
+  for (const f of fs.readdirSync(boardDir)) {
+    const m = f.match(/^board(\d+)_(\d+)\.qml$/);
+    if (!m) continue;
+    const [level, sub] = [Number(m[1]), Number(m[2])];
+    const p = qmlProperties(path.join(boardDir, f));
+    const ctx = f.replace(/\.qml$/, "");
+    const board = {
+      instruction: translated(p.instruction, ctx),
+      numberOfSubLevel: plain(p.numberOfSubLevel),
+      levels: translatedDeep(p.levels, ctx).map((item) => {
+        const out = { ...item };
+        for (const k of ["x", "y", "width", "height", "dropAreaSize"]) if (out[k] !== undefined) out[k] = Number(out[k]);
+        if (out.pixmapfile) {
+          copyImage(`src/activities/${imagesFrom}/resource/${out.pixmapfile}`, `activities/${imagesFrom}/resource/${out.pixmapfile}`);
+          out.pixmapfile = webName(out.pixmapfile);
+        }
+        if (out.soundFile) {
+          // "voices-$CA/$LOCALE/geography/europe.$CA" → voice path "geography/europe"
+          const v = out.soundFile.match(/^voices-\$CA\/\$LOCALE\/(.+)\.\$CA$/);
+          out.voice = v ? v[1] : undefined;
+          delete out.soundFile;
+        }
+        return out;
+      }),
+    };
+    const rel = `activities/${act.id}/boards/${ctx}.json`;
+    fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
+    fs.writeFileSync(path.join(out, rel), JSON.stringify(board) + "\n");
+    if (!byLevel.has(level)) byLevel.set(level, []);
+    byLevel.get(level)[sub] = rel;
+  }
+  info.boards = [...byLevel.keys()].sort((a, b) => a - b).map((k) => byLevel.get(k));
+  info.options.imagesBase = `activities/${imagesFrom}/resource/`;
 }
 
 // ---------------------------------------------------------------- activities
@@ -150,6 +234,7 @@ for (const act of manifest.activities) {
     fs.writeFileSync(path.join(out, rel), JSON.stringify(data, null, 2) + "\n");
     info.levels.push({ id: level, file: rel, objective: data.objective, difficulty: data.difficulty });
   }
+  if (act.boards) importBoards(act, info);
   for (const a of act.assets ?? []) {
     const from = path.join(src, a.from);
     if (fs.statSync(from).isDirectory()) {
@@ -176,6 +261,31 @@ for (const [key, { ctx, msgid }] of Object.entries(manifest.uiStrings)) {
   }
 }
 fs.writeFileSync(path.join(out, "ui-strings.json"), JSON.stringify({ locales: ["en", ...locales], strings: ui }, null, 2) + "\n");
+
+// -------------------------------------------------------------------- voices
+const voiceIndex = {};
+if (voicesDir) {
+  const patterns = manifest.voices.map((g) => new RegExp(`^${g.replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^/]*").replace(/\?/g, "[^/]")}$`));
+  for (const locale of fs.readdirSync(voicesDir).sort()) {
+    const dir = path.join(voicesDir, locale);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    const walk = (rel) =>
+      fs.readdirSync(path.join(dir, rel), { withFileTypes: true }).flatMap((d) =>
+        d.isDirectory() ? walk(path.posix.join(rel, d.name)) : [path.posix.join(rel, d.name)],
+      );
+    for (const file of walk("")) {
+      const key = file.replace(/\.ogg$/, "");
+      if (!file.endsWith(".ogg") || !patterns.some((r) => r.test(key))) continue;
+      const to = path.join(out, "voices", locale, file);
+      fs.mkdirSync(path.dirname(to), { recursive: true });
+      fs.copyFileSync(path.join(dir, file), to);
+      (voiceIndex[locale] ??= []).push(key);
+    }
+  }
+  const n = Object.values(voiceIndex).reduce((a, v) => a + v.length, 0);
+  console.log(`  voices: ${n} files in ${Object.keys(voiceIndex).length} locales`);
+}
+fs.writeFileSync(path.join(out, "voices.json"), JSON.stringify(voiceIndex) + "\n");
 
 // ------------------------------------------------- asset licenses (REUSE)
 // Upstream declares asset licenses in REUSE.toml; the last matching

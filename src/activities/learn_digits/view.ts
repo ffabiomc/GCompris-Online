@@ -5,6 +5,7 @@ import "./learn_digits.css";
 import { el } from "../../core/core";
 import { flashError } from "../../core/error";
 import { createScore } from "../../core/score";
+import { soundFilenameForChar } from "../../core/voices";
 import type { ActivityContext, Engine, LevelFile } from "../../core/types";
 import { LearnDigitsRound, type LearnDigitsDataset } from "./engine";
 
@@ -27,6 +28,7 @@ export const learnDigitsEngine: Engine = {
               { value: MODE.FINGERS, label: "fingers" },
             ],
           },
+          { type: "toggle", key: "voicesEnabled", label: "enableVoices", default: 1 },
         ],
 
   create(ctx: ActivityContext, levelFiles: LevelFile[]) {
@@ -45,7 +47,9 @@ export const learnDigitsEngine: Engine = {
 
     const questionText = el("div", { className: "ld-question-text" });
     const questionImage = el("img", { className: "ld-question-image", alt: "" });
-    const question = el("div", { className: "ld-question" }, questionText, questionImage);
+    const repeat = el("button", { type: "button", className: "ld-repeat" }, el("img", { src: ctx.asset("core/resource/bar_repeat.svg"), alt: "" }));
+    repeat.setAttribute("aria-label", "🔊");
+    const question = el("div", { className: "ld-question" }, repeat, questionText, questionImage);
     question.setAttribute("aria-live", "polite");
     const score = createScore();
     const ok = el("button", { type: "button", className: "ld-ok" }, el("img", { src: ctx.asset("core/resource/bar_ok.svg"), alt: "" }));
@@ -58,6 +62,14 @@ export const learnDigitsEngine: Engine = {
     root.append(top, circlesRow, ready);
 
     const answer = () => filled.filter(Boolean).length;
+    const voicesOn = () => !operationMode && Boolean(ctx.settings.voicesEnabled) && ctx.voices.available();
+
+    function sayQuestion() {
+      if (!voicesOn()) return;
+      const text = round.questionText;
+      ctx.voices.play(`alphabet/${soundFilenameForChar(text)}`, text);
+    }
+    repeat.addEventListener("click", () => !locked && !ctx.voices.isPlaying() && sayQuestion());
 
     function toggle(i: number) {
       if (locked) return;
@@ -117,8 +129,10 @@ export const learnDigitsEngine: Engine = {
         questionImage.src = ctx.asset(`${RES}${mode === MODE.DOTS ? "dots" : "hands"}-${text}.svg`);
         questionImage.alt = text;
       }
+      repeat.hidden = !voicesOn();
       locked = false;
       ok.disabled = false;
+      sayQuestion();
     }
 
     function setLevel(index: number) {
@@ -174,8 +188,7 @@ export const learnDigitsEngine: Engine = {
       },
       setLevel,
       onSettingsChanged() {
-        if (!ready.hidden) return;
-        showQuestion();
+        if (ready.hidden && !locked) showQuestion();
       },
       onKey(e) {
         if (!ready.hidden) {
@@ -201,6 +214,10 @@ export const learnDigitsEngine: Engine = {
             return true;
           case "Enter":
             check();
+            return true;
+          case "Tab":
+            if (!voicesOn()) return false;
+            sayQuestion();
             return true;
         }
         return false;

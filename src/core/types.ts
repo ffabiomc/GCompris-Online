@@ -26,6 +26,8 @@ export interface ActivityInfo {
   credit?: Translated;
   section: string;
   levels: LevelRef[];
+  /** babymatch-style activities: board files per level (sub-levels inside). */
+  boards?: string[][];
 }
 
 /** Content of one upstream resource/<level>/Data.qml. */
@@ -52,7 +54,14 @@ export interface ChoiceSetting {
   default: number;
 }
 
-export type Setting = RangeSetting | ChoiceSetting;
+export interface ToggleSetting {
+  type: "toggle";
+  key: string;
+  label: string; // ui-strings key
+  default: 0 | 1;
+}
+
+export type Setting = RangeSetting | ChoiceSetting | ToggleSetting;
 
 /** Images from upstream core/resource/bonus/. */
 export type BonusKind = "smiley" | "flower";
@@ -73,6 +82,7 @@ export interface Sounds {
 /** What the shell gives an activity. */
 export interface ActivityContext {
   info: ActivityInfo;
+  voices: import("./voices").Voices;
   root: HTMLElement;
   bonus: Bonus;
   sounds: Sounds;

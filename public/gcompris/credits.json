@@ -35,6 +35,797 @@
     ]
   },
   {
+    "file": "activities/babymatch/babymatch.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/error.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/apple.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/bell.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/bicycle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/bottle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/car.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/carrot.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/castle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/crown.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/egg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/eggpot.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/fishingboat.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/flower.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/flowerpot.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/football.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/fusee.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/glass.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/house.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/lamp.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/lifebuoy.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/light.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/lighthouse.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/minivan.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/pencil.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/postcard.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/postpoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/rape.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/raquette.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/sailingboat.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/sofa.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/sound.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/star.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/sun.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/tree.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/truck.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/tuxhelico.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/tuxplane.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babymatch/resource/images/windflag5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/babyshapes.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog1/dog.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog1/dog1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog1/dog2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog1/dog3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/dog2/dog6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/baby_bottle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/banana.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/bread_slice.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/butter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/chocolate.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/chocolate_cake.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/cookie.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/french_croissant.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/grapefruit.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/marmelade.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/milk_cup.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/milk_shake.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/orange.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/pear.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/round_cookie.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/sugar_box.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/food/yogurt.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Bosschaert_04_background.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Paul_Gauguin_006_background.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Paul_Gauguin_006_chien.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Paul_Gauguin_006_jeunes_filles.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Paul_Gauguin_006_statue.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Pieter_Bruegel_background.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Pieter_Bruegel_fillette.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Pieter_Bruegel_mur.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Pieter_Bruegel_musicien.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Pieter_Bruegel_service.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Van_Gogh_0011_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Van_Gogh_0011_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Van_Gogh_0011_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Van_Gogh_0011_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Van_Gogh_0011_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/Van_Gogh_0011_background.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/lady_unicorn_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/lady_unicorn_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/lady_unicorn_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/lady_unicorn_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/lady_unicorn_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/image/lady_unicorn_background.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_baby_bottle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_banana.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_bread_slice.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_butter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_chocolate.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_chocolate_cake.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_cookie.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_french_croissant.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_grapefruit.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_marmelade.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_milk_cup.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_milk_shake.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_orange.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_pear.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_round_cookie.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_sugar_box.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/babyshapes/resource/shapeBackground/T_yogurt.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/braille_fun/resource/hillside.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -336,6 +1127,1562 @@
     "comment": "Images are from xfishtank"
   },
   {
+    "file": "activities/geography/geography.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet",
+      "2017 Harpreet S"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiacentral/central_asia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiacentral/kazakhstan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiacentral/kyrgyzstan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiacentral/tajikistan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiacentral/turkmenistan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiacentral/uzbekistan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/china.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/east_asia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/japan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/mongolia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/north_korea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/south_korea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiaeast/taiwan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/afghanistan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/bangladesh.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/bhutan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/india.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/maldives.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/nepal.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/pakistan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/south_asia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasouth/sri_lanka.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/brunei.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/cambodia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/east_timor.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/indonesia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/laos.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/malaysia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/myanmar.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/philippines.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/singapore.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/southeast_asia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/thailand.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiasoutheast/vietnam.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/armenia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/azerbaijan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/bahrain.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/cyprus.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/egypt.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/georgia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/iran.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/iraq.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/israel.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/jordan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/kuwait.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/lebanon.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/oman.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/palestine.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/qatar.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/saudi_arabia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/syria.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/turkey.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/united_arab_emirates.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/western_asia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/asiawestern/yemen.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/bahamas.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/belize.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/central_america.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/costa_rica.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/cuba.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/dominican_republic.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/el_salvador.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/guatemala.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/haiti.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/honduras.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/jamaica.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/mexico.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/nicaragua.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/panama.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/centralamerica/puerto_rico.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/africa.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/america.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/antarctica.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/asia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/back.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/europa.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/continents/oceania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/albania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/austria.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/belarus.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/belgium.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/bosnia_herzegovina.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/bulgaria.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/croatia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/cyprus.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/czechia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/denmark.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/estonia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/europe.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/finland.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/france.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/germany.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/greece.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/hungary.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/iceland.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/ireland.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/italy.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/latvia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/lithuania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/luxembourg.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/moldova.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/montenegro.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/netherlands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/north_macedonia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/norway.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/poland.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/portugal.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/romania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/russia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/serbia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/slovakia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/slovenia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/spain.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/sweden.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/switzerland.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/turkey.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/ukraine.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/europe/united_kingdom.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/algeria.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/benin.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/burkina_faso.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/cameroon.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/central_african_republic.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/chad.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/djibouti.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/egypt.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/equatorial_guinea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/eritrea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/ethiopia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/gabon.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/gambia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/ghana.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/guinea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/guinea_bissau.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/ivory_coast.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/kenya.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/liberia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/libya.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/mali.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/mauritania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/morocco.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/niger.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/nigeria.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/north_africa.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/rwanda.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/senegal.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/sierra_leone.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/somalia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/south_sudan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/sudan.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/togo.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/tunisia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/uganda.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northafrica/western_sahara.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northamerica/canada.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northamerica/greenland.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northamerica/mexico.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northamerica/north_america.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/northamerica/usa.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/australia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/cook_islands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/fiji.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/french_polynesia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/hawaii.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/kiribati.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/mariana_islands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/marshall_islands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/micronesia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/nauru.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/new_caledonia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/new_zealand.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/oceania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/palau.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/papua_new_guinea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/pitcairn_islands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/samoan_islands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/solomon_islands.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/tonga.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/tuvalu.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/us_minor.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/vanuatu.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/oceania/wallis_and_futuna.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/argentina.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/bolivia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/brazil.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/chile.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/colombia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/ecuador.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/french_guiana.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/guyana.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/panama.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/paraguay.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/peru.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/south_america.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/suriname.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/uruguay.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southamerica/venezuela.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/all_south_africa.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/angola.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/botswana.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/burundi.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/democratic_republic_of_congo.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/equatorial_guinea.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/eswatini.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/gabon.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/kenya.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/lesotho.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/madagascar.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/malawi.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/mozambique.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/namibia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/republic_of_congo.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/rwanda.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/south_africa.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/tanzania.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/uganda.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/zambia.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/geography/resource/southernafrica/zimbabwe.svgz",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/guesscount/resource/backgroundW01.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/guesscount/resource/backgroundW02.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/imagename/imagename.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2017 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
     "file": "activities/learn_additions/learn_additions.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -504,6 +2851,2370 @@
     ]
   },
   {
+    "file": "activities/paintings/paintings.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2017 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/AlbrechtDurer_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Librarian_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Spring_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Spring_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Spring_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Spring_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Spring_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Arcimboldo_Spring_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/EjiriSuruga_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/GreatWave_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeHorsePrawns_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HiroshigeInokashiraSnow_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_e1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_e2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_e3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiBridge_e4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiOiranKamuro_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiOiranKamuro_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiOiranKamuro_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiOiranKamuro_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiOiranKamuro_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiOiranKamuro_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_a5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_b5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_c5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_d5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_e1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_e2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_e3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_e4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiPoppies_e5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/HokusaiWomanHoldingFan_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_a5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_b5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_c5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_d5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_e1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_e2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_e3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_e4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/KazusaSeaRoute_e5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/Michelangelo_Pieta_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/MonaLisa_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PalaDiPesaro_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_a1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_a2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_a3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_a4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_b1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_b2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_b3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_b4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_c1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_c2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_c3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_c4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_d1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_d2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_d3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/PieterBruegel_d4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bazille_rampart_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bazille_rampart_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bazille_rampart_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bazille_rampart_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bazille_rampart_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bazille_rampart_6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/bg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/paintings/resource/image/cassat_summertime_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/cassat_summertime_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/cassat_summertime_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/cassat_summertime_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/cassat_summertime_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/cassat_summertime_6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/gogh_auvert_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/gogh_auvert_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/gogh_auvert_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/gogh_auvert_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/gogh_auvert_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/gogh_auvert_6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_7.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/kandinky_8.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-7.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-filles_piano-8.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-moulin_de_la_galette-1.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-moulin_de_la_galette-2.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-moulin_de_la_galette-3.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-moulin_de_la_galette-4.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-moulin_de_la_galette-5.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
+    "file": "activities/paintings/resource/image/renoir-moulin_de_la_galette-6.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "1994-2006 Nicolas Pioch",
+      "2008 Bruno Coudoin"
+    ],
+    "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
+  },
+  {
     "file": "core/resource/bar_activity_config.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -547,6 +5258,13 @@
   },
   {
     "file": "core/resource/bar_previous.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bar_repeat.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2017 Timothée Giet"
@@ -612,6 +5330,14 @@
       "2023 Timothée Giet"
     ],
     "comment": "remastered version of https://freesound.org/people/Jacco18/sounds/419023/"
+  },
+  {
+    "file": "core/resource/sounds/scroll.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
   },
   {
     "file": "core/resource/tuxballoon.svg",

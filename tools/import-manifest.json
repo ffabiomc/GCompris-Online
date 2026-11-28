@@ -74,6 +74,67 @@
       "options": {
         "operationMode": true
       }
+    },
+    {
+      "id": "babymatch",
+      "engine": "babymatch",
+      "boards": {},
+      "options": {
+        "answerGlow": true,
+        "displayDropCircle": true
+      },
+      "assets": [
+        {
+          "from": "src/activities/guesscount/resource/backgroundW01.svg",
+          "to": "activities/babymatch/backgroundW01.svg"
+        },
+        {
+          "from": "src/activities/guesscount/resource/backgroundW02.svg",
+          "to": "activities/babymatch/backgroundW02.svg"
+        },
+        {
+          "from": "src/activities/babymatch/resource/error.svg",
+          "to": "activities/babymatch/resource/error.svg"
+        }
+      ]
+    },
+    {
+      "id": "babyshapes",
+      "engine": "babymatch",
+      "boards": {},
+      "options": {
+        "answerGlow": true,
+        "displayDropCircle": true
+      }
+    },
+    {
+      "id": "imagename",
+      "engine": "babymatch",
+      "boards": {
+        "imagesFrom": "babymatch"
+      },
+      "options": {
+        "answerGlow": true,
+        "displayDropCircle": true
+      }
+    },
+    {
+      "id": "geography",
+      "engine": "babymatch",
+      "boards": {},
+      "options": {
+        "answerGlow": false,
+        "displayDropCircle": true
+      }
+    },
+    {
+      "id": "paintings",
+      "engine": "babymatch",
+      "boards": {},
+      "options": {
+        "answerGlow": false,
+        "displayDropCircle": true
+      }
     }
   ],
   "coreAssets": [
@@ -93,7 +154,9 @@
     "src/core/resource/fonts/Andika-R.ttf",
     "src/activities/menu/resource/background.svg",
     "src/core/resource/bonus/flower_good.svg",
-    "src/core/resource/bonus/flower_bad.svg"
+    "src/core/resource/bonus/flower_bad.svg",
+    "src/core/resource/bar_repeat.svg",
+    "src/core/resource/sounds/scroll.wav"
   ],
   "uiStrings": {
     "ready": {
@@ -139,6 +202,14 @@
     "fingers": {
       "ctx": "ActivityConfig",
       "msgid": "Fingers"
+    },
+    "enableVoices": {
+      "ctx": "ActivityConfig",
+      "msgid": "Enable voices"
     }
-  }
+  },
+  "voices": [
+    "alphabet/U003?",
+    "geography/*"
+  ]
 }

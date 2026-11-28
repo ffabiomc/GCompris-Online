@@ -34,6 +34,29 @@
   place-items: center;
 }
 
+.ld-question {
+  position: relative;
+}
+
+.ld-repeat {
+  position: absolute;
+  inset-inline-end: 100%;
+  top: 50%;
+  translate: 0 -50%;
+  width: calc(var(--bar) * 1.2);
+  height: calc(var(--bar) * 1.2);
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.ld-repeat img {
+  width: 100%;
+  height: 100%;
+}
+
 .ld-question-text {
   font-size: min(calc(var(--unit) * 22), 34vh);
   line-height: 1;
@@ -130,6 +153,13 @@
     grid-column: auto;
     grid-row: 2;
     width: 100%;
+  }
+  .ld-repeat {
+    inset-inline-end: auto;
+    left: 50%;
+    top: auto;
+    bottom: 100%;
+    translate: -50% 0;
   }
   .ld-question-text {
     font-size: min(calc(var(--unit) * 18), 22vw);

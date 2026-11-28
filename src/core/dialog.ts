@@ -82,6 +82,10 @@ export function openConfig(
         set(s.key, Number(input.value));
       });
       body.append(el("label", { className: "config-row" }, label, input, output));
+    } else if (s.type === "toggle") {
+      const input = el("input", { type: "checkbox", checked: Boolean(values[s.key]) });
+      input.addEventListener("change", () => set(s.key, input.checked ? 1 : 0));
+      body.append(el("label", { className: "config-row toggle" }, input, label));
     } else {
       const select = el("select", { className: "config-select" });
       for (const c of s.choices) {

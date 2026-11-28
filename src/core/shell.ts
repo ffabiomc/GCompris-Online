@@ -8,6 +8,7 @@ import { getNextLevel, getPreviousLevel, el } from "./core";
 import { openConfig, openHelp, type Dialog } from "./dialog";
 import { t, tr } from "./i18n";
 import { createSounds } from "./sounds";
+import { createVoices } from "./voices";
 import { load, save } from "./storage";
 import type { ActivityInfo, ActivityInstance, Engine, LevelFile } from "./types";
 
@@ -35,6 +36,7 @@ export async function openActivity(
   root.replaceChildren(stage, overlay);
 
   const sounds = createSounds(asset);
+  const voices = createVoices(asset);
   const bonus = createBonus(overlay, sounds, asset);
   const settingsKey = `settings:${info.id}`;
   const settingList = engine.settings?.(info) ?? [];
@@ -82,6 +84,7 @@ export async function openActivity(
   instance = engine.create(
     {
       info,
+      voices,
       root: stage,
       bonus,
       sounds,
@@ -111,6 +114,7 @@ export async function openActivity(
     destroy() {
       document.removeEventListener("keydown", onKey);
       dialog?.close();
+      voices.stop();
       instance.destroy();
     },
   };
