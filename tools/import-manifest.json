@@ -1608,6 +1608,21 @@
       ]
     },
     {
+      "id": "letter-in-word",
+      "engine": "letter_in_word",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/braille_fun/resource/plane.svg",
+          "to": "activities/braille_fun/resource/plane.svg"
+        },
+        {
+          "from": "src/activities/braille_fun/resource/hillside.svg",
+          "to": "activities/braille_fun/resource/hillside.svg"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2402,6 +2417,30 @@
     "lgCat_fruit": {
       "ctx": "Lang",
       "msgid": "fruit"
+    },
+    "lwAll": {
+      "ctx": "ActivityConfig",
+      "msgid": "All the words"
+    },
+    "lwFive": {
+      "ctx": "ActivityConfig",
+      "msgid": "Only 5 words"
+    },
+    "lwCase": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select the case for the letters to search"
+    },
+    "lwMixed": {
+      "ctx": "ActivityConfig",
+      "msgid": "Mixed Case"
+    },
+    "lwUpper": {
+      "ctx": "ActivityConfig",
+      "msgid": "Upper Case"
+    },
+    "lwLower": {
+      "ctx": "ActivityConfig",
+      "msgid": "Lower Case"
     }
   },
   "voices": [

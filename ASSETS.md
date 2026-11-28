@@ -3400,6 +3400,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/letter-in-word/letter-in-word.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/louis-braille/louis-braille.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/louis-braille/resource/blind.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/louis-braille/resource/braille.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
