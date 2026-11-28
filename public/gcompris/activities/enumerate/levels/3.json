@@ -1,0 +1,47 @@
+{
+  "objective": {
+    "en": "Group 3 types of fruit and enumerate each group (6 fruits max).",
+    "ar": "جمّع 3 أنواعًا من الفاكهة وأحصِ كل مجموعة (بحد أقصى 6 فاكهة).",
+    "bg": "Групирай 3 видове плодове и изброй всяка група (6 плода макс).",
+    "ca": "Agrupa 3 tipus de fruites i enumera cada grup (6 fruites com a màxim).",
+    "ca@valencia": "Agrupa 3 tipus de fruites i enumera cada grup (6 fruites com a màxim).",
+    "cs": "Seskup 3 druhů ovoce a spočítej každou skupinu (maximálně 6 kusů ovoce).",
+    "es": "Agrupa 3 tipos de frutas y enumera cada grupo (6 frutas como máximo).",
+    "he": "יש לקבץ 3 סוגים של פירות ולספור כל קבוצה (עד 6 פירות).",
+    "hr": "Grupiraj 3 vrste voća i nabroji svaku skupinu (naviše 6 voća).",
+    "it": "Raggruppa 3 tipi di frutta ed enumera ciascun gruppo (massimo 6 frutti).",
+    "ka": "დააჯგუფეთ 3 ტიპის ხილი და ჩამოთვალეთ თითოეული ჯგუფი (მაქს 6 ხილი).",
+    "lv": "Sagrupē 3 augļu tipus un saskaiti katru grupu (līdz 6 augļiem).",
+    "nl": "Groepeer 3 soorten fruit en som er in elke groep wat op (maximaal 6).",
+    "pt_BR": "Agrupe 3 tipos de frutas e enumere cada grupo (6 frutas no máximo).",
+    "ru": "Сгруппировать 3 типа фруктов и подсчитать число в каждой группе (максимум 6 фруктов).",
+    "sk": "Zoskup 3 typy ovocia a vyčísli každú skupinu (najviac 6 ovocí).",
+    "sl": "Grupirajte 3 vrsti sadja in naštejte vsako skupino (največ 6 plodov).",
+    "sv": "Gruppera 3 typer av frukt och räkna varje grupp (maximalt 6 frukter).",
+    "tr": "3 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok 6 meyve).",
+    "uk": "Групування 3 типів фруктів та облік кожної з груп (до 6 фруктів)."
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "subLevels": 5,
+      "numberOfItemType": 3,
+      "numberOfItemMax": 3
+    },
+    {
+      "subLevels": 5,
+      "numberOfItemType": 3,
+      "numberOfItemMax": 4
+    },
+    {
+      "subLevels": 5,
+      "numberOfItemType": 3,
+      "numberOfItemMax": 5
+    },
+    {
+      "subLevels": 5,
+      "numberOfItemType": 3,
+      "numberOfItemMax": 6
+    }
+  ]
+}

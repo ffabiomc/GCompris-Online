@@ -1,0 +1,47 @@
+{
+  "objective": {
+    "en": "Group 4 types of fruit and enumerate each group (9 fruits max).",
+    "ar": "جمّع 4 أنواعًا من الفاكهة وأحصِ كل مجموعة (بحد أقصى 9 فاكهة).",
+    "bg": "Групирай 4 видове плодове и изброй всяка група (9 плода макс).",
+    "ca": "Agrupa 4 tipus de fruites i enumera cada grup (9 fruites com a màxim).",
+    "ca@valencia": "Agrupa 4 tipus de fruites i enumera cada grup (9 fruites com a màxim).",
+    "cs": "Seskup 4 druhů ovoce a spočítej každou skupinu (maximálně 9 kusů ovoce).",
+    "es": "Agrupa 4 tipos de frutas y enumera cada grupo (9 frutas como máximo).",
+    "he": "יש לקבץ 4 סוגים של פירות ולספור כל קבוצה (עד 9 פירות).",
+    "hr": "Grupiraj 4 vrste voća i nabroji svaku skupinu (naviše 9 voća).",
+    "it": "Raggruppa 4 tipi di frutta ed enumera ciascun gruppo (massimo 9 frutti).",
+    "ka": "დააჯგუფეთ 4 ტიპის ხილი და ჩამოთვალეთ თითოეული ჯგუფი (მაქს 9 ხილი).",
+    "lv": "Sagrupē 4 augļu tipus un saskaiti katru grupu (līdz 9 augļiem).",
+    "nl": "Groepeer 4 soorten fruit en som er in elke groep wat op (maximaal 9).",
+    "pt_BR": "Agrupe 4 tipos de frutas e enumere cada grupo (9 frutas no máximo).",
+    "ru": "Сгруппировать 4 типа фруктов и подсчитать число в каждой группе (максимум 9 фруктов).",
+    "sk": "Zoskup 4 typy ovocia a vyčísli každú skupinu (najviac 9 ovocí).",
+    "sl": "Grupirajte 4 vrsti sadja in naštejte vsako skupino (največ 9 plodov).",
+    "sv": "Gruppera 4 typer av frukt och räkna varje grupp (maximalt 9 frukter).",
+    "tr": "4 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok 9 meyve).",
+    "uk": "Групування 4 типів фруктів та облік кожної з груп (до 9 фруктів)."
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "subLevels": 5,
+      "numberOfItemType": 4,
+      "numberOfItemMax": 6
+    },
+    {
+      "subLevels": 5,
+      "numberOfItemType": 4,
+      "numberOfItemMax": 7
+    },
+    {
+      "subLevels": 5,
+      "numberOfItemType": 4,
+      "numberOfItemMax": 8
+    },
+    {
+      "subLevels": 5,
+      "numberOfItemType": 4,
+      "numberOfItemMax": 9
+    }
+  ]
+}

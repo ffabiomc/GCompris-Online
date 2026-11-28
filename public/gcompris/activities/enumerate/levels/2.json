@@ -1,0 +1,42 @@
+{
+  "objective": {
+    "en": "Group 2 types of fruit and enumerate each group (5 fruits max).",
+    "ar": "جمّع 2 أنواعًا من الفاكهة وأحصِ كل مجموعة (بحد أقصى 5 فاكهة).",
+    "bg": "Групирай 2 видове плодове и изброй всяка група (5 плода макс).",
+    "ca": "Agrupa 2 tipus de fruites i enumera cada grup (5 fruites com a màxim).",
+    "ca@valencia": "Agrupa 2 tipus de fruites i enumera cada grup (5 fruites com a màxim).",
+    "cs": "Seskup 2 druhů ovoce a spočítej každou skupinu (maximálně 5 kusů ovoce).",
+    "es": "Agrupa 2 tipos de frutas y enumera cada grupo (5 frutas como máximo).",
+    "he": "יש לקבץ 2 סוגים של פירות ולספור כל קבוצה (עד 5 פירות).",
+    "hr": "Grupiraj 2 vrste voća i nabroji svaku skupinu (naviše 5 voća).",
+    "it": "Raggruppa 2 tipi di frutta ed enumera ciascun gruppo (massimo 5 frutti).",
+    "ka": "დააჯგუფეთ 2 ტიპის ხილი და ჩამოთვალეთ თითოეული ჯგუფი (მაქს 5 ხილი).",
+    "lv": "Sagrupē 2 augļu tipus un saskaiti katru grupu (līdz 5 augļiem).",
+    "nl": "Groepeer 2 soorten fruit en som er in elke groep wat op (maximaal 5).",
+    "pt_BR": "Agrupe 2 tipos de frutas e enumere cada grupo (5 frutas no máximo).",
+    "ru": "Сгруппировать 2 типа фруктов и подсчитать число в каждой группе (максимум 5 фруктов).",
+    "sk": "Zoskup 2 typy ovocia a vyčísli každú skupinu (najviac 5 ovocí).",
+    "sl": "Grupirajte 2 vrsti sadja in naštejte vsako skupino (največ 5 plodov).",
+    "sv": "Gruppera 2 typer av frukt och räkna varje grupp (maximalt 5 frukter).",
+    "tr": "2 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok 5 meyve).",
+    "uk": "Групування 2 типів фруктів та облік кожної з груп (до 5 фруктів)."
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "subLevels": 4,
+      "numberOfItemType": 2,
+      "numberOfItemMax": 3
+    },
+    {
+      "subLevels": 4,
+      "numberOfItemType": 2,
+      "numberOfItemMax": 4
+    },
+    {
+      "subLevels": 4,
+      "numberOfItemType": 2,
+      "numberOfItemMax": 5
+    }
+  ]
+}

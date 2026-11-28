@@ -1,0 +1,42 @@
+{
+  "objective": {
+    "en": "Enumerate up to 4 fruits.",
+    "ar": "عدّ حتى 4 من الفواكه.",
+    "bg": "Изброй до 4 плода.",
+    "ca": "Enumera fins a 4 fruites.",
+    "ca@valencia": "Enumera fins a 4 fruites.",
+    "cs": "Spočítej až 4 kusů ovoce.",
+    "es": "Enumera hasta 4 frutas.",
+    "he": "ספירה עד 4 פירות.",
+    "hr": "Nabroji do 4 voća.",
+    "it": "Enumera fino a 4 frutti.",
+    "ka": "ჩამოთვალეთ 4-მდე ხილი.",
+    "lv": "Saskaiti līdz 4 augļiem.",
+    "nl": "Som tot 4 soorten fruit op.",
+    "pt_BR": "Enumere até 4 frutas.",
+    "ru": "Счёт до 4 фруктов.",
+    "sk": "Vyčísliť do 4 ovocí.",
+    "sl": "Naštejte do 4 plodove.",
+    "sv": "Räkna upp till 4 frukter.",
+    "tr": "4 meyveye kadar numaralandır.",
+    "uk": "Облік до 4 фруктів."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "subLevels": 4,
+      "numberOfItemType": 1,
+      "numberOfItemMax": 2
+    },
+    {
+      "subLevels": 4,
+      "numberOfItemType": 1,
+      "numberOfItemMax": 3
+    },
+    {
+      "subLevels": 4,
+      "numberOfItemType": 1,
+      "numberOfItemMax": 4
+    }
+  ]
+}

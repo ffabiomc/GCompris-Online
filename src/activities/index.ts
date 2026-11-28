@@ -28,6 +28,7 @@
 //   lightsoff    ← lightsoff
 //   superbrain   ← superbrain
 //   peg_solitaire ← peg_solitaire
+//   enumerate    ← enumerate
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -84,6 +85,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  enumerate: () => import("./enumerate/view").then((m) => m.enumerateEngine),
   peg_solitaire: () => import("./peg_solitaire/view").then((m) => m.pegSolitaireEngine),
   superbrain: () => import("./superbrain/view").then((m) => m.superbrainEngine),
   lightsoff: () => import("./lightsoff/view").then((m) => m.lightsoffEngine),

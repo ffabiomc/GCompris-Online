@@ -67,6 +67,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `lightsoff`: apagar todas as luzes do prédio — cada janela troca ela e as vizinhas; o céu escurece e o sol desce com as luzes acesas; o Tux mostra a solução. Grades de 5×5 a 9×9 | ✅ 99 níveis |
 | `superbrain`: senha (mastermind) com cores ou formas, de 3 peças/5 cores a 5 peças/7 cores com repetição; pinos pretos (lugar certo) e brancos (lugar errado), com ajuda por peça nos 4 primeiros níveis | ✅ 8 níveis |
 | `peg_solitaire`: resta um nos tabuleiros inglês, francês, diamante de 32 buracos e assimétrico; tocar ou arrastar a peça até o buraco azul, desfazer/refazer; buraco inicial padrão ou escolhido pela criança | ✅ 4 níveis |
+| `enumerate`: contar as frutas espalhadas (que podem ser arrastadas para agrupar), de 1 tipo até 4 tipos e 9 frutas; validação automática ou com OK | ✅ 14 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -182,6 +183,7 @@ src/
     lightsoff/            port de lightsoff/
     superbrain/           port de superbrain/
     peg_solitaire/        port de peg_solitaire/
+    enumerate/            port de enumerate/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

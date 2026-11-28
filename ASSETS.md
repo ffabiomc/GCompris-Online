@@ -664,6 +664,22 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/drawnumbers/resource/three.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawnumbers/resource/two.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawnumbers/resource/zero.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/enumerate/enumerate.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/apple.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/background.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/banana.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/cherries.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/grapes.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/lemon.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/orange.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/peach.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/pear.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/pineapple.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/plum.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/question_mark.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/strawberry.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/turtle.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `activities/enumerate/resource/watermelon.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `activities/erase/erase.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/erase/resource/alpaca.webp` | CC-BY-SA-4.0 | 2020 Dietmar Rabich / Wikimedia Commons (cropping, sharpening of https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Alpakas_--_2020_--_5338.jpg) |
 | `activities/erase/resource/bee.webp` | CC-BY-SA-4.0 | 2011 aussiegall (cropping, sharpening of https://commons.wikimedia.org/wiki/File:Pollinationn.jpg) |

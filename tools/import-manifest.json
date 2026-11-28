@@ -1654,6 +1654,17 @@
       "options": {}
     },
     {
+      "id": "enumerate",
+      "engine": "enumerate",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/enumerate/resource",
+          "to": "activities/enumerate/resource"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2508,6 +2519,14 @@
     "psDefaultHole": {
       "ctx": "ActivityConfig",
       "msgid": "Use the default starting hole"
+    },
+    "enUpTo": {
+      "ctx": "Enumerate",
+      "msgid": "Enumerate up to %1 fruits."
+    },
+    "enGroup": {
+      "ctx": "Enumerate",
+      "msgid": "Group %1 types of fruit and enumerate each group (%2 fruits max)."
     }
   },
   "voices": [
