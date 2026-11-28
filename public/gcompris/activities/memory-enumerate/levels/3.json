@@ -1,0 +1,196 @@
+{
+  "objective": {
+    "en": "Match the numbers up to 4.",
+    "ar": "طابِق الأعداد حتى 4.",
+    "az": "4-ə qədər olan sayları tapın.",
+    "be": "Суадносьце лічбы да 4.",
+    "bg": "Сравни числата до 4.",
+    "br": "Lakaat da glotañ niveroù betek 4.",
+    "ca": "Relaciona els nombres fins al 4.",
+    "ca@valencia": "Relaciona els nombres fins al 4.",
+    "cs": "Porovnat čísla po 4.",
+    "de": "Zahlen bis 4 zuordnen.",
+    "el": "Ταίριασμα αριθμών μέχρι το 4.",
+    "eo": "Parigu la nombrojn ĝis 4.",
+    "es": "Emparejar números hasta 4.",
+    "et": "Sobitage numbrid kuni nelja piires.",
+    "eu": "Parekatu 4ra arteko zenbakiak.",
+    "fa": "اعداد تا ۴ را با هم منطبق دهید.",
+    "fi": "Yhdistä numerot 4:ään asti.",
+    "fr": "Faire correspondre les nombres jusqu'à 4.",
+    "ga": "Meaitseáil na huimhreacha suas go 4.",
+    "gl": "Emparellar números ata o 4.",
+    "gu": "૪ સુધીના નંબરો મેચ કરો.",
+    "he": "להתאים את המספרים עד 4.",
+    "hr": "Spoji brojeve do 4.",
+    "hu": "Párosítsd a számokat 4-ig!",
+    "id": "Cocokkan angka hingga 4.",
+    "it": "Verifica i numeri fino a 4.",
+    "ka": "რიცხვების შედარება 4-მდე.",
+    "kn": "4 ರ ವರೆಗಿರುವ ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿಸಿರಿ.",
+    "lt": "Skaičiai iki 4.",
+    "lv": "Atrodi skaitļu atbilsmes līdz četri.",
+    "mk": "Совпаѓање на броеви до 4.",
+    "ml": "4 വരെയുള്ള അക്കങ്ങൾ ജോടിയാക്കുക.",
+    "nl": "De getallen tot en met 4 vergelijken.",
+    "nn": "Finn like tal opptil 4",
+    "pl": "Dopasuj liczby, aż do 4.",
+    "pt": "Faz corresponder os números até 4.",
+    "pt_BR": "Correspondência de números até 4.",
+    "ro": "Găsește perechile de imagini cu un număr de până la 4 articole.",
+    "ru": "Сопоставление чисел вплоть до 4.",
+    "sa": "४ पर्यन्तं संख्यानां मेलनं कुर्वन्तु।",
+    "sk": "Dvojice čísel do 4.",
+    "sl": "Ujemanje številk do 4.",
+    "sq": "Përputhje deri në 4 numra.",
+    "sv": "Matcha siffrorna up till 4.",
+    "sw": "Linganisha nambari hadi 4.",
+    "ta": "4 வரையுள்ள இலக்கங்களை இணைக்கவும்.",
+    "tr": "4’e kadar sayıları eşleştir.",
+    "uk": "Відповідність чисел до 4.",
+    "zh_TW": "配對 4 以內的數字。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "columns": 4,
+      "rows": 2,
+      "texts": [
+        [
+          "",
+          1
+        ],
+        [
+          "",
+          2
+        ],
+        [
+          "",
+          3
+        ],
+        [
+          "",
+          4
+        ]
+      ],
+      "repeaterModels": [
+        [
+          [
+            {
+              "itemX": 0.3,
+              "itemY": 0.45,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.25,
+              "itemY": 0.1,
+              "itemSize": 0.3,
+              "itemRotation": 50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.4,
+              "itemY": 0.6,
+              "itemSize": 0.3,
+              "itemRotation": -50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.1,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -10,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.35,
+              "itemSize": 0.3,
+              "itemRotation": -25,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.2,
+              "itemY": 0.55,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.5,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -40,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.1,
+              "itemY": 0.3,
+              "itemSize": 0.3,
+              "itemRotation": 45,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.5,
+              "itemSize": 0.3,
+              "itemRotation": -15,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.25,
+              "itemY": 0.65,
+              "itemSize": 0.3,
+              "itemRotation": -30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ]
+      ],
+      "sounds": [
+        [
+          "",
+          {
+            "voice": "alphabet/U0031"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0032"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0033"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0034"
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "objective": {
+    "en": "Match the numbers up to 2.",
+    "ar": "طابِق الأعداد حتى 2.",
+    "az": "2-yə qədər olan sayları tapın.",
+    "be": "Суадносьце лічбы да 2.",
+    "bg": "Съчетай числата до 2.",
+    "br": "Lakaat da glotañ niveroù betek 2.",
+    "ca": "Relaciona els nombres fins al 2.",
+    "ca@valencia": "Relaciona els nombres fins al 2.",
+    "cs": "Porovnat čísla po 2.",
+    "de": "Zahlen bis 2 zuordnen.",
+    "el": "Ταίριασμα αριθμών μέχρι το 2.",
+    "eo": "Parigu la nombrojn ĝis 2.",
+    "es": "Emparejar números hasta 2.",
+    "et": "Sobitage numbrid kuni kahe piires.",
+    "eu": "Parekatu 2ra arteko zenbakiak.",
+    "fa": "اعداد تا ۲ را با هم منطبق دهید.",
+    "fi": "Yhdistä numerot 2:een asti.",
+    "fr": "Faire correspondre les nombres jusqu'à 2.",
+    "ga": "Meaitseáil na huimhreacha suas go 3.",
+    "gl": "Emparellar números ata o 2.",
+    "gu": "૨ સુધીના નંબરો મેચ કરો.",
+    "he": "להתאים את המספרים עד 2.",
+    "hr": "Spoji brojeve do 2.",
+    "hu": "Párosítsd a számokat 2-ig!",
+    "id": "Cocokkan angka hingga 2.",
+    "it": "Verifica i numeri fino a 2.",
+    "ka": "რიცხვების შედარება 2-მდე.",
+    "kn": "2 ರ ವರೆಗಿರುವ ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿಸಿರಿ.",
+    "lt": "Skaičiai iki 2.",
+    "lv": "Atrodi skaitļu atbilsmes līdz divi.",
+    "mk": "Совпаѓање на броеви до 2.",
+    "ml": "2 വരെയുള്ള അക്കങ്ങൾ ജോടിയാക്കുക.",
+    "nl": "De getallen tot en met 2 vergelijken.",
+    "nn": "Finn like tal opptil 2",
+    "pl": "Dopasuj liczby, aż do 2.",
+    "pt": "Faz corresponder os números até 2.",
+    "pt_BR": "Correspondência de números até 2.",
+    "ro": "Găsește perechile imagine cu un număr de până la două articole.",
+    "ru": "Сопоставление чисел вплоть до 2.",
+    "sa": "२ पर्यन्तं संख्यानां मेलनं कुर्वन्तु ।",
+    "sk": "Dvojice čísel do 2.",
+    "sl": "Ujemanje številk do 2.",
+    "sq": "Përputhje deri në 2 numra.",
+    "sv": "Matcha siffrorna up till 2.",
+    "sw": "Linganisha nambari hadi 2.",
+    "ta": "2 வரையுள்ள இலக்கங்களை இணைக்கவும்.",
+    "tr": "2’ye kadar sayıları eşleştir.",
+    "uk": "Відповідність чисел до 2.",
+    "zh_TW": "配對 2 以內的數字。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "columns": 2,
+      "rows": 2,
+      "texts": [
+        [
+          "",
+          1
+        ],
+        [
+          "",
+          2
+        ]
+      ],
+      "repeaterModels": [
+        [
+          [
+            {
+              "itemX": 0.3,
+              "itemY": 0.45,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.25,
+              "itemY": 0.1,
+              "itemSize": 0.3,
+              "itemRotation": 50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.4,
+              "itemY": 0.6,
+              "itemSize": 0.3,
+              "itemRotation": -50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ]
+      ],
+      "sounds": [
+        [
+          "",
+          {
+            "voice": "alphabet/U0031"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0032"
+          }
+        ]
+      ]
+    }
+  ]
+}

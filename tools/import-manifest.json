@@ -168,6 +168,215 @@
         "answerGlow": false,
         "displayDropCircle": true
       }
+    },
+    {
+      "id": "memory",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      },
+      "memoryDataset": "src/activities/memory/memorydataset.js",
+      "assets": [
+        {
+          "from": "src/activities/memory/resource/background.svg",
+          "to": "activities/memory/resource/background.svg"
+        },
+        {
+          "from": "src/activities/memory/resource/backcard.svg",
+          "to": "activities/memory/resource/backcard.svg"
+        },
+        {
+          "from": "src/activities/memory/resource/emptycard.svg",
+          "to": "activities/memory/resource/emptycard.svg"
+        },
+        {
+          "from": "src/activities/memory/resource/card_flip.wav",
+          "to": "activities/memory/resource/card_flip.wav"
+        },
+        {
+          "from": "src/activities/memory/resource/child.svg",
+          "to": "activities/memory/resource/child.svg"
+        },
+        {
+          "from": "src/activities/memory/resource/tux.svg",
+          "to": "activities/memory/resource/tux.svg"
+        }
+      ]
+    },
+    {
+      "id": "memory-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      },
+      "memoryDataset": "src/activities/memory/memorydataset.js"
+    },
+    {
+      "id": "memory-case-association",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      },
+      "memoryDataset": "src/activities/memory-case-association/dataset.js"
+    },
+    {
+      "id": "memory-case-association-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      },
+      "memoryDataset": "src/activities/memory-case-association/dataset.js"
+    },
+    {
+      "id": "memory-wordnumber",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      },
+      "memoryDataset": "src/activities/memory-wordnumber/dataset.js"
+    },
+    {
+      "id": "memory-sound",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      },
+      "memoryDataset": "src/activities/memory-sound/memorysounddataset.js"
+    },
+    {
+      "id": "memory-sound-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      },
+      "memoryDataset": "src/activities/memory-sound/memorysounddataset.js"
+    },
+    {
+      "id": "memory-enumerate",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-add",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-add-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
+    },
+    {
+      "id": "memory-math-minus",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-minus-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
+    },
+    {
+      "id": "memory-math-mult",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-mult-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
+    },
+    {
+      "id": "memory-math-div",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-div-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
+    },
+    {
+      "id": "memory-math-add-minus",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-add-minus-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
+    },
+    {
+      "id": "memory-math-mult-div",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-mult-div-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
+    },
+    {
+      "id": "memory-math-add-minus-mult-div",
+      "engine": "memory",
+      "options": {
+        "withTux": false,
+        "playerMode": true
+      }
+    },
+    {
+      "id": "memory-math-add-minus-mult-div-tux",
+      "engine": "memory",
+      "options": {
+        "withTux": true,
+        "playerMode": false
+      }
     }
   ],
   "coreAssets": [
@@ -198,7 +407,8 @@
     "src/activities/menu/resource/math.svg",
     "src/activities/menu/resource/puzzle.svg",
     "src/activities/menu/resource/reading.svg",
-    "src/activities/menu/resource/strategy.svg"
+    "src/activities/menu/resource/strategy.svg",
+    "src/core/resource/sounds/win.wav"
   ],
   "uiStrings": {
     "ready": {
@@ -248,10 +458,23 @@
     "enableVoices": {
       "ctx": "ActivityConfig",
       "msgid": "Enable voices"
+    },
+    "onePlayer": {
+      "ctx": "ActivityConfig",
+      "msgid": "1 player"
+    },
+    "twoPlayers": {
+      "ctx": "ActivityConfig",
+      "msgid": "2 players"
+    },
+    "mode": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select your mode"
     }
   },
   "voices": [
     "alphabet/U003?",
-    "geography/*"
+    "geography/*",
+    "alphabet/*"
   ]
 }

@@ -1,0 +1,153 @@
+{
+  "objective": {
+    "en": "Match the numbers up to 3.",
+    "ar": "طابِق الأعداد حتى 3.",
+    "az": "3-ə qədər olan sayları tapın.",
+    "be": "Суадносьце лічбы да 3.",
+    "bg": "Сравни числата до 3.",
+    "br": "Lakaat da glotañ niveroù betek 3.",
+    "ca": "Relaciona els nombres fins al 3.",
+    "ca@valencia": "Relaciona els nombres fins al 3.",
+    "cs": "Porovnat čísla po 3.",
+    "de": "Zahlen bis 3 zuordnen.",
+    "el": "Ταίριασμα αριθμών μέχρι το 3.",
+    "eo": "Parigu la nombrojn ĝis 3.",
+    "es": "Emparejar números hasta 3.",
+    "et": "Sobitage numbrid kuni kolme piires.",
+    "eu": "Parekatu 3ra arteko zenbakiak.",
+    "fa": "اعداد تا ۳ را با هم منطبق دهید.",
+    "fi": "Yhdistä numerot 3:een asti.",
+    "fr": "Faire correspondre les nombres jusqu'à 3.",
+    "ga": "Meaitseáil na huimhreacha suas go 3.",
+    "gl": "Emparellar números ata o 3.",
+    "gu": "૩ સુધીના નંબરો મેચ કરો.",
+    "he": "להתאים את המספרים עד 3.",
+    "hr": "Spoji brojeve do 3.",
+    "hu": "Párosítsd a számokat 3-ig!",
+    "id": "Cocokkan angka hingga 3.",
+    "it": "Verifica i numeri fino a 3.",
+    "ka": "რიცხვების შედარება 3-მდე.",
+    "kn": "3 ರ ವರೆಗಿರುವ ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿಸಿರಿ.",
+    "lt": "Skaičiai iki 3.",
+    "lv": "Atrodi skaitļu atbilsmes līdz trīs.",
+    "mk": "Совпаѓање на броеви до 3.",
+    "ml": "3 വരെയുള്ള അക്കങ്ങൾ ജോടിയാക്കുക.",
+    "nl": "De getallen tot en met 3 vergelijken.",
+    "nn": "Finn like tal opptil 3",
+    "pl": "Dopasuj liczby, aż do 3.",
+    "pt": "Faz corresponder os números até 3.",
+    "pt_BR": "Correspondência de números até 3.",
+    "ro": "Găsește perechile de imagini cu un număr de până la 3 articole.",
+    "ru": "Сопоставление чисел вплоть до 3.",
+    "sa": "३ पर्यन्तं संख्यानां मेलनं कुर्वन्तु।",
+    "sk": "Dvojice čísel do 3.",
+    "sl": "Ujemanje številk do 4.",
+    "sq": "Përputhje deri në 3 numra.",
+    "sv": "Matcha siffrorna up till 3.",
+    "sw": "Linganisha nambari hadi 3.",
+    "ta": "3 வரையுள்ள இலக்கங்களை இணைக்கவும்.",
+    "tr": "3’e kadar sayıları eşleştir.",
+    "uk": "Відповідність чисел до 3.",
+    "zh_TW": "配對 3 以內的數字。"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "columns": 3,
+      "rows": 2,
+      "texts": [
+        [
+          "",
+          1
+        ],
+        [
+          "",
+          2
+        ],
+        [
+          "",
+          3
+        ]
+      ],
+      "repeaterModels": [
+        [
+          [
+            {
+              "itemX": 0.3,
+              "itemY": 0.45,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.25,
+              "itemY": 0.1,
+              "itemSize": 0.3,
+              "itemRotation": 50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.4,
+              "itemY": 0.6,
+              "itemSize": 0.3,
+              "itemRotation": -50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.1,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -10,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.35,
+              "itemSize": 0.3,
+              "itemRotation": -25,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.2,
+              "itemY": 0.55,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ]
+      ],
+      "sounds": [
+        [
+          "",
+          {
+            "voice": "alphabet/U0031"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0032"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0033"
+          }
+        ]
+      ]
+    }
+  ]
+}

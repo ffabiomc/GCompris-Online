@@ -24,7 +24,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `algebra_minus`: Subtração de números | ✅ 13 níveis |
 | `algebra_by`: Multiplicação de números | ✅ 11 níveis |
 | `algebra_div`: Divisão de números | ✅ 11 níveis |
-| outras ~187 atividades | a portar |
+| `memory` e 21 variantes: jogo da memória com imagens, letras, números por extenso, sons, quantidades e tabuadas (+, −, ×, ÷ e combinações); sozinho, contra o Tux ou com 2 jogadores | ✅ 22 atividades, 189 níveis |
+| outras ~167 atividades | a portar |
 
 Os títulos acima vêm das traduções oficiais e podem variar um pouco conforme o idioma.
 
@@ -36,6 +37,8 @@ As atividades que falam (`learn_digits` e os nomes em `geography`) usam duas cam
 2. **Síntese de voz do navegador** (Web Speech API), no idioma escolhido. Ela entra quando não há gravação e só funciona se o aparelho tiver uma voz instalada para o idioma.
 
 Se nenhuma das duas estiver disponível, o botão de repetir some e a atividade segue sem som.
+
+Os sons do original estão em Ogg Vorbis. Navegadores baseados em Chrome e o Firefox tocam esse formato; versões antigas do Safari podem não tocar (afeta principalmente o `memory-sound`).
 
 O núcleo já faz o seguinte:
 - menu de atividades
@@ -85,6 +88,7 @@ src/
       engine.test.ts      testes
       view.ts             interface
     babymatch/            port de babymatch/ (arrastar e soltar; usada por 8 atividades)
+    memory/               port de memory/ (jogo da memória; usada por 22 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

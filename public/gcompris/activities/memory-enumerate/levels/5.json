@@ -1,0 +1,325 @@
+{
+  "objective": {
+    "en": "Match the numbers up to 6.",
+    "ar": "طابِق الأعداد حتى 6.",
+    "az": "6-ya qədər olan sayları tapın.",
+    "be": "Суадносьце лічбы да 6.",
+    "bg": "Сравни числата до 6.",
+    "br": "Lakaat da glotañ niveroù betek 6.",
+    "ca": "Relaciona els nombres fins al 6.",
+    "ca@valencia": "Relaciona els nombres fins al 6.",
+    "cs": "Porovnat čísla po 6.",
+    "de": "Zahlen bis 6 zuordnen.",
+    "el": "Ταίριασμα αριθμών μέχρι το 6.",
+    "eo": "Parigu la nombrojn ĝis 6.",
+    "es": "Emparejar números hasta 6.",
+    "et": "Sobitage numbrid kuni kuue piires.",
+    "eu": "Parekatu 6ra arteko zenbakiak.",
+    "fa": "اعداد تا ۶ را با هم منطبق دهید.",
+    "fi": "Yhdistä numerot 6:een asti.",
+    "fr": "Faire correspondre les nombres jusqu'à 6.",
+    "ga": "Meaitseáil na huimhreacha suas go 6.",
+    "gl": "Emparellar números ata o 6.",
+    "gu": "૬ સુધીના નંબરો મેચ કરો.",
+    "he": "להתאים את המספרים עד 6.",
+    "hr": "Spoji brojeve do 6.",
+    "hu": "Párosítsd a számokat 6-ig!",
+    "id": "Cocokkan angka hingga 6.",
+    "it": "Verifica i numeri fino a 6.",
+    "ka": "რიცხვების შედარება 6-მდე.",
+    "kn": "6 ರ ವರೆಗಿರುವ ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿಸಿರಿ.",
+    "lt": "Skaičiai iki 6.",
+    "lv": "Atrodi skaitļu atbilsmes līdz seši.",
+    "mk": "Совпаѓање на броеви до 6.",
+    "ml": "6 വരെയുള്ള അക്കങ്ങൾ ജോടിയാക്കുക.",
+    "nl": "De getallen tot en met 6 vergelijken.",
+    "nn": "Finn like tal opptil 6",
+    "pl": "Dopasuj liczby, aż do 6.",
+    "pt": "Faz corresponder os números até 6.",
+    "pt_BR": "Correspondência de números até 6.",
+    "ro": "Găsește perechile de imagini cu un număr de până la 6 articole.",
+    "ru": "Сопоставление чисел вплоть до 6.",
+    "sa": "६ पर्यन्तं संख्यानां मेलनं कुर्वन्तु।",
+    "sk": "Dvojice čísel do 6.",
+    "sl": "Ujemanje številk do 6.",
+    "sq": "Përputhje deri në 6 numra.",
+    "sv": "Matcha siffrorna up till 6.",
+    "sw": "Linganisha nambari hadi 6.",
+    "ta": "6 வரையுள்ள இலக்கங்களை இணைக்கவும்.",
+    "tr": "6’ya kadar sayıları eşleştir.",
+    "uk": "Відповідність чисел до 6.",
+    "zh_TW": "配對 6 以內的數字。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "columns": 4,
+      "rows": 3,
+      "texts": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          1
+        ],
+        [
+          "",
+          2
+        ],
+        [
+          "",
+          3
+        ],
+        [
+          "",
+          4
+        ],
+        [
+          "",
+          5
+        ],
+        [
+          "",
+          6
+        ]
+      ],
+      "repeaterModels": [
+        [
+          [
+            {
+              "itemX": 0,
+              "itemY": 0,
+              "itemSize": 0,
+              "itemRotation": 0,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.3,
+              "itemY": 0.45,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.25,
+              "itemY": 0.1,
+              "itemSize": 0.3,
+              "itemRotation": 50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.4,
+              "itemY": 0.6,
+              "itemSize": 0.3,
+              "itemRotation": -50,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.1,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -10,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.35,
+              "itemSize": 0.3,
+              "itemRotation": -25,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.2,
+              "itemY": 0.55,
+              "itemSize": 0.3,
+              "itemRotation": 30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.5,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -40,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.1,
+              "itemY": 0.3,
+              "itemSize": 0.3,
+              "itemRotation": 45,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.5,
+              "itemSize": 0.3,
+              "itemRotation": -15,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.25,
+              "itemY": 0.65,
+              "itemSize": 0.3,
+              "itemRotation": -30,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.55,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -15,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.1,
+              "itemY": 0.15,
+              "itemSize": 0.3,
+              "itemRotation": -150,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.5,
+              "itemY": 0.35,
+              "itemSize": 0.3,
+              "itemRotation": 45,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.1,
+              "itemY": 0.55,
+              "itemSize": 0.3,
+              "itemRotation": -45,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.75,
+              "itemSize": 0.3,
+              "itemRotation": -10,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ],
+        [
+          [
+            {
+              "itemX": 0.1,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": -75,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.05,
+              "itemSize": 0.3,
+              "itemRotation": 15,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.25,
+              "itemY": 0.35,
+              "itemSize": 0.3,
+              "itemRotation": -10,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.65,
+              "itemY": 0.4,
+              "itemSize": 0.3,
+              "itemRotation": 10,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.1,
+              "itemY": 0.65,
+              "itemSize": 0.3,
+              "itemRotation": 45,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            },
+            {
+              "itemX": 0.6,
+              "itemY": 0.7,
+              "itemSize": 0.3,
+              "itemRotation": -45,
+              "itemSource": "activities/memory-enumerate/resource/butterfly.svg"
+            }
+          ],
+          ""
+        ]
+      ],
+      "sounds": [
+        [
+          "",
+          {
+            "voice": "alphabet/U0030"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0031"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0032"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0033"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0034"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0035"
+          }
+        ],
+        [
+          "",
+          {
+            "voice": "alphabet/U0036"
+          }
+        ]
+      ]
+    }
+  ]
+}

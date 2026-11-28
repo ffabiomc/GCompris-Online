@@ -123,6 +123,58 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/babyshapes/resource/shapeBackground/T_sugar_box.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_yogurt.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/braille_fun/resource/hillside.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/categorization/resource/images/alphabets/lowerA.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerB.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerC.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerD.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerE.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerF.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerG.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerH.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerI.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerJ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerK.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerL.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerM.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerN.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerO.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerP.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerQ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerR.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerS.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerT.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerU.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerV.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerW.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerX.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerY.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/lowerZ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperA.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperB.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperC.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperD.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperE.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperF.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperG.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperH.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperI.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperJ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperK.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperL.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperM.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperN.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperO.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperP.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperQ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperR.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperS.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperT.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperU.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperV.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperW.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperX.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperY.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/alphabets/upperZ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/chronos/chronos.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/ader_eole.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/benz_motorwagen.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
@@ -2358,6 +2410,87 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-8.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/memory-case-association-tux/memory-case-association-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-case-association/memory-case-association.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-enumerate/memory-enumerate.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-enumerate/resource/butterfly.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-add-minus-mult-div-tux/memory-math-add-minus-mult-div-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-add-minus-mult-div/memory-math-add-minus-mult-div.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-add-minus-tux/memory-math-add-minus-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-add-minus/memory-math-add-minus.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-add-tux/memory-math-add-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-add/memory-math-add.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-div-tux/memory-math-div-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-div/memory-math-div.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-minus-tux/memory-math-minus-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-minus/memory-math-minus.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-mult-div-tux/memory-math-mult-div-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-mult-div/memory-math-mult-div.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-mult-tux/memory-math-mult-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-math-mult/memory-math-mult.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-sound-tux/memory-sound-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-sound/memory-sound.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-sound/resource/LRApplauses_1_LA_cut.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRBark_1_LA_cut.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRBuddhist_gong_05_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRDoor_Open_2_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFactory_noise_01_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFactory_noise_02_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFactory_noise_03_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFactory_noise_04_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFactory_noise_05_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFactory_noise_06_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRFrogsInPondDuringStormLACut.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRHeart_beat_01_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRLaPause_short.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRObject_falling_01_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRObject_falling_02_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRRain_in_garden_01_LA_cut.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRRing_01_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRStartAndStopCarEngine1LACut.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRTrain_slowing_down_01_LA_cut.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRWeird_1_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRWeird_2_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRWeird_3_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRWeird_4_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRWeird_5_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/LRWeird_6_LA.ogg` | LAL-1.2 | 2005 Lionel Allorge (Made by Lionel Allorge (association "Lune Rouge"). Files marked _cut are the same sound in shorted version, by Yves Combe.) |
+| `activities/memory-sound/resource/audio_note.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-sound/resource/guitar_melody.ogg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/memory-sound/resource/guitar_son1.ogg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/memory-sound/resource/guitar_son2.ogg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/memory-sound/resource/guitar_son3.ogg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/memory-sound/resource/guitar_son4.ogg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/memory-tux/memory-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory-wordnumber/memory-wordnumber.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/memory.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/01_cat.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/02_pig.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/03_bear.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/04_hippopotamus.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/05_penguin.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/06_cow.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/07_sheep.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/08_turtle.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/09_panda.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/10_chicken.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/11_redbird.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/12_wolf.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/13_monkey.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/14_fox.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/15_bluebirds.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/16_elephant.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/17_lion.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/18_gnu.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/19_bluebaby.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/20_greenbaby.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/21_frog.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/backcard.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/background.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/card_flip.wav` | CC-BY-4.0 | 2014 f4ngy |
+| `activities/memory/resource/child.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/emptycard.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/memory/resource/tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/menu/resource/all.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/background.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/computer.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
@@ -3431,4 +3564,5 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/sounds/completetask.wav` | CC0-1.0 | 2015 Brandon Morris (Source: https://opengameart.org/content/completion-sound) |
 | `core/resource/sounds/crash.wav` | CC0-1.0 | 2018 Jacco18; 2023 Timothée Giet (remastered version of https://freesound.org/people/Jacco18/sounds/419023/) |
 | `core/resource/sounds/scroll.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `core/resource/sounds/win.wav` | CC0-1.0 | 2014 Gabriel Araujo (Source: https://www.freesound.org/people/GabrielAraujo/sounds/242501/) |
 | `core/resource/tuxballoon.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

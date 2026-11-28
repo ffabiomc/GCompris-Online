@@ -79,7 +79,7 @@ function qmlProperties(file) {
   const props = {};
   let depth = 0, key = null, buf = "";
   for (const line of inner.split("\n")) {
-    const m = depth === 0 && line.match(/^\s*(?:property\s+[\w<>]+\s+)?([A-Za-z_]\w*)\s*:\s?(.*)$/);
+    const m = depth === 0 && line.match(/^\s*(?:readonly\s+)?(?:property\s+[\w<>]+\s+)?([A-Za-z_]\w*)\s*:\s?(.*)$/);
     if (m) {
       if (key) props[key] = buf.trim();
       key = m[1]; buf = m[2];
@@ -143,6 +143,76 @@ function copy(rel, destRel = rel) {
   const to = path.join(out, destRel);
   fs.mkdirSync(path.dirname(to), { recursive: true });
   fs.copyFileSync(from, to);
+}
+
+// ---------------------------------------------------------- memory datasets
+// Upstream memory datasets are JS files (memorydataset.js, dataset.js) or
+// Data.qml files whose properties call math_util.js. They are evaluated here
+// with stubs: qsTr → translation marker, Memory.getAddTable(n) → generator
+// marker (tables are generated at runtime so their order stays random),
+// GCompris.ApplicationInfo.getAudioFilePath → identity.
+const memoryStubs = {
+  qsTr: (s) => ({ $tr: s }),
+  Memory: new Proxy({}, { get: (_, name) => (table) => ({ $gen: name, table }) }),
+  GCompris: { ApplicationInfo: { getAudioFilePath: (s) => s } },
+  Core: {
+    shuffle: (a) => a,
+    // Port of core.js getSoundFilenamForChar.
+    getSoundFilenamForChar: (c) =>
+      [...c.toLowerCase()].map((x) => "U" + x.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")).join("") + ".$CA",
+  },
+};
+function memoryValue(v, ctx) {
+  if (Array.isArray(v)) return v.map((x) => memoryValue(x, ctx));
+  if (typeof v === "string") {
+    const voice = v.match(/^voices-\$CA\/\$LOCALE\/(.+)\.\$CA$/);
+    if (voice) return { voice: voice[1] };
+    if (v.startsWith("qrc:/gcompris/")) {
+      const rel = v.replace(/^qrc:\/gcompris\//, "").replace(/\$CA/g, "ogg");
+      copy(rel, rel.replace(/^src\//, ""));
+      return rel.replace(/^src\//, "");
+    }
+    return v;
+  }
+  if (v && typeof v === "object") {
+    if (typeof v.$tr === "string") return translateMarker(v.$tr, ctx);
+    if (v.$gen) return { generator: v.$gen, table: v.table };
+    return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, memoryValue(x, ctx)]));
+  }
+  return v;
+}
+function translateMarker(msgid, ctx) {
+  const t = { en: msgid };
+  for (const l of locales) {
+    const x = lookup(l, ctx, msgid);
+    if (x && x !== msgid) t[l] = x;
+  }
+  return t;
+}
+function evalMemoryJs(rel) {
+  const code = fs
+    .readFileSync(path.join(src, rel), "utf8")
+    .split("\n")
+    .filter((l) => !/^\s*\.(pragma|import)\b/.test(l))
+    .join("\n");
+  const s = memoryStubs;
+  const value = new Function("qsTr", "Memory", "GCompris", "Core", `${code}\nreturn get();`)(s.qsTr, s.Memory, s.GCompris, s.Core);
+  return memoryValue(value, path.basename(rel, ".js"));
+}
+function evalMemoryDataQml(file) {
+  const props = qmlProperties(file);
+  const scope = {};
+  const s = memoryStubs;
+  for (const [key, expr] of Object.entries(props)) {
+    if (key === "objective") continue;
+    // `with` gives later properties access to earlier ones (texts.slice(0, 2)).
+    scope[key] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${expr}); }`)(scope, s.qsTr, s.Memory, s.GCompris, s.Core);
+  }
+  return {
+    objective: translated(props.objective, "Data"),
+    difficulty: scope.difficulty,
+    data: memoryValue(scope.data, "Data"),
+  };
 }
 
 // -------------------------------------------------- babymatch-style boards
@@ -233,13 +303,21 @@ for (const act of manifest.activities) {
   };
   copy(`src/activities/${plain(p.icon)}`, info.icon);
 
+  if (act.memoryDataset) {
+    // One level per dataset entry (upstream: activity.dataset from a JS file).
+    evalMemoryJs(act.memoryDataset).forEach((entry, i) => {
+      const rel = `activities/${act.id}/levels/${i + 1}.json`;
+      fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
+      fs.writeFileSync(path.join(out, rel), JSON.stringify({ data: [entry] }) + "\n");
+      info.levels.push({ id: String(i + 1), file: rel });
+    });
+  }
   for (const level of plain(p.levels) ?? []) {
-    const d = qmlProperties(path.join(dir, "resource", level, "Data.qml"));
-    const data = {
-      objective: translated(d.objective, "Data"),
-      difficulty: plain(d.difficulty),
-      data: plain(d.data),
-    };
+    const levelFile = path.join(dir, "resource", level, "Data.qml");
+    const d = act.engine === "memory" ? null : qmlProperties(levelFile);
+    const data = d
+      ? { objective: translated(d.objective, "Data"), difficulty: plain(d.difficulty), data: plain(d.data) }
+      : evalMemoryDataQml(levelFile);
     const rel = `activities/${act.id}/levels/${level}.json`;
     fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
     fs.writeFileSync(path.join(out, rel), JSON.stringify(data, null, 2) + "\n");
