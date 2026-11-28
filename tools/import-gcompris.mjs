@@ -223,7 +223,18 @@ function memoryValue(v, ctx) {
     const voice = v.match(/^voices-\$CA\/\$LOCALE\/(.+)\.\$CA$/);
     if (voice) return { voice: voice[1] };
     if (v.startsWith("qrc:/gcompris/")) {
-      const rel = v.replace(/^qrc:\/gcompris\//, "").replace(/\$CA/g, "ogg");
+      let rel = v.replace(/^qrc:\/gcompris\//, "").replace(/\$CA/g, "ogg");
+      // A directory prefix is only rewritten; a few upstream paths name a
+      // file that does not exist (e.g. alphabets.webm for alphabets.webp).
+      if (rel.endsWith("/")) return rel.replace(/^src\//, "");
+      if (!fs.existsSync(path.join(src, rel))) {
+        const alt = rel.replace(/\.webm$/, ".webp");
+        if (alt !== rel && fs.existsSync(path.join(src, alt))) rel = alt;
+        else {
+          console.warn(`  missing ${rel}`);
+          return rel.replace(/^src\//, "");
+        }
+      }
       copy(rel, rel.replace(/^src\//, ""));
       return rel.replace(/^src\//, "");
     }
@@ -407,21 +418,26 @@ for (const act of manifest.activities) {
 
   if (act.datasetQml) {
     // A QtObject dataset (e.g. family/FamilyDataset.qml): one level per entry
-    // of one of its list properties.
-    const file = path.join(src, act.datasetQml.file);
-    const props = qmlProperties(file);
-    const scope = {};
-    const st = memoryStubs;
-    for (const [key, expr] of Object.entries(props)) {
-      if (key.startsWith("$fn")) continue;
-      scope[key] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${jsLiterals(expr)}); }`)(scope, st.qsTr, st.Memory, st.GCompris, st.Core);
+    // of one of its list properties; with `files`, the entries of every file
+    // in turn (e.g. the categorization boards).
+    const files = act.datasetQml.files ?? [act.datasetQml.file];
+    let n = 0;
+    for (const f of files) {
+      const file = path.join(src, f);
+      const props = qmlProperties(file);
+      const scope = {};
+      const st = memoryStubs;
+      for (const [key, expr] of Object.entries(props)) {
+        if (key.startsWith("$fn")) continue;
+        scope[key] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${jsLiterals(expr)}); }`)(scope, st.qsTr, st.Memory, st.GCompris, st.Core);
+      }
+      memoryValue(scope[act.datasetQml.property], path.basename(file, ".qml")).forEach((entry) => {
+        const rel = `activities/${act.id}/levels/${++n}.json`;
+        fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
+        fs.writeFileSync(path.join(out, rel), JSON.stringify({ data: [entry] }) + "\n");
+        info.levels.push({ id: String(n), file: rel });
+      });
     }
-    memoryValue(scope[act.datasetQml.property], path.basename(file, ".qml")).forEach((entry, i) => {
-      const rel = `activities/${act.id}/levels/${i + 1}.json`;
-      fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
-      fs.writeFileSync(path.join(out, rel), JSON.stringify({ data: [entry] }) + "\n");
-      info.levels.push({ id: String(i + 1), file: rel });
-    });
   }
   if (act.datasetJs) {
     // One level per dataset entry (upstream: activity.dataset from a JS file).
@@ -434,7 +450,7 @@ for (const act of manifest.activities) {
       info.levels.push({ id: String(i + 1), file: rel });
     });
   }
-  for (const level of plain(p.levels) ?? []) {
+  for (const level of act.datasetQml ? [] : (plain(p.levels) ?? [])) {
     const levelFile = path.join(dir, "resource", level, "Data.qml");
     const d = act.engine === "memory" || act.evalData ? null : qmlProperties(levelFile);
     const data = d

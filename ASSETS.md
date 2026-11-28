@@ -266,6 +266,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/braille_fun/resource/hillside.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/braille_fun/resource/plane.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/calendar/calendar.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/categorization/categorization.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/categorization/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/categorization/resource/images/alphabets/alphabets.webp` | CC-BY-SA-4.0 | 2017 Divyam Madaan |
 | `activities/categorization/resource/images/alphabets/lowerA.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/lowerB.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/lowerC.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
@@ -318,6 +321,168 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/categorization/resource/images/alphabets/upperX.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperY.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperZ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/fishes/fish1.webp` | Unlicense | 2009 Karelj (https://commons.wikimedia.org/wiki/File:Pomacanthus_arcuatus_1.jpg) |
+| `activities/categorization/resource/images/fishes/fish10.webp` | Unlicense | 2007 Alan Slater (https://commons.wikimedia.org/wiki/File:Anthia_goldfish.JPG) |
+| `activities/categorization/resource/images/fishes/fish11.webp` | Unlicense | 2013 Jon Sullivan (https://commons.wikimedia.org/wiki/File:Golden_trout_fish_sea_world.jpg) |
+| `activities/categorization/resource/images/fishes/fish12.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Pagellus_acarne_04-08-04.jpg) |
+| `activities/categorization/resource/images/fishes/fish13.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Symphodus_ocellatus_24-05-07_(Stefano_Guerrieri).jpg) |
+| `activities/categorization/resource/images/fishes/fish14.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Anthias_anthias_Stefano_Guerrieri1.jpg) |
+| `activities/categorization/resource/images/fishes/fish15.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Labrus_Merula_Tuscany.jpg) |
+| `activities/categorization/resource/images/fishes/fish16.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Pagellus_erythrinus_27-09-05.jpg) |
+| `activities/categorization/resource/images/fishes/fish17.webp` | Unlicense | 2009 Pierluigi Angioi (https://commons.wikimedia.org/wiki/File:Coelorinchus_caelorhincus_Sardinia.jpg) |
+| `activities/categorization/resource/images/fishes/fish18.webp` | Unlicense | 2009 Pierluigi Angioi (https://commons.wikimedia.org/wiki/File:Capros_aper_Sardinia.jpg) |
+| `activities/categorization/resource/images/fishes/fish19.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Pagrus_pagrus_20-10-06.jpg) |
+| `activities/categorization/resource/images/fishes/fish2.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Atherina_hepsetus_Stefano_Guerrieri_1.jpg) |
+| `activities/categorization/resource/images/fishes/fish20.webp` | Unlicense | 2009 Alessandro Duci (https://commons.wikimedia.org/wiki/File:Oedalechilus_labeo.jpg) |
+| `activities/categorization/resource/images/fishes/fish21.webp` | Unlicense | 2009 Roberto Pillon (https://commons.wikimedia.org/wiki/File:Trachinotus_ovatus_Alonissos.jpg) |
+| `activities/categorization/resource/images/fishes/fish22.webp` | Unlicense | 2009 Roberto Pillon (https://commons.wikimedia.org/wiki/File:Symphodus_tinca_femmina_Muggia.jpg) |
+| `activities/categorization/resource/images/fishes/fish23.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Coris_julis_14-07-05_female.jpg) |
+| `activities/categorization/resource/images/fishes/fish24.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Coris_julis_24-05-07_male.jpg) |
+| `activities/categorization/resource/images/fishes/fish25.webp` | Unlicense | 2006 Necrophorus (https://commons.wikimedia.org/wiki/File:Goldfisch_1.jpg) |
+| `activities/categorization/resource/images/fishes/fish26.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Atherina_hepsetus_Stefano_Guerrieri.jpg) |
+| `activities/categorization/resource/images/fishes/fish27.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Trachinus_draco_Stefano_Guerrieri.jpg) |
+| `activities/categorization/resource/images/fishes/fish28.webp` | CC0-1.0 | 2011 Bernard Spragg (https://commons.wikimedia.org/wiki/File:Spotted_Puffer_Fish._(13421084473).jpg) |
+| `activities/categorization/resource/images/fishes/fish3.webp` | Unlicense | 2013-2020 Paolo Neo (https://commons.wikimedia.org/wiki/File:Placidochromis_electra_Aquarium_fish_stock_photo.jpg) |
+| `activities/categorization/resource/images/fishes/fish4.webp` | Unlicense | 2004 United States Department of Agriculture (https://commons.wikimedia.org/wiki/File:YellowPerch.jpg) |
+| `activities/categorization/resource/images/fishes/fish5.webp` | Unlicense | 2009 Stefano Guerrieri (https://commons.wikimedia.org/wiki/File:Atherina_hepsetus_Stefano_Guerrieri_1.jpg) |
+| `activities/categorization/resource/images/fishes/fish6.webp` | CC0-1.0 | 2017 Bernard Spragg (https://commons.wikimedia.org/wiki/File:Discus_fish_(10765052495).jpg) |
+| `activities/categorization/resource/images/fishes/fish7.webp` | Unlicense | 2007 Florin DUMITRESCU (https://commons.wikimedia.org/wiki/File:Black_sea_mullus_barbatus_ponticus_01.jpg) |
+| `activities/categorization/resource/images/fishes/fish8.webp` | Unlicense | 2005-2017 U.S. National Oceanic and Atmospheric Administration (https://commons.wikimedia.org/wiki/File:Atlantischer_Lachs.jpg) |
+| `activities/categorization/resource/images/fishes/fish9.webp` | Unlicense | 2002 Jan Derk (https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg) |
+| `activities/categorization/resource/images/monuments/IndiaGate.webp` | Unlicense | 2008 David Castor (https://commons.wikimedia.org/wiki/File:India_Gate-5.jpg) |
+| `activities/categorization/resource/images/monuments/arcDeTriomphe.webp` | Unlicense | 2009 Markus Mark (https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_du_Carrousel,_Paris_May_2009_001.jpg) |
+| `activities/categorization/resource/images/monuments/bayterek.webp` | CC0-1.0 | 2019 MaxPixel (https://www.maxpixel.net/Figure-Astana-City-Icon-Kazakhstan-Buildings-4274669) |
+| `activities/categorization/resource/images/monuments/brandenburgGate.webp` | Unlicense | 2007 Evans1551 (https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_(summer_2005).JPG) |
+| `activities/categorization/resource/images/monuments/burj.webp` | Unlicense | 2007 Rafikas (https://commons.wikimedia.org/wiki/File:Burj.jpg) |
+| `activities/categorization/resource/images/monuments/cathedral.webp` | Unlicense | 2004 Michelangelo-36 (https://commons.wikimedia.org/wiki/File:Catedral_de_Santiago_de_Compostela7.jpg) |
+| `activities/categorization/resource/images/monuments/christTheRedeemer.webp` | CC0-1.0 | 2019 MaxPixel (https://www.maxpixel.net/Christ-The-Redeemer-Rio-De-Janeiro-Brazil-Corcovado-5404701) |
+| `activities/categorization/resource/images/monuments/colosseum.webp` | Unlicense | 2009 Urse Ovidiu (https://commons.wikimedia.org/wiki/File:Colosseum_Roma_2009.jpg) |
+| `activities/categorization/resource/images/monuments/eiffelTower.webp` | CC0-1.0 | 2015 Alex Liivet (https://commons.wikimedia.org/wiki/File:Eiffel_Tower_(26514311499).jpg) |
+| `activities/categorization/resource/images/monuments/empireState.webp` | CC0-1.0 | 2007 Alex Liivet (https://commons.wikimedia.org/wiki/File:New_York_2007_(24636948519).jpg) |
+| `activities/categorization/resource/images/monuments/greatPyramid.webp` | CC0-1.0 | 2002 Gary Todd (https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793952173).jpg) |
+| `activities/categorization/resource/images/monuments/greatWall.webp` | Unlicense | 2004 Ahazan (https://commons.wikimedia.org/wiki/File:Great_wall_of_china-mutianyu_4.JPG) |
+| `activities/categorization/resource/images/monuments/jucheTower.webp` | CC0-1.0 | 2019 MaxPixel (https://www.maxpixel.net/Architecture-Sky-City-Building-Travel-Landmark-3329298) |
+| `activities/categorization/resource/images/monuments/kutubMinar.webp` | Unlicense | 2016 Srikumar Mukherjee (https://commons.wikimedia.org/wiki/File:KUTUB_MINAR_DELHI_INDIA.jpg) |
+| `activities/categorization/resource/images/monuments/leMusee.webp` | CC0-1.0 | 2017 Wichien W (https://commons.wikimedia.org/wiki/File:The_Grand_Louvre_(235493607).jpeg) |
+| `activities/categorization/resource/images/monuments/leaningTowerOfPisa.webp` | Unlicense | 2012 Andrux (https://commons.wikimedia.org/wiki/File:%D0%9F%D1%96%D0%B7%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B5%D0%B6%D0%B0._Pisa_tower.JPG) |
+| `activities/categorization/resource/images/monuments/monument1.webp` | CC0-1.0 | 2018 Gary Todd (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195420361).jpg) |
+| `activities/categorization/resource/images/monuments/monument2.webp` | Unlicense | 2010 Mustafa Ajlan Abudak (https://commons.wikimedia.org/wiki/File:Tetrapylon.jpg) |
+| `activities/categorization/resource/images/monuments/monument3.webp` | CC0-1.0 | 2009 Dimitry Anikin (https://commons.wikimedia.org/wiki/File:Kaiser-Jubil%C3%A4ums-Kirche.jpg) |
+| `activities/categorization/resource/images/monuments/mountRushmore.webp` | CC0-1.0 | 2016 Jim Olah (https://commons.wikimedia.org/wiki/File:Mount_Rushmore_-a.jpg) |
+| `activities/categorization/resource/images/monuments/operaHouse.webp` | CC0-1.0 | 2017 Anonymous (https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_(2017).jpg) |
+| `activities/categorization/resource/images/monuments/parthenon.webp` | CC0-1.0 | 2016 Jebulon (https://commons.wikimedia.org/wiki/File:Parthenon_east_side_Acropolis_Athens,_Greece.jpg) |
+| `activities/categorization/resource/images/monuments/statueOfLiberty.webp` | CC0-1.0 | 2015 Alex Liivet (https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_(22941884789).jpg) |
+| `activities/categorization/resource/images/monuments/tajMahal.webp` | Unlicense | 2008 David Castor (https://commons.wikimedia.org/wiki/File:Taj_Mahal-09.jpg) |
+| `activities/categorization/resource/images/monuments/usCapitol.webp` | CC0-1.0 | 2019 Thomson200 (https://commons.wikimedia.org/wiki/File:US_Capitol_building,_April_20,_2019.jpg) |
+| `activities/categorization/resource/images/monuments/victoriaMemorial.webp` | Unlicense | 2006 Gryffindor (https://commons.wikimedia.org/wiki/File:Victoria_Memorial_London_April_2006_056.jpg) |
+| `activities/categorization/resource/images/monuments/zimniPalace.webp` | Unlicense | 2008 AndreyA (https://commons.wikimedia.org/wiki/File:WinterPalactNight-center.jpg) |
+| `activities/categorization/resource/images/numbers/00.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/03.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/04.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/05.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/06.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/07.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/08.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/09.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/10.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/11.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/12.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/13.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/14.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/15.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/16.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/17.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/18.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/19.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/20.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/categorization/resource/images/numbers/numbers.webp` | CC-BY-SA-4.0 | 2017 Divyam Madaan |
+| `activities/categorization/resource/images/others/baseball.webp` | Unlicense | 2010 Cody escadron delta (https://commons.wikimedia.org/wiki/File:Baseball_ball.jpg) |
+| `activities/categorization/resource/images/others/blackslate.webp` | CC0-1.0 | 2011 Andrzej 22 (https://commons.wikimedia.org/wiki/File:Black(green)board.jpg) |
+| `activities/categorization/resource/images/others/bucket.webp` | CC0-1.0 | 2014 Daderot (https://commons.wikimedia.org/wiki/File:Milk_pail,_America,_1800s,_pine,_ash_-_Concord_Museum_-_Concord,_MA_-_DSC05807.JPG) |
+| `activities/categorization/resource/images/others/buffetset.webp` | CC0-1.0 | 2019 Rijksmuseum (https://commons.wikimedia.org/wiki/File:Kop_en_schotel_beschilderd_met_vlinders_en_libellen,_BK-15423-J.jpg) |
+| `activities/categorization/resource/images/others/bulb.webp` | CC0-1.0 | 2021 Vitaium (https://commons.wikimedia.org/wiki/File:Philips_LED_bulb.jpg) |
+| `activities/categorization/resource/images/others/chair.webp` | Unlicense | 2008 Pierre Gencey (https://commons.wikimedia.org/wiki/File:Gabriel_00.jpg) |
+| `activities/categorization/resource/images/others/cup.webp` | Unlicense | 2011 FA2010 (https://commons.wikimedia.org/wiki/File:Fermanagh_cup_makffm_13817.jpg) |
+| `activities/categorization/resource/images/others/erasers.webp` | CC0-1.0 | 2019 MasterTux (https://commons.wikimedia.org/wiki/File:Eraser_shreddings.jpg) |
+| `activities/categorization/resource/images/others/igloo.webp` | CC0-1.0 | 2018 Estormiz (https://commons.wikimedia.org/wiki/File:Igloo_Cafe_Oulu_20180330_02.jpg) |
+| `activities/categorization/resource/images/others/knife.webp` | Unlicense | 2007 Perblo (https://commons.wikimedia.org/wiki/File:Folke_Arstrom_Facette.jpg) |
+| `activities/categorization/resource/images/others/pan.webp` | Unlicense | 2004 Suricata (https://commons.wikimedia.org/wiki/File:Pfanne_(Gusseisen).jpg) |
+| `activities/categorization/resource/images/others/pencil.webp` | Unlicense | 2010 Charm (https://commons.wikimedia.org/wiki/File:Pencil-db.jpg) |
+| `activities/categorization/resource/images/others/pillow.webp` | CC0-1.0 | 2014 Choe Kwangmo (https://commons.wikimedia.org/wiki/File:2014-04-22_IMG_7242_%EC%B5%9C%EA%B4%91%EB%AA%A8.JPG) |
+| `activities/categorization/resource/images/others/plate.webp` | CC0-1.0 | 2017 Metropolitan Museum of Art (https://commons.wikimedia.org/wiki/File:MET_DP324688.jpg) |
+| `activities/categorization/resource/images/others/spoons.webp` | Unlicense | 2009 Wolfgangus Mozart (https://commons.wikimedia.org/wiki/File:Spoons.jpg) |
+| `activities/categorization/resource/images/others/volleyball.webp` | Unlicense | 2011 Amada44 (https://commons.wikimedia.org/wiki/File:Beach_volleyball_ball.png) |
+| `activities/categorization/resource/images/others/weighingMachine.webp` | Unlicense | 2010 Karelj (https://commons.wikimedia.org/wiki/File:Balance_Scaltec.jpg) |
+| `activities/categorization/resource/images/renewable/dam1.webp` | Unlicense | 2006 Damsuki (https://commons.wikimedia.org/wiki/File:Amagasedam-d6ebeb2d.JPG) |
+| `activities/categorization/resource/images/renewable/dam2.webp` | Unlicense | 2007 László Szalai (https://commons.wikimedia.org/wiki/File:Bekes-dam_duzzaszto.jpg) |
+| `activities/categorization/resource/images/renewable/dam3.webp` | Unlicense | 2009 Navian (https://commons.wikimedia.org/wiki/File:Iedigawa_dam.jpg) |
+| `activities/categorization/resource/images/renewable/dam4.webp` | CC0-1.0 | 2019 Judgefloro (https://commons.wikimedia.org/wiki/File:1644Don_Joaquin_Dam_07.jpg) |
+| `activities/categorization/resource/images/renewable/dam5.webp` | Unlicense | 2008 Davidusb (https://commons.wikimedia.org/wiki/File:Caruachi_Dam_in_Venezuela.JPG) |
+| `activities/categorization/resource/images/renewable/geothermal.webp` | Unlicense | 2005 Titin36-commonswiki (https://commons.wikimedia.org/wiki/File:Iceland_Geothermal_facility.jpg) |
+| `activities/categorization/resource/images/renewable/solar1.webp` | CC0-1.0 | 2011 Fluffyarse (https://commons.wikimedia.org/wiki/File:%22Sungril%22_solar_cooker_photo1.jpg) |
+| `activities/categorization/resource/images/renewable/solar2.webp` | CC0-1.0 | 2008 Ljubica Šaran (https://commons.wikimedia.org/wiki/File:Sun%C4%8Deva_pe%C4%87nica.jpg) |
+| `activities/categorization/resource/images/renewable/solar3.webp` | Unlicense | 2010 atlascuisinesolaire.free.fr (https://commons.wikimedia.org/wiki/File:Fours_solaires_ULOG_sun_oven_horno_solar.jpg) |
+| `activities/categorization/resource/images/renewable/solar4.webp` | Unlicense | 2007 el.wikipedia (https://commons.wikimedia.org/wiki/File:Solar_tracker_in_Lixouri.jpg) |
+| `activities/categorization/resource/images/renewable/solar5.webp` | CC0-1.0 | 2011 Raysonho (https://commons.wikimedia.org/wiki/File:SolarCellPanel.jpg) |
+| `activities/categorization/resource/images/renewable/solar6.webp` | CC0-1.0 | 2007 Pujanak (https://commons.wikimedia.org/wiki/File:Solar_panels_on_a_roof.jpg) |
+| `activities/categorization/resource/images/renewable/solar7.webp` | CC0-1.0 | 2014 MarkBuckawicki (https://commons.wikimedia.org/wiki/File:Solar_Panel_.jpg) |
+| `activities/categorization/resource/images/renewable/solar8.webp` | Unlicense | 2010Garitzko (https://commons.wikimedia.org/wiki/File:Solar_collectors_Northern_Germany.jpg) |
+| `activities/categorization/resource/images/renewable/windmill.webp` | Unlicense | 2005 G-Man (https://commons.wikimedia.org/wiki/File:Chesterton_Windmill.jpg) |
+| `activities/categorization/resource/images/renewable/windmill1.webp` | CC0-1.0 | 2011 Jebulon (https://commons.wikimedia.org/wiki/File:Windmill_harbour_Rhodes.jpg) |
+| `activities/categorization/resource/images/renewable/windmill11.webp` | CC0-1.0 | 2018 Aschroet (https://commons.wikimedia.org/wiki/File:Windmill_Dudutki_04.jpg) |
+| `activities/categorization/resource/images/renewable/windmill12.webp` | Unlicense | 2010 Мастер Снов (https://commons.wikimedia.org/wiki/File:Windmill_in_Khokhlovka.jpg) |
+| `activities/categorization/resource/images/renewable/windmill13.webp` | CC0-1.0 | 2015 Alf van Beem (https://commons.wikimedia.org/wiki/File:Dutch_windmill_at_Kinderdijk_pic43.JPG) |
+| `activities/categorization/resource/images/renewable/windmill14.webp` | CC0-1.0 | 2020 Aschroet (https://commons.wikimedia.org/wiki/File:Windmill_Linda_1.jpg) |
+| `activities/categorization/resource/images/renewable/windmill15.webp` | CC0-1.0 | 2015 Aschroet (https://commons.wikimedia.org/wiki/File:Windmill_Altenbeichlingen_1.JPG) |
+| `activities/categorization/resource/images/renewable/windmill2.webp` | Unlicense | 2006 Redlands597198 (https://commons.wikimedia.org/wiki/File:Bekonscot_model_windmill.jpg) |
+| `activities/categorization/resource/images/renewable/windmill3.webp` | Unlicense | 2006 Ykliu (https://commons.wikimedia.org/wiki/File:Mykonos_windmills.jpg) |
+| `activities/categorization/resource/images/renewable/windmill4.webp` | CC0-1.0 | 2011 Иван Клещинский (https://commons.wikimedia.org/wiki/File:Windmill_Podgoschi.jpg) |
+| `activities/categorization/resource/images/renewable/windmill5.webp` | CC0-1.0 | 2015 Aschroet (https://commons.wikimedia.org/wiki/File:Windmill_Schillingstedt.JPG) |
+| `activities/categorization/resource/images/renewable/windmill6.webp` | GPL-2.0-or-later | 2005 Xavi Gaya (https://commons.wikimedia.org/wiki/File:Windmill.jpg) |
+| `activities/categorization/resource/images/renewable/windmill7.webp` | Unlicense | 2009 Dartford Warbler (https://commons.wikimedia.org/wiki/File:Nutley_Windmill_2.jpg) |
+| `activities/categorization/resource/images/renewable/windmill8.webp` | CC0-1.0 | 2017 Koos van den beukel (https://commons.wikimedia.org/wiki/File:Portugese_windmill1.jpg) |
+| `activities/categorization/resource/images/renewable/windmill9.webp` | CC0-1.0 | 2020 Aschroet (https://commons.wikimedia.org/wiki/File:Windmill_Linda_2.jpg) |
+| `activities/categorization/resource/images/tools/cuttingTool.webp` | Unlicense | 2007 Baran Ivo (https://commons.wikimedia.org/wiki/File:Cutting_tool_1.jpg) |
+| `activities/categorization/resource/images/tools/hammer1.webp` | CC0-1.0 | 2007-2023 Marina Shemesh (https://publicdomainpictures.net/en/view-image.php?image=134245&picture=single-hammer) |
+| `activities/categorization/resource/images/tools/hammer2.webp` | CC0-1.0 | 2007-2023 Junior Libby (https://publicdomainpictures.net/en/view-image.php?image=25081&picture=hammer) |
+| `activities/categorization/resource/images/tools/hammer3.webp` | CC0-1.0 | 2007-2023 Video Girl (https://publicdomainpictures.net/en/view-image.php?image=266857&picture=heavy-sledgehammer) |
+| `activities/categorization/resource/images/tools/hammer4.webp` | CC0-1.0 | 2007-2023 Kevin Phillips (https://publicdomainpictures.net/en/view-image.php?image=141359&picture=workshop-tools-1) |
+| `activities/categorization/resource/images/tools/hammer5.webp` | Unlicense | 2010 Evan-Amos (https://commons.wikimedia.org/wiki/File:Claw-hammer.jpg) |
+| `activities/categorization/resource/images/tools/hammer6.webp` | Unlicense | 2008 Bukk (https://commons.wikimedia.org/wiki/File:Hammer_r%C3%BCckschlagfrei.jpg) |
+| `activities/categorization/resource/images/tools/hammer7.webp` | CC0-1.0 | 2007 Metropolitan Museum of Art (https://commons.wikimedia.org/wiki/File:Armorer%27s_Hammer_MET_12.230.2_001feb2014.jpg) |
+| `activities/categorization/resource/images/tools/hammer8.webp` | CC0-1.0 | 2007-2023 George Hodan (https://publicdomainpictures.net/en/view-image.php?image=182654&picture=old-hammer) |
+| `activities/categorization/resource/images/tools/hammer9.webp` | CC0-1.0 | 2007-2023 George Hodan (https://publicdomainpictures.net/en/view-image.php?image=182655&picture=old-hammer) |
+| `activities/categorization/resource/images/tools/measuringTape1.webp` | Unlicense | 2010 Evan-Amos (https://commons.wikimedia.org/wiki/File:Measuring-tape.jpg) |
+| `activities/categorization/resource/images/tools/measuringTape2.webp` | CC0-1.0 | 2019 W.carter (https://commons.wikimedia.org/wiki/File:Retractable_twenty_meter_tape_measure_1.jpg) |
+| `activities/categorization/resource/images/tools/measuringTape3.webp` | CC0-1.0 | 2007-2023 George Hodan (https://publicdomainpictures.net/en/view-image.php?image=168690&picture=measuring-tape) |
+| `activities/categorization/resource/images/tools/measuringTape4.webp` | CC0-1.0 | 2007-2023 George Hodan (https://publicdomainpictures.net/en/view-image.php?image=168724&picture=measuring-tape) |
+| `activities/categorization/resource/images/tools/measuringTape5.webp` | CC0-1.0 | 2007-2023 Junior Libby (https://publicdomainpictures.net/en/view-image.php?image=26532&picture=tape-measure) |
+| `activities/categorization/resource/images/tools/measuringTape6.webp` | Unlicense | 2005 Contributor (https://commons.wikimedia.org/wiki/File:Massband.jpg) |
+| `activities/categorization/resource/images/tools/multimeter1.webp` | Unlicense | 2010 Neo139 (https://commons.wikimedia.org/wiki/File:Multimeter_ut33c.JPG) |
+| `activities/categorization/resource/images/tools/multimeter2.webp` | Unlicense | 2008 Bougainville (https://commons.wikimedia.org/wiki/File:MultimeterShortTimeDuty.jpg) |
+| `activities/categorization/resource/images/tools/multimeter3.webp` | Unlicense | 2012 Neo139 (https://commons.wikimedia.org/wiki/File:Multimeter_gtm2012.jpeg) |
+| `activities/categorization/resource/images/tools/nailCutter.webp` | Unlicense | 2006 Tripy-commonswiki (https://commons.wikimedia.org/wiki/File:Cortaunyas.jpg) |
+| `activities/categorization/resource/images/tools/plier1.webp` | Unlicense | 2007 Baran Ivo (https://commons.wikimedia.org/wiki/File:Plier01.jpg) |
+| `activities/categorization/resource/images/tools/plier2.webp` | Unlicense | 2008 Alex Myasnikov (https://commons.wikimedia.org/wiki/File:Ostrogubetz.jpg) |
+| `activities/categorization/resource/images/tools/plier3.webp` | CC0-1.0 | 2007 Baran Ivo (https://commons.wikimedia.org/wiki/File:Plier02.jpg) |
+| `activities/categorization/resource/images/tools/plier4.webp` | CC0-1.0 | 2011 VladimirZhV (https://commons.wikimedia.org/wiki/File:Ploskogubcy_Pliers.JPG) |
+| `activities/categorization/resource/images/tools/scissors1.webp` | Unlicense | 2010 Evan-Amos (https://commons.wikimedia.org/wiki/File:Fiskars-scissors.jpg) |
+| `activities/categorization/resource/images/tools/scissors2.webp` | Unlicense | 2006 Julo (https://commons.wikimedia.org/wiki/File:Nozyce_stajenne-do_strzyzenia_grzyw_konskich.jpg) |
+| `activities/categorization/resource/images/tools/scissors3.webp` | CC0-1.0 | 2012 Saltanat ebli (https://commons.wikimedia.org/wiki/File:Surgical_scissors_05.JPG) |
+| `activities/categorization/resource/images/tools/scissors4.webp` | Unlicense | 2006 Comet27 (https://commons.wikimedia.org/wiki/File:Skalm_2.JPG) |
+| `activities/categorization/resource/images/tools/screwDriver.webp` | Unlicense | 2004 Oktaeder (https://commons.wikimedia.org/wiki/File:Schraubenzieher.jpg) |
+| `activities/categorization/resource/images/tools/screwDriver1.webp` | Unlicense | 2013 Leon Brooks (https://commons.wikimedia.org/wiki/File:Philips_plus_or_cross_screwdriver_on_table.jpg) |
+| `activities/categorization/resource/images/tools/screwDriver2.webp` | CC0-1.0 | 2016 hystiff (https://commons.wikimedia.org/wiki/File:Screwdriver_Phillips.jpg) |
+| `activities/categorization/resource/images/tools/screwDriver3.webp` | Unlicense | 2010 Dezertscorpion (https://commons.wikimedia.org/wiki/File:Torque-screw-driver.jpg) |
+| `activities/categorization/resource/images/tools/sickle.webp` | Unlicense | 2007 sogning (https://commons.wikimedia.org/wiki/File:Sickle_sigd.jpg) |
+| `activities/categorization/resource/images/tools/sideCutter1.webp` | Unlicense | 2010 M338 (https://commons.wikimedia.org/wiki/File:Carbon_steel_diagonal_side_cutters.jpg) |
+| `activities/categorization/resource/images/tools/spray.webp` | CC0-1.0 | 2007-2023 George Hodan (https://publicdomainpictures.net/en/view-image.php?image=67036&picture=spray-bottle) |
+| `activities/categorization/resource/images/tools/tweezer.webp` | CC0-1.0 | 2019 Yapparina (https://commons.wikimedia.org/wiki/File:Tweezers_made_of_martensitic_stainless_steel_JIS_SUS410.jpg) |
+| `activities/categorization/resource/images/tools/tweezer1.webp` | Unlicense | 2010 Evan-Amos (https://commons.wikimedia.org/wiki/File:Tweezers-variety.jpg) |
+| `activities/categorization/resource/images/tools/wrench.webp` | CC0-1.0 | 2015 Raysonho (https://commons.wikimedia.org/wiki/File:AdjustableWrenchWhiteBackground.jpg) |
+| `activities/categorization/resource/images/tools/wrench1.webp` | Unlicense | 2010 M338 (https://commons.wikimedia.org/wiki/File:Adjustable_Angle_Wrenches.jpg) |
 | `activities/checkers/checkers.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/checkers/resource/b.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/checkers/resource/bk.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |

@@ -71,6 +71,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `mosaic`: copiar o mosaico modelo escolhendo a imagem e clicando nas casas, de 3 peças em uma linha a 24 peças em 3 linhas | ✅ 22 níveis |
 | `frieze`: copiar, completar ou memorizar e reproduzir um friso feito da repetição de um padrão de formas, cores, sinais e tamanhos | ✅ 14 níveis |
 | `guesscount`: encadear operações (uma linha por operador do nível, cada uma partindo do resultado anterior) para chegar ao número pedido; tocar ou arrastar números e operadores. Sem o modo de administração do original; as poucas questões sem solução dos dados originais são puladas | ✅ 17 níveis |
+| `categorization`: arrastar (ou tocar e escolher o lado) as imagens da categoria para a direita e as outras para a esquerda; as 6 categorias embutidas no original (letras, números, peixes, ferramentas, monumentos, energia renovável). Modos com pontuação, sem pontuação e descoberta. Sem o menu de categorias: as lições são os níveis | ✅ 39 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -190,6 +191,7 @@ src/
     mosaic/               port de mosaic/
     frieze/               port de frieze/
     guesscount/           port de guesscount/ (modo embutido)
+    categorization/       port de categorization/ (categorias embutidas)
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

@@ -1704,6 +1704,56 @@
       ]
     },
     {
+      "id": "categorization",
+      "engine": "categorization",
+      "options": {},
+      "datasetQml": {
+        "files": [
+          "src/activities/categorization/resource/board/category_alphabets.qml",
+          "src/activities/categorization/resource/board/category_numbers.qml",
+          "src/activities/categorization/resource/board/category_fishes.qml",
+          "src/activities/categorization/resource/board/category_tools.qml",
+          "src/activities/categorization/resource/board/category_monuments.qml",
+          "src/activities/categorization/resource/board/category_renewable.qml"
+        ],
+        "property": "levels"
+      },
+      "assets": [
+        {
+          "from": "src/activities/categorization/resource/background.svg",
+          "to": "activities/categorization/resource/background.svg"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/alphabets",
+          "to": "activities/categorization/resource/images/alphabets"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/numbers",
+          "to": "activities/categorization/resource/images/numbers"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/fishes",
+          "to": "activities/categorization/resource/images/fishes"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/tools",
+          "to": "activities/categorization/resource/images/tools"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/monuments",
+          "to": "activities/categorization/resource/images/monuments"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/renewable",
+          "to": "activities/categorization/resource/images/renewable"
+        },
+        {
+          "from": "src/activities/categorization/resource/images/others",
+          "to": "activities/categorization/resource/images/others"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2590,6 +2640,22 @@
     "gcNotInteger": {
       "ctx": "guesscount",
       "msgid": "result is not an integer"
+    },
+    "ctGeneric": {
+      "ctx": "CategoryReview",
+      "msgid": "Place the majority category images to the right and other images to the left"
+    },
+    "ctEasy": {
+      "ctx": "ActivityConfig",
+      "msgid": "Put together all the items from a category (with score)"
+    },
+    "ctMedium": {
+      "ctx": "ActivityConfig",
+      "msgid": "Put together all the items from a category (without score)"
+    },
+    "ctExpert": {
+      "ctx": "ActivityConfig",
+      "msgid": "Discover a category, grouping items together"
     }
   },
   "voices": [
