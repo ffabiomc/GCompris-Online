@@ -1,0 +1,357 @@
+{
+  "objective": {
+    "en": "Copy and complete this frieze: 3 or 4 shapes with 2 sizes and potentially same colors/signs.",
+    "ar": "انسخ هذه الزخرفة وأكملها: 3 أو 4 أشكال بحجمين (2)، وربما الألوان /العلامات نفسها.",
+    "be": "Скапіюйце і завяршыце гэты фрыз: 3 ці 4 формы з двума памерамі і магчыма аднолькавымі колерамі/знакамі.",
+    "bg": "Копирай и завърши този фриз: 3 или 4 фигури с 2 размера и потенциално еднакви цветове/знаци.",
+    "br": "Kopi ha klok ar frizenn-mañ: 3 pe 4 stumm gant 2 vent a c'hell kaout an hevelep livioù/sinoù.",
+    "ca": "Copia i completa aquest fris: 3 o 4 formes amb 2 mides i potencialment els mateixos colors/signes.",
+    "ca@valencia": "Copia i completa este fris: 3 o 4 formes amb 2 mides i potencialment els mateixos colors/signes.",
+    "cs": "Zopakuj a doplň tuto řadu: 3 nebo 4 tvary se dvěma velikostmi a možností stejných barev/znaků.",
+    "de": "Kopiere und vervollständige diesen Fries: 3 oder 4 Formen in 2 Größen und möglicherweise mit gleichen Farben/Zeichen.",
+    "el": "Αντίγραψε και ολοκλήρωσε αυτή τη διακοσμητική ταινία: 3 ή 4 σχήματα σε δύο μεγέθη και ενδεχομένως ίδια χρώματα/σύμβολα.",
+    "en_GB": "Copy and complete this frieze: 3 or 4 shapes with 2 sizes and potentially same colours/signs.",
+    "eo": "Kopiu kaj kompletigu ĉi tiun frison: 3 aŭ 4 formoj kun 2 grandecoj kaj eble samaj koloroj/signoj.",
+    "es": "Copia y completa este friso: 3 o 4 formas con 2 tamaños y potencialmente los mismos colores/signos.",
+    "eu": "Kopiatu eta osatu friso hori: 3 edo 4 forma, 2 neurrikoak eta kolore/ikur berekoak izan daitezkeenak.",
+    "fr": "Copie et termine cette frise : 3 ou 4 formes avec 2 tailles et potentiellement les mêmes couleurs/signes.",
+    "gl": "Copia e completa o fresco: 3 ou 4 formas con 2 tamaños e potencialmente as mesmas cores e signos.",
+    "gu": "આ ફ્રીઝની નકલ કરો અને પૂર્ણ કરો: 2 કદ અને સંભવિત સમાન રંગો/ચિહ્નો સાથેના 3 અથવા 4 આકારો.",
+    "he": "להעתיק ולהשלים את הרצף הזה: 3 או 4 צורות ב־2 גדלים עם אפשרות לצבעים/סימנים זהים.",
+    "hr": "Kopiraj i dovrši ovaj niz: 3 ili 4 oblika s 2 veličine i potencijalno istim bojama / znakovima.",
+    "hu": "Másold le és töltsd ki ezt sormintát: 3 vagy 4 alakzat 2 méretben és esetleg azonos színekkel/jelekkel!",
+    "id": "Tiru dan lengkapi hiasan dinding ini: 3 atau 4 bentuk dengan 2 ukuran dan mungkin warna/pola yang sama.",
+    "it": "Copia e completa questo fregio: 3 o 4 forme con 2 dimensioni e potenzialmente gli stessi colori/segni.",
+    "ka": "დააკოპირეთ და დაასრულეთ ეს მიმდევრობა: 3, ან 4 ფორმა 2 ზომით და დიდი შანსით იგივე ფერებით/ნიშნებით.",
+    "lt": "Nukopijuok ir užbaik šį ornamentą: 3 ar 4 figūros su dviem dydžiais ir galbūt vienodomis spalvomis bei vienodais ženklais.",
+    "lv": "Kopē un pabeidz šo frīzi: trīs vai četras figūras ar diviem izmēriem un iespējamām vienādām krāsām/zīmēm.",
+    "ml": "മാതൃക പുനർനിർമ്മിക്കുകയും പൂർത്തിയാക്കുകയും ചെയ്യുക: ഒരേ നിറങ്ങളും/ചിഹ്നങ്ങളും 2 വലിപ്പങ്ങളും ഉള്ള 3-ഓ 4-ഓ ആകൃതികൾ.",
+    "nl": "Deze fries kopiëren en voltooien: 3 of 4 vormen met 2 verschillende groottes en potentieel dezelfde kleuren/tekens.",
+    "nn": "Gjenskap og fullfør frisa – 3 eller 4 symbol med 2 storleikar og kanskje same fargar/teikn",
+    "pl": "Skopiuj i uzupełnij to frieze: 3 lub 4 kształty o 2 rozmiarach i potencjalnie tych samych barwach/znakach.",
+    "pt": "Copia e completa este friso: 3 ou 4 formas com 2 tamanhos e potencialmente cores/sinais iguais.",
+    "pt_BR": "Copie e complete este friso: 3 ou 4 formas com 2 tamanhos e, não necessariamente, diferentes cores/sinais.",
+    "ro": "Copiază și completează această friză: 3 sau 4 forme cu 2 mărimi și potențial aceleași culori/simboluri.",
+    "ru": "Копирование и завершение последовательности: 3 или 4 фигуры с двумя размерами и потенциально одинаковыми цветами/знаками",
+    "sa": "एतत् फ्रीजं प्रतिलिख्य सम्पूर्णं कुर्वन्तु: 3 वा 4 आकाराः 2 आकारैः सम्भाव्यतया समानवर्णैः/चिह्नैः च।",
+    "sl": "Kopirajte in dokončajte ta friz: 3 ali 4 oblike z 2 velikostma in potencialno enakimi barvami/znaki.",
+    "sq": "Kopjoni dhe plotësoni këtë bordurë: 3 ose 4 forma, me 2 madhësi dhe mundësisht të njëjtat ngjyra/shenja.",
+    "sv": "Kopiera och färdigställ frisen: tre eller fyra former med två storlekar och potentiellt samma färger/tecken.",
+    "sw": "Nakili na ukamilishe ukaushaji huu: maumbo 3 au 4 yenye saizi 2 na uwezekano wa rangi/alama zinazofanana.",
+    "tr": "Bu frizi kopyala ve tamamla: 2 boyutta ve potansiyel olarak aynı renkte/işaretli 3 veya 4 şekil.",
+    "uk": "Скопіюйте і завершіть цей фриз: 3 або 4 форми із 2 розмірами і, можливо, однаковими кольорами або знаками."
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "Copy and complete this frieze.",
+        "ar": "انسخ الزخرفة وأكملها.",
+        "be": "Скапіюйце і завяршыце гэты фрыз.",
+        "bg": "Копирай и завърши този фриз.",
+        "br": "Kopi ha klok ar frizenn-mañ.",
+        "ca": "Copia i completa aquest fris.",
+        "ca@valencia": "Copia i completa este fris.",
+        "cs": "Zopakuj a doplň řadu.",
+        "de": "Kopiere und vervollständige diesen Fries.",
+        "el": "Αντίγραψε και ολοκλήρωσε αυτή τη διακοσμητική ταινία.",
+        "eo": "Kopiu kaj kompletigu ĉi tiun frison.",
+        "es": "Copia y completa este friso.",
+        "eu": "Kopiatu eta osatu friso hori.",
+        "fr": "Copie et termine cette frise.",
+        "gl": "Copia e completa o fresco.",
+        "gu": "આ ફ્રીઝની નકલ કરો અને પૂર્ણ કરો.",
+        "he": "להעתיק ולהשלים את הרצף הזה.",
+        "hr": "Kopiraj i dovrši ovaj niz.",
+        "hu": "Másolja le és töltse ki ezt a sormintát!",
+        "id": "Tiru dan lengkapi hiasan dinding ini.",
+        "it": "Copia e completa questo fregio",
+        "ka": "დააკოპირეთ და დაასრულეთ ეს მიმდევრობა.",
+        "lt": "Nukopijuok ir užbaik šį ornamentą.",
+        "lv": "Kopē un pabeidz šo frīzi.",
+        "ml": "മാതൃക പുനർനിർമ്മിക്കുകയും പൂർത്തിയാക്കുകയും ചെയ്യുക.",
+        "nl": "Deze fries kopiëren en voltooien.",
+        "nn": "Gjenskap og fullfør denne frisa.",
+        "pl": "Skopiuj i uzupełnij to frieze.",
+        "pt": "Copia e completa este friso.",
+        "pt_BR": "Copie e complete este friso.",
+        "ro": "Copiază și completează această friză.",
+        "ru": "Копирование и завершение последовательности",
+        "sa": "एतत् फ्रीजं प्रतिलिख्य सम्पूर्णं कुर्वन्तु।",
+        "sl": "Kopirajte in dokončajte ta friz.",
+        "sq": "Kopjoni dhe plotësoni këtë bordurë.",
+        "sv": "Kopiera och färdigställ frisen.",
+        "sw": "Nakili na ukamilishe ukaushaji huu.",
+        "tr": "Bu frizi kopyala ve tamamla.",
+        "uk": "Скопіюйте і завершіть цей фриз."
+      },
+      "hidden": false,
+      "shuffle": false,
+      "shown": 6,
+      "duplicate": false,
+      "subLevels": [
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              1
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              2
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              1,
+              4,
+              2
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "patLength": 4
+        }
+      ]
+    }
+  ]
+}

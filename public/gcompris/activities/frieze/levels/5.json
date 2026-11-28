@@ -1,0 +1,379 @@
+{
+  "objective": {
+    "en": "Copy this frieze: 3 or 4 shapes with 2 sizes and potentially same colors/signs.",
+    "ar": "انسخ هذه الزخرفة: 3 أو 4 أشكال بحجمين، وربما الألوان /العلامات نفسها.",
+    "be": "Скапіюйце гэты фрыз: 3 ці 4 формы з двума памерамі і магчыма аднолькавымі колерамі/знакамі.",
+    "bg": "Копирай този фриз: 3 или 4 фигури с 2 размера и потенциално еднакви цветове/знаци.",
+    "br": "Kopi ar frizenn-mañ: 3 pe 4 stumm gant 2 vent a c'hell kaout an hevelep livioù/sinoù.",
+    "ca": "Copia aquest fris: 3 o 4 formes amb 2 mides i potencialment els mateixos colors/signes.",
+    "ca@valencia": "Copia este fris: 3 o 4 formes amb 2 mides i potencialment els mateixos colors/signes.",
+    "cs": "Zopakuj tuto řadu: 3 nebo 4 tvary se dvěma velikostmi a možností stejných barev/znaků.",
+    "de": "Kopiere diesen Fries: 3 oder 4 Formen in 2 Größen und möglicherweise mit gleichen Farben/Zeichen.",
+    "el": "Αντίγραψε αυτή τη διακοσμητική ταινία: 3 ή 4 σχήματα σε δύο μεγέθη και πιθανόν ίδια χρώματα/σύμβολα.",
+    "en_GB": "Copy this frieze: 3 or 4 shapes with 2 sizes and potentially same colours/signs.",
+    "eo": "Kopiu ĉi tiun frison: 3 aŭ 4 formoj kun 2 grandecoj kaj eble samaj koloroj/signoj.",
+    "es": "Copia este friso: 3 o 4 formas con 2 tamaños y potencialmente los mismos colores/signos.",
+    "eu": "Kopiatu friso hori: 3 edo 4 forma, 2 neurrikoak eta kolore/ikur berekoak izan daitezkeenak.",
+    "fr": "Copie cette frise : 3 ou 4 formes avec 2 tailles et potentiellement les mêmes couleurs/signes.",
+    "gl": "Copia o fresco: 3 ou 4 formas con 2 tamaños e potencialmente as mesmas cores e signos.",
+    "gu": "આ ફ્રીઝની નકલ કરો: 2 કદ અને સંભવિત સમાન રંગો/ચિહ્નો સાથેના 3 અથવા 4 આકારો.",
+    "he": "להעתיק את הרצף הזה: 3 או 4 צורות ב־2 גדלים עם אפשרות לצבעים/סימנים זהים.",
+    "hr": "Kopiraj ovaj niz: 3 ili 4 oblika s 2 veličine i potencijalno istim bojama / znakovima.",
+    "hu": "Másold le ezt a sormintát: 3 vagy 4 alakzat 2 méretben és esetleg azonos színekkel/jelekkel!",
+    "id": "Tiru hiasan dindingi ini: 3 atau 4 bentuk dengan 2 ukuran dan mungkin warna/pola yang sama.",
+    "it": "Copia questo fregio: 3 o 4 forme con 2 dimensioni e potenzialmente gli stessi colori/segni.",
+    "ka": "დააკოპირეთ ეს მიმდევრობა: 3 ან 4 ფიგურა 2 ზომით და ალბათ იგივე ფერებით/ნიშნებით.",
+    "lt": "Nukopijuok šį ornamentą: 3 ar 4 figūros su dviem dydžiais ir galbūt vienodomis spalvomis bei vienodais ženklais.",
+    "lv": "Kopē šo frīzi: trīs vai četras figūras ar diviem izmēriem un iespējamām vienādām krāsām/zīmēm.",
+    "ml": "മാതൃക പോലെയാക്കുക: ഒരേ നിറങ്ങളും/ചിഹ്നങ്ങളും 2 വലിപ്പങ്ങളും ഉള്ള 3-ഓ 4-ഓ ആകൃതികൾ.",
+    "nl": "Deze fries kopiëren: 3 of 4 vormen met 2 verschillende groottes en potentieel dezelfde kleuren/tekens.",
+    "nn": "Gjenskap frisa – 3 eller 4 symbol med 2 storleikar og kanskje same fargar/teikn",
+    "pl": "Skopiuj to frieze: 3 lub 4 kształty o 2 rozmiarach i potencjalnie tych samych barwach/znakach.",
+    "pt": "Copia este friso: 3 ou 4 formas com 2 tamanhos e potencialmente cores/sinais iguais.",
+    "pt_BR": "Copie este friso: 3 ou 4 formas com 2 tamanhos e, não necessariamente, diferentes cores/sinais.",
+    "ro": "Copiază această friză: 3 sau 4 forme cu 2 mărimi și potențial aceleași culori/simboluri.",
+    "ru": "Копирование последовательности: 3 или 4 фигуры с двумя размерами и потенциально одинаковыми цветами/знаками",
+    "sa": "एतत् फ्रीजं प्रतिलिख्यताम्: 3 वा 4 आकाराः 2 आकारैः सम्भाव्यतया समानवर्णैः/चिह्नैः च।",
+    "sl": "Kopirajte ta friz: 3 ali 4 oblike z 2 velikostma in potencialno enakimi barvami/znaki.",
+    "sq": "Kopjoni këtë bordurë: rregullsi mes 4 dhe 7, çfarëdo ndërthurje formash, ngjyrash/shenjash dhe madhësish.",
+    "sv": "Kopiera frisen: tre eller fyra former med två storlekar och potentiellt samma färger/tecken.",
+    "sw": "Nakili ukanda huu wa kukaanga: maumbo 3 au 4 yenye saizi 2 na uwezekano wa rangi/alama zinazofanana.",
+    "tr": "Bu frizi kopyala: 2 boyutta ve potansiyel olarak aynı renkte/işaretli 3 veya 4 şekil.",
+    "uk": "Скопіюйте цей фриз: 3 або 4 форми із 2 розмірами і, можливо, однаковими кольорами або знаками."
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "Copy this frieze.",
+        "ar": "انسخ هذه الزخرفة.",
+        "be": "Скапіюйце гэты фрыз.",
+        "bg": "Копирай този фриз.",
+        "br": "Kopi ar frizenn-mañ.",
+        "ca": "Copia aquest fris.",
+        "ca@valencia": "Copia este fris.",
+        "cs": "Zopakuj tuto řadu.",
+        "de": "Kopiere diesen Fries.",
+        "el": "Αντίγραψε αυτή τη διακοσμητική ταινία.",
+        "eo": "Kopii ĉi frison.",
+        "es": "Copiar este friso.",
+        "eu": "Kopiatu friso hori.",
+        "fi": "Kopioi tämä friisi.",
+        "fr": "Copie cette frise.",
+        "gl": "Copia o fresco.",
+        "gu": "આ ફ્રીઝની નકલ કરો.",
+        "he": "להעתיק את הרצף הזה.",
+        "hr": "Kopiraj ovaj niz.",
+        "hu": "Másold le ezt a sormintát!",
+        "id": "Tiru hiasan dinding.",
+        "it": "Copia questo fregio.",
+        "ka": "ამ მიმდევრობის კოპირება.",
+        "lt": "Nukopijuok šį ornamentą.",
+        "lv": "Kopēt šo frīzi.",
+        "ml": "മാതൃക പോലെയാക്കുക.",
+        "nl": "Deze fries kopiëren.",
+        "nn": "Gjenskap denne frisa.",
+        "pl": "Skopiuj to frieze.",
+        "pt": "Copia este friso.",
+        "pt_BR": "Copie este friso.",
+        "ro": "Copiază această friză.",
+        "ru": "Копирование последовательности",
+        "sa": "एतत् फ्रीजं प्रतिलिख्यताम्।",
+        "sl": "Kopirajte ta friz.",
+        "sq": "Kopjoni këtë bordurë.",
+        "sv": "Kopiera frisen.",
+        "sw": "Nakili frieze hii.",
+        "tr": "Bu frizi kopyala.",
+        "uk": "Скопіюйте цей фриз."
+      },
+      "hidden": false,
+      "shuffle": false,
+      "shown": 20,
+      "duplicate": false,
+      "subLevels": [
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 9,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "patLength": 3
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              1
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              2
+            ],
+            [
+              2,
+              2,
+              1
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              2,
+              3,
+              2
+            ],
+            [
+              1,
+              4,
+              2
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "patLength": 4
+        },
+        {
+          "count": 12,
+          "tokens": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ],
+          "patLength": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.frieze {
+  --token: clamp(28px, min(calc((100vw - 60px) / min(var(--count, 10), 12)), 7vh), 60px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1.2);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #cde;
+}
+
+.fr-instruction {
+  margin: 0;
+  padding: 0.3em 0.9em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.9);
+  color: #373737;
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+  text-align: center;
+}
+
+.fr-boards {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.fr-flow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: calc(var(--unit) * 0.6);
+  border-radius: calc(var(--unit) * 0.8);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.fr-flow[hidden] {
+  display: flex;
+  visibility: hidden;
+}
+
+.fr-token {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--token);
+  height: var(--token);
+}
+
+.fr-token img {
+  width: 90%;
+  height: 90%;
+}
+
+.fr-token .fr-char {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+}
+
+.fr-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.fr-tools,
+.fr-end {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+}
+
+.fr-tool,
+.fr-ok {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.fr-tool img {
+  width: max(40px, calc(var(--unit) * 6.5));
+}
+
+.fr-ok img {
+  width: max(48px, calc(var(--unit) * 8));
+}
+
+.fr-tool[hidden],
+.fr-ok[hidden],
+.fr-tokens[hidden],
+.frieze .ready-button[hidden] {
+  display: none;
+}
+
+.fr-tool:disabled,
+.fr-ok:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.fr-tokens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(var(--unit) * 0.6);
+  padding: calc(var(--unit) * 0.6);
+  border-radius: calc(var(--unit) * 0.8);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.fr-pick {
+  padding: 2px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+}
+
+.fr-pick .fr-token {
+  width: calc(var(--token) * 1.25);
+  height: calc(var(--token) * 1.25);
+}
+
+.fr-pick:hover:not(:disabled),
+.fr-pick.cursor {
+  border-color: #2a6f97;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.fr-pick:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* Upstream puts "I am Ready" under the boards, not over them. */
+.frieze .ready-button {
+  position: static;
+  translate: none;
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 3);
+  font-size: max(18px, calc(var(--unit) * 3));
+}
+
+.frieze .ready-button:active {
+  translate: 0 calc(var(--unit) * 0.4);
+}

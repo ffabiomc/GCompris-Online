@@ -488,6 +488,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/comparator/comparator.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/comparator/resource/equal.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/comparator/resource/superior.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/crane/resource/background.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
 | `activities/details/details.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/details/resource/image/Chenonceau_0.webp` | CC-BY-SA-4.0 | 2000, 2008 Bruno Coudoin and others (based on an original image by Ra-smit, license CC-BY-SA 3.0, source at https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008.jpg) |
 | `activities/details/resource/image/Chenonceau_1.webp` | CC-BY-SA-4.0 | 2000, 2008 Bruno Coudoin and others (based on an original image by Ra-smit, license CC-BY-SA 3.0, source at https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008.jpg) |
@@ -891,6 +892,20 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/find_the_day/find_the_day.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/frieze/frieze.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/B.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/G.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/R.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/Y.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/circle-small.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/circle.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/empty.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/square-small.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/square.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/star-small.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/star.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/triangle-small.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/frieze/resource/svg/triangle.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geo-country/resource/argentina/argentina.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet (
   All the maps (except romania-historical and lithuania-cultural) were created based on data from OpenStreetMap (downloaded with https://osm-boundaries.com/), converted to country-specific projections using reproject (https://www.npmjs.com/package/reproject), converted to svg with geojson-to-svg (https://www.npmjs.com/package/geojson-to-svg), and then heavily edited in Inkscape.

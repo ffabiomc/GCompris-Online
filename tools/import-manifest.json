@@ -1677,6 +1677,22 @@
       ]
     },
     {
+      "id": "frieze",
+      "engine": "frieze",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/frieze/resource/svg",
+          "to": "activities/frieze/resource/svg"
+        },
+        {
+          "from": "src/activities/crane/resource/background.svg",
+          "to": "activities/crane/resource/background.svg"
+        }
+      ],
+      "evalData": true
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2539,6 +2555,10 @@
     "enGroup": {
       "ctx": "Enumerate",
       "msgid": "Group %1 types of fruit and enumerate each group (%2 fruits max)."
+    },
+    "frReady": {
+      "ctx": "Frieze",
+      "msgid": "I am Ready"
     }
   },
   "voices": [
