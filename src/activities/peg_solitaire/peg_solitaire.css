@@ -1,0 +1,133 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.peg-solitaire {
+  display: flex;
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #6b4423;
+}
+
+.ps-area {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+/* A square: one row of slots for the tools on top, then the board. */
+.ps-frame {
+  --side: min(100cqw, 100cqh);
+  width: var(--side);
+  height: var(--side);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+}
+
+.ps-tools {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+  height: calc(var(--side) / 9);
+}
+
+.ps-tool {
+  height: 100%;
+  aspect-ratio: 1;
+  padding: 6%;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.ps-tool img {
+  width: 100%;
+  height: 100%;
+}
+
+.ps-tool:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.ps-description {
+  margin: 0;
+  justify-self: center;
+  padding: 0.2em 0.7em;
+  border-radius: var(--radius);
+  background: #452501;
+  color: #fff;
+  font-size: max(15px, calc(var(--side) * 0.035));
+  font-weight: 700;
+  text-align: center;
+}
+
+.ps-description[hidden] {
+  display: block;
+  visibility: hidden;
+}
+
+.ps-board {
+  display: grid;
+  grid-template-columns: repeat(var(--div), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--div), minmax(0, 1fr));
+  aspect-ratio: 1;
+  height: 100%;
+  justify-self: center;
+  touch-action: none;
+}
+
+.ps-slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: #5b310f;
+  cursor: pointer;
+  user-select: none;
+}
+
+.ps-hole {
+  position: absolute;
+  inset: 25%;
+  border-radius: 50%;
+  background: #321b01;
+}
+
+.ps-slot.target .ps-hole {
+  inset: 18%;
+  background: rgba(12, 164, 244, 0.5);
+}
+
+.ps-slot.drop .ps-hole {
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.4);
+}
+
+.ps-peg {
+  position: relative;
+  z-index: 1;
+  width: 60%;
+  height: 60%;
+  pointer-events: none;
+}
+
+.ps-peg[hidden] {
+  display: none;
+}
+
+.ps-peg.dragging {
+  z-index: 3;
+  scale: 1.15;
+}
+
+.ps-slot.selected::after,
+.ps-slot.cursor::after {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 3px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+.ps-slot.cursor::after {
+  border-color: #ffd54a;
+}

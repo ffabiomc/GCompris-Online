@@ -27,6 +27,7 @@
 //   letter_in_word ← letter-in-word
 //   lightsoff    ← lightsoff
 //   superbrain   ← superbrain
+//   peg_solitaire ← peg_solitaire
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -83,6 +84,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  peg_solitaire: () => import("./peg_solitaire/view").then((m) => m.pegSolitaireEngine),
   superbrain: () => import("./superbrain/view").then((m) => m.superbrainEngine),
   lightsoff: () => import("./lightsoff/view").then((m) => m.lightsoffEngine),
   letter_in_word: () => import("./letter_in_word/view").then((m) => m.letterInWordEngine),

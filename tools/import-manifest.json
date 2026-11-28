@@ -1649,6 +1649,11 @@
       ]
     },
     {
+      "id": "peg_solitaire",
+      "engine": "peg_solitaire",
+      "options": {}
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -2483,6 +2488,26 @@
     "sbMisplaced": {
       "ctx": "Superbrain",
       "msgid": "This item is misplaced."
+    },
+    "psEnglish": {
+      "ctx": "peg_solitaire",
+      "msgid": "English board"
+    },
+    "psFrench": {
+      "ctx": "peg_solitaire",
+      "msgid": "French board"
+    },
+    "psDiamond": {
+      "ctx": "peg_solitaire",
+      "msgid": "32 holes diamond board"
+    },
+    "psAsym": {
+      "ctx": "peg_solitaire",
+      "msgid": "Asymmetrical board"
+    },
+    "psDefaultHole": {
+      "ctx": "ActivityConfig",
+      "msgid": "Use the default starting hole"
     }
   },
   "voices": [

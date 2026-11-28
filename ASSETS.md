@@ -4665,6 +4665,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/path_encoding/resource/tree.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/path_encoding/resource/water.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/path_encoding_relative/path_encoding_relative.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/peg_solitaire/peg_solitaire.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/planegame/planegame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
