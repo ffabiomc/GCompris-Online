@@ -17,6 +17,7 @@
 //   maze         ← maze, mazeinvisible, mazerelative
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
+//   explore      ← explore_farm_animals, explore_world_animals, explore_monuments, explore_world_music
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -37,5 +38,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   maze: () => import("./maze/view").then((m) => m.mazeEngine),
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
+  explore: () => import("./explore/view").then((m) => m.exploreEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

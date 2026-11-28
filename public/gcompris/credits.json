@@ -4117,6 +4117,1107 @@
     ]
   },
   {
+    "file": "activities/explore_farm_animals/explore_farm_animals.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/cat.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/cat.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/cat.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Loliloli"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Spielendes_K%C3%A4tzchen.JPG"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/chicken.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/chicken.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2011 Tranquilles"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Chickens_at_Tranquilles_B%26B.JPG"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/chickens.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/cow.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/cow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/cow.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Dohduhdah"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Cow-IMG_2050.JPG"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/dog.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/dog.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/dog.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Hans Kemperman"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920._(2).jpg"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/duck.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/duck.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/duck.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2010 Bernard Spragg"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Aylesbury_Duck._(9373723157).jpg"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/farm-animals.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/horse.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/horse.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/horse.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 Seth Zeigler"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Nokota_Horse_Stud_Band.jpg"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/owl.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/owl.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/owl.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Lepale"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Owl_The_Nightbird.jpg"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/pig.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/pig.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/pig.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 Teinesavaii"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Pig_1,_Savaii,_Samoa.JPG"
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/sheep.ogg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000,2008 Bruno Coudoin"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/sheep.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_farm_animals/resource/animals/sheep.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Rob Mitchell"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Sheep_(33625876592).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/explore_monuments.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/china.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/diaolouTowers.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Mx. Granger"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Zilicun_2.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/forbiddenCity.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2009 Gary Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Jingshan_View_of_Forbidden_City,_Beijing_(9862105446).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/leshanGiantBuddha.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 fannyss"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_1.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/potalaPalace.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Gary Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Potala_Palace_(20148538186).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/sunAndMoonPagodas.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2012 Flora-Victoria"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Sightseeing_in_Guilin,_China.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/china/terracottaArmy.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2012 Gary Lee Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Western_Han_Terracotta_Army_of_Yangjiawan_39.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/egypt/bentPyramid.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2007 Neithsabes"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Pyramide_rhomboidale_01.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/egypt/egypt.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/egypt/greatPyramidOfGiza.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2002 Gary Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793952173).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/egypt/meidumPyramid.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2007 Neithsabes"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Meidoum_pyramide_006.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/egypt/redPyramid.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2003 Chipdawes"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:RedPyramid.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/arlesAmphitheater.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 (WT-fr) OT Arles"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Arenes_arles.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/chateaudeChambord.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 BjörnT"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Chambord_Frontansicht.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/chateaudeChenonceau.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2017 Alf van Beem"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau_photo_1.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/citedeCarcassonne.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2004 Petitemontagnedujura"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Carcassonne_-_la_Cit%C3%A9.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/eiffelTower.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2005 Tognopop"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Eiffel_Tower_20051010.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/france.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/montStMichel.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Ali Sabbagh"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_IMG_5109_(48875955288).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/palaisdesPapes.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2005 Tognopop"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Palais_des_Papes_-_20050823.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/pontduGard.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Mimova"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Pontdugard.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/reimsCathedral.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Mattana"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Reims_Cathedrale_Notre_Dame_002_chevet.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/france/rocamadour.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2005 François Darras"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Rocamadour_fda.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/aulaPalatina.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Berthold Werner"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Trier_Konstantinbasilika_BW_1.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/berlinCathedral.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Gary Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Berlin_Cathedral_(28668994926).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/brandenburgGate.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2007 Evans1551"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_(summer_2005).JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/germany.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/neuschwansteinCastle.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 cameralends"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_(532850).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/schwerinPalace.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2012 Hermann Luyken"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:2012.02.26.121724_Schloss_Schwerin.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/trierImperialBaths.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Berthold Werner"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Trier_Kaiserthermen_BW_1.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/germany/wormsCathedral.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2010 Immanuel Giel"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Dommodell_Worms_04.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/ajantaCave.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 Jonathanawhite"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Aurangabad_-_Ajanta_Caves_(32).JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/charminar.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Goutamkhandelwal"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Charminar_1.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/gatewayofIndia.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2010 Simon Steinberger"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Gateway-of-India.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/goldenTemple.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 Jasdeep Singh"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Golden_Temple_.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/greatStupa.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1999 ArnoldBetten"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Sanchi_Stupa_1_(1999).JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/hawaMahal.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 Janwiki"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Hawa_Mahal,_Jaipur,_India.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/india.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/konarkSunTemple.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Tetraktys"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_Front_view.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/mysorePalace.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 Shiva sg"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Mysore_Palace_2006.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/qutubMinar.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 pramadas"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Qutubmin.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/rangGhar.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2007 Porikolpok Oxom"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Rangghar_Assam.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/india/victoriaMemorial.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2010 Anourag"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Calcutta.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/duomoDiMilano.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Leonhard Lenz"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_2022-09-28_01.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/florenceCathedral.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2000 Gary Lee Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Florence_Cathedral_of_Santa_Maria_del_Fiore_(9808680104).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/italy.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/leaningTowerOfPisa.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2007 boklm"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Pisa_Campanile_(Bell_Tower)_-_The_Leaning_Tower_of_Pisa_(9808732895).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/pantheon.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 David Castor"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Pantheon_April_2013.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/pompeii.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Jebulon"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Street_houses_Pompeii_Italy.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/italy/stMarkBasilica.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2018 Bo Schunnesson"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:November_in_Venice.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/japan/arakuraShrine.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Dang Son"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:12-Chureito-pagoda-and-Mount-Fuji-Japan_(29677439878).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/japan/himejiCastle.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2016 Floodmfx"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Himeji_castle_q.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/japan/hiroshimaPeaceMemorialPark.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 TimMilesWright"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Park_cenotaph.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/japan/japan.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/japan/okinawaShuriCastle.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 jpichon_net "
+    ],
+    "comment": "Source: https://www.flickr.com/photos/132254976@N03/24025168715"
+  },
+  {
+    "file": "activities/explore_monuments/resource/key.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/cabrillo.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 allyndon"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Cabrillo_National_Monument._California_Historical_Landmark_%5E56_-_Flickr_-_allyndon.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/canyondeChelly.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1998 Nikater"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Canyon_de_chelly09.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/castillodeSanMarcos.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 National Park Service"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Castillo_de_San_Marcos.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/castleClinton.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1961 Jack E. Boucher, National Park Service"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Castle_Clinton_National_Monument_in_Battery_Park_-_New_York_City_-_Areal_view_-_1961.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/fortSumter.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "1998 Gary Todd"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Fort_Sumter,_South_Carolina_(12583090893).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/georgeWashingtonBirthplace.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2003 National Park Service"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:George_Washington_Birthplace_National_Monument,_Virginia_(e1c27488-14f6-4478-ab87-d36af60e34d3).jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/lincolnMemorial.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Brylie Christopher Oxley"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:US-WashingtonDC-LincolnMemorial-20140312_014138_HDR_v1.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/mountRushmore.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Eekim"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Mount_Rushmore,_Keystone,_South_Dakota.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/navajo.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2004 Jon Sullivan"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Betatakin_Cliff_Dwellings.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/statueofLiberty.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 (WT-shared) Ypsilonatshared"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Liberty_enlightening_the_world.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/usa/usa.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/chichenItza.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2009 Daniel Schwen"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/christTheRedeemer.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Chensiyuan"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:1_cristor_redentor_2014.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/colosseum.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 Urse Ovidiu"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Colosseum_Roma_2009.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/greatWallofChina.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2006 Nicolas Perrault III"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/machuPicchu.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Guillaume Pascal"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Yet_another_pic_of_machu_picchu.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/petra.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 Berthold Werner"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Petra_Jordan_BW_36.JPG"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/tajMahal.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2010 Yann"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg"
+  },
+  {
+    "file": "activities/explore_monuments/resource/wonders/world-map.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_world_animals/explore_world_animals.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/bison.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2008 Kurt Kaiser"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:American_Bison_9.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/chameleon.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2017 Nilesh1104"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:GARDEN_CHAMELEON.jpeg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/crocodile.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 Djambalawa"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Saltwater_Crocodile_on_a_river_bank_(cropped).jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/dragon.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 TimVickers"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Varanus_komodoensis_(5).jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/giraffe.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Mike and Lara Wolfe"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Giraffe_courtship_(25657342808).jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/hedgehog.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2020 George Chernilevsky"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Erinaceus_roumanicus_2020_G2.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/jaguar.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Frieda Bredesen"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Two_Jaguar_Sisters.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/kangaroo.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 Vicki Nunn"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Eastern_Grey_Kangaroo_%26_Joey2.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/koala.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2002 BurningWell"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Koala_Perth_Zoo.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/lemur.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Mathias Appel"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Lemur_(37122852696).jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/moose.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2012 Ryan Hagerty"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Male_Moose.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/narwhal.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2006 Dr Kristin Laidre"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/panda.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2004 Jeff Kubina"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/polar_bear.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2012 anonymous"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Churchill_Wildlife_Management_Area_polar_bear30.JPG"
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/question.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_world_animals/resource/animals/scarlet_macaw.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2009 Dcoetzee"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Scarlet_macaw_at_Cougar_Mountain_Zoological_Park.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/explore_world_music.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/africa.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2012 Michi Henning"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Djembe_accompaniment.ogg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/africa.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2007 Kenneth Ritchards"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Bata_drums.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/america.ogg",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2008 Karel Schmiedberger"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:08-rock-n-roll.ogg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/america.webp",
+    "license": "CC-BY-2.0",
+    "copyright": [
+      "2002 Tom Harpel"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Onalaska-Practice6.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/australia.ogg",
+    "license": "Unlicense",
+    "copyright": [
+      "2005 Jouke kooistra and Rob Tol"
+    ],
+    "comment": "Source: https://archive.org/details/didgeridoorelax"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/australia.webp",
+    "license": "CC-BY-2.0",
+    "copyright": [
+      "2011 Steve Evans"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Australia_Aboriginal_Culture_009.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/beethoven.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Drummyfish"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Sym_9_Second_Movement.ogg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/ireland.ogg",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2019 peakfiddler"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:The_Wind_that_Shakes_the_Barley.ogg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/ireland.webp",
+    "license": "CC-BY-2.0",
+    "copyright": [
+      "2012 candyschwartz"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Lunny_irvine_o_flynn_glackin.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/italy.ogg",
+    "license": "Unlicense",
+    "copyright": [
+      "1920 Adam Cuerden"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Enrico_Caruso,_George_Frideric_Handel,_Ombra_mai_fu_(Serse).ogg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/italy.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 SoriamuséuM"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:%C3%93pera_c%C3%A1sina.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/japan.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 Scott Harding"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:02_Taiko2_(short).oga"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/japan.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 takami torao"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Agidaiko03.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/mexico.ogg",
+    "license": "Unlicense",
+    "copyright": [
+      "2017 Mex-Django"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Himno_Nacional_Mexicano_-_Mariachi_Mexico_de_Pepe_Villa.ogg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/mexico.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2011 Elidealista"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Wikipedia_10_Guadalajara_-_Mariachi.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/middleeast.ogg",
+    "license": "Unlicense",
+    "copyright": [
+      "2008 Safiye Ayla"
+    ],
+    "comment": "Source: https://archive.org/details/KatibimuskudaraGiderIken-SafiyeAyla"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/middleeast.webp",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Metropolitan Museum of Art"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Dut%C4%81r_MET_DP703859.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/orchestra.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 ABC Informática"
+    ],
+    "comment": "Source: https://commons.wikimedia.org/wiki/File:Orchestra_of_the_18th_Century.jpg"
+  },
+  {
+    "file": "activities/explore_world_music/resource/music/suitcase.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/family/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

@@ -242,6 +242,27 @@ function evalMemoryDataQml(file) {
   };
 }
 
+// ------------------------------------------------- explore_* boards
+// resource/board/board<n>.qml: QtObject properties (backgroundImage, tab,
+// instructions), evaluated with the same stubs; images and sounds are copied.
+function importExploreBoards(act, info) {
+  const dir = path.join(src, "src/activities", act.id, "resource/board");
+  const files = fs.readdirSync(dir).filter((f) => /^board\d+\.qml$/.test(f)).sort((a, b) => parseInt(a.slice(5)) - parseInt(b.slice(5)));
+  info.boards = files.map((f) => {
+    const props = qmlProperties(path.join(dir, f));
+    const scope = {};
+    const s = memoryStubs;
+    for (const [key, expr] of Object.entries(props)) {
+      scope[key] = new Function("scope", "qsTr", "Memory", "GCompris", "Core", `with (scope) { return (${expr}); }`)(scope, s.qsTr, s.Memory, s.GCompris, s.Core);
+    }
+    const board = memoryValue(scope, f.replace(/\.qml$/, ""));
+    const rel = `activities/${act.id}/boards/${f.replace(/\.qml$/, ".json")}`;
+    fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
+    fs.writeFileSync(path.join(out, rel), JSON.stringify(board) + "\n");
+    return [rel];
+  });
+}
+
 // -------------------------------------------------- babymatch-style boards
 // resource/board/board<level>_<sub>.qml → activities/<id>/boards/*.json, plus
 // every image they use. .svgz is decompressed: static hosts serve it without
@@ -351,6 +372,7 @@ for (const act of manifest.activities) {
     info.levels.push({ id: level, file: rel, objective: data.objective, difficulty: data.difficulty });
   }
   if (act.boards) importBoards(act, info);
+  if (act.explore) importExploreBoards(act, info);
   for (const a of act.assets ?? []) {
     const from = path.join(src, a.from);
     if (fs.statSync(from).isDirectory()) {

@@ -869,6 +869,38 @@
       "options": {
         "sequence": "oddeven"
       }
+    },
+    {
+      "id": "explore_farm_animals",
+      "engine": "explore",
+      "explore": true,
+      "options": {
+        "audioQuestions": true
+      }
+    },
+    {
+      "id": "explore_world_animals",
+      "engine": "explore",
+      "explore": true,
+      "options": {
+        "audioQuestions": false
+      }
+    },
+    {
+      "id": "explore_monuments",
+      "engine": "explore",
+      "explore": true,
+      "options": {
+        "audioQuestions": false
+      }
+    },
+    {
+      "id": "explore_world_music",
+      "engine": "explore",
+      "explore": true,
+      "options": {
+        "audioQuestions": true
+      }
     }
   ],
   "coreAssets": [

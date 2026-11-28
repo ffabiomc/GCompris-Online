@@ -550,6 +550,148 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/erase/resource/transparent_square_yellow.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/erase_2clic/erase_2clic.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/erase_clic/erase_clic.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/explore_farm_animals/explore_farm_animals.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/cat.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/cat.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/cat.webp` | Unlicense | 2008 Loliloli (Source: https://commons.wikimedia.org/wiki/File:Spielendes_K%C3%A4tzchen.JPG) |
+| `activities/explore_farm_animals/resource/animals/chicken.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/chicken.webp` | Unlicense | 2011 Tranquilles (Source: https://commons.wikimedia.org/wiki/File:Chickens_at_Tranquilles_B%26B.JPG) |
+| `activities/explore_farm_animals/resource/animals/chickens.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/cow.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/cow.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/cow.webp` | Unlicense | 2008 Dohduhdah (Source: https://commons.wikimedia.org/wiki/File:Cow-IMG_2050.JPG) |
+| `activities/explore_farm_animals/resource/animals/dog.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/dog.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/dog.webp` | CC0-1.0 | 2014 Hans Kemperman (Source: https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920._(2).jpg) |
+| `activities/explore_farm_animals/resource/animals/duck.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/duck.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/duck.webp` | CC0-1.0 | 2010 Bernard Spragg (Source: https://commons.wikimedia.org/wiki/File:Aylesbury_Duck._(9373723157).jpg) |
+| `activities/explore_farm_animals/resource/animals/farm-animals.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/horse.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/horse.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/horse.webp` | CC0-1.0 | 2011 Seth Zeigler (Source: https://commons.wikimedia.org/wiki/File:Nokota_Horse_Stud_Band.jpg) |
+| `activities/explore_farm_animals/resource/animals/owl.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/owl.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/owl.webp` | CC0-1.0 | 2016 Lepale (Source: https://commons.wikimedia.org/wiki/File:Owl_The_Nightbird.jpg) |
+| `activities/explore_farm_animals/resource/animals/pig.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/pig.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/pig.webp` | Unlicense | 2009 Teinesavaii (Source: https://commons.wikimedia.org/wiki/File:Pig_1,_Savaii,_Samoa.JPG) |
+| `activities/explore_farm_animals/resource/animals/sheep.ogg` | GPL-3.0-only | 2000,2008 Bruno Coudoin |
+| `activities/explore_farm_animals/resource/animals/sheep.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/explore_farm_animals/resource/animals/sheep.webp` | CC0-1.0 | 2017 Rob Mitchell (Source: https://commons.wikimedia.org/wiki/File:Sheep_(33625876592).jpg) |
+| `activities/explore_monuments/explore_monuments.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/china/china.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/china/diaolouTowers.webp` | CC0-1.0 | 2019 Mx. Granger (Source: https://commons.wikimedia.org/wiki/File:Zilicun_2.jpg) |
+| `activities/explore_monuments/resource/china/forbiddenCity.webp` | CC0-1.0 | 2009 Gary Todd (Source: https://commons.wikimedia.org/wiki/File:Jingshan_View_of_Forbidden_City,_Beijing_(9862105446).jpg) |
+| `activities/explore_monuments/resource/china/leshanGiantBuddha.webp` | CC0-1.0 | 2013 fannyss (Source: https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_1.jpg) |
+| `activities/explore_monuments/resource/china/potalaPalace.webp` | CC0-1.0 | 2015 Gary Todd (Source: https://commons.wikimedia.org/wiki/File:Potala_Palace_(20148538186).jpg) |
+| `activities/explore_monuments/resource/china/sunAndMoonPagodas.webp` | CC0-1.0 | 2012 Flora-Victoria (Source: https://commons.wikimedia.org/wiki/File:Sightseeing_in_Guilin,_China.JPG) |
+| `activities/explore_monuments/resource/china/terracottaArmy.webp` | CC0-1.0 | 2012 Gary Lee Todd (Source: https://commons.wikimedia.org/wiki/File:Western_Han_Terracotta_Army_of_Yangjiawan_39.jpg) |
+| `activities/explore_monuments/resource/egypt/bentPyramid.webp` | Unlicense | 2007 Neithsabes (Source: https://commons.wikimedia.org/wiki/File:Pyramide_rhomboidale_01.JPG) |
+| `activities/explore_monuments/resource/egypt/egypt.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/egypt/greatPyramidOfGiza.webp` | CC0-1.0 | 2002 Gary Todd (Source: https://commons.wikimedia.org/wiki/File:Giza_Great_Pyramid_of_Khufu_(9793952173).jpg) |
+| `activities/explore_monuments/resource/egypt/meidumPyramid.webp` | Unlicense | 2007 Neithsabes (Source: https://commons.wikimedia.org/wiki/File:Meidoum_pyramide_006.JPG) |
+| `activities/explore_monuments/resource/egypt/redPyramid.webp` | Unlicense | 2003 Chipdawes (Source: https://commons.wikimedia.org/wiki/File:RedPyramid.JPG) |
+| `activities/explore_monuments/resource/france/arlesAmphitheater.webp` | Unlicense | 2009 (WT-fr) OT Arles (Source: https://commons.wikimedia.org/wiki/File:Arenes_arles.JPG) |
+| `activities/explore_monuments/resource/france/chateaudeChambord.webp` | Unlicense | 2006 BjörnT (Source: https://commons.wikimedia.org/wiki/File:Chambord_Frontansicht.JPG) |
+| `activities/explore_monuments/resource/france/chateaudeChenonceau.webp` | Unlicense | 2017 Alf van Beem (Source: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau_photo_1.JPG) |
+| `activities/explore_monuments/resource/france/citedeCarcassonne.webp` | Unlicense | 2004 Petitemontagnedujura (Source: https://commons.wikimedia.org/wiki/File:Carcassonne_-_la_Cit%C3%A9.jpg) |
+| `activities/explore_monuments/resource/france/eiffelTower.webp` | Unlicense | 2005 Tognopop (Source: https://commons.wikimedia.org/wiki/File:Eiffel_Tower_20051010.jpg) |
+| `activities/explore_monuments/resource/france/france.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/france/montStMichel.webp` | CC0-1.0 | 2017 Ali Sabbagh (Source: https://commons.wikimedia.org/wiki/File:Mont_Saint-Michel_IMG_5109_(48875955288).jpg) |
+| `activities/explore_monuments/resource/france/palaisdesPapes.webp` | CC0-1.0 | 2005 Tognopop (Source: https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Palais_des_Papes_-_20050823.jpg) |
+| `activities/explore_monuments/resource/france/pontduGard.webp` | Unlicense | 2008 Mimova (Source: https://commons.wikimedia.org/wiki/File:Pontdugard.jpg) |
+| `activities/explore_monuments/resource/france/reimsCathedral.webp` | Unlicense | 2008 Mattana (Source: https://commons.wikimedia.org/wiki/File:Reims_Cathedrale_Notre_Dame_002_chevet.JPG) |
+| `activities/explore_monuments/resource/france/rocamadour.webp` | Unlicense | 2005 François Darras (Source: https://commons.wikimedia.org/wiki/File:Rocamadour_fda.jpg) |
+| `activities/explore_monuments/resource/germany/aulaPalatina.webp` | Unlicense | 2008 Berthold Werner (Source: https://commons.wikimedia.org/wiki/File:Trier_Konstantinbasilika_BW_1.JPG) |
+| `activities/explore_monuments/resource/germany/berlinCathedral.webp` | CC0-1.0 | 2016 Gary Todd (Source: https://commons.wikimedia.org/wiki/File:Berlin_Cathedral_(28668994926).jpg) |
+| `activities/explore_monuments/resource/germany/brandenburgGate.webp` | Unlicense | 2007 Evans1551 (Source: https://commons.wikimedia.org/wiki/File:Brandenburg_Gate_(summer_2005).JPG) |
+| `activities/explore_monuments/resource/germany/germany.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/germany/neuschwansteinCastle.webp` | CC0-1.0 | 2014 cameralends (Source: https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_(532850).jpg) |
+| `activities/explore_monuments/resource/germany/schwerinPalace.webp` | CC0-1.0 | 2012 Hermann Luyken (Source: https://commons.wikimedia.org/wiki/File:2012.02.26.121724_Schloss_Schwerin.jpg) |
+| `activities/explore_monuments/resource/germany/trierImperialBaths.webp` | Unlicense | 2008 Berthold Werner (Source: https://commons.wikimedia.org/wiki/File:Trier_Kaiserthermen_BW_1.JPG) |
+| `activities/explore_monuments/resource/germany/wormsCathedral.webp` | Unlicense | 2010 Immanuel Giel (Source: https://commons.wikimedia.org/wiki/File:Dommodell_Worms_04.jpg) |
+| `activities/explore_monuments/resource/india/ajantaCave.webp` | Unlicense | 2006 Jonathanawhite (Source: https://commons.wikimedia.org/wiki/File:Aurangabad_-_Ajanta_Caves_(32).JPG) |
+| `activities/explore_monuments/resource/india/charminar.webp` | Unlicense | 2008 Goutamkhandelwal (Source: https://commons.wikimedia.org/wiki/File:Charminar_1.JPG) |
+| `activities/explore_monuments/resource/india/gatewayofIndia.webp` | CC0-1.0 | 2010 Simon Steinberger (Source: https://commons.wikimedia.org/wiki/File:Gateway-of-India.jpg) |
+| `activities/explore_monuments/resource/india/goldenTemple.webp` | CC0-1.0 | 2011 Jasdeep Singh (Source: https://commons.wikimedia.org/wiki/File:Golden_Temple_.jpg) |
+| `activities/explore_monuments/resource/india/greatStupa.webp` | Unlicense | 1999 ArnoldBetten (Source: https://commons.wikimedia.org/wiki/File:Sanchi_Stupa_1_(1999).JPG) |
+| `activities/explore_monuments/resource/india/hawaMahal.webp` | Unlicense | 2006 Janwiki (Source: https://commons.wikimedia.org/wiki/File:Hawa_Mahal,_Jaipur,_India.jpg) |
+| `activities/explore_monuments/resource/india/india.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/india/konarkSunTemple.webp` | Unlicense | 2008 Tetraktys (Source: https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_Front_view.jpg) |
+| `activities/explore_monuments/resource/india/mysorePalace.webp` | Unlicense | 2006 Shiva sg (Source: https://commons.wikimedia.org/wiki/File:Mysore_Palace_2006.jpg) |
+| `activities/explore_monuments/resource/india/qutubMinar.webp` | CC0-1.0 | 2011 pramadas (Source: https://commons.wikimedia.org/wiki/File:Qutubmin.jpg) |
+| `activities/explore_monuments/resource/india/rangGhar.webp` | Unlicense | 2007 Porikolpok Oxom (Source: https://commons.wikimedia.org/wiki/File:Rangghar_Assam.JPG) |
+| `activities/explore_monuments/resource/india/victoriaMemorial.webp` | CC0-1.0 | 2010 Anourag (Source: https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Calcutta.jpg) |
+| `activities/explore_monuments/resource/italy/duomoDiMilano.webp` | CC0-1.0 | 2022 Leonhard Lenz (Source: https://commons.wikimedia.org/wiki/File:Duomo_di_Milano_2022-09-28_01.jpg) |
+| `activities/explore_monuments/resource/italy/florenceCathedral.webp` | CC0-1.0 | 2000 Gary Lee Todd (Source: https://commons.wikimedia.org/wiki/File:Florence_Cathedral_of_Santa_Maria_del_Fiore_(9808680104).jpg) |
+| `activities/explore_monuments/resource/italy/italy.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/italy/leaningTowerOfPisa.webp` | CC0-1.0 | 2007 boklm (Source: https://commons.wikimedia.org/wiki/File:Pisa_Campanile_(Bell_Tower)_-_The_Leaning_Tower_of_Pisa_(9808732895).jpg) |
+| `activities/explore_monuments/resource/italy/pantheon.webp` | CC0-1.0 | 2013 David Castor (Source: https://commons.wikimedia.org/wiki/File:Pantheon_April_2013.jpg) |
+| `activities/explore_monuments/resource/italy/pompeii.webp` | CC0-1.0 | 2015 Jebulon (Source: https://commons.wikimedia.org/wiki/File:Street_houses_Pompeii_Italy.jpg) |
+| `activities/explore_monuments/resource/italy/stMarkBasilica.webp` | CC0-1.0 | 2018 Bo Schunnesson (Source: https://commons.wikimedia.org/wiki/File:November_in_Venice.jpg) |
+| `activities/explore_monuments/resource/japan/arakuraShrine.webp` | CC0-1.0 | 2015 Dang Son (Source: https://commons.wikimedia.org/wiki/File:12-Chureito-pagoda-and-Mount-Fuji-Japan_(29677439878).jpg) |
+| `activities/explore_monuments/resource/japan/himejiCastle.webp` | CC0-1.0 | 2016 Floodmfx (Source: https://commons.wikimedia.org/wiki/File:Himeji_castle_q.jpg) |
+| `activities/explore_monuments/resource/japan/hiroshimaPeaceMemorialPark.webp` | CC0-1.0 | 2011 TimMilesWright (Source: https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Park_cenotaph.jpg) |
+| `activities/explore_monuments/resource/japan/japan.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/japan/okinawaShuriCastle.webp` | CC0-1.0 | 2015 jpichon_net  (Source: https://www.flickr.com/photos/132254976@N03/24025168715) |
+| `activities/explore_monuments/resource/key.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/usa/cabrillo.webp` | CC0-1.0 | 2017 allyndon (Source: https://commons.wikimedia.org/wiki/File:Cabrillo_National_Monument._California_Historical_Landmark_%5E56_-_Flickr_-_allyndon.jpg) |
+| `activities/explore_monuments/resource/usa/canyondeChelly.webp` | Unlicense | 1998 Nikater (Source: https://commons.wikimedia.org/wiki/File:Canyon_de_chelly09.jpg) |
+| `activities/explore_monuments/resource/usa/castillodeSanMarcos.webp` | Unlicense | 2006 National Park Service (Source: https://commons.wikimedia.org/wiki/File:Castillo_de_San_Marcos.jpg) |
+| `activities/explore_monuments/resource/usa/castleClinton.webp` | Unlicense | 1961 Jack E. Boucher, National Park Service (Source: https://commons.wikimedia.org/wiki/File:Castle_Clinton_National_Monument_in_Battery_Park_-_New_York_City_-_Areal_view_-_1961.jpg) |
+| `activities/explore_monuments/resource/usa/fortSumter.webp` | CC0-1.0 | 1998 Gary Todd (Source: https://commons.wikimedia.org/wiki/File:Fort_Sumter,_South_Carolina_(12583090893).jpg) |
+| `activities/explore_monuments/resource/usa/georgeWashingtonBirthplace.webp` | Unlicense | 2003 National Park Service (Source: https://commons.wikimedia.org/wiki/File:George_Washington_Birthplace_National_Monument,_Virginia_(e1c27488-14f6-4478-ab87-d36af60e34d3).jpg) |
+| `activities/explore_monuments/resource/usa/lincolnMemorial.webp` | CC0-1.0 | 2014 Brylie Christopher Oxley (Source: https://commons.wikimedia.org/wiki/File:US-WashingtonDC-LincolnMemorial-20140312_014138_HDR_v1.JPG) |
+| `activities/explore_monuments/resource/usa/mountRushmore.webp` | CC0-1.0 | 2017 Eekim (Source: https://commons.wikimedia.org/wiki/File:Mount_Rushmore,_Keystone,_South_Dakota.jpg) |
+| `activities/explore_monuments/resource/usa/navajo.webp` | Unlicense | 2004 Jon Sullivan (Source: https://commons.wikimedia.org/wiki/File:Betatakin_Cliff_Dwellings.jpg) |
+| `activities/explore_monuments/resource/usa/statueofLiberty.webp` | Unlicense | 2009 (WT-shared) Ypsilonatshared (Source: https://commons.wikimedia.org/wiki/File:Liberty_enlightening_the_world.JPG) |
+| `activities/explore_monuments/resource/usa/usa.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_monuments/resource/wonders/chichenItza.webp` | CC-BY-SA-4.0 | 2009 Daniel Schwen (Source: https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg) |
+| `activities/explore_monuments/resource/wonders/christTheRedeemer.webp` | CC-BY-SA-4.0 | 2014 Chensiyuan (Source: https://commons.wikimedia.org/wiki/File:1_cristor_redentor_2014.jpg) |
+| `activities/explore_monuments/resource/wonders/colosseum.webp` | Unlicense | 2009 Urse Ovidiu (Source: https://commons.wikimedia.org/wiki/File:Colosseum_Roma_2009.jpg) |
+| `activities/explore_monuments/resource/wonders/greatWallofChina.webp` | CC0-1.0 | 2006 Nicolas Perrault III (Source: https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG) |
+| `activities/explore_monuments/resource/wonders/machuPicchu.webp` | CC0-1.0 | 2014 Guillaume Pascal (Source: https://commons.wikimedia.org/wiki/File:Yet_another_pic_of_machu_picchu.jpg) |
+| `activities/explore_monuments/resource/wonders/petra.webp` | Unlicense | 2009 Berthold Werner (Source: https://commons.wikimedia.org/wiki/File:Petra_Jordan_BW_36.JPG) |
+| `activities/explore_monuments/resource/wonders/tajMahal.webp` | CC-BY-SA-4.0 | 2010 Yann (Source: https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg) |
+| `activities/explore_monuments/resource/wonders/world-map.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/explore_world_animals/explore_world_animals.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/explore_world_animals/resource/animals/bison.webp` | CC0-1.0 | 2008 Kurt Kaiser (Source: https://commons.wikimedia.org/wiki/File:American_Bison_9.jpg) |
+| `activities/explore_world_animals/resource/animals/chameleon.webp` | Unlicense | 2017 Nilesh1104 (Source: https://commons.wikimedia.org/wiki/File:GARDEN_CHAMELEON.jpeg) |
+| `activities/explore_world_animals/resource/animals/crocodile.webp` | Unlicense | 2006 Djambalawa (Source: https://commons.wikimedia.org/wiki/File:Saltwater_Crocodile_on_a_river_bank_(cropped).jpg) |
+| `activities/explore_world_animals/resource/animals/dragon.webp` | Unlicense | 2008 TimVickers (Source: https://commons.wikimedia.org/wiki/File:Varanus_komodoensis_(5).jpg) |
+| `activities/explore_world_animals/resource/animals/giraffe.webp` | CC0-1.0 | 2017 Mike and Lara Wolfe (Source: https://commons.wikimedia.org/wiki/File:Giraffe_courtship_(25657342808).jpg) |
+| `activities/explore_world_animals/resource/animals/hedgehog.webp` | Unlicense | 2020 George Chernilevsky (Source: https://commons.wikimedia.org/wiki/File:Erinaceus_roumanicus_2020_G2.jpg) |
+| `activities/explore_world_animals/resource/animals/jaguar.webp` | CC0-1.0 | 2017 Frieda Bredesen (Source: https://commons.wikimedia.org/wiki/File:Two_Jaguar_Sisters.jpg) |
+| `activities/explore_world_animals/resource/animals/kangaroo.webp` | Unlicense | 2009 Vicki Nunn (Source: https://commons.wikimedia.org/wiki/File:Eastern_Grey_Kangaroo_%26_Joey2.jpg) |
+| `activities/explore_world_animals/resource/animals/koala.webp` | Unlicense | 2002 BurningWell (Source: https://commons.wikimedia.org/wiki/File:Koala_Perth_Zoo.jpg) |
+| `activities/explore_world_animals/resource/animals/lemur.webp` | CC0-1.0 | 2017 Mathias Appel (Source: https://commons.wikimedia.org/wiki/File:Lemur_(37122852696).jpg) |
+| `activities/explore_world_animals/resource/animals/moose.webp` | Unlicense | 2012 Ryan Hagerty (Source: https://commons.wikimedia.org/wiki/File:Male_Moose.jpg) |
+| `activities/explore_world_animals/resource/animals/narwhal.webp` | Unlicense | 2006 Dr Kristin Laidre (Source: https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg) |
+| `activities/explore_world_animals/resource/animals/panda.webp` | Unlicense | 2004 Jeff Kubina (Source: https://commons.wikimedia.org/wiki/File:Giant_Panda_2004-03-2.jpg) |
+| `activities/explore_world_animals/resource/animals/polar_bear.webp` | Unlicense | 2012 anonymous (Source: https://commons.wikimedia.org/wiki/File:Churchill_Wildlife_Management_Area_polar_bear30.JPG) |
+| `activities/explore_world_animals/resource/animals/question.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/explore_world_animals/resource/animals/scarlet_macaw.webp` | CC0-1.0 | 2009 Dcoetzee (Source: https://commons.wikimedia.org/wiki/File:Scarlet_macaw_at_Cougar_Mountain_Zoological_Park.jpg) |
+| `activities/explore_world_music/explore_world_music.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/explore_world_music/resource/music/africa.ogg` | CC0-1.0 | 2012 Michi Henning (Source: https://commons.wikimedia.org/wiki/File:Djembe_accompaniment.ogg) |
+| `activities/explore_world_music/resource/music/africa.webp` | Unlicense | 2007 Kenneth Ritchards (Source: https://commons.wikimedia.org/wiki/File:Bata_drums.jpg) |
+| `activities/explore_world_music/resource/music/america.ogg` | CC-BY-3.0 | 2008 Karel Schmiedberger (Source: https://commons.wikimedia.org/wiki/File:08-rock-n-roll.ogg) |
+| `activities/explore_world_music/resource/music/america.webp` | CC-BY-2.0 | 2002 Tom Harpel (Source: https://commons.wikimedia.org/wiki/File:Onalaska-Practice6.jpg) |
+| `activities/explore_world_music/resource/music/australia.ogg` | Unlicense | 2005 Jouke kooistra and Rob Tol (Source: https://archive.org/details/didgeridoorelax) |
+| `activities/explore_world_music/resource/music/australia.webp` | CC-BY-2.0 | 2011 Steve Evans (Source: https://commons.wikimedia.org/wiki/File:Australia_Aboriginal_Culture_009.jpg) |
+| `activities/explore_world_music/resource/music/beethoven.ogg` | CC0-1.0 | 2019 Drummyfish (Source: https://commons.wikimedia.org/wiki/File:Sym_9_Second_Movement.ogg) |
+| `activities/explore_world_music/resource/music/ireland.ogg` | CC-BY-3.0 | 2019 peakfiddler (Source: https://commons.wikimedia.org/wiki/File:The_Wind_that_Shakes_the_Barley.ogg) |
+| `activities/explore_world_music/resource/music/ireland.webp` | CC-BY-2.0 | 2012 candyschwartz (Source: https://commons.wikimedia.org/wiki/File:Lunny_irvine_o_flynn_glackin.jpg) |
+| `activities/explore_world_music/resource/music/italy.ogg` | Unlicense | 1920 Adam Cuerden (Source: https://commons.wikimedia.org/wiki/File:Enrico_Caruso,_George_Frideric_Handel,_Ombra_mai_fu_(Serse).ogg) |
+| `activities/explore_world_music/resource/music/italy.webp` | CC0-1.0 | 2013 SoriamuséuM (Source: https://commons.wikimedia.org/wiki/File:%C3%93pera_c%C3%A1sina.jpg) |
+| `activities/explore_world_music/resource/music/japan.ogg` | CC0-1.0 | 2013 Scott Harding (Source: https://commons.wikimedia.org/wiki/File:02_Taiko2_(short).oga) |
+| `activities/explore_world_music/resource/music/japan.webp` | Unlicense | 2009 takami torao (Source: https://commons.wikimedia.org/wiki/File:Agidaiko03.jpg) |
+| `activities/explore_world_music/resource/music/mexico.ogg` | Unlicense | 2017 Mex-Django (Source: https://commons.wikimedia.org/wiki/File:Himno_Nacional_Mexicano_-_Mariachi_Mexico_de_Pepe_Villa.ogg) |
+| `activities/explore_world_music/resource/music/mexico.webp` | CC0-1.0 | 2011 Elidealista (Source: https://commons.wikimedia.org/wiki/File:Wikipedia_10_Guadalajara_-_Mariachi.jpg) |
+| `activities/explore_world_music/resource/music/middleeast.ogg` | Unlicense | 2008 Safiye Ayla (Source: https://archive.org/details/KatibimuskudaraGiderIken-SafiyeAyla) |
+| `activities/explore_world_music/resource/music/middleeast.webp` | CC0-1.0 | 2014 Metropolitan Museum of Art (Source: https://commons.wikimedia.org/wiki/File:Dut%C4%81r_MET_DP703859.jpg) |
+| `activities/explore_world_music/resource/music/orchestra.webp` | Unlicense | 2009 ABC Informática (Source: https://commons.wikimedia.org/wiki/File:Orchestra_of_the_18th_Century.jpg) |
+| `activities/explore_world_music/resource/music/suitcase.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/family/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geo-country/resource/argentina/argentina.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet (
