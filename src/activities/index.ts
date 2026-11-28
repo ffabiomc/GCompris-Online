@@ -18,6 +18,7 @@
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
 //   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
+//   calendar     ← calendar
 //   graduated_line ← graduated_line_read, graduated_line_use
 //   checkers     ← checkers, checkers_2players
 //   fifteen      ← fifteen, sixteen
@@ -52,6 +53,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
   vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
+  calendar: () => import("./calendar/view").then((m) => m.calendarEngine),
   graduated_line: () => import("./graduated_line/view").then((m) => m.graduatedLineEngine),
   checkers: () => import("./checkers/view").then((m) => m.checkersEngine),
   fifteen: () => import("./fifteen/view").then((m) => m.fifteenEngine),

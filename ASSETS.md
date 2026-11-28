@@ -231,6 +231,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/braille_fun/braille_fun.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/braille_fun/resource/hillside.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/braille_fun/resource/plane.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/calendar/calendar.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/categorization/resource/images/alphabets/lowerA.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/lowerB.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/lowerC.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |

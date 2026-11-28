@@ -1300,6 +1300,12 @@
       "options": {
         "mode": "number2tick"
       }
+    },
+    {
+      "id": "calendar",
+      "engine": "calendar",
+      "options": {},
+      "datasetJs": "src/activities/calendar/calendar_dataset.js"
     }
   ],
   "coreAssets": [
