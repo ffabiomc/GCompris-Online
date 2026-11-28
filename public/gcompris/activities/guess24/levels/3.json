@@ -1,0 +1,56 @@
+{
+  "objective": {
+    "en": "Multiplication required.",
+    "ar": "الضرب مطلوب.",
+    "az": "Vurma tələb olunur.",
+    "be": "Патрабуецца аперацыя множання.",
+    "bg": "Изисква се умножение.",
+    "br": "Ret eo liesaat.",
+    "ca": "Es requereix multiplicar.",
+    "ca@valencia": "Es requerix multiplicar.",
+    "cs": "Je vyžadováno násobení.",
+    "de": "Multiplikation erforderlich.",
+    "el": "Απαιτείται πολλαπλασιασμός.",
+    "eo": "Postulas multiplikadon.",
+    "es": "Es necesario multiplicar.",
+    "eu": "Biderketa beharrezkoa da.",
+    "fi": "Vaaditaan kertolaskua.",
+    "fr": "Multiplication nécessaire.",
+    "gl": "Fai falla multiplicar.",
+    "gu": "ગુણાકાર જરૂરી છે.",
+    "he": "צריך כפל.",
+    "hr": "Operacija množenja je obavezna.",
+    "hu": "Szorzás szükséges",
+    "id": "Diperlukan perkalian.",
+    "it": "Moltiplicazione richiesta.",
+    "ka": "საჭიროა გამრავლება.",
+    "lt": "Privalomas daugybos veiksmas.",
+    "lv": "Nepieciešama reizināšana.",
+    "ml": "ഗുണനം ഉണ്ടായിരിക്കണം.",
+    "nl": "Vermenigvuldigen vereist.",
+    "nn": "Krev gonging",
+    "pl": "Wymagane mnożenie.",
+    "pt": "Multiplicação necessária.",
+    "pt_BR": "Multiplicação obrigatória.",
+    "ro": "Necesită înmulțire.",
+    "ru": "Требуется умножение.",
+    "sa": "गुणनम् आवश्यकम्।",
+    "sk": "Vyžaduje znalosť násobenia.",
+    "sl": "Zahtevano množenje.",
+    "sq": "Lypset shumëzim.",
+    "sv": "Multiplikation behövs.",
+    "sw": "Kuzidisha kunahitajika.",
+    "tr": "Çarpma gerekiyor.",
+    "uk": "Потрібне множення."
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "count": 20,
+      "complexities": [
+        2
+      ],
+      "operatorsCount": 3
+    }
+  ]
+}

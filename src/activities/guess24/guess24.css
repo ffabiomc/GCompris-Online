@@ -1,0 +1,130 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.guess24 {
+  --card: clamp(56px, min(calc(var(--unit) * 14), 20vw), 130px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #8a4b1d;
+  overflow-y: auto;
+}
+
+.g24-instruction {
+  margin: 0;
+  padding: 0.3em 0.9em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.5);
+  color: #373737;
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+  text-align: center;
+}
+
+.g24-cards,
+.g24-ops {
+  position: relative;
+  display: flex;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1);
+  border-radius: calc(var(--unit) * 1);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.g24-card {
+  width: var(--card);
+  height: calc(var(--card) * 1.25);
+  border: 4px solid #1b8bd2;
+  border-radius: calc(var(--card) * 0.12);
+  background: #fff;
+  color: #373737;
+  font: inherit;
+  font-size: calc(var(--card) * 0.45);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 150ms;
+}
+
+.g24-card.selected {
+  background: #ffd54a;
+}
+
+.g24-card.refused {
+  background: #eb7878;
+}
+
+.g24-op {
+  width: calc(var(--card) * 0.7);
+  height: calc(var(--card) * 0.7);
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #f9a34c;
+  color: #fff;
+  font: inherit;
+  font-size: calc(var(--card) * 0.38);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.g24-op.selected {
+  background: #e05a1a;
+  scale: 1.1;
+}
+
+.g24-op:disabled,
+.g24-card:disabled {
+  cursor: default;
+}
+
+.g24-op:disabled {
+  opacity: 0.6;
+}
+
+.g24-panel {
+  display: flex;
+  gap: calc(var(--unit) * 2);
+}
+
+.g24-steps,
+.g24-solution {
+  min-width: 9em;
+  min-height: 4.4em;
+  margin: 0;
+  padding: 0.3em 0.7em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.8);
+  color: #373737;
+  font-family: inherit;
+  font-size: max(15px, calc(var(--unit) * 2.4));
+  font-weight: 700;
+}
+
+.g24-solution {
+  color: #2a6f97;
+}
+
+.g24-solution:empty {
+  display: none;
+}
+
+.g24-bottom {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.g24-tool {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.g24-tool img {
+  width: max(44px, calc(var(--unit) * 7));
+}
+
+.g24-tool[hidden] {
+  display: none;
+}

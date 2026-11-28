@@ -1,0 +1,57 @@
+{
+  "objective": {
+    "en": "Division required.",
+    "ar": "القسمة مطلوبة.",
+    "az": "Bölmə tələb olunur.",
+    "be": "Патрабуецца дзяленне.",
+    "bg": "Изисква се подразделение.",
+    "br": "Ret eo rannañ.",
+    "ca": "Es requereix dividir.",
+    "ca@valencia": "Es requerix dividir.",
+    "cs": "Je potřeba dělení.",
+    "de": "Division erforderlich.",
+    "el": "Απαιτείται διαίρεση.",
+    "eo": "Postulas dividadon.",
+    "es": "Es necesario dividir.",
+    "eu": "Zatiketa beharrezkoa da.",
+    "fi": "Vaaditaan jakolaskua.",
+    "fr": "Division nécessaire.",
+    "gl": "Requírese dividir.",
+    "gu": "ભાગાકાર જરૂરી છે.",
+    "he": "צריך חילוק.",
+    "hr": "Operacija dijeljenja je obavezna.",
+    "hu": "Osztás",
+    "ia": "Division requirite.",
+    "id": "Diperlukan pembagian.",
+    "it": "Divisione richiesta.",
+    "ka": "აუცილებელია გაყოფა.",
+    "lt": "Privalomas dalybos veiksmas.",
+    "lv": "Nepieciešama dalīšana.",
+    "ml": "ഹരണം ഉണ്ടായിരിക്കണം.",
+    "nl": "Delen vereist.",
+    "nn": "Krev deling",
+    "pl": "Wymagane dzielenie.",
+    "pt": "Divisão necessária.",
+    "pt_BR": "Divisão obrigatória.",
+    "ro": "Necesită împărțire.",
+    "ru": "Требуется деление.",
+    "sa": "विभागः आवश्यकः।",
+    "sk": "Vyžaduje znalosť delenia.",
+    "sl": "Zahtevano deljenje.",
+    "sq": "Lypset pjesëtim.",
+    "sv": "Division behövs.",
+    "sw": "Mgawanyiko unahitajika.",
+    "tr": "Bölme gerekiyor.",
+    "uk": "Потрібне ділення."
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "count": 20,
+      "complexities": [
+        3
+      ],
+      "operatorsCount": 4
+    }
+  ]
+}

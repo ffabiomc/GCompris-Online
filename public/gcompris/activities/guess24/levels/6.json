@@ -1,0 +1,50 @@
+{
+  "objective": {
+    "en": "All operators required.",
+    "ar": "كلّ العوامل مطلوبة",
+    "be": "Патрабуюцца ўсе аператары.",
+    "bg": "Необходими са всички оператори.",
+    "br": "Ret eo ober gant an holl arouezioù jediñ",
+    "ca": "Es requereixen tots els operadors.",
+    "ca@valencia": "Es requerixen tots els operadors.",
+    "cs": "Jsou vyžadovány všechny operátory.",
+    "de": "Alle Operatoren erforderlich.",
+    "el": "Απαιτούνται όλοι οι τελεστές.",
+    "eo": "Ĉiuj operatoroj bezonatas.",
+    "es": "Se necesitan todas las operaciones.",
+    "eu": "Eragile guztiak behar dira.",
+    "fr": "Tous les opérateurs requis.",
+    "gl": "Necesítanse todos os operadores.",
+    "gu": "બધા ચિહ્નોનો ઉપયોગ જરૂરી છે.",
+    "he": "כל הפעולות נחוצות.",
+    "hr": "Svi operateri su potrebni.",
+    "id": "Semua operator diperlukan.",
+    "it": "Sono richiesti tutti gli operatori.",
+    "ka": "ყველა ოპერატორი აუცილებელია.",
+    "lt": "Visi veiksmai yra privalomi.",
+    "lv": "Jāizmanto visi operatori.",
+    "ml": "എല്ലാ ക്രിയകളും ഉണ്ടായിരിക്കണം.",
+    "nl": "Alle vereiste operators.",
+    "pl": "Wymagane wszystkie działania.",
+    "pt": "Todos os operadores são necessários.",
+    "pt_BR": "Todos os operadores são necessários.",
+    "ru": "Необходимы все знаки.",
+    "sk": "Vyžadované všetky operácie.",
+    "sl": "Zahtevani so vsi operatorji.",
+    "sq": "Janë të domosdoshëm krejt operatorët.",
+    "sv": "Alla räknesätt krävs.",
+    "tr": "Tüm işleçler gerekli.",
+    "uk": "Слід вказати усі оператори.",
+    "zh_CN": "必须输入所有操作符。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "count": 20,
+      "complexities": [
+        4
+      ],
+      "operatorsCount": 4
+    }
+  ]
+}

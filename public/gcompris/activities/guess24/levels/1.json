@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Solvable with + and -.",
+    "ar": "للحل بواسطة +، -.",
+    "az": "+ və - ilə həll edə bilmək.",
+    "bg": "Може да се реши с + и -.",
+    "br": "Diskoulmus gant + ha -.",
+    "ca": "Solucionable amb + i -.",
+    "ca@valencia": "Solucionable amb + i -.",
+    "cs": "Řešitelné pomocí + a -.",
+    "el": "Λύνεται με προσθέσεις και αφαιρέσεις.",
+    "eo": "Solvebla per + kaj -.",
+    "es": "Se puede resolver con + y -.",
+    "eu": "+ eta - erabiliz ebatz daiteke.",
+    "fi": "Ratkaistavissa +:lla ja -:lla.",
+    "fr": "Pouvant être résolu avec + et -.",
+    "gl": "Pode solucionarse con + e -.",
+    "gu": "+ અને - સાથે ઉકેલી શકાય છે.",
+    "he": "פתיר בעזרת + ו־-.",
+    "hr": "Rješivo s + i -.",
+    "hu": "Megoldható + és - segítségével.",
+    "id": "Bisa diselesaikan dengan + dan -.",
+    "it": "Risolvibile con + e -.",
+    "ka": "ამოხსნადია +-ით და --ით.",
+    "lt": "Išsprendžiama su + ir -.",
+    "lv": "Atrisināms ar + un −.",
+    "ml": "+ ഉം - ഉം കൊണ്ട് പരിഹരിക്കാം.",
+    "nl": "Op te lossen met + en -.",
+    "nn": "Kan løysast med + og −",
+    "pl": "Rozwiązywalne z + oraz -.",
+    "pt": "Solucionável com + e -.",
+    "pt_BR": "Solucionável com + e -.",
+    "ro": "Rezolvabil cu + și − .",
+    "ru": "Решается с помощью «+» и «-».",
+    "sa": "+ तथा - सह समाधानीयम् ।",
+    "sl": "Rešljivo z + in -.",
+    "sq": "E zgjidhshme me + and -.",
+    "sv": "Går att lösa med + och -.",
+    "sw": "Inaweza kutatuliwa kwa + na -.",
+    "tr": "+ ve − ile çözülebilir.",
+    "uk": "Розв'язуване з + і -."
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "count": 10,
+      "complexities": [
+        1
+      ],
+      "operatorsCount": 2
+    }
+  ]
+}

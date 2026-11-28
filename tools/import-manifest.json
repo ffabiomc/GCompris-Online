@@ -1754,6 +1754,17 @@
       ]
     },
     {
+      "id": "guess24",
+      "engine": "guess24",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/guess24/resource/guess24.json",
+          "to": "activities/guess24/resource/guess24.json"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
@@ -1890,7 +1901,9 @@
     "src/core/resource/cancel.svg",
     "src/core/resource/apply.svg",
     "src/core/resource/sounds/bleep.wav",
-    "src/core/resource/sounds/darken.wav"
+    "src/core/resource/sounds/darken.wav",
+    "src/core/resource/bonus/sun_good.svg",
+    "src/core/resource/bonus/sun_bad.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -2656,6 +2669,10 @@
     "ctExpert": {
       "ctx": "ActivityConfig",
       "msgid": "Discover a category, grouping items together"
+    },
+    "g24Instruction": {
+      "ctx": "Guess24",
+      "msgid": "Use the four numbers with given operators to find 24."
     }
   },
   "voices": [

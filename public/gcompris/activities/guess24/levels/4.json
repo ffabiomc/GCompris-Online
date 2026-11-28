@@ -1,0 +1,55 @@
+{
+  "objective": {
+    "en": "Solvable with all operators.",
+    "ar": "للحلّ بكل العمليات.",
+    "az": "Bütün əməllər ilə həll edə bilmək.",
+    "be": "Вырашаецца любым аператарам.",
+    "bg": "Решимо с всички оператори.",
+    "br": "Diskoulmus gant an holl arouezioù jediñ.",
+    "ca": "Solucionable amb tots els operadors.",
+    "ca@valencia": "Solucionable amb tots els operadors.",
+    "cs": "5ešitelné všemi operátory.",
+    "el": "Λύνεται με όλες τις πράξεις.",
+    "eo": "Solvebla per ĉiuj operatoroj.",
+    "es": "Se puede resolver con todos los operadores.",
+    "eu": "Eragile guztiekin ebatz daiteke.",
+    "fr": "Pouvant être résolu avec tous les opérateurs.",
+    "gl": "Pode solucionarse con todos os operadores.",
+    "gu": "બધા ચિહ્નો સાથે ઉકેલી શકાય છે.",
+    "he": "פתיר עם כל הסימנים.",
+    "hr": "Riješivo sa svim operatorima.",
+    "hu": "Minden művelettel megoldható.",
+    "id": "Bisa diselesaikan dengan semua operasi.",
+    "it": "Risolvibile con tutti gli operatori.",
+    "ka": "ამოხსნადია ყველა ოპერატორით.",
+    "lt": "Išsprendžiama su visais matematiniais veiksmais.",
+    "lv": "Aprēķināms ar visiem operatoriem.",
+    "ml": "എല്ലാ ക്രിയകളും ഉപയോഗിച്ച് പരിഹരിക്കാം.",
+    "nl": "Op te lossen met alle operatoren.",
+    "nn": "Kan løysast med alle operatorane",
+    "pl": "Rozwiązywalne przy użyciu wszystkich znaków działań.",
+    "pt": "Solucionável com todos os operadores.",
+    "pt_BR": "Solucionável com todas as operações.",
+    "ro": "Rezolvabil cu toți operatorii.",
+    "ru": "Решается с помощью всех знаков.",
+    "sa": "सर्वेषां संचालकानाम् सह समाधानयोग्यः।",
+    "sk": "Riešiteľné všetkými operátormi.",
+    "sl": "Rešljivo z vsemi operatorji.",
+    "sq": "I zgjidhshëm me krejt veprimet.",
+    "sv": "Går att lösa med alla räknesätt.",
+    "sw": "Inaweza kutatuliwa na waendeshaji wote.",
+    "tr": "Tüm işleçlerle çözülebilir",
+    "uk": "Розв'язуване з усіма операторами."
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "count": 20,
+      "complexities": [
+        2,
+        3
+      ],
+      "operatorsCount": 4
+    }
+  ]
+}

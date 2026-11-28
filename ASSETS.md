@@ -3215,6 +3215,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/graph-coloring/resource/shapes/star.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/star_simple.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/triangle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/guess24/guess24.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/guess24/resource/guess24.json` | CC0-1.0 | 2023 Bruno Anselme |
 | `activities/guesscount/guesscount.svg` | CC-BY-SA-4.0 | 2017 Rahul Yadav; 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
@@ -5064,6 +5066,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bonus/lion_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/sun_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/sun_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/tux_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/tux_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/cancel.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
