@@ -1,0 +1,74 @@
+{
+  "objective": {
+    "en": "Play with simple photographs.",
+    "ar": "العب بالصور الفوتوغرافية.",
+    "az": "Sadə fotoşəkillər ilə oyun.",
+    "be": "Гуляйце з простымі фатаздымкамі.",
+    "bg": "Игра с прости снимки.",
+    "br": "C'hoari gant fotoioù eeun.",
+    "ca": "Juga amb fotografies senzilles.",
+    "ca@valencia": "Juga amb fotografies senzilles.",
+    "cs": "Hraj s jednoduchými fotografiemi.",
+    "de": "Spielen mit einfachen Fotos.",
+    "el": "Παιχνίδι με απλές φωτογραφίες.",
+    "eo": "Ludu per simplaj fotoj.",
+    "es": "Juega con fotografías sencillas.",
+    "et": "Mängi lihtsate fotodega.",
+    "eu": "Jokatu argazki errezekin.",
+    "fi": "Leiki yksinkertaisilla valokuvilla.",
+    "fr": "Jouer avec des photographies simples.",
+    "ga": "Imir le grianghraif shimplí.",
+    "gl": "Xogar con fotografías sinxelas.",
+    "gu": "સરળ ફોટોગ્રાફ્સ સાથે રમો.",
+    "he": "לשחק עם תמונות פשוטות.",
+    "hr": "Igraj se jednostavnim fotografijama.",
+    "hu": "Játék egyszerű fotókkal.",
+    "id": "Bermain dengan foto-foto sederhana.",
+    "it": "Gioca con semplici fotografie.",
+    "ka": "თამაში მარტივი სურათებით.",
+    "kn": "ಸರಳವಾದ ಛಾಯಾಚಿತ್ರಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisk su paprastomis nuotraukomis.",
+    "lv": "Spēlējies ar vienkāršām fotogrāfijām.",
+    "mk": "Играјте со едноставни фотографии.",
+    "ml": "ലളിതമായ ഫോട്ടോഗ്രാഫുകൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met eenvoudige foto's spelen.",
+    "nn": "Leik med enkle fotografi",
+    "pl": "Gra z użyciem prostych zdjęć.",
+    "pt": "Jogar com fotografias simples.",
+    "pt_BR": "Jogue com fotografias simples.",
+    "ro": "Joacă cu fotografii simple.",
+    "ru": "Игра с простыми фотографиями.",
+    "sa": "सरलछायाचित्रैः सह क्रीडन्तु।",
+    "sk": "Hrať s jednoduchými fotografiami.",
+    "sl": "Igrajte se z enostavnimi fotografijami.",
+    "sq": "Luani me fotografi të thjeshta.",
+    "sv": "Lek med enkla fotografier.",
+    "sw": "Cheza na picha rahisi.",
+    "ta": "எளிய புகைப்படங்களுடன் விளையாடுங்கள்.",
+    "tr": "Yalın fotoğraflarla oyna.",
+    "uk": "Грати із простими фотографіями.",
+    "zh_CN": "用简单的照片进行游戏。",
+    "zh_TW": "用簡單的相片來玩。"
+  },
+  "difficulty": 3,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board9_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board10_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board11_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board12_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board13_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board14_0.qml"
+    ]
+  ]
+}

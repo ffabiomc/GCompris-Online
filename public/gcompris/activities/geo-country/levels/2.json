@@ -1,0 +1,69 @@
+{
+  "objective": {
+    "en": "Countries of Asia.",
+    "ar": "دول آسيا.",
+    "az": "Asiya ölkəıləri.",
+    "be": "Краіны Азіі.",
+    "bg": "Държави в Азия.",
+    "br": "Ranndirioù Azia.",
+    "ca": "Països d'Àsia.",
+    "ca@valencia": "Països d'Àsia.",
+    "cs": "Země Asie.",
+    "de": "Asiatische Länder.",
+    "el": "Χώρες της Ασίας.",
+    "eo": "Landoj de Azio.",
+    "es": "Países de Asia.",
+    "et": "Aasia riigid.",
+    "eu": "Asiako herrialdeak.",
+    "fa": "کشور های آسیا.",
+    "fi": "Aasian maat.",
+    "fr": "Pays d'Asie.",
+    "ga": "Tíortha na hÁise.",
+    "gl": "Países de Asia.",
+    "gu": "એશિયાના દેશો.",
+    "he": "הארצות של אסיה.",
+    "hr": "Države Azije.",
+    "hu": "Ásia országai",
+    "id": "Negara-negara Asia.",
+    "it": "Stati dell'Asia.",
+    "ja": "アジアの国。",
+    "ka": "აზიის ქვეყნები.",
+    "kab": "Timura n Asya.",
+    "kn": "ಏಷ್ಯಾದ ದೇಶಗಳು.",
+    "lt": "Azijos valstybės.",
+    "lv": "Āzijas valstis.",
+    "mk": "Региони во Норвешка.",
+    "ml": "ഏഷ്യയിലെ രാജ്യങ്ങൾ.",
+    "nl": "Landen in Azië.",
+    "nn": "Land i Asia",
+    "pl": "Kraje Azji.",
+    "pt": "Países da Ásia.",
+    "pt_BR": "Países da Ásia.",
+    "ro": "Țări din Asia.",
+    "ru": "Страны Азии.",
+    "sa": "एशियायाः देशाः ।",
+    "sk": "Ázijské krajiny.",
+    "sl": "Države v Aziji.",
+    "sq": "Vende të Azisë.",
+    "sv": "Asiens länder.",
+    "sw": "Nchi za Asia.",
+    "ta": "ஆசியாவில் உள்ள நாடுகள்.",
+    "tr": "Asya Ülkeleri.",
+    "uk": "Країни Азії.",
+    "zh_CN": "亚洲国家。",
+    "zh_TW": "亞洲的國家。"
+  },
+  "difficulty": 6,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board12_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board5_0.qml",
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board5_1.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board14_0.qml"
+    ]
+  ]
+}

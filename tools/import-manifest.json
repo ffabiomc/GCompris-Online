@@ -135,6 +135,39 @@
         "answerGlow": false,
         "displayDropCircle": true
       }
+    },
+    {
+      "id": "chronos",
+      "engine": "babymatch",
+      "boards": {
+        "fromData": true
+      },
+      "options": {
+        "answerGlow": true,
+        "displayDropCircle": true
+      }
+    },
+    {
+      "id": "details",
+      "engine": "babymatch",
+      "boards": {
+        "fromData": true
+      },
+      "options": {
+        "answerGlow": false,
+        "displayDropCircle": false
+      }
+    },
+    {
+      "id": "geo-country",
+      "engine": "babymatch",
+      "boards": {
+        "fromData": true
+      },
+      "options": {
+        "answerGlow": false,
+        "displayDropCircle": true
+      }
     }
   ],
   "coreAssets": [

@@ -1,0 +1,67 @@
+{
+  "objective": {
+    "en": "For children who can read numbers.",
+    "ar": "للأطفال القادرين على قراءة الأعداد.",
+    "az": "Rəqəmləri oxumağı bacaran uşaqlar üçün.",
+    "be": "Для дзяцей, якія ўмеюць чытаць лічбы.",
+    "bg": "За деца, които познават числата.",
+    "br": "Evit bugale gouest da lenn niveroù.",
+    "ca": "Per a infants que poden llegir els nombres.",
+    "ca@valencia": "Per a infants que poden llegir els nombres.",
+    "cs": "Pro děti, které umí číst čísla.",
+    "de": "Für Kinder, die Zahlen lesen können.",
+    "el": "Για παιδιά που μπορούν να διαβάζουν αριθμούς.",
+    "eo": "Por infanoj, kiuj scipovas legi nombrojn.",
+    "es": "Para niños que saben leer números.",
+    "et": "Lastele, kes tunnevad numbreid.",
+    "eu": "Zenbakiak irakurtzen dakiten haurrentzat.",
+    "fa": "برای کودکانی که میتوانند اعداد را بخوانند.",
+    "fi": "Lapsille, jotka osaavat lukea numeroita.",
+    "fr": "Pour les enfants sachant lire les nombres.",
+    "ga": "Do pháistí atá in ann uimhreacha a léamh",
+    "gl": "Para os nenos que saiban ler números.",
+    "gu": "જે બાળકો નંબરો વાંચી શકે છે તેમના માટે.",
+    "he": "לילדים שיודעים לקרוא מספרים.",
+    "hr": "Za djecu koja znaju čitati brojeve.",
+    "hu": "Azon gyerekeknek, akik ismerik a számokat.",
+    "id": "Untuk anak-anak yang bisa membaca angka.",
+    "it": "Per i bambini che sanno leggere i numeri.",
+    "ja": "数字が読める子供向け。",
+    "ka": "ბავშვებისთვის, ვისაც რიცხვების კითხვა შეუძლია.",
+    "kn": "ಸಂಖ್ಯೆಗಳನ್ನು ಓದಲು ಸಾಧ್ಯವಿರುವ ಮಕ್ಕಳಿಗಾಗಿ.",
+    "lt": "Vaikams, mokantiems perskaityti skaičius.",
+    "lv": "Bērniem, kuri jau saprot skaitļus.",
+    "mk": "За деца кои можат да читаат броеви.",
+    "ml": "സംഖ്യകൾ വായിക്കാൻ കഴിയുന്ന കുട്ടികൾക്കു വേണ്ടി.",
+    "nl": "Voor kinderen die getallen kunnen lezen.",
+    "nn": "For barn som kan lesa tal",
+    "pl": "Dla dzieci, które umieją czytać liczby.",
+    "pt": "Para as crianças que conseguem ler números.",
+    "pt_BR": "Para crianças que conseguem ler números.",
+    "ro": "Pentru copii care pot citi numerele.",
+    "ru": "Для детей, умеющих читать числа. ",
+    "sa": "ये बालकाः संख्यां पठितुं शक्नुवन्ति तेषां कृते।",
+    "sk": "Pre deti, ktoré poznajú čísla.",
+    "sl": "Za otroke, ki znajo brati številke.",
+    "sq": "Për fëmijë që mund të lexojnë numra.",
+    "sv": "För barn som kan läsa siffror.",
+    "sw": "Kwa watoto wanaoweza kusoma nambari.",
+    "ta": "எண்களை வாசிக்கக்கூடிய குழந்தைகளுக்காக.",
+    "tr": "Sayıları okuyabilen çocuklar için.",
+    "uk": "Для дітей, які вміють читати числа.",
+    "zh_CN": "能够识读数字的儿童。",
+    "zh_TW": "給已經可以數數字的孩子們。"
+  },
+  "difficulty": 5,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/chronos/resource/board/board1_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/chronos/resource/board/board3_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/chronos/resource/board/board4_0.qml"
+    ]
+  ]
+}

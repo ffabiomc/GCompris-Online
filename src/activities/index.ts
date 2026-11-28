@@ -3,7 +3,8 @@
 // engine, exactly as they share code upstream:
 //   algebra      ← algebra_plus, algebra_minus, algebra_by, algebra_div
 //   learn_digits ← learn_digits, learn_additions, learn_subtractions
-//   babymatch    ← babymatch, babyshapes, imagename, geography, paintings
+//   babymatch    ← babymatch, babyshapes, imagename, geography, paintings,
+//                  details, chronos, geo-country
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";

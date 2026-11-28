@@ -1,0 +1,73 @@
+{
+  "objective": {
+    "en": "Countries of America.",
+    "ar": "دول أمريكا.",
+    "az": "Amerika ölkələri.",
+    "be": "Краіны Амерыкі.",
+    "bg": "Държави в Америка.",
+    "br": "Ranndirioù Amerika.",
+    "ca": "Països d'Amèrica.",
+    "ca@valencia": "Països d'Amèrica.",
+    "cs": "Země Ameriky.",
+    "de": "Amerikanische Länder.",
+    "el": "Χώρες της Αμερικής.",
+    "eo": "Landoj de Ameriko.",
+    "es": "Países de América.",
+    "et": "Ameerika riigid.",
+    "eu": "Amerikako herrialdeak.",
+    "fa": "کشور های آمریکا.",
+    "fi": "Amerikan maat.",
+    "fr": "Pays d'Amérique.",
+    "ga": "Tíortha Mheiriceá",
+    "gl": "Países de América.",
+    "gu": "અમેરિકાના દેશો.",
+    "he": "הארצות של אמריקה.",
+    "hr": "Države Amerike.",
+    "hu": "Amerika államai",
+    "id": "Negara-negara Amerika.",
+    "it": "Stati d'America.",
+    "ja": "アメリカの国。",
+    "ka": "ამერიკის ქვეყნები.",
+    "kn": "ಅಮೇರಿಕಾದ ದೇಶಗಳು.",
+    "lt": "Amerikos valstybės.",
+    "lv": "Amerikas valstis.",
+    "mk": "Региони во Норвешка.",
+    "ml": "അമേരിക്കയിലെ രാജ്യങ്ങൾ.",
+    "nl": "Landen in Amerika.",
+    "nn": "Land i Amerika",
+    "pl": "Kraje Ameryki.",
+    "pt": "Países da América.",
+    "pt_BR": "Países da América.",
+    "ro": "Țări din America.",
+    "ru": "Страны Америки.",
+    "sa": "अमेरिकादेशस्य देशाः ।",
+    "sk": "Krajiny Ameriky",
+    "sl": "Države v Ameriki.",
+    "sq": "Vende të Amerikës.",
+    "sv": "Amerikas länder.",
+    "sw": "Nchi za Amerika.",
+    "ta": "அமெரிக்காவிலுள்ள நாடுகள்.",
+    "tr": "Amerika Ülkeleri.",
+    "uk": "Країни Америки.",
+    "zh_CN": "美洲国家。",
+    "zh_TW": "美洲的國家。"
+  },
+  "difficulty": 6,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board3_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board7_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board8_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board10_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board9_0.qml"
+    ]
+  ]
+}

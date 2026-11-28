@@ -1,0 +1,80 @@
+{
+  "objective": {
+    "en": "Play with paintings.",
+    "ar": "العب بالرسمات.",
+    "az": "Rəsmlər ilə oyun.",
+    "be": "Гуляйце з малюнкамі.",
+    "bg": "Игра с картини.",
+    "br": "C'hoari gant livadurioù.",
+    "ca": "Juga amb pintures.",
+    "ca@valencia": "Juga amb pintures.",
+    "cs": "Hraj s malbami.",
+    "da": "Leg med malerier.",
+    "de": "Spielen mit Bildern.",
+    "el": "Παιχνίδι με πίνακες ζωγραφικής.",
+    "eo": "Ludu kun pentraĵoj.",
+    "es": "Juega con pinturas.",
+    "et": "Mängi maalidega.",
+    "eu": "Jokatu margolanekin.",
+    "fi": "Leiki maalauksilla.",
+    "fr": "Jouer avec des peintures.",
+    "ga": "Imir le pictiúir.",
+    "gl": "Xogar con debuxos.",
+    "gu": "ચિત્રો સાથે રમો.",
+    "he": "לשחק עם ציורים.",
+    "hr": "Igraj se slikama.",
+    "hu": "Játék festményekkel.",
+    "id": "Bermain dengan lukisan.",
+    "it": "Gioca con i dipinti.",
+    "ka": "თამაში ნახატებით.",
+    "kn": "ವರ್ಣಚಿತ್ರಗಳನ್ನು  ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisk su piešiniais.",
+    "lv": "Spēlējies ar gleznām.",
+    "ml": "പെയിന്റിങ്ങുകൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met schilderijen spelen.",
+    "nn": "Leik med måleri",
+    "pl": "Baw się z obrazami.",
+    "pt": "Jogar com pinturas.",
+    "pt_BR": "Jogue com pinturas.",
+    "ro": "Joacă cu picturi.",
+    "ru": "Игра с картинами.",
+    "sa": "चित्रैः सह क्रीडन्तु।",
+    "sk": "Hrať s maľbami.",
+    "sl": "Igrajte se s slikami.",
+    "sq": "Luani me bojërat.",
+    "sv": "Lek med målningar.",
+    "sw": "Cheza na uchoraji.",
+    "ta": "ஓவியங்களுடன் விளையாடுங்கள்.",
+    "tr": "Resimlerle oyna.",
+    "uk": "Грати із малюнками.",
+    "zh_CN": "用绘画作品进行游戏。",
+    "zh_TW": "用圖畫來玩。"
+  },
+  "difficulty": 2,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board1_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board2_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board3_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board4_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board5_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board6_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board7_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board8_0.qml"
+    ]
+  ]
+}

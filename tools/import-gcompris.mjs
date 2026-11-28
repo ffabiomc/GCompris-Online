@@ -194,7 +194,18 @@ function importBoards(act, info) {
     if (!byLevel.has(level)) byLevel.set(level, []);
     byLevel.get(level)[sub] = rel;
   }
-  info.boards = [...byLevel.keys()].sort((a, b) => a - b).map((k) => byLevel.get(k));
+  if (act.boards.fromData) {
+    // useMultipleDataset upstream: each Data.qml entry lists the board files
+    // of one level (its sub-levels), e.g. "qrc:/.../board/board5_0.qml".
+    const rel = (qrc) => `activities/${act.id}/boards/${path.basename(qrc, ".qml")}.json`;
+    info.boards = info.levels.flatMap((l) => {
+      const data = JSON.parse(fs.readFileSync(path.join(out, l.file), "utf8")).data;
+      return data.map((files) => files.map(rel));
+    });
+    for (const f of info.boards.flat()) if (!fs.existsSync(path.join(out, f))) throw new Error(`${act.id}: missing ${f}`);
+  } else {
+    info.boards = [...byLevel.keys()].sort((a, b) => a - b).map((k) => byLevel.get(k));
+  }
   info.options.imagesBase = `activities/${imagesFrom}/resource/`;
 }
 

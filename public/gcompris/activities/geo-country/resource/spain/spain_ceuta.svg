@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.2"
+   width="4.496"
+   height="2.473"
+   id="svg6"
+   sodipodi:docname="spain_ceuta.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview8"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0" />
+  <g
+     style="display:inline"
+     id="g4">
+    <path
+       style="fill:#e73636;fill-opacity:1;stroke:#505050;stroke-width:.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M139.677 380.136c-.051-.09-.256-.477-.456-.86l-.363-.699.243-.103.243-.104.572.543c.314.298.587.542.605.542.018 0 .123-.06.232-.133l.198-.134.195.09c.142.066.181.1.146.128-.078.06-1.477.893-1.5.893a.604.604 0 0 1-.115-.163zm1.747-.386-.165-.087.543-.378.542-.377.135.135.136.136-.467.312c-.257.172-.487.32-.513.329-.025.009-.12-.023-.21-.07z"
+       transform="translate(-138.511 -378.076)"
+       id="path2" />
+  </g>
+</svg>

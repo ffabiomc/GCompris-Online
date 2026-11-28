@@ -1,0 +1,88 @@
+{
+  "objective": {
+    "en": "Countries of Europe.",
+    "ar": "دول أوروبا.",
+    "az": "Avropa ölkələri.",
+    "be": "Краіны Еўропы.",
+    "bg": "Държави в Европа.",
+    "br": "Ranndirioù Europa.",
+    "ca": "Països d'Europa.",
+    "ca@valencia": "Països d'Europa.",
+    "cs": "Země Evropy.",
+    "de": "Europäische Länder.",
+    "el": "Χώρες της Ευρώπης.",
+    "eo": "Landoj de Eŭropo.",
+    "es": "Países de Europa.",
+    "et": "Euroopa riigid.",
+    "eu": "Europako herrialdeak.",
+    "fa": "کشور های اروپا.",
+    "fi": "Euroopan maat.",
+    "fr": "Pays d'Europe.",
+    "ga": "Tíortha na hEorpa.",
+    "gl": "Países de Europa.",
+    "gu": "યુરોપના દેશો.",
+    "he": "הארצות של אירופה.",
+    "hi": "यूरोपीय देश ।",
+    "hr": "Države Europe.",
+    "hu": "Európai országai",
+    "id": "Negara-negara Eropa.",
+    "it": "Stati dell'Europa.",
+    "ja": "ヨーロッパの国。",
+    "ka": "ევროპის ქვეყნები.",
+    "kab": "Timura n Turuft.",
+    "kn": "ಯುರೋಪಿನ ದೇಶಗಳು.",
+    "lt": "Europos valstybės.",
+    "lv": "Eiropas valstis.",
+    "mk": "Региони во Норвешка.",
+    "ml": "യൂറോപ്പിലെ രാജ്യങ്ങൾ.",
+    "nl": "Landen in Europa.",
+    "nn": "Land i Europa",
+    "pl": "Kraje Europy.",
+    "pt": "Países da Europa.",
+    "pt_BR": "Países da Europa.",
+    "ro": "Țări din Europa.",
+    "ru": "Страны Европы.",
+    "sa": "यूरोपस्य देशाः ।",
+    "sk": "Európske krajiny.",
+    "sl": "Države v Evropi.",
+    "sq": "Vende të Evropës.",
+    "sv": "Europas länder.",
+    "sw": "Nchi za Ulaya.",
+    "ta": "ஐரோப்பாவிலுள்ள நாடுகள்.",
+    "tr": "Avrupa Ülkeleri.",
+    "uk": "Країни Європи.",
+    "zh_CN": "欧洲国家。",
+    "zh_TW": "歐洲的國家。"
+  },
+  "difficulty": 6,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board1_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board2_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board4_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board6_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board11_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board15_0.qml",
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board15_1.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board16_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board17_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/geo-country/resource/board/board18_0.qml"
+    ]
+  ]
+}

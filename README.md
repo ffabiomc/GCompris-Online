@@ -17,11 +17,14 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `imagename`: Nome das imagens | ✅ 7 níveis |
 | `geography`: Localize os continentes e países | ✅ 14 níveis |
 | `paintings`: Pinturas famosas | ✅ 22 níveis |
+| `details`: Encontre os detalhes | ✅ 21 níveis |
+| `chronos`: Cronos (ordem histórica) | ✅ 6 níveis, com subníveis |
+| `geo-country`: Localize a região | ✅ 18 países |
 | `algebra_plus`: Adição de números | ✅ 13 níveis |
 | `algebra_minus`: Subtração de números | ✅ 13 níveis |
 | `algebra_by`: Multiplicação de números | ✅ 11 níveis |
 | `algebra_div`: Divisão de números | ✅ 11 níveis |
-| outras ~190 atividades | a portar |
+| outras ~187 atividades | a portar |
 
 Os títulos acima vêm das traduções oficiais e podem variar um pouco conforme o idioma.
 
@@ -81,7 +84,7 @@ src/
       engine.ts           lógica pura, sem DOM
       engine.test.ts      testes
       view.ts             interface
-    babymatch/            port de babymatch/ (arrastar e soltar; usada por 5 atividades)
+    babymatch/            port de babymatch/ (arrastar e soltar; usada por 8 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

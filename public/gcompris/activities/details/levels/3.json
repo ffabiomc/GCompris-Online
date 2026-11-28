@@ -1,0 +1,78 @@
+{
+  "objective": {
+    "en": "Play with complex photographs.",
+    "ar": "العب بالصور الفوتوغرافية المعقدة.",
+    "az": "Mürrəkəb fotoşəkillər ilə oyun.",
+    "be": "Гуляйце са складанымі фатаздымкамі.",
+    "bg": "Игра със сложни снимки.",
+    "br": "C'hoari gant fotoioù diaes.",
+    "ca": "Juga amb fotografies complexes.",
+    "ca@valencia": "Juga amb fotografies complexes.",
+    "cs": "Hraj se složitými fotografiemi.",
+    "de": "Spielen mit komplexen Fotos.",
+    "el": "Παιχνίδι με πολύπλοκες φωτογραφίες.",
+    "eo": "Ludu kun kompleksaj fotoj.",
+    "es": "Juega con fotografías complejas.",
+    "et": "Mängi keeruliste fotodega.",
+    "eu": "Jokatu argazki konplexuekin.",
+    "fa": "بازی با عکس های پیچیده.",
+    "fi": "Pelaa monimutkaisin valokuvin.",
+    "fr": "Jouer avec des photographies élaborées.",
+    "ga": "Imir le grianghraif chasta.",
+    "gl": "Xogar con fotografías complexas.",
+    "gu": "જટિલ ફોટોગ્રાફ્સ સાથે રમો.",
+    "he": "לשחק עם תמונות מורכבות.",
+    "hr": "Igraj se složenim fotografijama.",
+    "hu": "Játék bonyolult fotókkal.",
+    "id": "Bermain dengan foto-foto yang rumit.",
+    "it": "Gioca con fotografie complesse.",
+    "ka": "თამაში რთული სურათებით.",
+    "kn": "ಸಂಕೀರ್ಣವಾದ ಛಾಯಾಚಿತ್ರಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisk su sudėtingomis nuotraukomis.",
+    "lv": "Spēlējies ar sarežģītām fotogrāfijām.",
+    "mk": "Играјте со комплексни фотографии.",
+    "ml": "സങ്കീർണമായ ഫോട്ടോഗ്രാഫുകൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met complexe foto's spelen.",
+    "nn": "Leik med komplekse fotografi",
+    "pl": "Gra z użyciem złożonych zdjęć.",
+    "pt": "Jogar com fotografias complexas.",
+    "pt_BR": "Jogue com fotografias complexas.",
+    "ro": "Joacă cu fotografii complexe.",
+    "ru": "Игра со сложными фотографиями.",
+    "sa": "जटिलछायाचित्रैः सह क्रीडन्तु।",
+    "sk": "Hrať so zložitými fotografiami.",
+    "sl": "Igrajte se z zapletenimi fotografijami.",
+    "sq": "Luani me fotografi të ndërlikuara.",
+    "sv": "Lek med komplicerade fotografier.",
+    "sw": "Cheza na picha ngumu.",
+    "ta": "சிக்கலான புகைப்படங்களுடன் விளையாடுங்கள்.",
+    "tr": "Karmaşık fotoğraflarla oyna.",
+    "uk": "Грати зі складними фотографіями.",
+    "zh_CN": "用复杂的照片进行游戏。",
+    "zh_TW": "用複雜的相片來玩。"
+  },
+  "difficulty": 4,
+  "data": [
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board15_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board16_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board17_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board18_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board19_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board20_0.qml"
+    ],
+    [
+      "qrc:/gcompris/src/activities/details/resource/board/board21_0.qml"
+    ]
+  ]
+}
