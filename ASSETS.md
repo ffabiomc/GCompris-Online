@@ -3525,6 +3525,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/menu/resource/reading.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/sciences.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/strategy.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/missing-letter/missing-letter.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/missing-letter/resource/background.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money/money.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money/resource/c10c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money/resource/c1c.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |

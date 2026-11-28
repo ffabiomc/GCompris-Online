@@ -1,0 +1,131 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.missing-letter {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.4);
+  background: center / cover no-repeat #cde;
+}
+
+.missing-letter > .score {
+  align-self: flex-end;
+}
+
+.ml-area {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+/* Square question area: letters on the left (30%), picture holder (70%). */
+.ml-question {
+  --side: min(100cqw, 100cqh);
+  width: var(--side);
+  height: var(--side);
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+  gap: calc(var(--unit) * 1);
+}
+
+.ml-buttons {
+  display: grid;
+  grid-auto-rows: minmax(0, 1fr);
+  gap: calc(var(--unit) * 1);
+}
+
+.ml-choice {
+  min-height: 0;
+  border: 2px solid #fff;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font: inherit;
+  font-size: calc(var(--side) / (var(--count) * 2.2));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ml-choice.good {
+  background: #8ad48a;
+}
+
+.ml-choice.bad {
+  animation: ml-bad 600ms;
+}
+
+@keyframes ml-bad {
+  0%,
+  100% {
+    background: rgba(255, 255, 255, 0.85);
+  }
+  30%,
+  70% {
+    background: #ec8a8a;
+  }
+}
+
+.ml-holder {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #373737;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.5);
+  overflow: hidden;
+}
+
+.ml-image-box {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  padding: 3%;
+}
+
+.ml-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ml-text {
+  margin: 0;
+  padding: 0.3em;
+  background: #373737;
+  color: #fff;
+  font-size: calc(var(--side) * 0.08);
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.05em;
+  overflow-wrap: anywhere;
+}
+
+.ml-text.found {
+  animation: ml-found 2000ms ease-out;
+}
+
+@keyframes ml-found {
+  25% {
+    scale: 1.05;
+  }
+  75% {
+    scale: 0.95;
+  }
+}
+
+.ml-repeat {
+  position: absolute;
+  top: calc(var(--unit) * 1.2);
+  left: calc(var(--unit) * 1.2);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.ml-repeat img {
+  width: max(44px, calc(var(--unit) * 7));
+}

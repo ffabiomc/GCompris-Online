@@ -23,6 +23,7 @@
 //   roman_numerals ← roman_numerals
 //   hangman      ← hangman
 //   lang         ← lang
+//   missing_letter ← missing-letter
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -79,6 +80,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  missing_letter: () => import("./missing_letter/view").then((m) => m.missingLetterEngine),
   lang: () => import("./lang/view").then((m) => m.langEngine),
   hangman: () => import("./hangman/view").then((m) => m.hangmanEngine),
   roman_numerals: () => import("./roman_numerals/view").then((m) => m.romanNumeralsEngine),

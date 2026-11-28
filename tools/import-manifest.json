@@ -1597,6 +1597,17 @@
       "options": {}
     },
     {
+      "id": "missing-letter",
+      "engine": "missing_letter",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/missing-letter/resource",
+          "to": "activities/missing-letter/resource"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,
