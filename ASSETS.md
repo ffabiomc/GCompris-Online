@@ -175,6 +175,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/categorization/resource/images/alphabets/upperX.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperY.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/upperZ.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
+| `activities/chess/resource/background-wood.svg` | CC-BY-SA-4.0 | 2016-2018 Timothée Giet |
 | `activities/chronos/chronos.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/ader_eole.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/benz_motorwagen.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
@@ -207,6 +208,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/chronos/resource/images/tuxtree-04.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/wright_flyer_3.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
 | `activities/chronos/resource/images/yeager_X1.svg` | CC-BY-SA-4.0 | 2020-2023 Timothée Giet |
+| `activities/clickanddraw/clickanddraw.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/clickgame/clickgame.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/clickgame/resource/QueenAngel.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
 | `activities/clickgame/resource/blueking2.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
@@ -372,6 +374,54 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/details/resource/image/VincentVanGoghBridge_0.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_1.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_background.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
+| `activities/drawletters/drawletters.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/drawletters/resource/A1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/B1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/C1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/D1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/E1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/F1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/G1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/H1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/I1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/J1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/K1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/L1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/M1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/N1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/O1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/P1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/Q1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/R1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/S1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/T1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/U1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/V1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/W1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/X1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/Y1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/Z1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/blackpoint.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/bluepoint.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/bluepointHighlight.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/greenpoint.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawletters/resource/paper.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/drawnumbers/drawnumbers.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/drawnumbers/resource/blackpoint.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/bluepoint.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/bluepointHighlight.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/eight.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/five.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/four.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/greenpoint.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/nine.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/one.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/paper.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/drawnumbers/resource/seven.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/six.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/three.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/two.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
+| `activities/drawnumbers/resource/zero.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/geo-country/geo-country.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/geo-country/resource/argentina/argentina.svgz` | CC-BY-SA-4.0 | 2021 Timothée Giet (
   All the maps (except romania-historical and lithuania-cultural) were created based on data from OpenStreetMap (downloaded with https://osm-boundaries.com/), converted to country-specific projections using reproject (https://www.npmjs.com/package/reproject), converted to svg with geojson-to-svg (https://www.npmjs.com/package/geojson-to-svg), and then heavily edited in Inkscape.
@@ -2501,6 +2551,29 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/menu/resource/reading.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/sciences.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/strategy.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/number_sequence/number_sequence.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/number_sequence/resource/bear1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/bear2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/blackpoint.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/bluepoint.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/bluepointHighlight.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/carnaval1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/carnaval2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/de1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/de2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/dn_fond1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/dn_fond2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/epouvantail1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/epouvantail2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/fish1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/fish2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/greenpoint.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/house1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/house2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/plane1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/plane2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/sapin1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
+| `activities/number_sequence/resource/sapin2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/paintings/paintings.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/paintings/resource/image/AlbrechtDurer_a1.webp` | GPL-3.0-only | 1994-2006 Nicolas Pioch; 2008 Bruno Coudoin (
   All the paintings are from the WebMuseum.
@@ -3560,6 +3633,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bonus/smiley_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/fonts/Andika-R.ttf` | OFL-1.1 | 2006 SIL NRSI team |
+| `core/resource/sounds/audioclick.wav` | CC-BY-3.0 | 2006-2023 Brandon Morris (Source: https://soundbible.com/1294-Button-Click-Off.html) |
 | `core/resource/sounds/bonus.wav` | CC0-1.0 | 2023 stormystock; 2023 Timothée Giet (extract from https://freesound.org/people/stormystock/sounds/677804/) |
 | `core/resource/sounds/completetask.wav` | CC0-1.0 | 2015 Brandon Morris (Source: https://opengameart.org/content/completion-sound) |
 | `core/resource/sounds/crash.wav` | CC0-1.0 | 2018 Jacco18; 2023 Timothée Giet (remastered version of https://freesound.org/people/Jacco18/sounds/419023/) |

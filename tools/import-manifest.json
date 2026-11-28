@@ -176,7 +176,6 @@
         "withTux": false,
         "playerMode": true
       },
-      "memoryDataset": "src/activities/memory/memorydataset.js",
       "assets": [
         {
           "from": "src/activities/memory/resource/background.svg",
@@ -202,7 +201,8 @@
           "from": "src/activities/memory/resource/tux.svg",
           "to": "activities/memory/resource/tux.svg"
         }
-      ]
+      ],
+      "datasetJs": "src/activities/memory/memorydataset.js"
     },
     {
       "id": "memory-tux",
@@ -211,7 +211,7 @@
         "withTux": true,
         "playerMode": false
       },
-      "memoryDataset": "src/activities/memory/memorydataset.js"
+      "datasetJs": "src/activities/memory/memorydataset.js"
     },
     {
       "id": "memory-case-association",
@@ -220,7 +220,7 @@
         "withTux": false,
         "playerMode": true
       },
-      "memoryDataset": "src/activities/memory-case-association/dataset.js"
+      "datasetJs": "src/activities/memory-case-association/dataset.js"
     },
     {
       "id": "memory-case-association-tux",
@@ -229,7 +229,7 @@
         "withTux": true,
         "playerMode": false
       },
-      "memoryDataset": "src/activities/memory-case-association/dataset.js"
+      "datasetJs": "src/activities/memory-case-association/dataset.js"
     },
     {
       "id": "memory-wordnumber",
@@ -238,7 +238,7 @@
         "withTux": false,
         "playerMode": true
       },
-      "memoryDataset": "src/activities/memory-wordnumber/dataset.js"
+      "datasetJs": "src/activities/memory-wordnumber/dataset.js"
     },
     {
       "id": "memory-sound",
@@ -247,7 +247,7 @@
         "withTux": false,
         "playerMode": true
       },
-      "memoryDataset": "src/activities/memory-sound/memorysounddataset.js"
+      "datasetJs": "src/activities/memory-sound/memorysounddataset.js"
     },
     {
       "id": "memory-sound-tux",
@@ -256,7 +256,7 @@
         "withTux": true,
         "playerMode": false
       },
-      "memoryDataset": "src/activities/memory-sound/memorysounddataset.js"
+      "datasetJs": "src/activities/memory-sound/memorysounddataset.js"
     },
     {
       "id": "memory-enumerate",
@@ -377,6 +377,68 @@
         "withTux": true,
         "playerMode": false
       }
+    },
+    {
+      "id": "number_sequence",
+      "engine": "number_sequence",
+      "datasetJs": "src/activities/number_sequence/number_sequence_dataset.js",
+      "options": {
+        "mode": "number_sequence",
+        "pointTextVisible": true,
+        "resource": "activities/number_sequence/resource/"
+      },
+      "assets": [
+        {
+          "from": "src/activities/number_sequence/resource",
+          "to": "activities/number_sequence/resource"
+        },
+        {
+          "from": "src/activities/chess/resource/background-wood.svg",
+          "to": "activities/number_sequence/background-wood.svg"
+        }
+      ]
+    },
+    {
+      "id": "clickanddraw",
+      "engine": "number_sequence",
+      "datasetJs": "src/activities/clickanddraw/clickanddraw_dataset.js",
+      "options": {
+        "mode": "clickanddraw",
+        "pointTextVisible": false,
+        "resource": "activities/number_sequence/resource/"
+      }
+    },
+    {
+      "id": "drawletters",
+      "engine": "number_sequence",
+      "datasetJs": "src/activities/drawletters/drawletters_dataset.js",
+      "options": {
+        "mode": "drawletters",
+        "pointTextVisible": false,
+        "resource": "activities/drawletters/resource/"
+      },
+      "assets": [
+        {
+          "from": "src/activities/drawletters/resource",
+          "to": "activities/drawletters/resource"
+        }
+      ]
+    },
+    {
+      "id": "drawnumbers",
+      "engine": "number_sequence",
+      "datasetJs": "src/activities/drawnumbers/drawnumbers_dataset.js",
+      "options": {
+        "mode": "drawnumbers",
+        "pointTextVisible": false,
+        "resource": "activities/drawnumbers/resource/"
+      },
+      "assets": [
+        {
+          "from": "src/activities/drawnumbers/resource",
+          "to": "activities/drawnumbers/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -408,7 +470,8 @@
     "src/activities/menu/resource/puzzle.svg",
     "src/activities/menu/resource/reading.svg",
     "src/activities/menu/resource/strategy.svg",
-    "src/core/resource/sounds/win.wav"
+    "src/core/resource/sounds/win.wav",
+    "src/core/resource/sounds/audioclick.wav"
   ],
   "uiStrings": {
     "ready": {

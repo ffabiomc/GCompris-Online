@@ -303,9 +303,9 @@ for (const act of manifest.activities) {
   };
   copy(`src/activities/${plain(p.icon)}`, info.icon);
 
-  if (act.memoryDataset) {
+  if (act.datasetJs) {
     // One level per dataset entry (upstream: activity.dataset from a JS file).
-    evalMemoryJs(act.memoryDataset).forEach((entry, i) => {
+    evalMemoryJs(act.datasetJs).forEach((entry, i) => {
       const rel = `activities/${act.id}/levels/${i + 1}.json`;
       fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
       fs.writeFileSync(path.join(out, rel), JSON.stringify({ data: [entry] }) + "\n");

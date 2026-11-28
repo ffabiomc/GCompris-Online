@@ -6,6 +6,7 @@
 //   babymatch    ← babymatch, babyshapes, imagename, geography, paintings,
 //                  details, chronos, geo-country
 //   memory       ← memory and its 21 variants (memory-tux, memory-math-*, ...)
+//   number_sequence ← number_sequence, clickanddraw, drawletters, drawnumbers
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -15,5 +16,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   clickgame: () => import("./clickgame/view").then((m) => m.clickgameEngine),
   babymatch: () => import("./babymatch/view").then((m) => m.babymatchEngine),
   memory: () => import("./memory/view").then((m) => m.memoryEngine),
+  number_sequence: () => import("./number_sequence/view").then((m) => m.numberSequenceEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

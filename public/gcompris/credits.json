@@ -1249,6 +1249,13 @@
     "comment": "Base on Kabel font"
   },
   {
+    "file": "activities/chess/resource/background-wood.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2018 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/chronos/chronos.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -1470,6 +1477,13 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2020-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clickanddraw/clickanddraw.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
     ]
   },
   {
@@ -2789,6 +2803,387 @@
       "2000, 2008 Bruno Coudoin and others"
     ],
     "comment": "based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg"
+  },
+  {
+    "file": "activities/drawletters/drawletters.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/A1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/B1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/C1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/D1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/E1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/F1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/G1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/H1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/I1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/J1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/K1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/L1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/M1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/N1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/O1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/P1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/Q1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/R1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/S1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/T1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/U1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/V1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/W1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/X1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/Y1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/Z1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/blackpoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/bluepoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/bluepointHighlight.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/greenpoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawletters/resource/paper.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/drawnumbers.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/blackpoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/bluepoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/bluepointHighlight.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/eight.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/five.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/four.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/greenpoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/nine.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/one.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/paper.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/seven.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/six.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/three.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/two.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawnumbers/resource/zero.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Nitish Chauhan",
+      "2018 Timothée Giet"
+    ]
   },
   {
     "file": "activities/geo-country/geo-country.svg",
@@ -8866,6 +9261,190 @@
     ]
   },
   {
+    "file": "activities/number_sequence/number_sequence.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2017 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
+    "file": "activities/number_sequence/resource/bear1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/bear2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/blackpoint.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/bluepoint.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/bluepointHighlight.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/carnaval1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/carnaval2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/de1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/de2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/dn_fond1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/dn_fond2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/epouvantail1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/epouvantail2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/fish1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/fish2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/greenpoint.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/house1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/house2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/plane1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/plane2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/sapin1.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
+    "file": "activities/number_sequence/resource/sapin2.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2000-2018 Timothée Giet"
+    ],
+    "comment": "Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)"
+  },
+  {
     "file": "activities/paintings/paintings.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -11319,6 +11898,14 @@
     "copyright": [
       "2006 SIL NRSI team"
     ]
+  },
+  {
+    "file": "core/resource/sounds/audioclick.wav",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2006-2023 Brandon Morris"
+    ],
+    "comment": "Source: https://soundbible.com/1294-Button-Click-Off.html"
   },
   {
     "file": "core/resource/sounds/bonus.wav",
