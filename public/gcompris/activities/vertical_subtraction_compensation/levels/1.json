@@ -1,0 +1,49 @@
+{
+  "objective": {
+    "en": "Solve subtraction, 2 digits, 2 lines, without carry.",
+    "ar": "حل عملية الطرح، رقمين، سطرين، دون احتفاظ.",
+    "bg": "Реши изваждане с 2 числа и 2 реда без пренасяне.",
+    "br": "Diskoulm al lamadur, 2 sifr, 2 linenn, hep dalc'h.",
+    "ca": "Resol la resta, 2 dígits, 2 línies, sense portar-ne.",
+    "ca@valencia": "Resol la resta, 2 dígits, 2 línies, sense portar-ne.",
+    "cs": "Řešení odčítání, 2 číslice, 2 řádky, bez převádění.",
+    "de": "Löse Subtraktion, 2 Ziffern, 2 Zeilen, ohne Übertrag.",
+    "el": "Αφαίρεση με διψήφιους αριθμούς που βρίσκονται σε 2 γραμμές, χωρίς μεταφορά.",
+    "es": "Resuelve una resta de 2 dígitos y 2 líneas sin acarreo.",
+    "eu": "Kenketa ebatzi, 2 digitu, 2 lerro, geroko eraman gabe.",
+    "fr": "Résous la soustraction, 2 chiffres, 2 lignes, sans retenue.",
+    "gl": "Resolver restas de 2 díxitos e 2 liñas sen carrexo.",
+    "gu": "બાદબાકી ઉકેલો, ૨ અંક, ૨ લાઈન, વદી વગર.",
+    "he": "לפתור חיסור, 2 ספרות, 2 שורות, בלי לזכור 1.",
+    "hr": "Oduzimanje: 2 znamenke, 2 retka, bez prijenosa.",
+    "hu": "Kivonás megoldása, 2 számjegy, 2 sor, átvitel nélkül.",
+    "id": "Selesaikan pengurangan, 2 digit, 2 baris, tanpa carry.",
+    "it": "Risolvi la sottrazione, 2 cifre, 2 righe, senza riporto.",
+    "ka": "ამოხსენით გამოკლება. 2 ციფრი, 2 ხაზი. გადატანის გარეშე.",
+    "lt": "Atimtis, 2 skaitmenys, 2 eilutės, be pasiskolinimo.",
+    "lv": "Atņem divciparu skaitļus divās rindās bez aizņemšanās.",
+    "ml": "കുറയ്ക്കൽ, 2 സംഖ്യകൾ, 2 നിരയിൽ, സ്ഥാനമാറ്റമില്ലാതെ.",
+    "nl": "Los de aftrekking op,  cijfers, 2 regels, zonder lenen.",
+    "pl": "Rozwiąż odejmowanie, 2 cyfry, 2 wiersze, bez przenoszenia.",
+    "pt": "Resolve a  subtracção, 2 dígitos, 2 linhas, sem transportar.",
+    "pt_BR": "Resolva a subtração, 2 dígitos, 2 linhas, sem reagrupamento.",
+    "ro": "Rezolvă scăderea, 2 cifre, 2 linii, fără „împrumut”.",
+    "ru": "Реши задачу на вычитание, 2 цифры, 2 строки, без переноса.",
+    "sa": "घटनं, २ अङ्काः, २ रेखाः, वहनं विना समाधानं कुरुत।",
+    "sl": "Rešite odštevanje 2 števki, 2 vrstici brez prenosa.",
+    "sv": "Beräkna subtraktion, 2 siffror, 2 rader, utan minnessiffra.",
+    "tr": "Çıkarmayı yap; 2 basamak, 2 satır, elde olmadan.",
+    "uk": "Знайдіть результат віднімання, 2 цифри, 2 рядки, без перенесення.",
+    "zh_CN": "求解两位数的减法运算，两个数，分两行，无需借位。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 2,
+      "alreadyLaid": true,
+      "withCarry": false
+    }
+  ]
+}

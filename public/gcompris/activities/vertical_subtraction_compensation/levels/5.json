@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Write and solve subtraction, 2 or 3 digits, 3 lines.",
+    "ar": "اكتب عملية الطرح ثم حلها، رقمين أو 3 أرقام، 3 أسطر.",
+    "bg": "Запиши и реши изваждане с 2 или 3 числа и 3 реда.",
+    "br": "Skriv ha diskoum lamadennoù gant 2 pe 3 sifr, 3 linenn.",
+    "ca": "Escriu i resol la resta, 2 o 3 dígits, 3 línies.",
+    "ca@valencia": "Escriu i resol la resta, 2 o 3 dígits, 3 línies.",
+    "cs": "Napiš a vyřeš odčítání, 2 nebo 3 číslice, 3 řádky.",
+    "de": "Schreibe auf und löse Subtraktion, 2 oder 3 Ziffern, 3 Zeilen.",
+    "el": "Αφαίρεση με διψήφιους ή τριψήφιους αριθμούς που πρέπει να γραφούν σε 3 γραμμές.",
+    "eo": "Skribu kaj solvu subtrahon, 2 aŭ 3 ciferoj, 3 linioj.",
+    "es": "Escribe y resuelve una resta de 2 o 3 dígitos y 3 líneas.",
+    "eu": "Kenketa idatzi eta ebatzi, 2 edo 3 digitu, 3 lerro.",
+    "fi": "Kirjoita ja ratkaise vähennyslasku, 2 tai 3 lukua, 3 riviä.",
+    "fr": "Écris et résous la soustraction, 2 ou 3 chiffres, 3 lignes.",
+    "gl": "Escribir e resolver restas de 2 ou 3 díxitos e 3 liñas.",
+    "gu": "બાદબાકી લખો અને ઉકેલો, ૨ કે ૩ અંક, ૩ લાઈન.",
+    "he": "לכתוב ולפתור חיסור, 2 או 3 ספרות, 3 שורות.",
+    "hr": "Napiši zadatak za oduzimanje: 2 ili 3 znamenke, 3 retka.",
+    "hu": "Kivonások 1-2-3-al.",
+    "id": "Tulis dan selesaikan pengurangan, 2 atau 3 digit, 3 baris.",
+    "it": "Scrivi e risolvi la sottrazione, 2 o 3 cifre, 3 righe.",
+    "ka": "დაწერეთ ამოხსენით გამოკლება, 2 ან 3 ციფრი, 3 ხაზი.",
+    "lt": "Užrašyk atimties veiksmą ir išspręsk, 2 arba 3 skaitmenys, 3 eilutės.",
+    "lv": "Pieraksti un atņem divciparu vai trīsciparu skaitļus trijās rindās.",
+    "ml": "എഴുതലും കുറയ്ക്കുലും, 2-ഓ 3-ഓ സംഖ്യകൾ, 3 നിരയിൽ.",
+    "nl": "Schrijf en los de aftrekking op, 2 of 3 cijfers, 3 regels.",
+    "pl": "Napisz i rozwiąż odejmowanie, 2 lub 3 cyfry, 3 wiersze.",
+    "pt": "Resolver e resolver subtracções, 2 ou 3 dígitos, 3 linhas.",
+    "pt_BR": "Escreva e resolva a subtração, 2 ou 3 dígitos, 3 linhas.",
+    "ro": "Scrie și rezolvă scăderea, 2 sau 3 cifre, 3 linii.",
+    "ru": "Запиши и реши задачу на вычитание, 2 или 3 цифры, 3 строки.",
+    "sa": "घटनं, २ वा ३ अङ्काः, ३ रेखाः, लिखित्वा समाधानं कुर्वन्तु।",
+    "sk": "Odčítanie s 1, 2, a 3.",
+    "sl": "Zapišite in rešite odštevanje 2 ali 3 števke,3 vrstice.",
+    "sq": "Shkruani dhe bëni zbritjen, 2 ose 3 shifra, 3 rreshta.",
+    "sv": "Skriv och beräkna subtraktion, 2 eller 3 siffror, 3 rader.",
+    "tr": "Çıkarmayı yaz ve yap; 2 veya 3 basamak, 3 satır.",
+    "uk": "Запишіть віднімання і знайдіть результат, 2 або 3 цифри, 3 рядки.",
+    "zh_CN": "写出并求解两位或三位数的减法运算，分三行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 3,
+      "alreadyLaid": false,
+      "withCarry": true
+    }
+  ]
+}

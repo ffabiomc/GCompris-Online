@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Solve subtraction, 4 or 5 digits, 2 lines.",
+    "ar": "احسب عملية الطرح، 4 أو 5 أرقام، سطرين.",
+    "bg": "Реши изваждане с 4 или 5 числа и 2 реда.",
+    "br": "Diskoulm lamadennoù gant 4 pe 5 sifr, 2 linenn.",
+    "ca": "Resol la resta, 4 o 5 dígits, 2 línies.",
+    "ca@valencia": "Resol la resta, 4 o 5 dígits, 2 línies.",
+    "cs": "Řešení odčítání, 4 nebo 5 číslic, 2 řádky.",
+    "de": "Löse Subtraktion, 4 oder 5 Ziffern, 2 Zeilen.",
+    "el": "Αφαίρεση με τετραψήφιους ή πενταψήφιους αριθμούς που βρίσκονται σε 2 γραμμές.",
+    "eo": "Solvu subtrahon, 4 aŭ 5 ciferoj, 2 linioj.",
+    "es": "Resuelve una resta de 4 o 5 dígitos y 2 líneas.",
+    "eu": "Kenketa ebatzi, 4 edo 5 digitu, 2 lerro.",
+    "fi": "Ratkaise vähennyslasku, 4 tai 5 lukua, 2 riviä.",
+    "fr": "Résous la soustraction, 4 ou 5 chiffres, 2 lignes.",
+    "gl": "Resolver restas de 4 ou 5 díxitos e 2 liñas.",
+    "gu": "બાદબાકી ઉકેલો, ૪ કે ૫ અંક, ૨ લાઈન.",
+    "he": "לפתור חיסור, 2 או 5 ספרות, 4 שורות.",
+    "hr": "Oduzimanje: 4 ili 5 znamenaka, 2 retka.",
+    "hu": "Kivonás megoldása, 4 vagy 5 számjeggyel, 2 sor.",
+    "id": "Selesaikan pengurangan, 4 atau 5 digit, 2 baris.",
+    "it": "Risolvi la sottrazione, 4 o 5 cifre, 2 righe.",
+    "ka": "ამოხსენით გამოკლება, 4 ან 5 ციფრი, 2 ხაზი.",
+    "lt": "Atimtis, 4 arba 5 skaitmenys, 2 eilutės.",
+    "lv": "Atņem četrciparu vai piecciparu skaitļus divās rindās.",
+    "ml": "കുറയ്ക്കുൽ, 4-ഓ 5-ഓ സംഖ്യകൾ, 2 നിരയിൽ.",
+    "nl": "Los de aftrekking op, 4 of 5 cijfers, 2 regels.",
+    "pl": "Rozwiąż odejmowanie, 4 lub 5 cyfry, 2 wiersze.",
+    "pt": "Resolver subtracções, 4 ou 5 dígitos, 2 linhas.",
+    "pt_BR": "Resolva a subtração, 4 ou 5 dígitos, 2 linhas.",
+    "ro": "Rezolvă scăderea, 4 sau 5 cifre, 2 linii.",
+    "ru": "Реши задачу на вычитание, 4 или 5 цифр, 2 строки.",
+    "sa": "घटावस्य समाधानं कुरुत, ४ वा ५ अङ्काः, २ रेखाः।",
+    "sk": "Vyriešte odčítanie, 4 alebo 5 cifier, 2 riadky.",
+    "sl": "Rešite odštevanje 4 ali 5 števk, 2 vrstici.",
+    "sq": "Bëni zbritjen, 4 ose 5 shifra, 2 rreshta.",
+    "sv": "Beräkna subtraktion, 4 eller 5 siffror, 2 rader.",
+    "tr": "Çıkarmayı yap; 4 veya 5 basamak, 2 satır.",
+    "uk": "Знайдіть результат віднімання, 4 або 5 цифр, 2 рядки.",
+    "zh_CN": "求解四位或五位数的减法运算，分两行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 4,
+      "nbLines": 2,
+      "alreadyLaid": true,
+      "withCarry": true
+    }
+  ]
+}

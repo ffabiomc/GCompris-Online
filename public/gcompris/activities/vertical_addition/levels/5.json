@@ -1,0 +1,50 @@
+{
+  "objective": {
+    "en": "Write and solve addition, 2 digits, 3 lines.",
+    "ar": "اكتب عملية الجمع ثم حلها، رقمين، 3 أسطر.",
+    "bg": "Запиши и реши събиране с 2 числа и 3 реда.",
+    "br": "Skriv ha diskoulm ur sammadenn, 2 sifr, 3 linenn.",
+    "ca": "Escriu i resol la suma, 2 dígits, 3 línies.",
+    "ca@valencia": "Escriu i resol la suma, 2 dígits, 3 línies.",
+    "cs": "Napiš a vyřeš sčítání, 2 číslice, 3 řádky.",
+    "de": "Schreibe auf und löse Addition, 2 Ziffern, 3 Zeilen.",
+    "el": "Πρόσθεση με διψήφιους αριθμούς που πρέπει να γραφούν σε 3 γραμμές.",
+    "es": "Escribe y resuelve una suma de 2 dígitos y 3 líneas.",
+    "eu": "Batuketa idatzi eta ebatzi, 2 digitu, 3 lerro.",
+    "fr": "Écris et résous l'addition, 2 chiffres, 3 lignes.",
+    "gl": "Escribir e resolver sumas de 2 díxitos e 3 liñas.",
+    "gu": "સરવાળો લખો અને ઉકેલો, ૨ અંક, ૩ લાઈન.",
+    "he": "לכתוב ולפתור חיבור, 2 ספרות, 3 שורות.",
+    "hr": "Napiši zadatak za zbrajanje: 2 znamenke, 3 retka.",
+    "hu": "Összeadás írása és megoldása, 2 számjegy, 3 sor.",
+    "id": "Tulis dan selesaikan penjumlahan, 2 digit, 3 baris.",
+    "it": "Scrivi e risolvi l'addizione, 2 cifre, 3 righe.",
+    "ka": "დაწერეთ და ამოხსენით მიმატება, 2 ციფრი, 3 ხაზი.",
+    "lt": "Užrašyk veiksmą ir išspręsk. 2 skaitmenys, 3 eilutės.",
+    "lv": "Pieraksti darbības un saskaiti divciparu skaitļus trīs rindās.",
+    "ml": "എഴുതി കൂട്ടുക, 2 സംഖ്യകൾ, 3 നിരയിൽ.",
+    "nl": "Schrijf en los de optelling op, 2 cijfers, 3 regels.",
+    "pl": "Napisz i rozwiąż dodawanie, 2 cyfry, 3 wiersze.",
+    "pt": "Escreve e resolve a adição, 2 dígitos, 3 linhas.",
+    "pt_BR": "Escreva e resolva a adição, 2 dígitos, 3 linhas.",
+    "ro": "Scrie și rezolvă adunarea, 2 cifre, 3 linii.",
+    "ru": "Запиши и реши задачу на сложение, 2 цифры, 3 строки.",
+    "sa": "योजनं, २ अङ्काः, ३ पङ्क्तयः च लिखित्वा समाधानं कुर्वन्तु।",
+    "sl": "Napišite in rešite seštevanje 2 števki, 3 vrstice.",
+    "sq": "Shkruani dhe bëni mbledhjen, 2 shifra, 3 rreshta.",
+    "sv": "Skriv och beräkna addition, 2 siffror, 3 rader.",
+    "tr": "Toplamayı yaz ve yap; 2 basamak, 3 satır.",
+    "uk": "Запишіть віднімання і знайдіть його результат, 3 цифри, 2 рядки.",
+    "zh_CN": "写出并求解两位数的加法运算，分三行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 3,
+      "alreadyLaid": false,
+      "withCarry": true
+    }
+  ]
+}

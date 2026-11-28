@@ -1,0 +1,51 @@
+{
+  "objective": {
+    "en": "Solve addition, 3 digits, 2 lines.",
+    "ar": "حل عملية الجمع، 3أرقام، سطرين.",
+    "bg": "Реши събиране с 3 числа и 3 реда.",
+    "br": "Diskoulm ar sammadenn, 3 sifr, 2 linenn.",
+    "ca": "Resol la suma, 3 dígits, 2 línies.",
+    "ca@valencia": "Resol la suma, 3 dígits, 2 línies.",
+    "cs": "Řešení sčítání, 2 číslice, 3 řádky.",
+    "de": "Löse Addition, 3 Ziffern, 2 Zeilen.",
+    "el": "Πρόσθεση με τριψήφιους αριθμούς που βρίσκονται σε 2 γραμμές.",
+    "es": "Resuelve una suma de 3 dígitos y 2 líneas.",
+    "eu": "Batuketa ebatzi, 3 digitu, 2 lerro.",
+    "fi": "Ratkaise yhteenlasku, 3 lukua, 2 riviä.",
+    "fr": "Résous l'addition, 3 chiffres, 2 lignes.",
+    "gl": "Resolver sumas de 3 díxitos e 2 liñas.",
+    "gu": "સરવાળો ઉકેલો, ૩ અંક, ૨ લાઈન.",
+    "he": "לפתור חיבור, 3 ספרות, 2 שורות.",
+    "hr": "Zbrajanje: 3 znamenke, 2 retka.",
+    "hu": "Összeadás megoldása, 3 számjegy, 2 sor.",
+    "id": "Selesaikan penjumlahan, 3 digit, 2 baris.",
+    "it": "Risolvi l'addizione, 3 cifre, 2 righe.",
+    "ka": "ამოხსენით მიმატება. 3 ციფრი, 2 ხაზი.",
+    "lt": "Sudėtis, 3 skaitmenys, 2 eilutės.",
+    "lv": "Saskaiti trīsciparu skaitļus divās rindās.",
+    "ml": "കൂട്ടൽ, 3 സംഖ്യകൾ, 2 നിരയിൽ.",
+    "nl": "Los de optelling op, 3 cijfers, 2 regels.",
+    "pl": "Rozwiąż dodawanie, 3 cyfry, 2 wiersze.",
+    "pt": "Resolve a adição, 3 dígitos, 2 linhas.",
+    "pt_BR": "Resolva a adição, 3 dígitos, 2 linhas.",
+    "ro": "Rezolvă adunarea, 3 cifre, 2 linii.",
+    "ru": "Реши задачу на сложение, 3 цифры, 2 строки.",
+    "sa": "योगः, ३ अङ्काः, २ रेखाः च समाधानं कुर्वन्तु।",
+    "sl": "Rešite seštevanje 3 števke, 2 vrstici.",
+    "sq": "Bëni mbledhjen, 3 shifra, 2 rreshta.",
+    "sv": "Beräkna addition, 3 siffror, 2 rader.",
+    "tr": "Toplamayı yap; 3 basamak, 2 satır.",
+    "uk": "Знайдіть результат віднімання, 3 цифри, 2 рядки.",
+    "zh_CN": "解三位数的加法运算，分两行。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 3,
+      "nbLines": 2,
+      "alreadyLaid": true,
+      "withCarry": true
+    }
+  ]
+}

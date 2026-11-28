@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Write and solve subtraction, 3 or 4 digits, 2 lines.",
+    "ar": "اكتب عملية الطرح ثم حلها، 3 أو 4 أرقام، سطرين.",
+    "bg": "Запиши и реши изваждане с 3 или 4 числа и два реда.",
+    "br": "Skriv ha diskoulm lamadennoù gant 3 pe 4 sifr, 2 linenn.",
+    "ca": "Escriu i resol la resta, 3 o 4 dígits, 2 línies.",
+    "ca@valencia": "Escriu i resol la resta, 3 o 4 dígits, 2 línies.",
+    "cs": "Napiš a vyřeš odčítání, 3 nebo 4 číslice, 2 řádky.",
+    "de": "Schreibe auf und löse Subtraktion, 3 oder 4 Ziffern, 2 Zeilen.",
+    "el": "Αφαίρεση με τριψήφιους ή τετραψήφιους αριθμούς που πρέπει να γραφούν σε 2 γραμμές.",
+    "eo": "Skribu kaj solvu subtrahon, 3 aŭ 4 ciferoj, 2 linioj.",
+    "es": "Escribe y resuelve una resta de 3 o 4 dígitos y 2 líneas.",
+    "eu": "Kenketa idatzi eta ebatzi, 3 edo 4 digitu, 2 lerro.",
+    "fi": "Kirjoita ja ratkaise vähennyslasku, 3 tai 4 lukua, 2 riviä.",
+    "fr": "Écris et résous la soustraction, 3 ou 4 chiffres, 2 lignes.",
+    "gl": "Escribir e resolver restas de 3 or 4 díxitos e 2 liñas.",
+    "gu": "બાદબાકી લખો અને ઉકેલો, ૩ કે ૪ અંક, ૨ લાઈન.",
+    "he": "לכתוב ולפתור חיסור, 3 או 4 ספרות, 2 שורות.",
+    "hr": "Napiši zadatak za oduzimanje: 3 ili 4 znamenke, 2 retka.",
+    "hu": "Kivonások írása és megoldása, 3 vagy 4 számjeggyel, 2 sor.",
+    "id": "Tulis dan selesaikan pengurangan, 3 atau 4 digit, 2 baris.",
+    "it": "Scrivi e risolvi la sottrazione, 3 o 4 cifre, 2 righe.",
+    "ka": "დაწერეთ და ამოხსენით გამოკლება, 3 ან 4 ციფრი, 2 ხაზი.",
+    "lt": "Užrašyk atimties veiksmą ir išspręsk, 3 arba 4 skaitmenys, 2 eilutės.",
+    "lv": "Pieraksti un atņem trīsciparu vai četrciparu skaitļus divās rindās.",
+    "ml": "എഴുതലും കുറയ്ക്കുലും, 3-ഓ 4-ഓ സംഖ്യകൾ, 2 നിരയിൽ.",
+    "nl": "Schrijf en los de aftrekking op, 3 of 4 cijfers, 2 regels.",
+    "pl": "Napisz i rozwiąż odejmowanie, 3 lub 4 cyfry, 2 wiersze.",
+    "pt": "Resolver e resolver subtracções, 3 ou 4 dígitos, 2 linhas.",
+    "pt_BR": "Escreva e resolva a subtração, 3 ou 4 dígitos, 2 linhas.",
+    "ro": "Scrie și rezolvă scăderea, 3 sau 4 cifre, 2 linii.",
+    "ru": "Запиши и реши задачу на вычитание, 3 или 4 цифры, 2 строки.",
+    "sa": "घटनं, ३ वा ४ अङ्काः, २ रेखाः, लिखित्वा समाधानं कुर्वन्तु।",
+    "sk": "Odčítanie s 1, 2, a 3.",
+    "sl": "Zapišite in rešite odštevanje 3 ali 4 števke, 2 vrstici.",
+    "sq": "Shkruani dhe bëni zbritjen, 3 ose 4 shifra, 2 rreshta.",
+    "sv": "Skriv och beräkna subtraktion, 3 eller 4 siffror, 2 rader.",
+    "tr": "Çıkarmayı yaz ve yap; 3 veya 4 basamak, 2 satır.",
+    "uk": "Запишіть віднімання і знайдіть результат, 3 або 4 цифри, 2 рядки.",
+    "zh_CN": "写出并求解三位或四位数的减法运算，分两行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 3,
+      "nbLines": 2,
+      "alreadyLaid": false,
+      "withCarry": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "objective": {
+    "en": "Write and solve subtraction, 2 digits, 2 lines, without carry.",
+    "ar": "اكتب وحل عملية الطرح، رقمين، سطرين، دون احتفاظ.",
+    "bg": "Запиши и реши изваждане с 2 числа и два реда без пренасяне.",
+    "br": "Skriv ha diskoulm ur sammadenn, 2 sifr, 2 linenn, hep dalc'h.",
+    "ca": "Escriu i resol la resta, 2 dígits, 2 línies, sense portar-ne.",
+    "ca@valencia": "Escriu i resol la resta, 2 dígits, 2 línies, sense portar-ne.",
+    "cs": "Napiš a vyřeš odčítání, 2 číslice, 2 řádky, bez převádění.",
+    "de": "Schreibe auf und löse Subtraktion, 2 Ziffern, 2 Zeilen, ohne Übertrag.",
+    "el": "Αφαίρεση με διψήφιους αριθμούς που πρέπει να γραφούν σε 2 γραμμές, χωρίς μεταφορά.",
+    "es": "Escribe y resuelve una resta de 2 dígitos y 2 líneas sin acarreo.",
+    "eu": "Kenketa idatzi eta ebatzi, 2 digitu, 2 lerro, geroko eraman gabe.",
+    "fr": "Écris et résous la soustraction, 2 chiffres, 2 lignes, sans retenue.",
+    "gl": "Escribir e resolver restas de 2 díxitos e 2 liñas sen carrexo.",
+    "gu": "બાદબાકી લખો અને ઉકેલો, ૨ અંક, ૨ લાઈન, વદી વગર.",
+    "he": "לכתוב ולפתור חיסור, 2 ספרות, 2 שורות, בלי לזכור 1.",
+    "hr": "Napiši zadatak za oduzimanje: 2 znamenke, 2 retka, bez prijenosa.",
+    "hu": "Kivonás írása és megoldása, 2 számjegy, 2 sor, átvitel nélkül.",
+    "id": "Tulis dan selesaikan pengurangan, 2 digit, 2 baris, tanpa carry.",
+    "it": "Scrivi e risolvi la sottrazione, 2 cifre, 2 righe, senza riporto.",
+    "ka": "დაწერეთ და ამოხსენით გამოკლება. 2 ციფრი, 2 ხაზი, გადატანის გარეშე.",
+    "lt": "Užrašyk atimties veiksmą ir išspręsk, 2 skaitmenys, 2 eilutės, be pasiskolinimo.",
+    "lv": "Pieraksti un atrisini atņemšanu ar divciparu skaitļiem divās rindās bez aizņemšanās.",
+    "ml": "എഴുതി കുറയ്ക്കൽ, 2 സംഖ്യകൾ, 2 നിരയിൽ, സ്ഥാനമാറ്റമില്ലാതെ.",
+    "nl": "Schrijf en los de aftrekking op, 2 cijfers, 2 regels, zonder lenen.",
+    "pl": "Napisz i rozwiąż odejmowanie, 2 cyfry, 2 wiersze, bez przenoszenia.",
+    "pt": "Escreve e resolve a  subtracção, 2 dígitos, 2 linhas, sem transportar.",
+    "pt_BR": "Escreva e resolva a subtração, 2 dígitos, 2 linhas, sem reagrupamento.",
+    "ro": "Scrie și rezolvă scăderea, 2 cifre, 2 linii, fără „împrumut”.",
+    "ru": "Запиши и реши задачу на вычитание, 2 цифры, 2 строки, без переноса.",
+    "sa": "घटनं, २ अङ्काः, २ रेखाः, वहनं विना लिखित्वा समाधानं कुर्वन्तु।",
+    "sl": "Pišite in rešite odštevanje 2 števki, 2 vrstici brez prenosa.",
+    "sv": "Skriv och beräkna subtraktion, 2 siffror, 2 rader, utan minnessiffra.",
+    "tr": "Çıkarmayı yaz ve yap; 2 basamak, 2 satır, elde olmadan.",
+    "uk": "Запишіть віднімання і знайдіть його результат, 2 цифри, 2 рядки, без перенесення.",
+    "zh_CN": "写出并求解两位数的减法运算，两个数，分两行，无需借位。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 2,
+      "alreadyLaid": false,
+      "withCarry": false
+    }
+  ]
+}

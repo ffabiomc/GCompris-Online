@@ -4090,6 +4090,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/smallnumbers2/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers2/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers2/smallnumbers2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/vertical_addition/vertical_addition.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/vertical_subtraction/vertical_subtraction.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/wordsgame/resource/README` | CC0-1.0 | 2014 Holger Kaelberer |
 | `activities/wordsgame/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet (based on http://openclipart.org/detail/16504/castle-by-ibinbin) |
 | `activities/wordsgame/resource/default-af.json` | CC0-1.0 | 2011 friedelwolff |

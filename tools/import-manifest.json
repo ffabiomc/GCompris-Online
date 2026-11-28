@@ -901,6 +901,36 @@
       "options": {
         "audioQuestions": true
       }
+    },
+    {
+      "id": "vertical_addition",
+      "engine": "vertical_subtraction",
+      "options": {
+        "operation": "addition",
+        "method": "regrouping"
+      },
+      "assets": [
+        {
+          "from": "src/activities/chess/resource/background-wood.svg",
+          "to": "activities/vertical_subtraction/background-wood.svg"
+        }
+      ]
+    },
+    {
+      "id": "vertical_subtraction",
+      "engine": "vertical_subtraction",
+      "options": {
+        "operation": "subtraction",
+        "method": "regrouping"
+      }
+    },
+    {
+      "id": "vertical_subtraction_compensation",
+      "engine": "vertical_subtraction",
+      "options": {
+        "operation": "subtraction",
+        "method": "compensation"
+      }
     }
   ],
   "coreAssets": [
@@ -1159,6 +1189,30 @@
     "alphabet": {
       "ctx": "AlphabetSequence",
       "msgid": "a/b/c/d/e/f/g/h/i/j/k/l/m/n/o/p/q/r/s/t/u/v/w/x/y/z"
+    },
+    "vsWrite": {
+      "ctx": "subtraction",
+      "msgid": "Write:"
+    },
+    "vsSolve": {
+      "ctx": "subtraction",
+      "msgid": "Solve: %1"
+    },
+    "vsReady": {
+      "ctx": "VerticalSubtraction",
+      "msgid": "Ready"
+    },
+    "vsNegative": {
+      "ctx": "VerticalSubtraction",
+      "msgid": "The result should not be a negative number."
+    },
+    "vsOwnAddition": {
+      "ctx": "VerticalSubtraction",
+      "msgid": "Write your own addition and solve it."
+    },
+    "vsOwnSubtraction": {
+      "ctx": "VerticalSubtraction",
+      "msgid": "Write your own subtraction and solve it."
     }
   },
   "voices": [

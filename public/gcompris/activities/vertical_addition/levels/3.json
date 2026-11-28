@@ -1,0 +1,51 @@
+{
+  "objective": {
+    "en": "Solve addition, 2 digits, 2 lines.",
+    "ar": "حل عملية الجمع، رقمين، سطرين.",
+    "bg": "Реши събиране с 2 числа и 2 реда.",
+    "br": "Diskoulm ar sammadenn, 2 sifr, 2 linenn.",
+    "ca": "Resol la suma, 2 dígits, 2 línies.",
+    "ca@valencia": "Resol la suma, 2 dígits, 2 línies.",
+    "cs": "Řešení sčítání, 2 číslice, 2 řádky.",
+    "de": "Löse Addition, 2 Ziffern, 2 Zeilen.",
+    "el": "Πρόσθεση με διψήφιους αριθμούς που βρίσκονται σε 2 γραμμές.",
+    "es": "Resuelve una suma de 2 dígitos y 2 líneas.",
+    "eu": "Batuketa ebatzi, 2 digitu, 2 lerro.",
+    "fi": "Ratkaise yhteenlasku, 2 lukua, 2 riviä.",
+    "fr": "Résous l'addition, 2 chiffres, 2 lignes, sans retenue.",
+    "gl": "Resolver sumas de 2 díxitos e 2 liñas.",
+    "gu": "સરવાળો ઉકેલો, ૨ અંક, ૨ લાઈન.",
+    "he": "לפתור חיבור, 2 ספרות, 2 שורות.",
+    "hr": "Zbrajanje: 2 znamenke, 2 retka.",
+    "hu": "Összeadás megoldása, 2 számjegy, 2 sor.",
+    "id": "Selesaikan penjumlahan, 2 digit, 2 baris.",
+    "it": "Risolvi l'addizione, 2 cifre, 2 righe.",
+    "ka": "ამოხსენით მიმატება, 2 ციფრი, 2 ხაზი.",
+    "lt": "Sudėtis, 2 skaitmenys, 2 eilutės.",
+    "lv": "Saskaiti ar divciparu skaitļiem divās rindās.",
+    "ml": "കൂട്ടൽ, 2 സംഖ്യകൾ, 2 നിരയിൽ.",
+    "nl": "Los de optelling op, 2 cijfers, 2 regels.",
+    "pl": "Rozwiąż dodawanie, 2 cyfry, 2 wiersze.",
+    "pt": "Resolve a adição, 2 dígitos, 2 linhas.",
+    "pt_BR": "Resolva a adição, 2 dígitos, 2 linhas.",
+    "ro": "Scrie și rezolvă adunarea, 2 cifre, 2 linii.",
+    "ru": "Реши задачу на сложение, 2 цифры, 2 строки.",
+    "sa": "योगः, २ अङ्काः, २ रेखाः च समाधानं कुर्वन्तु।",
+    "sl": "Rešite seštevanje 2 števki, 2 vrstici.",
+    "sq": "Bëni mbledhjen, 2 shifra, 2 rreshta.",
+    "sv": "Beräkna addition, 2 siffror, 2 rader.",
+    "tr": "Toplamayı yap; 2 basamak, 2 satır.",
+    "uk": "Знайдіть результат віднімання, 2 цифри, 2 рядки.",
+    "zh_CN": "解两位数的加法运算，分两行。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 2,
+      "alreadyLaid": true,
+      "withCarry": true
+    }
+  ]
+}

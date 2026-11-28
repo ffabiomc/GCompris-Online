@@ -1,0 +1,50 @@
+{
+  "objective": {
+    "en": "Write and solve addition, 2 digits, 2 lines.",
+    "ar": "اكتب عملية جمع ثم حلها، رقمين، سطرين.",
+    "bg": "Запиши и реши събиране с 2 числа и 2 реда.",
+    "br": "Skriv ha diskoulm ur sammadenn, 2 sifr, 2 linenn.",
+    "ca": "Escriu i resol la suma, 2 dígits, 2 línies.",
+    "ca@valencia": "Escriu i resol la suma, 2 dígits, 2 línies.",
+    "cs": "Napiš a vyřeš sčítání, 2 číslice, 2 řádky.",
+    "de": "Schreibe auf und löse Addition, 2 Ziffern, 2 Zeilen.",
+    "el": "Πρόσθεση με διψήφιους αριθμούς που πρέπει να γραφούν σε 2 γραμμές.",
+    "es": "Escribe y resuelve una suma de 2 dígitos y 2 líneas.",
+    "eu": "Batuketa idatzi eta ebatzi, 2 digitu, 2 lerro.",
+    "fr": "Écris et résous l'addition, 2 chiffres, 2 lignes.",
+    "gl": "Escribir e resolver sumas de 2 díxitos e 2 liñas.",
+    "gu": "સરવાળો લખો અને ઉકેલો, ૨ અંક, ૨ લાઈન.",
+    "he": "לכתוב ולפתור חיבור, 2 ספרות, 2 שורות.",
+    "hr": "Napiši zadatak za zbrajanje: 2 znamenke, 2 retka.",
+    "hu": "Írd és oldd meg az összeadást, 2 számjegy, 2 sor.",
+    "id": "Tulis dan selesaikan penjumlahan, 2 digit, 2 baris.",
+    "it": "Scrivi e risolvi l'addizione, 2 cifre, 2 righe.",
+    "ka": "დაწერეთ და ამოხსენით მიმატება. 2 ციფრი, 2 ხაზი.",
+    "lt": "Užrašyk veiksmą ir išspręsk. 2 skaitmenys, 2 eilutės.",
+    "lv": "Pieraksti darbības un atrisini divciparus skaitļus divās rindās.",
+    "ml": "എഴുതി കൂട്ടുക, 2 സംഖ്യകൾ, 2 നിരയിൽ.",
+    "nl": "Schrijf en los de optelling op, 2 cijfers, 2 regels.",
+    "pl": "Napisz i rozwiąż dodawanie, 2 cyfry, 2 wiersze.",
+    "pt": "Escreve e resolve a adição, 2 dígitos, 2 linhas.",
+    "pt_BR": "Escreva e resolva a adição, 2 dígitos, 2 linhas.",
+    "ro": "Scrie și rezolvă adunarea, 2 cifre, 2 linii.",
+    "ru": "Запиши и реши задачу на сложение, 2 цифры, 2 строки.",
+    "sa": "योजनं, २ अङ्काः, २ पङ्क्तयः च लिखित्वा समाधानं कुर्वन्तु।",
+    "sl": "Napišite in rešite seštevanje 2 števki, 2 vrstici.",
+    "sq": "Shkruani dhe bëni mbledhjen, 2 shifra, 2 rreshta.",
+    "sv": "Skriv och beräkna addition, 2 siffror, 2 rader.",
+    "tr": "Toplamayı yaz ve yap; 2 basamak, 2 satır.",
+    "uk": "Запишіть віднімання і знайдіть його результат, 2 цифри, 2 рядки.",
+    "zh_CN": "写出并求解两位数的加法运算，分两行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 2,
+      "alreadyLaid": false,
+      "withCarry": true
+    }
+  ]
+}

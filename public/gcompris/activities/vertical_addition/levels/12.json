@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Write your own addition and solve it.",
+    "ar": "اكتب عملية جمع من عندك ثم حلها.",
+    "bg": "Запиши свое собствено събиране и го реши.",
+    "br": "Skriv ur sammadenn da-unan ha diskoulm anezhi.",
+    "ca": "Escriu la teva pròpia suma i resol-la.",
+    "ca@valencia": "Escriu la teua pròpia suma i resol-la.",
+    "cs": "Napiš své vlastní sčítání a vyřeš ho.",
+    "de": "Schreibe deine eigene Addition und löse sie.",
+    "el": "Γράψε τη δική σου πρόσθεση και λύσε την.",
+    "es": "Escribe tu propia suma y resuélvela.",
+    "eu": "Idatzi zure batuketa propioa eta hori ebatzi.",
+    "fi": "Kirjoita oma yhteenlasku ja ratkaise se.",
+    "fr": "Écris l'addition de ton choix et résous la.",
+    "gl": "Escribe a suma e resólvea.",
+    "gu": "તમારો પોતાનો સરવાળો લખો અને તેને ઉકેલો.",
+    "he": "לכתוב תרגיל חיבור משלך ולפתור אותו.",
+    "hr": "Napiši svoj zadatak zbrajanja i riješi ga.",
+    "hu": "Írj saját összeadást és oldd meg!",
+    "id": "Tulislah penjumlahanmu sendiri dan hitunglah.",
+    "it": "Scrivi la tua addizione e risolvila.",
+    "ka": "დაწერეთ თქვენი საკუთარი მიმატება და ამოხსენით ის.",
+    "lt": "Užrašyk savo sudėties veiksmą ir išspręsk.",
+    "lv": "Uzraksti savu saskaitīšanas darbību un to atrisini.",
+    "ml": "സ്വന്തം കൂട്ടലെഴുതി കണക്കു ചെയ്യുക.",
+    "nl": "Schrijf uw eigen optelling en los het op.",
+    "pl": "Napisz swoje własne dodawania i rozwiąż je.",
+    "pt": "Escreve a tua própria adição e resolve-la.",
+    "pt_BR": "Escreva sua própria adição e resolva-a.",
+    "ro": "Scrie-ți propria adunare și rezolv-o.",
+    "ru": "Запиши свою собственную задачу на сложение и реши её.",
+    "sa": "स्वस्य परिवर्तनं लिखित्वा तस्य समाधानं कुर्वन्तु।",
+    "sk": "Napíšte vlastný príklad sčítania a vyriešte ho.",
+    "sl": "Napišite svoj seštevek in ga rešite.",
+    "sq": "Shkruani mbledhjen tuaj dhe kryejeni.",
+    "sv": "Skriv en egen addition och beräkna den.",
+    "tr": "Kendi toplamanı yaz ve yap.",
+    "uk": "Запишіть власне додавання і знайдіть його результат.",
+    "zh_CN": "写出你自己的加法算式并求解。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 4,
+      "nbLines": 4,
+      "alreadyLaid": false,
+      "withCarry": true,
+      "doItYourself": true
+    }
+  ]
+}

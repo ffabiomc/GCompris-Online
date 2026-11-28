@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Solve subtraction, 2 or 3 digits, 2 lines.",
+    "ar": "احسب الطرح، رقمين أو 3 أرقام، سطرين.",
+    "bg": "Реши изваждане с 2 или 3 числа и два реда.",
+    "br": "Diskoulm lamadennoù gant 2 pe 3 sifr, 2 linenn.",
+    "ca": "Resol la resta, 2 o 3 dígits, 2 línies.",
+    "ca@valencia": "Resol la resta, 2 o 3 dígits, 2 línies.",
+    "cs": "Řešení odčítání, 2 nebo 3 číslice, 2 řádky.",
+    "de": "Löse Subtraktion, 2 oder 3 Ziffern, 2 Zeilen.",
+    "el": "Αφαίρεση με διψήφιους ή τριψήφιους αριθμούς, σε 2 γραμμές.",
+    "eo": "Solvu subtrahon, 2 aŭ 3 ciferoj, 2 linioj.",
+    "es": "Resuelve una resta de 2 o 3 dígitos y 2 líneas.",
+    "eu": "Kenketa ebatzi, 2 edo 3 digitu, 2 lerro.",
+    "fi": "Ratkaise vähennyslasku, 2 tai 3 lukua, 2 riviä.",
+    "fr": "Résous la soustraction, 2 ou 3 chiffres, 2 lignes.",
+    "gl": "Resolver restas de 2 ou 3 díxitos e 2 liñas.",
+    "gu": "બાદબાકી ઉકેલો, ૨ કે ૩ અંક, ૨ લાઈન.",
+    "he": "לפתור חיסור, 2 או 3 ספרות, 2 שורות.",
+    "hr": "Oduzimanje: 2 ili 3 znamenke, 2 retka.",
+    "hu": "Kivonások 2 és 3-mal 2-sorban.",
+    "id": "Selesaikan pengurangan, 2 atau 3 digit, 2 baris.",
+    "it": "Risolvi la sottrazione, 2 o 3 cifre, 2 righe.",
+    "ka": "ამოხსენით გამოკლება, 2 ან 3 ციფრი, 2 ხაზი.",
+    "lt": "Atimtis, 2 arba 3 skaitmenys, 2 eilutės.",
+    "lv": "Atņem ar divciparu vai trīsciparu skaitļiem divās rindās.",
+    "ml": "കുറയ്ക്കുൽ, 2-ഓ 3-ഓ സംഖ്യകൾ, 2 നിരയിൽ.",
+    "nl": "Los de aftrekking op, 2 of 3 cijfers, 2 regels.",
+    "pl": "Rozwiąż odejmowanie, 2 lub 3 cyfry, 2 wiersze.",
+    "pt": "Resolver subtracções, 2 ou 3 dígitos, 2 linhas.",
+    "pt_BR": "Resolva a subtração, 2 ou 3 dígitos, 2 linhas.",
+    "ro": "Rezolvă scăderea, 2 sau 3 cifre, 2 linii.",
+    "ru": "Реши задачу на вычитание, 2 или 3 цифры, 2 строки.",
+    "sa": "घटावस्य समाधानं कुरुत, २ वा ३ अङ्काः, २ रेखाः।",
+    "sk": "Vyriešte odčítanie, 2 alebo 3 cifry, 2 riadky.",
+    "sl": "Rešite odštevanje 2 ali 3 števke, 2 vrstici.",
+    "sq": "Bëni zbritjen, 2 ose 3 shifra, 2 rreshta.",
+    "sv": "Beräkna subtraktion, 2 eller 3 siffror, 2 rader.",
+    "tr": "Çıkarmayı yap; 2 veya 3 basamak, 2 satır.",
+    "uk": "Знайдіть результат віднімання, 2 або 3 цифри, 2 рядки.",
+    "zh_CN": "求解两位或三位数的减法运算，分两行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 2,
+      "nbLines": 2,
+      "alreadyLaid": true,
+      "withCarry": true
+    }
+  ]
+}

@@ -17,6 +17,7 @@
 //   maze         ← maze, mazeinvisible, mazerelative
 //   findit       ← colors, advanced_colors, instruments
 //   planegame    ← planegame, alphabet-sequence, numbers-odd-even
+//   vertical_subtraction ← vertical_addition, vertical_subtraction, vertical_subtraction_compensation
 //   explore      ← explore_farm_animals, explore_world_animals, explore_monuments, explore_world_music
 // Engines are loaded lazily so each one becomes its own chunk.
 
@@ -38,6 +39,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   maze: () => import("./maze/view").then((m) => m.mazeEngine),
   findit: () => import("./findit/view").then((m) => m.finditEngine),
   planegame: () => import("./planegame/view").then((m) => m.planegameEngine),
+  vertical_subtraction: () => import("./vertical_subtraction/view").then((m) => m.verticalEngine),
   explore: () => import("./explore/view").then((m) => m.exploreEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

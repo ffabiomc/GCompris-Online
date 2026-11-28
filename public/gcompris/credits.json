@@ -15250,6 +15250,27 @@
     ]
   },
   {
+    "file": "activities/vertical_addition/vertical_addition.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/vertical_subtraction/vertical_subtraction.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2024 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/wordsgame/resource/README",
     "license": "CC0-1.0",
     "copyright": [

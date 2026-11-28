@@ -1,0 +1,53 @@
+{
+  "objective": {
+    "en": "Solve subtraction, 4 or 5 digits, 3 lines.",
+    "ar": "احسب الطرح على 4 أو 5 أرقام، 3 أسطر.",
+    "bg": "Реши изваждане с 4 или 5 числа и 3 реда.",
+    "br": "Diskoulm lamadennoù gant 4 pe 5 sifr, 3 linenn.",
+    "ca": "Resol la resta, 4 o 5 dígits, 3 línies.",
+    "ca@valencia": "Resol la resta, 4 o 5 dígits, 3 línies.",
+    "cs": "Řešení odčítání, 4 nebo 5 číslic, 3 řádky.",
+    "de": "Löse Subtraktion, 4 oder 5 Ziffern, 3 Zeilen.",
+    "el": "Αφαίρεση με τετραψήφιους ή πενταψήφιους αριθμούς που βρίσκονται σε 3 γραμμές.",
+    "eo": "Solvu subtrahon, 4 aŭ 5 ciferoj, 3 linioj.",
+    "es": "Resuelve una resta de 4 o 5 dígitos y 3 líneas.",
+    "eu": "Kenketa ebatzi, 4 edo 5 digitu, 3 lerro.",
+    "fi": "Ratkaise vähennyslasku, 4 tai 5 lukua, 3 riviä.",
+    "fr": "Résous la soustraction, 4 ou 5 chiffres, 3 lignes.",
+    "gl": "Resolver restas de 4 ou 5 díxitos e 3 liñas.",
+    "gu": "બાદબાકી ઉકેલો, ૪ કે ૫ અંક, ૩ લાઈન.",
+    "he": "לפתור חיסור, 4 או 5 ספרות, 3 שורות.",
+    "hr": "Oduzimanje: 4 ili 5 znamenaka, 3 retka.",
+    "hu": "Kivonások 4 és 5-tel 3-sorban.",
+    "id": "Selesaikan pengurangan, 4 atau 5 digit, 3 baris.",
+    "it": "Risolvi la sottrazione, 4 o 5 cifre, 3 righe.",
+    "ka": "ამოხსენით გამოკლება, 4 ან 5 ციფრი, 3 ხაზი.",
+    "lt": "Atimtis, 4 arba 5 skaitmenys, 3 eilutės.",
+    "lv": "Atņemšana ar četrciparu un piecciparu skaitļiem trijās rindās.",
+    "ml": "കുറയ്ക്കുൽ, 4-ഓ 5-ഓ സംഖ്യകൾ, 3 നിരയിൽ.",
+    "nl": "Los de aftrekking op, 4 of 5 cijfers, 3 regels.",
+    "pl": "Rozwiąż odejmowanie, 4 lub 5 cyfr, 3 wiersze.",
+    "pt": "Resolver subtracções, 4 ou 5 dígitos, 3 linhas.",
+    "pt_BR": "Resolva a subtração, 4 ou 5 dígitos, 3 linhas.",
+    "ro": "Rezolvă scăderea, 4 sau 5 cifre, 3 linii.",
+    "ru": "Реши задачу на вычитание, 4 или 5 цифр, 3 строки.",
+    "sa": "घटावस्य समाधानं कुरुत, ४ वा ५ अङ्काः, ३ रेखाः।",
+    "sk": "Vyriešte odčítanie, 4 alebo 5 cifier, 3 riadky.",
+    "sl": "Rešite odštevanje 4 ali 5 števk, 3 vrstice.",
+    "sq": "Bëni zbritjen, 4 ose 5 shifra, 3 rreshta.",
+    "sv": "Beräkna subtraktion, 4 eller 5 siffror, 3 rader.",
+    "tr": "Çıkarmayı yap; 4 veya 5 basamak, 3 satır.",
+    "uk": "Знайдіть результат віднімання, 4 або 5 цифр, 3 рядки.",
+    "zh_CN": "求解四位或五位数的减法运算，分三行。 "
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 4,
+      "nbLines": 3,
+      "alreadyLaid": true,
+      "withCarry": true
+    }
+  ]
+}

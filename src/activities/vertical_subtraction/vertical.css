@@ -1,0 +1,248 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #8a5a2b;
+}
+
+.vs-caption {
+  margin: 0;
+  padding: calc(var(--unit) * 0.7) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  text-align: center;
+}
+
+.vs-area {
+  flex: 1;
+  align-self: stretch;
+  min-height: 0;
+  min-width: 0;
+  display: grid;
+  place-items: center;
+}
+
+.vs-grid {
+  --cell: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: calc(var(--cell) * 0.15) calc(var(--cell) * 0.25);
+  border-radius: calc(var(--cell) * 0.15);
+  background: #f4f1e8;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.vs-row {
+  display: flex;
+}
+
+.vs-op,
+.vs-cell {
+  position: relative;
+  width: calc(var(--cell) * 1.15);
+  height: var(--cell);
+  display: grid;
+  place-items: center;
+}
+
+.vs-op {
+  font-size: calc(var(--cell) * 0.7);
+  font-weight: 600;
+}
+
+.vs-digit {
+  width: 88%;
+  height: 88%;
+  padding: 0;
+  border: 2px solid #a1cbd9;
+  border-radius: calc(var(--cell) * 0.1);
+  background: transparent;
+  color: #222;
+  font: inherit;
+  font-size: calc(var(--cell) * 0.6);
+  font-weight: 600;
+}
+
+.vs-digit:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.vs-digit:not(:disabled) {
+  background: #fff;
+  cursor: pointer;
+}
+
+.vs-digit:not(:disabled):hover {
+  background: #d8ecf3;
+}
+
+.vs-digit.selected {
+  border-color: #2a7fa6;
+  box-shadow: 0 0 0 3px #2a7fa680;
+}
+
+.vs-digit.restricted {
+  opacity: 0.3;
+}
+
+.vs-rule {
+  align-self: stretch;
+  height: 3px;
+  margin: calc(var(--cell) * 0.06) 0;
+  background: #333;
+}
+
+.vs-mark {
+  position: absolute;
+  width: 26%;
+  height: 40%;
+  padding: 0;
+  border: 2px solid #a1cbd9;
+  border-radius: calc(var(--cell) * 0.07);
+  background: rgba(255, 255, 255, 0.6);
+  font: inherit;
+  font-size: calc(var(--cell) * 0.3);
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.vs-mark:hover {
+  background: #d8ecf3;
+}
+
+.vs-tens {
+  left: 9%;
+  top: 30%;
+  color: #2b7d2b;
+}
+
+.vs-tens.set {
+  border-color: #6fbf6f;
+}
+
+.vs-carry {
+  right: 8%;
+  bottom: 9%;
+  color: #b23a3a;
+}
+
+.vs-carry.set {
+  border-color: #d98a8a;
+}
+
+/* Marks sit beside the digit: make room for them. */
+.vs-cell.marked .vs-digit {
+  padding: 0 22% 0 26%;
+  font-size: calc(var(--cell) * 0.5);
+}
+
+.vs-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.vs-controls {
+  display: flex;
+  justify-content: center;
+  min-width: max(64px, calc(var(--unit) * 10));
+}
+
+.vs-ready {
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 3);
+  border: calc(var(--unit) * 0.4) solid #fff;
+  border-radius: var(--radius);
+  background: #1a87b8;
+  color: #fff;
+  font: inherit;
+  font-size: max(20px, calc(var(--unit) * 3.6));
+  box-shadow: 0 calc(var(--unit) * 0.6) 0 #0f5f84;
+}
+
+.vs-ready[hidden],
+.vs-ok[hidden],
+.vs-negative[hidden] {
+  display: none;
+}
+
+.vs-ok {
+  width: max(56px, calc(var(--unit) * 9));
+  height: max(56px, calc(var(--unit) * 9));
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.vs-ok img {
+  width: 100%;
+  height: 100%;
+}
+
+.vs-score {
+  position: absolute;
+  right: calc(var(--unit) * 1.5);
+  bottom: calc(var(--bar) * 0.15);
+}
+
+.vs-pad {
+  --cols: 1;
+  position: absolute;
+  z-index: 20;
+  display: none;
+  grid-template-columns: repeat(var(--cols), max(44px, calc(var(--unit) * 7)));
+  grid-auto-rows: max(44px, calc(var(--unit) * 7));
+  gap: 3px;
+  padding: 4px;
+  border-radius: 10px;
+  background: #4a4a4a;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+.vs-pad.open {
+  display: grid;
+}
+
+.vs-pad button {
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: #f4f1e8;
+  font: inherit;
+  font-size: max(20px, calc(var(--unit) * 3.4));
+  font-weight: 600;
+}
+
+.vs-pad button:hover,
+.vs-pad button:focus-visible {
+  background: #a1cbd9;
+}
+
+.vs-negative {
+  position: absolute;
+  inset: 30% 15%;
+  z-index: 15;
+  padding: calc(var(--unit) * 2);
+  border: 3px solid #c94a4a;
+  border-radius: var(--radius);
+  background: #fff;
+  font: inherit;
+  font-size: max(18px, calc(var(--unit) * 3.2));
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .vs-main {
+    flex-direction: column;
+  }
+  .vs-controls {
+    min-height: max(64px, calc(var(--unit) * 10));
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "objective": {
+    "en": "Solve addition, 4 digits, 4 lines.",
+    "ar": "حل عملية الجمع، 4أرقام، 4 أسطر.",
+    "bg": "Реши събиране с 4 числа и 4 реда.",
+    "br": "Diskoulm ar sammadenn, 4 sifr, 4 linenn.",
+    "ca": "Resol la suma, 4 dígits, 4 línies.",
+    "ca@valencia": "Resol la suma, 4 dígits, 4 línies.",
+    "cs": "Řešení sčítání, 4 číslice, 4 řádky.",
+    "de": "Löse Addition, 4 Ziffern, 4 Zeilen.",
+    "el": "Πρόσθεση με τετραψήφιους αριθμούς που βρίσκονται σε 4 γραμμές.",
+    "es": "Resuelve una suma de 4 dígitos y 4 líneas.",
+    "eu": "Batuketa ebatzi, 4 digitu, 4 lerro.",
+    "fi": "Ratkaise yhteenlasku, 4 lukua, 4 riviä.",
+    "fr": "Résous l'addition, 4 chiffres, 4 lignes.",
+    "gl": "Resolver sumas de 4 díxitos e 4 liñas.",
+    "gu": "સરવાળો ઉકેલો, ૪ અંક, ૪ લાઈન.",
+    "he": "לפתור חיבור, 4 ספרות, 4 שורות.",
+    "hr": "Zbrajanje: 4 znamenke, 4 retka.",
+    "hu": "Összeadás megoldása, 4 számjegy, 4 sor.",
+    "id": "Selesaikan penjumlahan, 4 digit, 4 baris.",
+    "it": "Risolvi l'addizione, 4 cifre, 4 righe.",
+    "ka": "ამოხსენით მიმატება. 4 ციფრი, 4 ხაზი.",
+    "lt": "Sudėtis, 4 skaitmenys, 4 eilutės.",
+    "lv": "Saskaiti četrciparu skaitļus četrās rindās.",
+    "ml": "കൂട്ടൽ, 4 സംഖ്യകൾ, 4 നിരയിൽ.",
+    "nl": "Los de optelling op, 4 cijfers, 4 regels.",
+    "pl": "Rozwiąż dodawanie, 4 cyfry, 4 wiersze.",
+    "pt": "Resolve a adição, 4 dígitos, 4 linhas.",
+    "pt_BR": "Resolva a adição, 4 dígitos, 4 linhas.",
+    "ro": "Rezolvă adunarea, 4 cifre, 4 linii.",
+    "ru": "Реши задачу на сложение, 4 цифры, 4 строки.",
+    "sa": "योगः, ४ अङ्काः, ४ रेखाः च समाधानं कुर्वन्तु।",
+    "sl": "Rešite seštevanje 4 števke, 4 vrstice.",
+    "sq": "Bëni mbledhjen, 4 shifra, 4 rreshta.",
+    "sv": "Beräkna addition, 4 siffror, 4 rader.",
+    "tr": "Toplamayı yap; 4 basamak, 4 satır.",
+    "uk": "Знайдіть результат віднімання, 4 цифри, 4 рядки.",
+    "zh_CN": "解四位数的加法运算，分四行。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "nbSubLevel": 10,
+      "nbDigits": 4,
+      "nbLines": 4,
+      "alreadyLaid": true,
+      "withCarry": true
+    }
+  ]
+}
