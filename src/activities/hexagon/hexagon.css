@@ -1,0 +1,40 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.hexagon {
+  display: flex;
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1) calc(var(--bar) * 1.25);
+  background: center / cover no-repeat #c9e7f5;
+}
+
+.hx-area {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.hx-board {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.hx-cell {
+  cursor: pointer;
+  transition: fill 300ms;
+}
+
+.hx-border {
+  pointer-events: none;
+}
+
+.hx-strawberry {
+  animation: hx-found 600ms ease-out;
+}
+
+@keyframes hx-found {
+  from {
+    opacity: 0;
+  }
+}

@@ -36,6 +36,7 @@
 //   guess24      ← guess24
 //   calcudoku    ← calcudoku
 //   graph_coloring ← graph-coloring
+//   hexagon      ← hexagon
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -92,6 +93,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  hexagon: () => import("./hexagon/view").then((m) => m.hexagonEngine),
   graph_coloring: () => import("./graph_coloring/view").then((m) => m.graphColoringEngine),
   calcudoku: () => import("./calcudoku/view").then((m) => m.calcudokuEngine),
   guess24: () => import("./guess24/view").then((m) => m.guess24Engine),

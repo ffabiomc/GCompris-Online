@@ -1776,6 +1776,21 @@
       "options": {}
     },
     {
+      "id": "hexagon",
+      "engine": "hexagon",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/hexagon/resource",
+          "to": "activities/hexagon/resource"
+        },
+        {
+          "from": "src/activities/menu/resource/background.svg",
+          "to": "activities/menu/resource/background.svg"
+        }
+      ]
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,

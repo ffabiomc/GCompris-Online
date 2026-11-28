@@ -3234,6 +3234,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/hanoi_real/resource/disc_support-green.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
 | `activities/hanoi_real/resource/disc_support-red.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
 | `activities/hanoi_real/resource/disc_support.svg` | CC-BY-SA-4.0 | 2017-2021 Timothée Giet |
+| `activities/hexagon/hexagon.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/hexagon/resource/hexagon_border.svg` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
+| `activities/hexagon/resource/strawberry.svg` | GPL-3.0-only | 2000-2008 Franck Doucet |
 | `activities/imagename/imagename.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/instruments/instruments.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/instruments/resource/accordion.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |

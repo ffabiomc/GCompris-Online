@@ -14337,6 +14337,27 @@
     ]
   },
   {
+    "file": "activities/hexagon/hexagon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/hexagon/resource/hexagon_border.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/hexagon/resource/strawberry.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Franck Doucet"
+    ]
+  },
+  {
     "file": "activities/imagename/imagename.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
