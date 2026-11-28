@@ -1409,6 +1409,104 @@
     ]
   },
   {
+    "file": "activities/ballcatch/resource/tux.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/bargame.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/ball_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/ball_1b.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/ball_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/ball_2b.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/case.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/case_last.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/mask.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/mask_last.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/score_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame/resource/score_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/bargame_2players/bargame_2players.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/braille_alphabets/braille_alphabets.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

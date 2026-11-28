@@ -1112,6 +1112,28 @@
       "options": {
         "twoPlayers": true
       }
+    },
+    {
+      "id": "bargame",
+      "engine": "bargame",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/bargame/resource",
+          "to": "activities/bargame/resource"
+        },
+        {
+          "from": "src/activities/ballcatch/resource/tux.svg",
+          "to": "activities/bargame/resource/tux.svg"
+        }
+      ]
+    },
+    {
+      "id": "bargame_2players",
+      "engine": "bargame",
+      "options": {
+        "twoPlayers": true
+      }
     }
   ],
   "coreAssets": [
@@ -1484,6 +1506,22 @@
     "hnSimplified": {
       "ctx": "HanoiReal",
       "msgid": "Build the same tower in the empty area as the one you see on the right-hand side"
+    },
+    "bgEasy": {
+      "ctx": "ActivityConfig",
+      "msgid": "Easy"
+    },
+    "bgMedium": {
+      "ctx": "ActivityConfig",
+      "msgid": "Medium"
+    },
+    "bgDifficult": {
+      "ctx": "ActivityConfig",
+      "msgid": "Difficult"
+    },
+    "bgDifficulty": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select your difficulty"
     }
   },
   "voices": [

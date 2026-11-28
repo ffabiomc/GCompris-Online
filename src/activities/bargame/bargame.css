@@ -1,0 +1,160 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.bargame {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 2);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.5) calc(var(--bar) * 1.3);
+  background: center / cover no-repeat #4f9fcf;
+}
+
+.bg-scores {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bg-score {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 2);
+  background: center / 100% 100% no-repeat;
+  opacity: 0.6;
+  transition: opacity 200ms, scale 200ms;
+}
+
+.bg-score.turn {
+  opacity: 1;
+  scale: 1.08;
+}
+
+.bg-score img {
+  width: max(32px, calc(var(--unit) * 5));
+}
+
+.bg-wins {
+  font-size: max(22px, calc(var(--unit) * 4));
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 3px #000;
+}
+
+.bg-board {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.bg-holes {
+  display: flex;
+  width: min(100cqw, 100cqh * var(--n) / 1.4);
+}
+
+.bg-hole {
+  position: relative;
+  flex: 1;
+  aspect-ratio: 1 / 1.4;
+}
+
+.bg-hole img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.bg-ball {
+  padding: 18% 12%;
+  box-sizing: border-box;
+  animation: bg-in 250ms ease-out;
+}
+
+@keyframes bg-in {
+  from {
+    translate: 0 -60%;
+    opacity: 0;
+  }
+}
+
+.bg-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--unit) * 3);
+}
+
+.bg-chooser {
+  position: relative;
+  width: max(70px, calc(var(--unit) * 11));
+  height: max(70px, calc(var(--unit) * 11));
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.bg-chooser img {
+  width: 100%;
+  height: 100%;
+}
+
+.bg-count {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: max(28px, calc(var(--unit) * 5));
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 0 4px #000;
+}
+
+.bg-ok,
+.bg-tux {
+  width: max(60px, calc(var(--unit) * 9));
+  height: max(60px, calc(var(--unit) * 9));
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.bg-tux {
+  width: max(70px, calc(var(--unit) * 12));
+  height: max(70px, calc(var(--unit) * 12));
+}
+
+.bg-ok img,
+.bg-tux img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bg-chooser:disabled,
+.bg-ok:disabled,
+.bg-tux:disabled {
+  opacity: 0.4;
+}
+
+.bg-tux[hidden] {
+  display: none;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  /* The row of holes stands vertically: same layout, turned a quarter. */
+  .bg-board {
+    position: relative;
+  }
+  .bg-holes {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: min(100cqh, 100cqw * var(--n) / 1.4);
+    translate: -50% -50%;
+    rotate: 90deg;
+  }
+  .bg-ball {
+    rotate: -90deg;
+  }
+}
