@@ -1337,7 +1337,63 @@
     ]
   },
   {
+    "file": "activities/braille_alphabets/braille_alphabets.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_alphabets/resource/back.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_alphabets/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_alphabets/resource/braille_button.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_alphabets/resource/intro_bg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_alphabets/resource/tux_braille.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_fun/braille_fun.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/braille_fun/resource/hillside.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/braille_fun/resource/plane.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
@@ -11561,6 +11617,90 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2020-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/louis-braille.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/blind.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/braille.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/louis.webp",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/maths.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/night_writing.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/paris.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/piano.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/statue.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/stitching_awl.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/teach.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/louis-braille/resource/world.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2023 Timothée Giet"
     ]
   },
   {

@@ -195,7 +195,15 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/babyshapes/resource/shapeBackground/T_round_cookie.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_sugar_box.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_yogurt.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
+| `activities/braille_alphabets/braille_alphabets.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_alphabets/resource/back.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_alphabets/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_alphabets/resource/braille_button.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_alphabets/resource/intro_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_alphabets/resource/tux_braille.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_fun/braille_fun.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/braille_fun/resource/hillside.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/braille_fun/resource/plane.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/categorization/resource/images/alphabets/lowerA.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/lowerB.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
 | `activities/categorization/resource/images/alphabets/lowerC.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet (Base on Kabel font) |
@@ -2863,6 +2871,18 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/louis-braille/louis-braille.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/blind.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/braille.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/louis.webp` | GPL-3.0-only | 2008 Bruno Coudoin and others |
+| `activities/louis-braille/resource/maths.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/night_writing.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/paris.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/piano.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/statue.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/stitching_awl.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/teach.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
+| `activities/louis-braille/resource/world.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/maze/maze.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/maze/resource/door.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/maze/resource/fast-mode-button.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

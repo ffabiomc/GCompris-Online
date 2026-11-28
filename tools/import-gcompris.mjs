@@ -207,7 +207,7 @@ function evalMemoryJs(rel) {
     .filter((l) => !/^\s*\.(pragma|import)\b/.test(l))
     .join("\n");
   const s = memoryStubs;
-  const value = new Function("qsTr", "Memory", "GCompris", "Core", "ApplicationInfo", `${code}\nreturn get();`)(s.qsTr, s.Memory, s.GCompris, s.Core, s.GCompris.ApplicationInfo);
+  const value = new Function("qsTr", "Memory", "GCompris", "Core", "ApplicationInfo", `${code}\nreturn typeof get === "function" ? get() : dataset;`)(s.qsTr, s.Memory, s.GCompris, s.Core, s.GCompris.ApplicationInfo);
   return memoryValue(value, path.basename(rel, ".js"));
 }
 /** Top-level `var`s of an upstream .pragma library JS file, as an object. */
@@ -353,7 +353,9 @@ for (const act of manifest.activities) {
 
   if (act.datasetJs) {
     // One level per dataset entry (upstream: activity.dataset from a JS file).
-    evalMemoryJs(act.datasetJs).forEach((entry, i) => {
+    // datasetSingle: the whole dataset is one level (a story, not levels).
+    const entries = evalMemoryJs(act.datasetJs);
+    (act.datasetSingle ? [entries] : entries).forEach((entry, i) => {
       const rel = `activities/${act.id}/levels/${i + 1}.json`;
       fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
       fs.writeFileSync(path.join(out, rel), JSON.stringify({ data: [entry] }) + "\n");

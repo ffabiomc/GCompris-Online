@@ -38,6 +38,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `planegame`, `alphabet-sequence`, `numbers-odd-even`: pilotar o helicóptero do Tux e pegar as nuvens na ordem (números, alfabeto do idioma, pares e ímpares) | ✅ 3 atividades, 12 níveis |
 | `explore_farm_animals`, `explore_world_animals`, `explore_monuments`, `explore_world_music`: explorar um mapa e depois achar cada item pelo som ou pela descrição | ✅ 4 atividades, 14 mapas |
 | `vertical_addition`, `vertical_subtraction`, `vertical_subtraction_compensation`: armar e resolver contas em pé, com "vai um" e empréstimo (reagrupamento ou compensação) | ✅ 3 atividades, 36 níveis |
+| `braille_alphabets`, `braille_fun`, `louis-braille`: formar letras, números e símbolos em braille (com tabela de referência), escrever as palavras do avião e a história de Louis Braille para pôr em ordem | ✅ 3 atividades |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -117,6 +118,7 @@ src/
     planegame/            port de planegame/ (helicóptero e nuvens; usada por 3 atividades)
     explore/              port de explore_farm_animals/ (mapas para explorar; usada por 4 atividades)
     vertical_subtraction/ port de vertical_subtraction/ (contas em pé; usada por 3 atividades)
+    braille/              port de braille_alphabets/, braille_fun/ e louis-braille/ (célula braille compartilhada)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

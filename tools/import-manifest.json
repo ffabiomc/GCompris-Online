@@ -931,6 +931,42 @@
         "operation": "subtraction",
         "method": "compensation"
       }
+    },
+    {
+      "id": "braille_alphabets",
+      "engine": "braille",
+      "options": {
+        "mode": "alphabets"
+      },
+      "datasetJs": "src/activities/braille_alphabets/questions.js",
+      "assets": [
+        {
+          "from": "src/activities/braille_alphabets/resource",
+          "to": "activities/braille_alphabets/resource"
+        }
+      ]
+    },
+    {
+      "id": "braille_fun",
+      "engine": "braille",
+      "options": {
+        "mode": "fun"
+      },
+      "assets": [
+        {
+          "from": "src/activities/braille_fun/resource",
+          "to": "activities/braille_fun/resource"
+        }
+      ]
+    },
+    {
+      "id": "louis-braille",
+      "engine": "braille",
+      "options": {
+        "mode": "story"
+      },
+      "datasetJs": "src/activities/louis-braille/louis_braille_data.js",
+      "datasetSingle": true
     }
   ],
   "coreAssets": [
@@ -1213,6 +1249,42 @@
     "vsOwnSubtraction": {
       "ctx": "VerticalSubtraction",
       "msgid": "Write your own subtraction and solve it."
+    },
+    "brHarder": {
+      "ctx": "braille_alphabets",
+      "msgid": "Now it's a little bit harder without the reference."
+    },
+    "brSimilar": {
+      "ctx": "braille_alphabets",
+      "msgid": "Look at the braille character chart and observe how similar the first and second lines are."
+    },
+    "brW": {
+      "ctx": "braille_alphabets",
+      "msgid": "Again, similar to the first line in the character chart but take care, the 'W' letter was added afterward."
+    },
+    "brNumbers": {
+      "ctx": "braille_alphabets",
+      "msgid": "This is easy, numbers are the same as letters from A to J."
+    },
+    "brTitle": {
+      "ctx": "FirstScreen",
+      "msgid": "Braille: Unlocking the Code"
+    },
+    "brIntro1": {
+      "ctx": "FirstScreen",
+      "msgid": "The braille system is a method that is used by blind people to read and write."
+    },
+    "brIntro2": {
+      "ctx": "FirstScreen",
+      "msgid": "Each braille character, or cell, is made up of six dot positions, arranged in a rectangle containing two columns of three dots each. As seen on the left, each dot is referenced by a number from 1 to 6."
+    },
+    "brStart": {
+      "ctx": "FirstScreen",
+      "msgid": "When you are ready, click on me and try reproducing braille characters."
+    },
+    "brArrange": {
+      "ctx": "ReorderList",
+      "msgid": "Arrange the events in the order in which they happened. Select the line to move, then select its target position."
     }
   },
   "voices": [
