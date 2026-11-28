@@ -31,7 +31,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gnumch-equality`, `-inequality`, `-factors`, `-multiples`, `-primes`: o comilão que come os números certos fugindo dos monstros | ✅ 5 atividades |
 | `gletters`, `wordsgame`, `smallnumbers`, `smallnumbers2`: letras, palavras, dados e dominós caindo para digitar (teclado físico ou na tela) | ✅ 4 atividades, listas de palavras em 47 idiomas |
 | `learn_decimals`, `learn_decimals_additions`, `learn_decimals_subtractions`, `learn_quantities`: representar decimais e quantidades com barras de 10, somar e subtrair decimais | ✅ 4 atividades, 15 níveis |
-| outras ~143 atividades | a portar |
+| `path_encoding`, `path_encoding_relative`, `path_decoding`, `path_decoding_relative`: programar e ler caminhos com setas (absolutas ou do ponto de vista do Tux) | ✅ 4 atividades, 16 níveis |
+| outras ~139 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
 
@@ -103,6 +104,7 @@ src/
     gnumch/               port de gnumch-equality/ (comilão e monstros; usada por 5 atividades)
     gletters/             port de gletters/ (digitar o que cai; usada por 4 atividades)
     learn_decimals/       port de learn_decimals/ (decimais com barras; usada por 4 atividades)
+    path/                 port de path_encoding/ (caminhos com setas; usada por 4 atividades)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

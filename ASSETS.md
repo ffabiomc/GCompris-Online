@@ -2539,6 +2539,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/maze/resource/tux_top_south.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/memory-case-association-tux/memory-case-association-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-case-association/memory-case-association.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-enumerate/memory-enumerate.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
@@ -3725,6 +3726,17 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
   All the paintings are from the WebMuseum.
   As per the WebMuseum license, the paintings are released under the GPLv3 or later.
   http://www.ibiblio.org/wm/about/license.html) |
+| `activities/path_decoding/path_decoding.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_decoding_relative/path_decoding_relative.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/path_encoding.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/arrow.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/bush.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/flag.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/grass.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/rock.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/tree.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding/resource/water.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/path_encoding_relative/path_encoding_relative.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
@@ -3805,6 +3817,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bonus/lion_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/tux_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/tux_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/fonts/Andika-R.ttf` | OFL-1.1 | 2006 SIL NRSI team |
 | `core/resource/sounds/audioclick.wav` | CC-BY-3.0 | 2006-2023 Brandon Morris (Source: https://soundbible.com/1294-Button-Click-Off.html) |
 | `core/resource/sounds/bonus.wav` | CC0-1.0 | 2023 stormystock; 2023 Timothée Giet (extract from https://freesound.org/people/stormystock/sounds/677804/) |

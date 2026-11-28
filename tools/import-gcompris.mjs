@@ -28,6 +28,17 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 const out = path.join(root, "public/gcompris");
 const manifest = JSON.parse(fs.readFileSync(path.join(root, "tools/import-manifest.json"), "utf8"));
 
+// Qt's QString::arg, used in some upstream expressions: qsTr("%1x%2 grids.").arg(6).arg(6)
+// replaces the lowest-numbered %N each time.
+Object.defineProperty(String.prototype, "arg", {
+  value: function (v) {
+    const nums = [...this.matchAll(/%(\d+)/g)].map((m) => Number(m[1]));
+    if (!nums.length) return String(this);
+    const low = Math.min(...nums);
+    return this.replaceAll(`%${low}`, String(v));
+  },
+});
+
 // ---------------------------------------------------------------- .po parsing
 function unquote(s) {
   return JSON.parse(s.replace(/\\'/g, "'"));

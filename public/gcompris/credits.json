@@ -9147,6 +9147,13 @@
     ]
   },
   {
+    "file": "activities/maze/resource/tux_top_south.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/memory-case-association-tux/memory-case-association-tux.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -12546,6 +12553,83 @@
     "comment": "\n  All the paintings are from the WebMuseum.\n  As per the WebMuseum license, the paintings are released under the GPLv3 or later.\n  http://www.ibiblio.org/wm/about/license.html"
   },
   {
+    "file": "activities/path_decoding/path_decoding.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_decoding_relative/path_decoding_relative.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/path_encoding.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/arrow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/bush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/flag.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/grass.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/rock.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/tree.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding/resource/water.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/path_encoding_relative/path_encoding_relative.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/smallnumbers/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -13101,6 +13185,20 @@
   },
   {
     "file": "core/resource/bonus/smiley_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/tux_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/tux_good.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"

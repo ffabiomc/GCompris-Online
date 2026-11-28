@@ -708,6 +708,48 @@
       "options": {
         "mode": "quantity"
       }
+    },
+    {
+      "id": "path_encoding",
+      "engine": "path",
+      "options": {
+        "mode": "encode",
+        "movement": "absolute"
+      },
+      "assets": [
+        {
+          "from": "src/activities/path_encoding/resource",
+          "to": "activities/path_encoding/resource"
+        },
+        {
+          "from": "src/activities/maze/resource/tux_top_south.svg",
+          "to": "activities/path_encoding/tux_top_south.svg"
+        }
+      ]
+    },
+    {
+      "id": "path_encoding_relative",
+      "engine": "path",
+      "options": {
+        "mode": "encode",
+        "movement": "relative"
+      }
+    },
+    {
+      "id": "path_decoding",
+      "engine": "path",
+      "options": {
+        "mode": "decode",
+        "movement": "absolute"
+      }
+    },
+    {
+      "id": "path_decoding_relative",
+      "engine": "path",
+      "options": {
+        "mode": "decode",
+        "movement": "relative"
+      }
     }
   ],
   "coreAssets": [
@@ -745,7 +787,9 @@
     "src/core/resource/bonus/lion_bad.svg",
     "src/core/resource/sounds/smudge.wav",
     "src/core/resource/bonus/gnu_good.svg",
-    "src/core/resource/bonus/gnu_bad.svg"
+    "src/core/resource/bonus/gnu_bad.svg",
+    "src/core/resource/bonus/tux_good.svg",
+    "src/core/resource/bonus/tux_bad.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -935,6 +979,10 @@
     "resultText": {
       "ctx": "Learn_decimals",
       "msgid": "Enter the result: %1"
+    },
+    "errors": {
+      "ctx": "GridPath",
+      "msgid": "Errors: %1"
     }
   },
   "voices": [
