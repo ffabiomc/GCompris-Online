@@ -4,6 +4,77 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 
 | Arquivo | Licença | Autoria |
 |---|---|---|
+| `activities/advanced_colors/advanced_colors.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/absinthe_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/alabaster_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/almond_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/amber_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/amethyst_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/anise_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/aquamarine_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/aubergine_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/auburn_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/azure_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/bistre_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/celadon_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/cerulean_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/ceruse_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/chartreuse_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/chestnut_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/claret_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/cobalt_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/coral_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/corn_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/crimson_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/cyan_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/dark_purple_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/dove_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/emerald_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/fawn_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/fuchsia_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/garnet_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/glaucous_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/greyish-brown_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/greyish_blue_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/indigo_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/ivory_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/jade_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/larch_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/lavender_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/lichen_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/lilac_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/lime_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/magenta_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/mahogany_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/malachite_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/mauve_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/mimosa_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/navy_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/ochre_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/olive_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/opaline_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/pistachio_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/platinum_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/plum_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/prussian_blue_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/purple_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/ruby_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/rust_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/saffron_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/sage_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/salmon_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/sapphire_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/sepia_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/sienna_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/sulphur_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/tea_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/turquoise_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/ultramarine_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/vanilla_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/verdigris_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/vermilion_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/veronese_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/advanced_colors/resource/wine_butterfly.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
 | `activities/algebra_by/algebra_by.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_by/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/algebra_div/algebra_div.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
@@ -246,6 +317,20 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/clickgame/resource/shark1.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
 | `activities/clickgame/resource/six_barred.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
 | `activities/clickgame/resource/teeth.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
+| `activities/colors/colors.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/background.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/black_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/blue_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/brown_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/checkError.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/green_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/grey_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/orange_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/pink_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/purple_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/red_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/white_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
+| `activities/colors/resource/yellow_duck.svg` | GPL-3.0-or-later | 2019 Timothée Giet |
 | `activities/details/details.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/details/resource/image/Chenonceau_0.webp` | CC-BY-SA-4.0 | 2000, 2008 Bruno Coudoin and others (based on an original image by Ra-smit, license CC-BY-SA 3.0, source at https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008.jpg) |
 | `activities/details/resource/image/Chenonceau_1.webp` | CC-BY-SA-4.0 | 2000, 2008 Bruno Coudoin and others (based on an original image by Ra-smit, license CC-BY-SA 3.0, source at https://commons.wikimedia.org/wiki/File:Chateau_de_Chenonceau_2008.jpg) |
@@ -2547,6 +2632,60 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/guesscount/resource/backgroundW01.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/guesscount/resource/backgroundW02.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/imagename/imagename.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/instruments/instruments.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/instruments/resource/accordion.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/accordion.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/background.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/banjo.ogg` | CC0-1.0 | 2014 pflanigan |
+| `activities/instruments/resource/banjo.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/bongo.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/bongo.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/castanets.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/castanets.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/cello.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/cello.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/clarinet.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/clarinet.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/cymbal.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/cymbal.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/drum_kit.ogg` | CC0-1.0 | 2017 Krishmeister |
+| `activities/instruments/resource/drum_kit.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/electric_guitar.ogg` | CC0-1.0 | 2013 lennartgreen (extract of https://freesound.org/people/lennartgreen/sounds/203646/) |
+| `activities/instruments/resource/electric_guitar.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/flute_traversiere.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/flute_traversiere.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/guitar.ogg` | CC0-1.0 | 2022 Argenisflores (extract of https://freesound.org/people/Argenisflores/sounds/632817/) |
+| `activities/instruments/resource/guitar.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/harmonica.ogg` | GFDL-1.2-or-later | 2006D avid Monniaux (source link is https://commons.wikimedia.org/wiki/File:Harmonica-pumping.ogg) |
+| `activities/instruments/resource/harmonica.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/harp.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/harp.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/horn.ogg` | CC0-1.0 | 2023 Tatu Palo & Henri Kahkonen (source link is https://freesound.org/people/HenKonen/sounds/682227/) |
+| `activities/instruments/resource/horn.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/maracas.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/maracas.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/organ.ogg` | Unlicense | 2015 Mike Hayes (extract of https://commons.wikimedia.org/wiki/File:Lloyd-Study_in_Canon_for_Organ.ogg) |
+| `activities/instruments/resource/organ.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/piano.ogg` | CC0-1.0 | 2020 Felipe Chagas (source link is https://freesound.org/people/Felipe%20Chagas/sounds/537526/) |
+| `activities/instruments/resource/piano.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/saxophone.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/saxophone.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/snare_drum.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/snare_drum.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/tambourine.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/tambourine.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/timpani.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/timpani.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/triangle.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/triangle.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/trombone.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/trombone.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/trumpet.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/trumpet.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/tuba.ogg` | GPL-3.0-or-later | 2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku |
+| `activities/instruments/resource/tuba.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/instruments/resource/violin.ogg` | CC0-1.0 | 2023 Finnssound (extract of https://freesound.org/people/Finnssound/sounds/668450/) |
+| `activities/instruments/resource/violin.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
 | `activities/learn_additions/learn_additions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_decimals/learn_decimals.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_decimals/resource/arrow.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |

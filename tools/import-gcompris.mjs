@@ -207,7 +207,7 @@ function evalMemoryJs(rel) {
     .filter((l) => !/^\s*\.(pragma|import)\b/.test(l))
     .join("\n");
   const s = memoryStubs;
-  const value = new Function("qsTr", "Memory", "GCompris", "Core", `${code}\nreturn get();`)(s.qsTr, s.Memory, s.GCompris, s.Core);
+  const value = new Function("qsTr", "Memory", "GCompris", "Core", "ApplicationInfo", `${code}\nreturn get();`)(s.qsTr, s.Memory, s.GCompris, s.Core, s.GCompris.ApplicationInfo);
   return memoryValue(value, path.basename(rel, ".js"));
 }
 /** Top-level `var`s of an upstream .pragma library JS file, as an object. */

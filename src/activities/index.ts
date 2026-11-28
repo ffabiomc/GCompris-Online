@@ -15,6 +15,7 @@
 //   path         ← path_encoding, path_encoding_relative, path_decoding, path_decoding_relative
 //   erase        ← erase, erase_clic, erase_2clic
 //   maze         ← maze, mazeinvisible, mazerelative
+//   findit       ← colors, advanced_colors, instruments
 // Engines are loaded lazily so each one becomes its own chunk.
 
 import type { Engine } from "../core/types";
@@ -33,5 +34,6 @@ export const engines: Record<string, () => Promise<Engine>> = {
   path: () => import("./path/view").then((m) => m.pathEngine),
   erase: () => import("./erase/view").then((m) => m.eraseEngine),
   maze: () => import("./maze/view").then((m) => m.mazeEngine),
+  findit: () => import("./findit/view").then((m) => m.finditEngine),
   learn_digits: () => import("./learn_digits/view").then((m) => m.learnDigitsEngine),
 };

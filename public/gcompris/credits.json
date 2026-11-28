@@ -1,5 +1,502 @@
 [
   {
+    "file": "activities/advanced_colors/advanced_colors.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/absinthe_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/alabaster_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/almond_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/amber_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/amethyst_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/anise_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/aquamarine_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/aubergine_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/auburn_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/azure_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/bistre_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/celadon_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/cerulean_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/ceruse_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/chartreuse_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/chestnut_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/claret_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/cobalt_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/coral_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/corn_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/crimson_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/cyan_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/dark_purple_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/dove_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/emerald_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/fawn_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/fuchsia_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/garnet_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/glaucous_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/greyish-brown_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/greyish_blue_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/indigo_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/ivory_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/jade_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/larch_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/lavender_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/lichen_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/lilac_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/lime_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/magenta_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/mahogany_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/malachite_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/mauve_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/mimosa_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/navy_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/ochre_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/olive_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/opaline_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/pistachio_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/platinum_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/plum_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/prussian_blue_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/purple_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/ruby_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/rust_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/saffron_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/sage_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/salmon_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/sapphire_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/sepia_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/sienna_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/sulphur_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/tea_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/turquoise_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/ultramarine_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/vanilla_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/verdigris_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/vermilion_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/veronese_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/advanced_colors/resource/wine_butterfly.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/algebra_by/algebra_by.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -1779,6 +2276,104 @@
       "1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina"
     ],
     "comment": "Images are from xfishtank"
+  },
+  {
+    "file": "activities/colors/colors.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/background.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/black_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/blue_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/brown_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/checkError.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/green_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/grey_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/orange_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/pink_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/purple_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/red_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/white_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/colors/resource/yellow_duck.svg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
   },
   {
     "file": "activities/details/details.svg",
@@ -9235,6 +9830,391 @@
     "copyright": [
       "2016-2017 Timothée Giet",
       "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
+    "file": "activities/instruments/instruments.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/accordion.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/accordion.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/banjo.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 pflanigan"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/banjo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/bongo.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/bongo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/castanets.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/castanets.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/cello.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/cello.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/clarinet.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/clarinet.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/cymbal.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/cymbal.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/drum_kit.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2017 Krishmeister"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/drum_kit.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/electric_guitar.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2013 lennartgreen"
+    ],
+    "comment": "extract of https://freesound.org/people/lennartgreen/sounds/203646/"
+  },
+  {
+    "file": "activities/instruments/resource/electric_guitar.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/flute_traversiere.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/flute_traversiere.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/guitar.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2022 Argenisflores"
+    ],
+    "comment": "extract of https://freesound.org/people/Argenisflores/sounds/632817/"
+  },
+  {
+    "file": "activities/instruments/resource/guitar.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/harmonica.ogg",
+    "license": "GFDL-1.2-or-later",
+    "copyright": [
+      "2006D avid Monniaux"
+    ],
+    "comment": "source link is https://commons.wikimedia.org/wiki/File:Harmonica-pumping.ogg"
+  },
+  {
+    "file": "activities/instruments/resource/harmonica.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/harp.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/harp.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/horn.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Tatu Palo & Henri Kahkonen"
+    ],
+    "comment": "source link is https://freesound.org/people/HenKonen/sounds/682227/"
+  },
+  {
+    "file": "activities/instruments/resource/horn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/maracas.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/maracas.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/organ.ogg",
+    "license": "Unlicense",
+    "copyright": [
+      "2015 Mike Hayes"
+    ],
+    "comment": "extract of https://commons.wikimedia.org/wiki/File:Lloyd-Study_in_Canon_for_Organ.ogg"
+  },
+  {
+    "file": "activities/instruments/resource/organ.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/piano.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2020 Felipe Chagas"
+    ],
+    "comment": "source link is https://freesound.org/people/Felipe%20Chagas/sounds/537526/"
+  },
+  {
+    "file": "activities/instruments/resource/piano.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/saxophone.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/saxophone.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/snare_drum.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/snare_drum.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/tambourine.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/tambourine.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/timpani.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/timpani.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/triangle.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/triangle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/trombone.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/trombone.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/trumpet.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/trumpet.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/tuba.ogg",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2011 Sylvain Dechy, Jérome Blanchard, Julie Jules, Chloé Tuvuku"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/tuba.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/instruments/resource/violin.ogg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2023 Finnssound"
+    ],
+    "comment": "extract of https://freesound.org/people/Finnssound/sounds/668450/"
+  },
+  {
+    "file": "activities/instruments/resource/violin.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2023 Timothée Giet"
     ]
   },
   {

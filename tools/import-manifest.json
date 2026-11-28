@@ -802,6 +802,42 @@
       "options": {
         "relative": true
       }
+    },
+    {
+      "id": "colors",
+      "engine": "findit",
+      "datasetJs": "src/activities/colors/colors.js",
+      "options": {
+        "background": "activities/colors/resource/background.svg"
+      },
+      "assets": [
+        {
+          "from": "src/activities/colors/resource",
+          "to": "activities/colors/resource"
+        }
+      ]
+    },
+    {
+      "id": "advanced_colors",
+      "engine": "findit",
+      "datasetJs": "src/activities/advanced_colors/advanced_colors.js",
+      "options": {
+        "background": "activities/menu/resource/background.svg"
+      }
+    },
+    {
+      "id": "instruments",
+      "engine": "findit",
+      "datasetJs": "src/activities/instruments/instruments.js",
+      "options": {
+        "background": "activities/instruments/resource/background.svg"
+      },
+      "assets": [
+        {
+          "from": "src/activities/instruments/resource/background.svg",
+          "to": "activities/instruments/resource/background.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -1045,6 +1081,7 @@
   "voices": [
     "alphabet/U003?",
     "geography/*",
-    "alphabet/*"
+    "alphabet/*",
+    "colors/*"
   ]
 }
