@@ -44,6 +44,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `hanoi_real`, `hanoi`: Torre de Hanói (3 a 5 discos) e a versão simplificada (copiar uma torre de símbolos) | ✅ 2 atividades, 9 níveis |
 | `align4`, `align4_2players`: Lig 4 contra o Tux (6 níveis, mesma busca alfa-beta do original) ou entre duas pessoas, com placar | ✅ 2 atividades |
 | `bargame`, `bargame_2players`: jogo das bolinhas (quem preencher o último buraco perde) contra o Tux (4 níveis) ou entre duas pessoas; 3 tamanhos de tabuleiro na configuração | ✅ 2 atividades |
+| `color_mix`, `color_mix_light`: misturar tintas (magenta, amarelo, ciano) ou luzes (vermelho, verde, azul) para acertar a cor, com dicas de "falta" e "excesso" | ✅ 2 atividades, 6 níveis cada |
 | outras ~127 atividades | a portar |
 
 O `ordering_chronology` não foi incluído: no original ele fica desativado, porque os níveis que vêm com ele são só exemplos para professores.
@@ -129,6 +130,7 @@ src/
     hanoi/                port de hanoi_real/ (usada por hanoi_real e hanoi)
     align4/               port de align4_2players/ (usada por align4 e align4_2players)
     bargame/              port de bargame/ (usada por bargame e bargame_2players)
+    color_mix/            port de color_mix/ (usada por color_mix e color_mix_light)
     clickgame/            port de clickgame/
     learn_digits/         port de learn_digits/ (usada também por learn_additions e learn_subtractions)
 public/gcompris/          GERADO pelo importador, não editar à mão

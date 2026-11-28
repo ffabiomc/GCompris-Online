@@ -1134,6 +1134,24 @@
       "options": {
         "twoPlayers": true
       }
+    },
+    {
+      "id": "color_mix",
+      "engine": "color_mix",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/color_mix/resource",
+          "to": "activities/color_mix/resource"
+        }
+      ]
+    },
+    {
+      "id": "color_mix_light",
+      "engine": "color_mix",
+      "options": {
+        "rgb": true
+      }
     }
   ],
   "coreAssets": [
@@ -1522,6 +1540,82 @@
     "bgDifficulty": {
       "ctx": "ActivityConfig",
       "msgid": "Select your difficulty"
+    },
+    "cmMatch": {
+      "ctx": "ColorMix",
+      "msgid": "Match the color"
+    },
+    "cmNotEnoughRed": {
+      "ctx": "ColorMix",
+      "msgid": "Not enough red"
+    },
+    "cmTooMuchRed": {
+      "ctx": "ColorMix",
+      "msgid": "Too much red"
+    },
+    "cmRed": {
+      "ctx": "ColorMix",
+      "msgid": "Red"
+    },
+    "cmNotEnoughGreen": {
+      "ctx": "ColorMix",
+      "msgid": "Not enough green"
+    },
+    "cmTooMuchGreen": {
+      "ctx": "ColorMix",
+      "msgid": "Too much green"
+    },
+    "cmGreen": {
+      "ctx": "ColorMix",
+      "msgid": "Green"
+    },
+    "cmNotEnoughBlue": {
+      "ctx": "ColorMix",
+      "msgid": "Not enough blue"
+    },
+    "cmTooMuchBlue": {
+      "ctx": "ColorMix",
+      "msgid": "Too much blue"
+    },
+    "cmBlue": {
+      "ctx": "ColorMix",
+      "msgid": "Blue"
+    },
+    "cmNotEnoughMagenta": {
+      "ctx": "ColorMix",
+      "msgid": "Not enough magenta"
+    },
+    "cmTooMuchMagenta": {
+      "ctx": "ColorMix",
+      "msgid": "Too much magenta"
+    },
+    "cmMagenta": {
+      "ctx": "ColorMix",
+      "msgid": "Magenta"
+    },
+    "cmNotEnoughYellow": {
+      "ctx": "ColorMix",
+      "msgid": "Not enough yellow"
+    },
+    "cmTooMuchYellow": {
+      "ctx": "ColorMix",
+      "msgid": "Too much yellow"
+    },
+    "cmYellow": {
+      "ctx": "ColorMix",
+      "msgid": "Yellow"
+    },
+    "cmNotEnoughCyan": {
+      "ctx": "ColorMix",
+      "msgid": "Not enough cyan"
+    },
+    "cmTooMuchCyan": {
+      "ctx": "ColorMix",
+      "msgid": "Too much cyan"
+    },
+    "cmCyan": {
+      "ctx": "ColorMix",
+      "msgid": "Cyan"
     }
   },
   "voices": [
