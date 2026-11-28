@@ -74,6 +74,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `categorization`: arrastar (ou tocar e escolher o lado) as imagens da categoria para a direita e as outras para a esquerda; as 6 categorias embutidas no original (letras, números, peixes, ferramentas, monumentos, energia renovável). Modos com pontuação, sem pontuação e descoberta. Sem o menu de categorias: as lições são os níveis | ✅ 39 níveis |
 | `guess24`: chegar a 24 com as quatro cartas e três operações (o resultado substitui a segunda carta); desfazer e, depois de um erro, dica com uma solução passo a passo. 1.310 problemas do original | ✅ 6 níveis |
 | `calcudoku`: grades 3×3 a 5×5 geradas ao acaso, com gaiolas de soma, subtração, multiplicação e divisão; só entram números que não se repetem na linha ou coluna | ✅ 5 níveis, 20 grades cada |
+| `graph-coloring`: colorir os nós de um grafo sem repetir a cor de nós ligados (ou com formas); os 7 grafos do original, primeiro com uma cor a mais, depois com o mínimo | ✅ 14 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -196,6 +197,7 @@ src/
     categorization/       port de categorization/ (categorias embutidas)
     guess24/              port de guess24/
     calcudoku/            port de calcudoku/
+    graph_coloring/       port de graph-coloring/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

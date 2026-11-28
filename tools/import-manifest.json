@@ -1771,6 +1771,11 @@
       "options": {}
     },
     {
+      "id": "graph-coloring",
+      "engine": "graph_coloring",
+      "options": {}
+    },
+    {
       "id": "sudoku",
       "engine": "sudoku",
       "evalData": true,

@@ -3207,6 +3207,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/grammar_classes/resource/grammar_classes-lv.json` | CC0-1.0 | 2024 Toms Trasūns |
 | `activities/grammar_classes/resource/grammar_classes-ml.json` | CC-BY-SA-4.0 | 2024 Divakaran Payyan Kandanchirakkal; 2024 Aiswarya Kaitheri Kandoth |
 | `activities/grammar_classes/resource/grammar_classes-ro.json` | CC-BY-SA-4.0 | 2024 Horia Pelle |
+| `activities/graph-coloring/graph-coloring.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/graph-coloring/resource/shapes/circle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/cross.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/diamond.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
