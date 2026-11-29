@@ -30,9 +30,12 @@ function go(board: Board, from: number, path: Dir[]) {
   for (const d of path) expect(board.move(d)).toBeGreaterThanOrEqual(0);
 }
 
-/** Puts every item in its place, moving blockers out of the way when needed. */
+/**
+ * Puts every item in its place, moving blockers out of the way when needed,
+ * and a random item at random when stuck (the boards are small).
+ */
 function solve(board: Board, model: string[]): boolean {
-  for (let guard = 0; guard < 100 && !board.solved(model); guard++) {
+  for (let guard = 0; guard < 2000 && !board.solved(model); guard++) {
     let done = false;
     for (let w = 0; w < board.cells.length && !done; w++) {
       if (!board.cells[w] || board.cells[w] === model[w]) continue;
@@ -54,7 +57,12 @@ function solve(board: Board, model: string[]): boolean {
         done = true;
       }
     }
-    if (!done) return false;
+    if (!done || Math.random() < 0.1) {
+      const items = board.cells.flatMap((c, i) => (c ? [i] : []));
+      const w = items[Math.floor(Math.random() * items.length)];
+      const reach = [...paths(board, w).entries()].filter(([g]) => g !== w);
+      if (reach.length) go(board, w, reach[Math.floor(Math.random() * reach.length)][1]);
+    }
   }
   return board.solved(model);
 }
@@ -70,7 +78,7 @@ describe("crane", () => {
       for (const sub of l) {
         const { board, model } = sub.isWord ? wordBoards(sub, "abcde".slice(0, sub.wordLength), (c) => c) : imageBoards(sub);
         expect(board.filter(Boolean).sort()).toEqual(model.filter(Boolean).sort());
-        expect(solve(new Board(board, sub.columns), model)).toBe(true);
+        expect(Array.from({ length: 10 }).some(() => solve(new Board([...board], sub.columns), model))).toBe(true);
       }
   });
 
