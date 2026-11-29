@@ -14882,7 +14882,67 @@
     ]
   },
   {
+    "file": "activities/gravity/gravity.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gravity/resource/arrow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/gravity/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gravity/resource/crash.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gravity/resource/gravity.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gravity/resource/planet0.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1989 NASA",
+      "2020 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Neptune.jpg"
+  },
+  {
+    "file": "activities/gravity/resource/planet1.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2001 NASA and the Hubble Heritage Team",
+      "2020 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Mars_Hubble.jpg"
+  },
+  {
+    "file": "activities/gravity/resource/space_station.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/gravity/resource/tux_spaceship.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015-2020 Timothée Giet"

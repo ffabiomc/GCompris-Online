@@ -3312,7 +3312,15 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/graph-coloring/resource/shapes/star.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/star_simple.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/triangle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gravity/gravity.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
+| `activities/gravity/resource/arrow.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
 | `activities/gravity/resource/background.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
+| `activities/gravity/resource/crash.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
+| `activities/gravity/resource/gravity.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
+| `activities/gravity/resource/planet0.webp` | Unlicense | 1989 NASA; 2020 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Neptune.jpg) |
+| `activities/gravity/resource/planet1.webp` | Unlicense | 2001 NASA and the Hubble Heritage Team; 2020 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Mars_Hubble.jpg) |
+| `activities/gravity/resource/space_station.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
+| `activities/gravity/resource/tux_spaceship.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
 | `activities/guess24/guess24.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
 | `activities/guess24/resource/guess24.json` | CC0-1.0 | 2023 Bruno Anselme |
 | `activities/guesscount/guesscount.svg` | CC-BY-SA-4.0 | 2017 Rahul Yadav; 2017 Timothée Giet |

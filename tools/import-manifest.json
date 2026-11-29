@@ -2344,6 +2344,17 @@
           "to": "activities/tic_tac_toe/resource/cross.svg"
         }
       ]
+    },
+    {
+      "id": "gravity",
+      "engine": "gravity",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/gravity/resource",
+          "to": "activities/gravity/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3965,6 +3976,26 @@
     "phClick": {
       "ctx": "PhotoHunter",
       "msgid": "Click on the differences between the two images."
+    },
+    "grIntro1": {
+      "ctx": "Gravity",
+      "msgid": "Gravity is universal and Newton's law of universal gravitation extends gravity beyond earth. This force of gravitational attraction is directly dependent upon the mass of both objects and inversely proportional to the square of the distance between their centers."
+    },
+    "grIntro2": {
+      "ctx": "Gravity",
+      "msgid": "Since the gravitational force is directly proportional to the mass of both interacting objects, more massive objects will attract each other with a greater gravitational force."
+    },
+    "grIntro3": {
+      "ctx": "Gravity",
+      "msgid": "But as this force is inversely proportional to the square of the distance between the two interacting objects, more distance will result in weaker gravitational force."
+    },
+    "grIntro4": {
+      "ctx": "Gravity",
+      "msgid": "Your goal is to move the spaceship and avoid hitting the planets until you reach the space station. The arrow indicates the direction and the intensity of the gravity on your ship."
+    },
+    "grIntro5": {
+      "ctx": "Gravity",
+      "msgid": "Try to stay near the center of the screen, and anticipate by looking at the size and direction of the arrow."
     }
   },
   "voices": [
