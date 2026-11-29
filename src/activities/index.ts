@@ -45,6 +45,7 @@
 //   leftright    ← leftright
 //   left_right_click ← left_right_click
 //   baby_keyboard ← baby_keyboard
+//   baby_mouse   ← baby_mouse
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -101,6 +102,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  baby_mouse: () => import("./baby_mouse/view").then((m) => m.babyMouseEngine),
   baby_keyboard: () => import("./baby_keyboard/view").then((m) => m.babyKeyboardEngine),
   left_right_click: () => import("./left_right_click/view").then((m) => m.leftRightClickEngine),
   leftright: () => import("./leftright/view").then((m) => m.leftrightEngine),

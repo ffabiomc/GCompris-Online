@@ -98,6 +98,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/align4_2players/resource/win2.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `activities/alphabet-sequence/alphabet-sequence.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/baby_keyboard/baby_keyboard.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
+| `activities/baby_mouse/baby_mouse.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/baby_mouse/resource/arrow.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/baby_tangram/baby_tangram.svg` | CC-BY-SA-4.0 | 2019 Johnny Jazeix |
 | `activities/baby_tangram/resource/car1/bumper.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
 | `activities/baby_tangram/resource/car1/car.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |

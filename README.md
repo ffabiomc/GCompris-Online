@@ -84,6 +84,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `leftright`: dizer se a mão (aberta ou fechada, de costas ou de palma, girada) é a esquerda ou a direita; as setas ← → também respondem | ✅ 6 níveis |
 | `left_right_click`: clique esquerdo leva o peixe ao lago, clique direito leva o macaco à árvore; em telas de toque, o toque longo vale como clique direito (no Android; o iOS não gera clique direito) | ✅ 3 níveis |
 | `baby_keyboard`: cada letra ou algarismo digitado aparece grande e é falado; as outras teclas fazem um clique; teclado na tela em telas de toque | ✅ |
+| `baby_mouse`: o pato segue o mouse (ou o dedo arrastado, as setas da tela mantidas apertadas, ou as setas do teclado); as setas crescem na direção do movimento; os patinhos giram e cantam ao clique, e o clique na área deixa um ponto | ✅ |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -217,6 +218,7 @@ src/
     leftright/            port de leftright/
     left_right_click/     port de left_right_click/
     baby_keyboard/        port de baby_keyboard/
+    baby_mouse/           port de baby_mouse/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

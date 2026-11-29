@@ -1978,6 +1978,21 @@
       "engine": "baby_keyboard",
       "options": {},
       "assets": []
+    },
+    {
+      "id": "baby_mouse",
+      "engine": "baby_mouse",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/baby_mouse/resource",
+          "to": "activities/baby_mouse/resource"
+        },
+        {
+          "from": "src/activities/colors/resource",
+          "to": "activities/colors/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
