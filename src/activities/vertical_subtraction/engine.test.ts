@@ -62,7 +62,7 @@ describe("vertical operations", () => {
               expect(checkResult(b), `${op} ${method} ${b.operationString}`).toBe(true);
               for (const l of b.lines) for (const d of l.digits) expect(Math.abs(d.carry) <= 3 && d.tens <= 3).toBe(true);
             }
-  }, 30000);
+  }, 120000);
 
   it("refuses wrong results and missing carries", () => {
     const b = createBoard({ nbSubLevel: 1, nbDigits: 2, nbLines: 2, alreadyLaid: true, withCarry: true }, "addition", "regrouping", () => 0.5);

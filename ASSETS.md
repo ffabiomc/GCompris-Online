@@ -5073,6 +5073,17 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/smallnumbers2/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers2/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers2/smallnumbers2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/solar_system/resource/background.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/solar_system/resource/earth.webp` | Unlicense | 2005 NASA; 2018 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:The_Blue_Marble.jpg) |
+| `activities/solar_system/resource/jupiter.webp` | Unlicense | 1990 NASA (original source at https://commons.wikimedia.org/wiki/File:Jupiter_(transparent).png) |
+| `activities/solar_system/resource/mars.webp` | Unlicense | 2001 NASA and the Hubble Heritage Team; 2020 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Mars_Hubble.jpg) |
+| `activities/solar_system/resource/mercury.webp` | Unlicense | 2011 NASA; 2018 Timothée Giet (original source at https://en.wikipedia.org/wiki/File:Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg) |
+| `activities/solar_system/resource/neptune.webp` | Unlicense | 1989 NASA; 2020 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Neptune.jpg) |
+| `activities/solar_system/resource/saturn.webp` | Unlicense | 2009 NASA; 2018 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg) |
+| `activities/solar_system/resource/sun.webp` | Unlicense | 2010 NASA; 2020 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg) |
+| `activities/solar_system/resource/uranus.webp` | Unlicense | 1986 NASA; 2018 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Uranus.jpg) |
+| `activities/solar_system/resource/venus.webp` | Unlicense | 2013 NASA (original source at https://commons.wikimedia.org/wiki/File:Venus_globe_-_transparent_background.png) |
+| `activities/solar_system/solar_system.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/sudoku/resource/1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

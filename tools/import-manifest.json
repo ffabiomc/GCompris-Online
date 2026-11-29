@@ -2043,6 +2043,19 @@
           "to": "activities/clockgame/resource"
         }
       ]
+    },
+    {
+      "id": "solar_system",
+      "engine": "solar_system",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/solar_system/resource",
+          "to": "activities/solar_system/resource"
+        }
+      ],
+      "datasetJs": "src/activities/solar_system/Dataset.js",
+      "datasetSingle": true
     }
   ],
   "coreAssets": [
@@ -3000,6 +3013,86 @@
     "ckSystem": {
       "ctx": "ActivityConfig",
       "msgid": "Select a clock system"
+    },
+    "ssIntroCommon": {
+      "ctx": "SolarSystem",
+      "msgid": "Mode: <font color=\"#3bb0de\">%1</font><br><br>There are two modes in the activity which you can switch from the configuration window:<br><b>1. Learning mode</b> - In this mode you can play and learn about the Solar System.<br><b>2. Assessment mode</b> - In this mode you can test your knowledge about the Solar System."
+    },
+    "ssLearn1": {
+      "ctx": "SolarSystem",
+      "msgid": "Click on the Sun or any planet to reveal questions. Each question has 4 options, out of which one is correct."
+    },
+    "ssLearn2": {
+      "ctx": "SolarSystem",
+      "msgid": "After a planet is clicked, the Closeness meter at the bottom-right corner of the screen represents the degree of correctness of your selected answer. The least correct answer is represented by 1%. Try again until you reach a 100% closeness by following the closeness meter. If the hint button is visible, you can click on it to get a hint to find the answer."
+    },
+    "ssAssess1": {
+      "ctx": "SolarSystem",
+      "msgid": "There are 20 questions initially with 4 options each. The progress bar at the bottom right of the screen shows your percentage score."
+    },
+    "ssAssess2": {
+      "ctx": "SolarSystem",
+      "msgid": "If your answer is correct, your score increases.<br>If your answer is wrong, your score decreases and one more question will be asked in the end along with the incorrectly answered question.<br>A maximum of 25 questions will be asked after which no more question will be added."
+    },
+    "ssAssess3": {
+      "ctx": "SolarSystem",
+      "msgid": "You should score above 90% to pass the assessment and become a Solar System expert!"
+    },
+    "ssAccuracy": {
+      "ctx": "QuizScreen",
+      "msgid": "Accuracy: %1%"
+    },
+    "ssFinal": {
+      "ctx": "QuizScreen",
+      "msgid": "Your final score is: <font color=\"#3bb0de\">%1%</font>.<br><br>%2"
+    },
+    "ssFail": {
+      "ctx": "QuizScreen",
+      "msgid": "You should score above 90% to become a Solar System expert!<br>Retry to test your skills again or train in normal mode to learn more about the Solar System."
+    },
+    "ssPass": {
+      "ctx": "QuizScreen",
+      "msgid": "Great! You can replay the assessment to test your knowledge on more questions."
+    },
+    "ssHint1": {
+      "ctx": "SolarSystem",
+      "msgid": "1. The <b>farther</b> a planet from the Sun, the <b>lower</b> is its temperature.<br><font color=\"#3bb0de\">%1</font>"
+    },
+    "ssHint2": {
+      "ctx": "SolarSystem",
+      "msgid": "2. The duration of a year on a planet <b>increases as we go away from the Sun</b>.<br><font color=\"#3bb0de\">%1</font>"
+    },
+    "ssHint3": {
+      "ctx": "SolarSystem",
+      "msgid": "3. Always remember this rhyme to learn the position of planets, examine the first letter in each word - <b>M</b>y <b>V</b>ery <b>E</b>xcellent <b>M</b>other <b>J</b>ust <b>S</b>erved <b>U</b>s <b>N</b>oodles.<br>"
+    },
+    "ssView": {
+      "ctx": "SolarSystem",
+      "msgid": "View the solar system"
+    },
+    "ssModeLearning": {
+      "ctx": "ActivityConfig",
+      "msgid": "Learning Mode"
+    },
+    "ssModeAssessment": {
+      "ctx": "ActivityConfig",
+      "msgid": "Assessment Mode"
+    },
+    "ssSelectMode": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select your mode"
+    },
+    "ssAssessment": {
+      "ctx": "SolarSystem",
+      "msgid": "Assessment"
+    },
+    "ssLearning": {
+      "ctx": "SolarSystem",
+      "msgid": "Learning"
+    },
+    "ssHintTitle": {
+      "ctx": "SolarSystem",
+      "msgid": "Hint"
     }
   },
   "voices": [

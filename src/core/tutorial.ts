@@ -5,8 +5,24 @@
 import { el } from "./core";
 import type { ActivityContext } from "./types";
 
+/**
+ * The little HTML of upstream rich texts (<b>, <i>, <u>, <br>, <ul>/<li> and
+ * <font color>), everything else escaped.
+ */
+export function richText(s: string): DocumentFragment {
+  const esc = s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const html = esc
+    .replace(/&lt;(\/?)(b|i|u|ul|li)&gt;/g, "<$1$2>")
+    .replace(/&lt;br\s*\/?&gt;/g, "<br>")
+    .replace(/&lt;font color=(?:"|&quot;)?(#[0-9a-fA-F]{3,8})(?:"|&quot;)?&gt;/g, '<span style="color:$1">')
+    .replace(/&lt;\/font&gt;/g, "</span>");
+  return document.createRange().createContextualFragment(html);
+}
+
 export interface TutorialStep {
   text: string;
+  /** The text has upstream rich text tags (see richText). */
+  rich?: boolean;
   /** Builds the illustration of the step. */
   content?: () => HTMLElement;
 }
@@ -21,7 +37,8 @@ export function showTutorial(ctx: ActivityContext, steps: TutorialStep[], onClos
   const body = el("div", { className: "tutorial-content" });
   const overlay = el("div", { className: "tutorial" }, text, el("div", { className: "tutorial-buttons" }, prev, next, skip), body);
   const show = () => {
-    text.textContent = steps[step].text;
+    if (steps[step].rich) text.replaceChildren(richText(steps[step].text));
+    else text.textContent = steps[step].text;
     body.replaceChildren(...(steps[step].content ? [steps[step].content!()] : []));
     prev.hidden = step === 0;
     next.hidden = step === steps.length - 1;

@@ -21769,6 +21769,99 @@
     ]
   },
   {
+    "file": "activities/solar_system/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/solar_system/resource/earth.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2005 NASA",
+      "2018 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:The_Blue_Marble.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/jupiter.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1990 NASA"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Jupiter_(transparent).png"
+  },
+  {
+    "file": "activities/solar_system/resource/mars.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2001 NASA and the Hubble Heritage Team",
+      "2020 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Mars_Hubble.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/mercury.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2011 NASA",
+      "2018 Timothée Giet"
+    ],
+    "comment": "original source at https://en.wikipedia.org/wiki/File:Mercury_Globe-MESSENGER_mosaic_centered_at_0degN-0degE.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/neptune.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1989 NASA",
+      "2020 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Neptune.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/saturn.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2009 NASA",
+      "2018 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/sun.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2010 NASA",
+      "2020 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/uranus.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "1986 NASA",
+      "2018 Timothée Giet"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Uranus.jpg"
+  },
+  {
+    "file": "activities/solar_system/resource/venus.webp",
+    "license": "Unlicense",
+    "copyright": [
+      "2013 NASA"
+    ],
+    "comment": "original source at https://commons.wikimedia.org/wiki/File:Venus_globe_-_transparent_background.png"
+  },
+  {
+    "file": "activities/solar_system/solar_system.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/sudoku/resource/1.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

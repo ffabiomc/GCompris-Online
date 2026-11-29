@@ -89,6 +89,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `target`: lançar os dardos no alvo que se move (clique ou Espaço) e somar os pontos (valores até 10, 100, 1000, 10000 e 50000) | ✅ 15 níveis |
 | `crane`: mover as peças com o guindaste (setas do painel, do teclado ou deslizando o dedo no quadro) até o quadro ficar igual ao modelo; imagens e depois palavras de 3, 4 e 5 letras da lista traduzida | ✅ 16 níveis |
 | `clockgame`: acertar o relógio arrastando os ponteiros (horas cheias, meias, quartos, minutos, segundos; depois sem os números); relógio de 12 ou 24 horas nas configurações; dica com a hora digital | ✅ 10 níveis |
+| `solar_system`: perguntas sobre o Sol e os planetas; modo de aprendizagem com o medidor de precisão, a dica e a imagem do sistema solar (nível 2 sem a foto do planeta), e modo de avaliação com 20 a 24 perguntas e nota em porcentagem; botão “Ver o sistema solar” para voltar aos planetas | ✅ 2 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -147,7 +148,7 @@ src/
     bonus.ts              Bonus.qml
     balloon.ts            Balloon.qml
     numpad.ts             NumPad.qml
-    tutorial.ts           Tutorial.qml (introdução em passos)
+    tutorial.ts           Tutorial.qml / IntroMessage.qml (introdução em passos, texto rico)
     domino.ts             Domino.qml (smallnumbers2, reversecount)
     score.ts              Score.qml
     dialog.ts             DialogHelp.qml e configurações
@@ -227,6 +228,7 @@ src/
     target/               port de target/
     crane/                port de crane/
     clockgame/            port de clockgame/
+    solar_system/         port de solar_system/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

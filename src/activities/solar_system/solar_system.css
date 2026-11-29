@@ -1,0 +1,263 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.solar-system {
+  position: relative;
+  overflow: hidden;
+  background: center / cover no-repeat #10102a;
+  color: #373737;
+}
+
+.solar-system > [hidden],
+.solar-system [hidden] {
+  display: none !important;
+}
+
+/* The bodies, from the Sun (left, or bottom on narrow screens). */
+.ss-planets {
+  --cell: min(10.5vw, 22vh);
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ss-planet {
+  flex: none;
+  width: var(--cell);
+  height: var(--cell);
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  color: #fff;
+  font: inherit;
+}
+
+button.ss-planet {
+  cursor: pointer;
+}
+
+button.ss-planet:hover img,
+button.ss-planet:focus-visible img {
+  scale: 1.2;
+}
+
+.ss-planet span {
+  z-index: 1;
+  position: absolute;
+  top: -0.4em;
+  left: 0;
+  right: 0;
+  font-size: max(11px, calc(var(--cell) * 0.16));
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ss-planet img {
+  width: calc(var(--cell) * var(--size));
+  height: calc(var(--cell) * var(--size));
+  object-fit: contain;
+  transition: scale 0.07s;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .ss-planets {
+    --cell: min(10vh, 22vw);
+    flex-direction: column-reverse;
+  }
+}
+
+.ss-quiz {
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1.2);
+  padding: calc(var(--unit) * 1.2);
+}
+
+.ss-question {
+  margin: 0;
+  padding: 0.4em 0.8em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+  text-align: center;
+}
+
+.ss-quiz-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 3);
+}
+
+.ss-picture {
+  width: min(35%, 45vh);
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.ss-answers {
+  flex: 0 1 min(60%, 36em);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1.2);
+}
+
+.ss-answer {
+  position: relative;
+  padding: 0.55em 0.8em;
+  border: 3px solid #fff;
+  border-radius: var(--radius);
+  background: #ffd54a;
+  color: #373737;
+  font: inherit;
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ss-answer.right {
+  background: #7bd17b;
+}
+
+.ss-answer:focus-visible {
+  outline: 3px solid #3bb0de;
+}
+
+.ss-quiz-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.ss-back {
+  margin-right: auto;
+  padding: 0.4em 0.9em;
+  border: 2px solid #fff;
+  border-radius: var(--radius);
+  background: #2a6f97;
+  color: #fff;
+  font: inherit;
+  font-size: max(14px, calc(var(--unit) * 2.2));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ss-tool {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.ss-tool img {
+  width: max(46px, calc(var(--unit) * 8));
+}
+
+.ss-meter {
+  margin: 0;
+  padding: 0.3em 0.7em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+}
+
+.ss-progress {
+  position: relative;
+  width: max(160px, calc(var(--unit) * 26));
+  height: max(30px, calc(var(--unit) * 4.5));
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.ss-progress-fill {
+  height: 100%;
+  width: 0;
+  background: #3bb0de;
+  transition: width 0.3s;
+}
+
+.ss-progress span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 700;
+  -webkit-text-stroke: 1px #000;
+  paint-order: stroke fill;
+}
+
+.ss-restart {
+  position: absolute;
+  inset: 20% 10% auto;
+  padding: 1em 1.5em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.95);
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  text-align: center;
+}
+
+.ss-hint-dialog {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  overflow: auto;
+  padding: calc(var(--unit) * 2) calc(var(--unit) * 3);
+  background: #e9f1f6;
+  font-size: max(15px, calc(var(--unit) * 2.4));
+  text-align: center;
+}
+
+.ss-hint-text {
+  text-align: left;
+  max-width: 50em;
+  margin: 0 auto 1em;
+}
+
+.ss-solar-hint {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  background: center / cover no-repeat #10102a;
+}
+
+.ss-solar-hint .ss-planets {
+  inset: 0;
+}
+
+.solar-system .dialog-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .ss-quiz-body {
+    flex-direction: column;
+  }
+  .ss-picture {
+    width: auto;
+    height: min(26vh, 100%);
+    min-height: 0;
+  }
+  .ss-answers {
+    flex: none;
+    width: 100%;
+  }
+}
