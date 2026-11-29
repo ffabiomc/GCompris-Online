@@ -5255,6 +5255,11 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/scalesboard/scalesboard.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard_weight/scalesboard_weight.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard_weight_avoirdupois/scalesboard_weight_avoirdupois.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/share/resource/images/basket.svg` | CC-BY-SA-4.0 | 2017-2019 Timothée Giet |
+| `activities/share/resource/images/boy.svg` | CC-BY-SA-4.0 | 2017-2019 Timothée Giet |
+| `activities/share/resource/images/candy.svg` | CC-BY-SA-4.0 | 2017-2019 Timothée Giet |
+| `activities/share/resource/images/girl.svg` | CC-BY-SA-4.0 | 2017-2019 Timothée Giet |
+| `activities/share/share.svg` | CC-BY-SA-4.0 | 2017-2019 Timothée Giet |
 | `activities/simplepaint/resource/cursor.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
 | `activities/simplepaint/resource/eraser.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
 | `activities/simplepaint/simplepaint.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |

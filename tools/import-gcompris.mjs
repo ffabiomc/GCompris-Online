@@ -534,7 +534,7 @@ for (const [key, { ctx, msgid, plural, forms }] of Object.entries(manifest.uiStr
     // run time with the language's Plural-Forms formula (pluralRules).
     ui[key] = { en: `${msgid}\u0001${forms}` };
     for (const l of locales) {
-      const f = po[l].plurals.get(`${ctx}|${msgid}`);
+      const f = po[l].plurals.get(ctx.includes("|") ? `${ctx}${msgid}` : `${ctx}|${msgid}`);
       if (f) {
         ui[key][l] = f.join("\u0001");
         pluralRules[l] = po[l].pluralFormula;

@@ -1,0 +1,255 @@
+{
+  "objective": {
+    "en": "Maximum 30 pieces of candy and 6 kids, possible rest.",
+    "ar": "بحد أقصى 30 قطعة حلوى و 6 أطفال، مع باقٍ محتمل.",
+    "az": "Ən çox 30 konfet və 6 uşaq, qalıq qala bilər.",
+    "be": "Максімум 30 цукерак і 6 дзяцей, магчыма рэшта.",
+    "bg": "Максимум 30 бонбона и 6 деца, възможно е да има и други.",
+    "br": "30 madig ha 6 bugel d'ar muiañ, nemorant posupl.",
+    "ca": "Màxim 30 dolços i 6 infants, en poden quedar.",
+    "ca@valencia": "Màxim 30 dolços i 6 infants, en poden quedar.",
+    "cs": "Maximálně 30 sladkostí a 6 dětí, se zbytkem.",
+    "de": "Maximal 30 Süßigkeiten und 6 Kinder, möglicherweise mit Rest.",
+    "el": "Μέγιστο 30 καραμέλες και 6 παιδιά, πιθανόν να υπάρχει υπόλοιπο.",
+    "en_GB": "Maximum 30 sweets and 6 kids, possible rest.",
+    "eo": "Maksimume 30 bombonoj kaj 6 infanoj, ebla ripozo.",
+    "es": "Máximo de 30 caramelos y 6 niños, con posibles sobras.",
+    "et": "Maksimaalselt 30 kommitükki ja 6 last, mõni maiustus võib jääda üle.",
+    "eu": "Gehienez 30 gozoki ale eta 6 haur, hondarra egon daiteke.",
+    "fi": "Enintään 30 karkkia ja 6 lasta, tauko mahdollinen.",
+    "fr": "Maximum de 30 confiseries et 6 enfants, avec un reste possible.",
+    "gl": "Un máximo de 30 doces e 6 persoas, pode haber resto.",
+    "gu": "મહત્તમ 30 કેન્ડી અને 6 બાળકો, બાકી રહેવાની શક્યતા.",
+    "he": "עד 30 ממתקים ו־6 ילדים/ות, תתכן שארית.",
+    "hr": "Maksimalno 30 bombona i 6 djece, moguć ostatak.",
+    "hu": "Maximum 30 cukor és 6 gyerek, valószínű maradék.",
+    "id": "Maksimal 30 permen dan 6 anak, mungkin terdapat sisa.",
+    "it": "Massimo 30 caramelle e 6 bambini, possibile resto.",
+    "ka": "მაქს 30 კონფეტი და 6 ბავშვი, შეიძლება დანარჩენი.",
+    "kn": "ಗರಿಷ್ಠ 30 ಮಿಠಾಯಿಗಳು ಮತ್ತು 6 ಮಕ್ಕಳು, ಶೇಷ ಉಳಿಯಬಹುದು.",
+    "lt": "Daugiausiai 30 saldainių, 6 vaikai, dalyba su liekana.",
+    "lv": "Ne vairāk par 30 konfektēm un 6 bērniem, iespējams atlikums.",
+    "mk": "Максимум 30 бонбони и 6 деца, можен одмор.",
+    "ml": "പരമാവധി 30 മിഠായികളും 6 കുട്ടികളും, ശിഷ്ടം വരാം.",
+    "nl": "Maximaal 30 snoepjes en 6 kinderen, mogelijk een rest.",
+    "nn": "Ikkje meir enn 30 bitar smågodt og 6 ungar, eventuelt med noko til overs",
+    "pl": "Co najwyżej 30 słodyczy i 6 dzieci, możliwe reszty.",
+    "pt": "Máximo de 30 doces e 6 crianças, sendo possível o resto.",
+    "pt_BR": "Máximo de 30 pedaços de doces e 6 crianças, pode ter resto.",
+    "ro": "Maximum 30 de bomboane și 6 copii, cu un posibil rest.",
+    "ru": "Максимум 30 конфет и 6 детей, возможен остаток.",
+    "sa": "अधिकतमं ३० मिष्टान्नस्य खण्डाः ६ बालकाः च, सम्भवः विश्रामः।",
+    "sk": "Najviac 30 cukroviniek a 6 detí, s možným zvyškom.",
+    "sl": "Maksimalno 30 bombonov in 6 otrok, možen ostanek.",
+    "sq": "Maksimumi 30 kallamsheqeri dhe 6 fëmijë, mundet me mbetje.",
+    "sv": "Maximalt 30 godisbitar och sex barn, möjlig rest.",
+    "sw": "Upeo wa vipande 30 vya pipi na watoto 6, kupumzika iwezekanavyo.",
+    "ta": "அதிகபட்சம் 30 மிட்டாய்கள் 6 குழந்தைகள், மீதி வரலாம்.",
+    "tr": "En çok 30 tane şeker ve 6 çocuk, kalan olabilir.",
+    "uk": "Максимально 30 цукерок і 6 дітей, можливий лишок.",
+    "zh_TW": "最多 30 顆糖與 6 個小孩，可能有剩餘。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "shuffle": false,
+      "subLevels": [
+        {
+          "randomisedInputData": true,
+          "maxBoys": 1,
+          "maxGirls": 3,
+          "maxCandies": 6,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 10,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 12,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 16,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 16,
+          "alreadyPlaced": false
+        }
+      ]
+    },
+    {
+      "shuffle": false,
+      "subLevels": [
+        {
+          "randomisedInputData": true,
+          "maxBoys": 1,
+          "maxGirls": 3,
+          "maxCandies": 6,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 10,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 14,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 16,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 18,
+          "alreadyPlaced": false
+        }
+      ]
+    },
+    {
+      "shuffle": false,
+      "subLevels": [
+        {
+          "randomisedInputData": true,
+          "maxBoys": 1,
+          "maxGirls": 4,
+          "maxCandies": 10,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 3,
+          "maxCandies": 14,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 2,
+          "maxCandies": 18,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 3,
+          "maxCandies": 22,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 26,
+          "alreadyPlaced": false
+        }
+      ]
+    },
+    {
+      "shuffle": false,
+      "subLevels": [
+        {
+          "randomisedInputData": true,
+          "maxBoys": 1,
+          "maxGirls": 3,
+          "maxCandies": 10,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 2,
+          "maxGirls": 2,
+          "maxCandies": 14,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 18,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 22,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 26,
+          "alreadyPlaced": false
+        }
+      ]
+    },
+    {
+      "shuffle": false,
+      "subLevels": [
+        {
+          "randomisedInputData": true,
+          "maxBoys": 1,
+          "maxGirls": 5,
+          "maxCandies": 12,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 16,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 20,
+          "alreadyPlaced": true
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 24,
+          "alreadyPlaced": false
+        },
+        {
+          "randomisedInputData": true,
+          "maxBoys": 3,
+          "maxGirls": 3,
+          "maxCandies": 30,
+          "alreadyPlaced": true
+        }
+      ]
+    }
+  ]
+}

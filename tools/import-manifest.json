@@ -2483,6 +2483,18 @@
           "to": "activities/sketch/resource/fileOpen.svg"
         }
       ]
+    },
+    {
+      "id": "share",
+      "engine": "share",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/share/resource/images",
+          "to": "activities/share/resource/images"
+        }
+      ],
+      "evalData": true
     }
   ],
   "coreAssets": [
@@ -4418,6 +4430,29 @@
     "mnUnzoomOk": {
       "ctx": "Mining",
       "msgid": "Now you see the sparkle, go ahead, you can zoom on it."
+    },
+    "shBoys": {
+      "ctx": "share|First part of Place %n boy(s) and %n girl(s) in the center. Then split %n pieces of candy equally between them.",
+      "msgid": "Place %n boy(s) ",
+      "forms": "Place %n boy(s) "
+    },
+    "shGirls": {
+      "ctx": "share|Second part of Place %n boy(s) and %n girl(s) in the center. Then split %n pieces of candy equally between them.",
+      "msgid": "and %n girl(s) in the center. ",
+      "forms": "and %n girl(s) in the center. "
+    },
+    "shCandies": {
+      "ctx": "share|Third part of Place %n boy(s) and %n girl(s) in the center. Then split %n pieces of candy equally between them.",
+      "msgid": "Then split %n pieces of candy equally between them.",
+      "forms": "Then split %n pieces of candy equally between them."
+    },
+    "shTooMany": {
+      "ctx": "Share",
+      "msgid": "You can't put more than %1 pieces of candy in the same rectangle"
+    },
+    "shCounters": {
+      "ctx": "ActivityConfig",
+      "msgid": "Display counters"
     }
   },
   "voices": [

@@ -63,6 +63,7 @@
 //   baby_wordprocessor ← baby_wordprocessor
 //   land_safe    ← land_safe
 //   sketch       ← sketch
+//   share        ← share
 //   multiple_choice_questions ← multiple_choice_questions
 //   mining       ← mining
 //   submarine    ← submarine
@@ -137,6 +138,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   submarine: () => import("./submarine/view").then((m) => m.submarineEngine),
   mining: () => import("./mining/view").then((m) => m.miningEngine),
   multiple_choice_questions: () => import("./multiple_choice_questions/view").then((m) => m.multipleChoiceQuestionsEngine),
+  share: () => import("./share/view").then((m) => m.shareEngine),
   sketch: () => import("./sketch/view").then((m) => m.sketchEngine),
   land_safe: () => import("./land_safe/view").then((m) => m.landSafeEngine),
   gravity: () => import("./gravity/view").then((m) => m.gravityEngine),

@@ -106,6 +106,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gravity`: desviar a nave dos planetas que caem, com a seta mostrando a força da gravidade, até a estação espacial; introdução sobre a lei de Newton; setas do teclado ou botões na tela | ✅ 6 níveis |
 | `land_safe`: pousar o foguete na plataforma devagar o bastante, de Ceres à Terra; empuxo em passos, motores laterais (1º conjunto) ou rotação (2º conjunto), combustível, acelerômetro e zoom ao subir demais | ✅ 14 níveis |
 | `sketch`: programa de pintura com pincéis (redondo, esboço, preenchimento, aerógrafo, spray, círculos), borracha, formas, degradês, carimbos e texto; paletas editáveis, fundo de cor ou imagem, desfazer/refazer, salvar (PNG) e abrir imagem | ✅ |
+| `share`: colocar meninos e meninas no centro e dividir os doces igualmente entre eles, com o resto no cesto; enunciados com histórias e níveis sorteados | ✅ |
 | `multiple_choice_questions`: perguntas de uma ou várias respostas certas, com texto de retorno; usa o conjunto de exemplo do original e abre perguntas próprias de um arquivo JSON no mesmo formato | ✅ 3 níveis de exemplo |
 | `mining`: achar o brilho na parede, dar zoom em volta dele (roda do mouse ou pinça com dois dedos) até ver a pepita e clicar nela; tutorial no 1º nível | ✅ 3 níveis |
 | `submarine`: pilotar o submarino até o outro lado com o motor, os tanques de lastro (válvulas de encher e esvaziar) e os lemes de profundidade; portão que a coroa abre, navio, baleia e rochas; tutoriais nos 3 primeiros níveis; teclado como no original | ✅ 10 níveis |
@@ -269,6 +270,7 @@ src/
     gravity/              port de gravity/
     land_safe/            port de land_safe/
     sketch/               port de sketch/
+    share/                port de share/
     multiple_choice_questions/ port de multiple_choice_questions/
     mining/               port de mining/
     submarine/            port de submarine/
