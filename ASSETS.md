@@ -5010,6 +5010,16 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/polygons/polygons.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/parallelogram.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/polygon.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/quadrilateral.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/rectangle.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/rhombus.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/square.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/triangle-isosceles.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/triangle-right.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/polygons/resource/triangle.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/positions/positions.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/positions/resource/back_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/positions/resource/boy.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |

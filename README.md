@@ -91,6 +91,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `clockgame`: acertar o relógio arrastando os ponteiros (horas cheias, meias, quartos, minutos, segundos; depois sem os números); relógio de 12 ou 24 horas nas configurações; dica com a hora digital | ✅ 10 níveis |
 | `solar_system`: perguntas sobre o Sol e os planetas; modo de aprendizagem com o medidor de precisão, a dica e a imagem do sistema solar (nível 2 sem a foto do planeta), e modo de avaliação com 20 a 24 perguntas e nota em porcentagem; botão “Ver o sistema solar” para voltar aos planetas | ✅ 2 níveis |
 | `simplepaint`: pintar os quadradinhos com a cor escolhida (vários dedos ao mesmo tempo); a cada nível quadrados menores e outro fundo, e a partir do nível 10 a paleta completa; teclado: Tab, setas e Espaço | ✅ 31 níveis |
+| `polygons`: desenhar polígonos numa grade (tocar para pôr pontos, fechar no primeiro ou último, arrastar para mover, toque duplo para apagar); modo tutorial com introdução e 9 figuras a desenhar (triângulos, quadriláteros, retângulo, quadrado, paralelogramo, losango) e modo livre | ✅ 9 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -231,6 +232,7 @@ src/
     clockgame/            port de clockgame/
     solar_system/         port de solar_system/
     simplepaint/          port de simplepaint/
+    polygons/             port de polygons/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

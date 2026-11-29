@@ -2187,6 +2187,17 @@
           "to": "activities/wordsgame/resource/background.svg"
         }
       ]
+    },
+    {
+      "id": "polygons",
+      "engine": "polygons",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/polygons/resource",
+          "to": "activities/polygons/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3224,6 +3235,102 @@
     "ssHintTitle": {
       "ctx": "SolarSystem",
       "msgid": "Hint"
+    },
+    "pgT0": {
+      "ctx": "TutorialDataset",
+      "msgid": "A polygon is a closed shape made of at least 3 connected lines."
+    },
+    "pgT1": {
+      "ctx": "TutorialDataset",
+      "msgid": "To draw a polygon, click on the grid to place the ends of the polygon's lines."
+    },
+    "pgT2": {
+      "ctx": "TutorialDataset",
+      "msgid": "After placing at least 3 points, you can close the shape by clicking on the first or the last point."
+    },
+    "pgT3": {
+      "ctx": "TutorialDataset",
+      "msgid": "The points should not be all aligned."
+    },
+    "pgT4": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a polygon."
+    },
+    "pgT5": {
+      "ctx": "TutorialDataset",
+      "msgid": "A triangle is a polygon with 3 sides."
+    },
+    "pgT6": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a triangle."
+    },
+    "pgT7": {
+      "ctx": "TutorialDataset",
+      "msgid": "A right triangle is a triangle in which two sides are perpendicular, forming a right angle (90 degrees)."
+    },
+    "pgT8": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a right triangle."
+    },
+    "pgT9": {
+      "ctx": "TutorialDataset",
+      "msgid": "An isosceles triangle is a triangle with two sides of equal length and two angles of equal measure."
+    },
+    "pgT10": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw an isosceles triangle."
+    },
+    "pgT11": {
+      "ctx": "TutorialDataset",
+      "msgid": "A quadrilateral is a four-sided polygon, having 4 sides and 4 corners."
+    },
+    "pgT12": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a quadrilateral."
+    },
+    "pgT13": {
+      "ctx": "TutorialDataset",
+      "msgid": "A rectangle is a quadrilateral with 4 right angles."
+    },
+    "pgT14": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a rectangle."
+    },
+    "pgT15": {
+      "ctx": "TutorialDataset",
+      "msgid": "A square is a rectangle with 4 sides of equal length."
+    },
+    "pgT16": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a square."
+    },
+    "pgT17": {
+      "ctx": "TutorialDataset",
+      "msgid": "A parallelogram is a quadrilateral with opposite sides of equal length and opposite angles of equal measure."
+    },
+    "pgT18": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a parallelogram which is not a rectangle."
+    },
+    "pgT19": {
+      "ctx": "TutorialDataset",
+      "msgid": "A rhombus is a parallelogram with four sides of equal length."
+    },
+    "pgT20": {
+      "ctx": "TutorialDataset",
+      "msgid": "Draw a rhombus which is not a square."
+    },
+    "pgC0": {
+      "ctx": "ActivityConfig",
+      "msgid": "Tutorial Mode"
+    },
+    "pgC1": {
+      "ctx": "ActivityConfig",
+      "msgid": "Free Mode"
+    },
+    "pgC2": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select your mode"
     }
   },
   "voices": [
