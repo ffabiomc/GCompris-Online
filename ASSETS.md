@@ -3906,9 +3906,19 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/menu/resource/reading.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/sciences.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/strategy.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/mining/mining.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/gold_carriage.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/gold_nugget.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/horizontal_border.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/pickaxe.wav` | GPL-2.0-or-later | 2007 William Kendrick (File from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/magic/sounds/). metalpaint.wav has been remixed by Bruno Coudoin to pickaxe.ogg) |
+| `activities/mining/resource/realrainbow.wav` | GPL-2.0-or-later | 2007 William Kendrick (File from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/magic/sounds/)) |
+| `activities/mining/resource/rockwall.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/mining/resource/sparkle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/mining/resource/stone1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/mining/resource/stone2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/stone3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/stone4.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/vertical_border.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/missing-letter/missing-letter.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/missing-letter/resource/background.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money/money.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |

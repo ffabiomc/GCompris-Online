@@ -18543,6 +18543,57 @@
     ]
   },
   {
+    "file": "activities/mining/mining.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/gold_carriage.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/gold_nugget.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/horizontal_border.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/pickaxe.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "File from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/magic/sounds/). metalpaint.wav has been remixed by Bruno Coudoin to pickaxe.ogg"
+  },
+  {
+    "file": "activities/mining/resource/realrainbow.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "File from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/magic/sounds/)"
+  },
+  {
+    "file": "activities/mining/resource/rockwall.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/mining/resource/sparkle.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -18558,6 +18609,27 @@
   },
   {
     "file": "activities/mining/resource/stone2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/stone3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/stone4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/mining/resource/vertical_border.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
