@@ -47,7 +47,10 @@ describe("vertical operations", () => {
               const b = createBoard(level, op, method);
               expect(b.result).toBeGreaterThanOrEqual(0);
               if (!b.alreadyLaid) {
-                expect(checkDropped(b)).toBe("error");
+                // An empty board is right only for "0 + 0" or "0 - 0", which
+                // the random draw can give (upstream too).
+                const allZero = b.lines.every((l) => l.digits.every((d) => d.expected <= 0));
+                expect(checkDropped(structuredClone(b)), b.operationString).toBe(allZero ? "ok" : "error");
                 write(b);
                 expect(checkDropped(b)).toBe("ok");
               }
