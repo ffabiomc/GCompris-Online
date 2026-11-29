@@ -2198,6 +2198,21 @@
           "to": "activities/polygons/resource"
         }
       ]
+    },
+    {
+      "id": "drawing_wheels",
+      "engine": "drawing_wheels",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/drawing_wheels/resource",
+          "to": "activities/drawing_wheels/resource"
+        },
+        {
+          "from": "src/activities/sketch/resource",
+          "to": "activities/sketch/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3331,6 +3346,114 @@
     "pgC2": {
       "ctx": "ActivityConfig",
       "msgid": "Select your mode"
+    },
+    "dwFile": {
+      "ctx": "DrawingWheels",
+      "msgid": "File menu"
+    },
+    "dwWheelGear": {
+      "ctx": "DrawingWheels",
+      "msgid": "Wheel and gear"
+    },
+    "dwPen": {
+      "ctx": "DrawingWheels",
+      "msgid": "Pencil size and position"
+    },
+    "dwColor": {
+      "ctx": "DrawingWheels",
+      "msgid": "Color selector"
+    },
+    "dwUndo": {
+      "ctx": "DrawingWheels",
+      "msgid": "Undo"
+    },
+    "dwRedo": {
+      "ctx": "DrawingWheels",
+      "msgid": "Redo"
+    },
+    "dwStart": {
+      "ctx": "DrawingWheels",
+      "msgid": "Start drawing"
+    },
+    "dwStop": {
+      "ctx": "DrawingWheels",
+      "msgid": "Stop drawing"
+    },
+    "dwHide": {
+      "ctx": "DrawingWheels",
+      "msgid": "Hide wheel and gear"
+    },
+    "dwShow": {
+      "ctx": "DrawingWheels",
+      "msgid": "Show wheel and gear"
+    },
+    "dwSave": {
+      "ctx": "DrawingWheels",
+      "msgid": "Save your image"
+    },
+    "dwOpen": {
+      "ctx": "DrawingWheels",
+      "msgid": "Open an image"
+    },
+    "dwNew": {
+      "ctx": "DrawingWheels",
+      "msgid": "Create a new image"
+    },
+    "dwBackground": {
+      "ctx": "DrawingWheels",
+      "msgid": "Background color"
+    },
+    "dwWheel": {
+      "ctx": "DrawingWheels",
+      "msgid": "Wheel"
+    },
+    "dwGear": {
+      "ctx": "DrawingWheels",
+      "msgid": "Gear"
+    },
+    "dwSpikes": {
+      "ctx": "DrawingWheels",
+      "msgid": "%1 spikes"
+    },
+    "dwSpeed": {
+      "ctx": "DrawingWheels",
+      "msgid": "Speed"
+    },
+    "dwSlow": {
+      "ctx": "DrawingWheels",
+      "msgid": "Slow"
+    },
+    "dwFast": {
+      "ctx": "DrawingWheels",
+      "msgid": "Fast"
+    },
+    "dwPenSize": {
+      "ctx": "DrawingWheels",
+      "msgid": "Pen size"
+    },
+    "dwOpacity": {
+      "ctx": "DrawingWheels",
+      "msgid": "Opacity"
+    },
+    "dwOffset": {
+      "ctx": "DrawingWheels",
+      "msgid": "Offset"
+    },
+    "dwStartTooth": {
+      "ctx": "DrawingWheels",
+      "msgid": "Start tooth"
+    },
+    "dwErase": {
+      "ctx": "DrawingWheels",
+      "msgid": "Do you want to erase this image?"
+    },
+    "dwYes": {
+      "ctx": "DrawingWheels",
+      "msgid": "Yes"
+    },
+    "dwNo": {
+      "ctx": "DrawingWheels",
+      "msgid": "No"
     }
   },
   "voices": [

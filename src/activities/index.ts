@@ -53,6 +53,7 @@
 //   solar_system ← solar_system
 //   simplepaint  ← simplepaint
 //   polygons     ← polygons
+//   drawing_wheels ← drawing_wheels
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -109,6 +110,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  drawing_wheels: () => import("./drawing_wheels/view").then((m) => m.drawingWheelsEngine),
   polygons: () => import("./polygons/view").then((m) => m.polygonsEngine),
   simplepaint: () => import("./simplepaint/view").then((m) => m.simplepaintEngine),
   solar_system: () => import("./solar_system/view").then((m) => m.solarSystemEngine),

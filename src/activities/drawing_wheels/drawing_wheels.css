@@ -1,0 +1,231 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.drawing-wheels {
+  --tool: max(36px, min(calc(var(--unit) * 7.5), 6.6vh));
+  position: relative;
+  display: flex;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1) calc(var(--bar) * 1.2);
+  background: #cfd8dc;
+}
+
+.dw-area {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.dw-sheet {
+  position: relative;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.dw-sheet canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.dw-tools {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 0.8);
+  padding: calc(var(--unit) * 0.6);
+  border-radius: var(--radius);
+  background: #373737;
+  overflow: auto;
+}
+
+.dw-tool {
+  flex: none;
+  width: var(--tool);
+  height: var(--tool);
+  padding: 4px;
+  border: 0;
+  border-radius: calc(var(--unit) * 0.8);
+  background: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+}
+
+.dw-tool img {
+  width: 100%;
+  height: 100%;
+}
+
+.dw-tool:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.dw-mirror img {
+  scale: -1 1;
+}
+
+.dw-color-tool span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.dw-rounds {
+  position: relative;
+  flex: none;
+  width: var(--tool);
+  height: calc(var(--tool) * 0.5);
+  overflow: hidden;
+  border-radius: 6px;
+  background: #e6e6e6;
+}
+
+.dw-rounds div {
+  height: 100%;
+  width: 0;
+  background: #7fbf3f;
+}
+
+.dw-rounds span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #373737;
+}
+
+.dw-panel {
+  position: absolute;
+  top: calc(var(--unit) * 1);
+  right: calc(var(--tool) + var(--unit) * 3);
+  z-index: 20;
+  width: min(30em, calc(100% - var(--tool) - var(--unit) * 5));
+  max-height: calc(100% - var(--bar) * 1.4);
+  overflow: auto;
+  padding: calc(var(--unit) * 1.5);
+  border-radius: var(--radius);
+  background: #f2f2f2;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  color: #373737;
+}
+
+.dw-panel[hidden] {
+  display: none;
+}
+
+.dw-panel .dialog-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+.dw-panel h3 {
+  margin: 0.4em 0;
+  font-size: max(15px, calc(var(--unit) * 2.2));
+}
+
+.dw-choices,
+.dw-swatches,
+.dw-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-right: 40px;
+}
+
+.dw-choice {
+  min-width: 3em;
+  padding: 0.4em;
+  border: 2px solid #9e9e9e;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dw-choice.selected {
+  border-color: #1a87b8;
+  background: #cfeaf7;
+}
+
+.dw-swatch {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #9e9e9e;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dw-swatch.selected {
+  outline: 3px solid #1a87b8;
+}
+
+.dw-swatches input {
+  width: 48px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.dw-slider {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4px;
+  margin: 0.6em 40px 0.6em 0;
+  font-weight: 700;
+}
+
+.dw-slider small {
+  font-weight: 400;
+}
+
+.dw-slider input {
+  width: 100%;
+}
+
+.dw-info {
+  margin: 0.6em 40px 0.6em 0;
+}
+
+.dw-button {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0 40px 8px 0;
+  padding: 0.4em 0.8em;
+  border: 2px solid #9e9e9e;
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dw-button img {
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .drawing-wheels {
+    flex-direction: column-reverse;
+  }
+  .dw-tools {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .dw-panel {
+    top: calc(var(--tool) * 2 + var(--unit) * 4);
+    left: calc(var(--unit) * 1);
+    right: calc(var(--unit) * 1);
+    width: auto;
+  }
+}

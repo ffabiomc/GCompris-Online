@@ -857,6 +857,13 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/details/resource/image/VincentVanGoghBridge_1.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_background.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/digital_electricity/resource/texture01.webp` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/drawing_wheels/drawing_wheels.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |
+| `activities/drawing_wheels/resource/gear.svg` | CC-BY-SA-4.0 | 2025 Bruno Anselme |
+| `activities/drawing_wheels/resource/hidden.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |
+| `activities/drawing_wheels/resource/play.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |
+| `activities/drawing_wheels/resource/stop.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |
+| `activities/drawing_wheels/resource/visible.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |
+| `activities/drawing_wheels/resource/wheel.svg` | CC-BY-SA-4.0 | 2025 Bruno Anselme |
 | `activities/drawletters/drawletters.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/drawletters/resource/A1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawletters/resource/B1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
@@ -5074,6 +5081,40 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/simplepaint/resource/eraser.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
 | `activities/simplepaint/simplepaint.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
 | `activities/sixteen/sixteen.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/sketch/resource/airBrush.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/arrow.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/brushTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/circleTool.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/circlesBrush.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/empty.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/eraserTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/fileNew.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/fileOpen.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/fileSave.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/filesMenu.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/fillBrush.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/freeLineTool.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/geometryTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/gradientTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/heart.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/hortoLineTool.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/invertedRadialGradient.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/linearGradient.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/menu.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/moon.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/ovalTool.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/palette.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/radialGradient.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/rectangleTool.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/reload.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/roundBrush.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/sketchBrush.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/sprayBrush.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/squareTool.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/stampTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/textMode.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/textTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/resource/undo.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

@@ -6363,6 +6363,55 @@
     ]
   },
   {
+    "file": "activities/drawing_wheels/drawing_wheels.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018, 2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawing_wheels/resource/gear.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2025 Bruno Anselme"
+    ]
+  },
+  {
+    "file": "activities/drawing_wheels/resource/hidden.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018, 2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawing_wheels/resource/play.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018, 2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawing_wheels/resource/stop.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018, 2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawing_wheels/resource/visible.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018, 2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/drawing_wheels/resource/wheel.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2025 Bruno Anselme"
+    ]
+  },
+  {
     "file": "activities/drawletters/drawletters.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -21773,6 +21822,244 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/airBrush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/arrow.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/brushTools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/circleTool.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/circlesBrush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/empty.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/eraserTools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/fileNew.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/fileOpen.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/fileSave.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/filesMenu.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/fillBrush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/freeLineTool.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/geometryTools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/gradientTools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/heart.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/hortoLineTool.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/invertedRadialGradient.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/linearGradient.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/menu.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/moon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/ovalTool.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/palette.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/radialGradient.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/rectangleTool.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/reload.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/roundBrush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/sketchBrush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/sprayBrush.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/squareTool.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/stampTools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/textMode.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/textTools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/sketch/resource/undo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
     ]
   },
   {
