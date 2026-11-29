@@ -2397,6 +2397,17 @@
           "to": "activities/football/resource"
         }
       ]
+    },
+    {
+      "id": "traffic",
+      "engine": "traffic",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/traffic/resource",
+          "to": "activities/traffic/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [

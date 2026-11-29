@@ -5318,6 +5318,25 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/tic_tac_toe/resource/score_2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/tic_tac_toe/tic_tac_toe.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/tic_tac_toe_2players/tic_tac_toe_2players.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/traffic/resource/car.wav` | CC-BY-SA-3.0 | 2012 henrique85n (extract of source: https://www.freesound.org/people/henrique85n/sounds/160442/) |
+| `activities/traffic/resource/car1.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car10.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car11.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car12.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car2.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car3.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car4.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car5.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car6.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car7.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car8.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/car9.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/jamBox.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/truck1.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/truck2.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/truck3.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/resource/truck4.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/traffic/traffic.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/vertical_addition/vertical_addition.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction/vertical_subtraction.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |

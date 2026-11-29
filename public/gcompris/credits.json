@@ -23590,6 +23590,140 @@
     ]
   },
   {
+    "file": "activities/traffic/resource/car.wav",
+    "license": "CC-BY-SA-3.0",
+    "copyright": [
+      "2012 henrique85n"
+    ],
+    "comment": "extract of source: https://www.freesound.org/people/henrique85n/sounds/160442/"
+  },
+  {
+    "file": "activities/traffic/resource/car1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car10.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car11.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car12.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car7.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car8.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/car9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/jamBox.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/truck1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/truck2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/truck3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/resource/truck4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/traffic/traffic.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/vertical_addition/vertical_addition.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

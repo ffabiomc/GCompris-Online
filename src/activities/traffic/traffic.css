@@ -1,0 +1,101 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.traffic {
+  position: relative;
+  overflow: hidden;
+  background: #64b560;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.tr-back,
+.tr-verge,
+.tr-road,
+.tr-box {
+  position: absolute;
+}
+
+.tr-back {
+  border-radius: 15%;
+  background: #9ec282;
+}
+
+.tr-verge {
+  background: #9ec282;
+}
+
+.tr-road {
+  background: #444;
+}
+
+.tr-jam {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.tr-grid {
+  position: absolute;
+  left: 12.5%;
+  top: 12.5%;
+  width: 75%;
+  height: 75%;
+  display: grid;
+  grid-template: repeat(6, 1fr) / repeat(6, 1fr);
+}
+
+.tr-grid > span {
+  border: 1px solid #a2a2a2;
+}
+
+.tr-car {
+  position: absolute;
+  left: 0;
+  top: 0;
+  touch-action: none;
+  cursor: grab;
+  z-index: 1;
+}
+
+.tr-car.moving {
+  cursor: grabbing;
+  z-index: 2;
+}
+
+.tr-car.leaving {
+  transition: transform 0.6s ease-in;
+}
+
+.tr-car img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+.tr-colors .tr-car {
+  box-sizing: border-box;
+  border: 1px solid #f2f2f2;
+  background: var(--color);
+}
+
+.tr-colors .tr-car img {
+  display: none;
+}
+
+.traffic .score {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+}
+
+.tr-probe {
+  position: absolute;
+  visibility: hidden;
+  height: var(--bar);
+  width: 1px;
+}
