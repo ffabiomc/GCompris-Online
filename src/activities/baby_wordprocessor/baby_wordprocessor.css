@@ -1,0 +1,72 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.baby-wordprocessor {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1.2) calc(var(--bar) * 1.2);
+  background: #e9eef1;
+}
+
+.bw-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bw-space {
+  flex: 1;
+}
+
+.bw-button {
+  padding: 0.35em 0.9em;
+  border: 2px solid #9e9e9e;
+  border-radius: 10px;
+  background: #fff;
+  color: #373737;
+  font: inherit;
+  font-size: max(15px, calc(var(--unit) * 2.2));
+  cursor: pointer;
+}
+
+.bw-button.h2 {
+  font-weight: 700;
+}
+
+.bw-button.h3 {
+  font-weight: 600;
+}
+
+.bw-page {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+.bw-edit {
+  min-height: 100%;
+  box-sizing: border-box;
+  padding: 1em 1.2em;
+  outline: none;
+  color: #373737;
+  font-size: max(20px, calc(var(--unit) * 3));
+  overflow-wrap: anywhere;
+}
+
+.bw-edit h2 {
+  margin: 0.3em 0;
+  font-size: 1.6em;
+}
+
+.bw-edit h3 {
+  margin: 0.3em 0;
+  font-size: 1.3em;
+}
+
+.bw-edit p {
+  margin: 0.3em 0;
+}

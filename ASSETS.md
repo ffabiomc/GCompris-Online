@@ -133,6 +133,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/baby_tangram/resource/truck/engine.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
 | `activities/baby_tangram/resource/truck/front_road.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
 | `activities/baby_tangram/resource/truck/traffic_bg.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet; 2016 Bruno Coudoin |
+| `activities/baby_wordprocessor/baby_wordprocessor.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/babymatch.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/error.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/babymatch/resource/images/apple.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |

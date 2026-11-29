@@ -2295,6 +2295,12 @@
       "engine": "keyboard_training",
       "options": {},
       "assets": []
+    },
+    {
+      "id": "baby_wordprocessor",
+      "engine": "baby_wordprocessor",
+      "options": {},
+      "assets": []
     }
   ],
   "coreAssets": [
@@ -3734,6 +3740,30 @@
     "prBpm": {
       "ctx": "BpmMeter",
       "msgid": "%1 BPM"
+    },
+    "bwTitle": {
+      "ctx": "BabyWordprocessor",
+      "msgid": "Title"
+    },
+    "bwSubtitle": {
+      "ctx": "BabyWordprocessor",
+      "msgid": "Subtitle"
+    },
+    "bwParagraph": {
+      "ctx": "BabyWordprocessor",
+      "msgid": "Paragraph"
+    },
+    "bwLoad": {
+      "ctx": "BabyWordprocessor",
+      "msgid": "Load"
+    },
+    "bwSave": {
+      "ctx": "BabyWordprocessor",
+      "msgid": "Save"
+    },
+    "bwAudio": {
+      "ctx": "ActivityConfig",
+      "msgid": "Play characters' sound when typed"
     }
   },
   "voices": [
