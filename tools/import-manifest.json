@@ -2244,6 +2244,21 @@
           "to": "activities/melody/resource"
         }
       ]
+    },
+    {
+      "id": "play_piano",
+      "engine": "play_piano",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/play_piano/dataset.json",
+          "to": "activities/play_piano/dataset.json"
+        },
+        {
+          "from": "src/activities/piano_composition/resource",
+          "to": "activities/piano_composition/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3579,6 +3594,86 @@
     "audioNeeded": {
       "ctx": "Melody",
       "msgid": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration."
+    },
+    "pkC": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "C%1"
+    },
+    "pkD": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "D%1"
+    },
+    "pkE": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "E%1"
+    },
+    "pkF": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "F%1"
+    },
+    "pkG": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "G%1"
+    },
+    "pkA": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "A%1"
+    },
+    "pkB": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "B%1"
+    },
+    "pkCs": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "C♯%1"
+    },
+    "pkDs": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "D♯%1"
+    },
+    "pkFs": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "F♯%1"
+    },
+    "pkGs": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "G♯%1"
+    },
+    "pkAs": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "A♯%1"
+    },
+    "pkDb": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "D♭%1"
+    },
+    "pkEb": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "E♭%1"
+    },
+    "pkGb": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "G♭%1"
+    },
+    "pkAb": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "A♭%1"
+    },
+    "pkBb": {
+      "ctx": "PianoOctaveKeyboard",
+      "msgid": "B♭%1"
+    },
+    "ppInstruction": {
+      "ctx": "PlayPiano",
+      "msgid": "Click on the piano keys that match the given notes."
+    },
+    "ppColored": {
+      "ctx": "ActivityConfig",
+      "msgid": "Display colored notes."
+    },
+    "ppColorless": {
+      "ctx": "ActivityConfig",
+      "msgid": "Display colorless notes."
     }
   },
   "voices": [

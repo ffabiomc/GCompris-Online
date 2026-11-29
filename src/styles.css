@@ -569,3 +569,81 @@ input:focus-visible {
 .bar [hidden] {
   display: none;
 }
+
+/* core/music.ts */
+.music-staff {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.music-staff svg {
+  display: block;
+}
+
+.music-piano {
+  position: relative;
+  display: flex;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.music-slot {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
+
+.music-key {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 0 4px;
+  border: 1px solid #000;
+  font: inherit;
+  cursor: pointer;
+}
+
+.music-key.white {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+}
+
+.music-key.black {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 54%;
+  height: 62%;
+  translate: -50% 0;
+  background: #000;
+}
+
+.music-key:disabled {
+  cursor: default;
+}
+
+.music-key-label {
+  display: grid;
+  place-items: center;
+  width: 86%;
+  aspect-ratio: 1;
+  border: 2px solid #000;
+  border-radius: 5px;
+  background: #fff;
+  color: #000;
+  font-size: max(10px, min(2.2vw, 2.6vh));
+  font-weight: 700;
+  line-height: 1;
+  overflow: hidden;
+}
+
+.music-key.black .music-key-label {
+  width: 92%;
+  font-size: max(8px, min(1.6vw, 2vh));
+}

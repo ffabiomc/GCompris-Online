@@ -21473,6 +21473,182 @@
     ]
   },
   {
+    "file": "activities/piano_composition/resource/add.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/bassClef.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/bassClefButton.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/blackflat.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/blacksharp.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/erase.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/failed.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/lyrics.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/noteEighth.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/noteHalf.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/noteQuarter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/noteWhole.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/open.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/passed.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/piano.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/play.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/resteighth.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/resthalf.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/restquarter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/restwhole.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/save.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/stop.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/trebbleClefButton.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/piano_composition/resource/trebleClef.svg",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2006 Rick van der Zwet"
+    ],
+    "comment": "image from https://openclipart.org/detail/12473/treble-clef"
+  },
+  {
+    "file": "activities/piano_composition/resource/undo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2025 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/planegame/planegame.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -21498,6 +21674,20 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/play_piano/dataset.json",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2018 Aman Kumar Gupta"
+    ]
+  },
+  {
+    "file": "activities/play_piano/play_piano.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
     ]
   },
   {

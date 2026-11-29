@@ -5030,10 +5030,37 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/penalty/resource/penalty_ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/penalty/resource/penalty_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/penalty/resource/penalty_player.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/piano_composition/resource/add.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/bassClef.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/bassClefButton.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/blackflat.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/blacksharp.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/erase.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/failed.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/lyrics.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/noteEighth.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/noteHalf.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/noteQuarter.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/noteWhole.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/open.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/passed.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/piano.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/play.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/resteighth.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/resthalf.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/restquarter.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/restwhole.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/save.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/stop.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/trebbleClefButton.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
+| `activities/piano_composition/resource/trebleClef.svg` | CC0-1.0 | 2006 Rick van der Zwet (image from https://openclipart.org/detail/12473/treble-clef) |
+| `activities/piano_composition/resource/undo.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
 | `activities/planegame/planegame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/play_piano/dataset.json` | GPL-3.0-or-later | 2018 Aman Kumar Gupta |
+| `activities/play_piano/play_piano.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/polygons/polygons.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/polygons/resource/parallelogram.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/polygons/resource/polygon.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |

@@ -537,7 +537,8 @@ for (const [key, { ctx, msgid, plural, forms }] of Object.entries(manifest.uiStr
   ui[key] = { en: msgid };
   for (const l of locales) {
     const v = lookup(l, ctx, msgid);
-    if (v && v !== msgid) ui[key][l] = v;
+    // pt_BR keeping the English text must not fall back to pt ("C%1", not "Dó%1").
+    if (v && (v !== msgid || (l.includes("_") && locales.includes(l.split("_")[0])))) ui[key][l] = v;
   }
 }
 fs.writeFileSync(path.join(out, "ui-strings.json"), JSON.stringify({ locales: ["en", ...locales], pluralRules, strings: ui }, null, 2) + "\n");
