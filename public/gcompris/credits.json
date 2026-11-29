@@ -1686,11 +1686,83 @@
     ]
   },
   {
+    "file": "activities/ballcatch/ballcatch.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/arrow_key.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/ball.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/beach1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/beach2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/beach3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/beach4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/ballcatch/resource/hand.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/ballcatch/resource/tux.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
     ]
+  },
+  {
+    "file": "activities/ballcatch/resource/tuxok.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
+    "file": "activities/ballcatch/resource/youcannot.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
   },
   {
     "file": "activities/bargame/bargame.svg",
@@ -20569,6 +20641,48 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/penalty/penalty.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/penalty/resource/click_icon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/penalty/resource/goal.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/penalty/resource/penalty_ball.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/penalty/resource/penalty_bg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/penalty/resource/penalty_player.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
     ]
   },
   {

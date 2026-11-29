@@ -1,0 +1,48 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.ballcatch {
+  position: relative;
+  overflow: hidden;
+  background: center / cover no-repeat #8ecbe6;
+}
+
+.ballcatch > img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+
+.bc-key {
+  opacity: 0.5;
+}
+
+.bc-key.pressed {
+  opacity: 1;
+}
+
+.bc-ball {
+  z-index: 3;
+}
+
+.bc-hand {
+  z-index: 5;
+}
+
+/* The halves of the beach above the bar receive the taps. */
+.bc-area {
+  position: absolute;
+  top: 0;
+  bottom: calc(var(--bar) * 1.2);
+  width: 50%;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.bc-area-left {
+  left: 0;
+}
+
+.bc-area-right {
+  right: 0;
+}

@@ -11,7 +11,8 @@ export interface TutorialStep {
   content?: () => HTMLElement;
 }
 
-export function showTutorial(ctx: ActivityContext, steps: TutorialStep[], onClose: () => void): { close: () => void; key: (e: KeyboardEvent) => boolean } {
+/** With `intro`, behaves like IntroMessage.qml: Skip reads Start on the last step. */
+export function showTutorial(ctx: ActivityContext, steps: TutorialStep[], onClose: () => void, intro = false): { close: () => void; key: (e: KeyboardEvent) => boolean } {
   let step = 0;
   const text = el("p", { className: "tutorial-text" });
   const prev = el("button", { type: "button", className: "tutorial-button", textContent: ctx.t("tutPrevious") });
@@ -24,6 +25,7 @@ export function showTutorial(ctx: ActivityContext, steps: TutorialStep[], onClos
     body.replaceChildren(...(steps[step].content ? [steps[step].content!()] : []));
     prev.hidden = step === 0;
     next.hidden = step === steps.length - 1;
+    if (intro) skip.textContent = ctx.t(next.hidden ? "tutStart" : "tutSkip");
   };
   let open = true;
   const close = () => {

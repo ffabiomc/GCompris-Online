@@ -39,6 +39,8 @@
 //   hexagon      ← hexagon
 //   algorithm    ← algorithm
 //   binary_bulb  ← binary_bulb
+//   penalty      ← penalty
+//   ballcatch    ← ballcatch
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -95,6 +97,8 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  penalty: () => import("./penalty/view").then((m) => m.penaltyEngine),
+  ballcatch: () => import("./ballcatch/view").then((m) => m.ballcatchEngine),
   binary_bulb: () => import("./binary_bulb/view").then((m) => m.binaryBulbEngine),
   algorithm: () => import("./algorithm/view").then((m) => m.algorithmEngine),
   hexagon: () => import("./hexagon/view").then((m) => m.hexagonEngine),

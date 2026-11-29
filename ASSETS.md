@@ -243,7 +243,17 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/babyshapes/resource/shapeBackground/T_round_cookie.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_sugar_box.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_yogurt.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
+| `activities/ballcatch/ballcatch.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/arrow_key.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/beach1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/beach2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/beach3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/beach4.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/hand.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/ballcatch/resource/tux.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/ballcatch/resource/tuxok.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `activities/ballcatch/resource/youcannot.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `activities/bargame/bargame.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/bargame/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/bargame/resource/ball_1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
@@ -4903,6 +4913,12 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/path_encoding/resource/water.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/path_encoding_relative/path_encoding_relative.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/peg_solitaire/peg_solitaire.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/penalty/penalty.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/penalty/resource/click_icon.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/penalty/resource/goal.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/penalty/resource/penalty_ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/penalty/resource/penalty_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/penalty/resource/penalty_player.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/planegame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

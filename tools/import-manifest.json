@@ -1916,6 +1916,28 @@
       "id": "adjacent_numbers",
       "engine": "adjacent_numbers",
       "options": {}
+    },
+    {
+      "id": "penalty",
+      "engine": "penalty",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/penalty/resource",
+          "to": "activities/penalty/resource"
+        }
+      ]
+    },
+    {
+      "id": "ballcatch",
+      "engine": "ballcatch",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/ballcatch/resource",
+          "to": "activities/ballcatch/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2778,6 +2800,26 @@
     "bbQuestion": {
       "ctx": "BinaryBulb",
       "msgid": "What is the binary representation of %1?"
+    },
+    "tutStart": {
+      "ctx": "IntroMessage",
+      "msgid": "Start"
+    },
+    "penaltyInstruction": {
+      "ctx": "Penalty",
+      "msgid": "Double click or double tap on the side of the goal you want to put the ball in."
+    },
+    "penaltyReset": {
+      "ctx": "Penalty",
+      "msgid": "Click or tap on the ball to bring it back to its initial position."
+    },
+    "bcTutoMobile": {
+      "ctx": "Ballcatch",
+      "msgid": "Tap both hands at the same time, to make the ball go in a straight line."
+    },
+    "bcTutoDesktop": {
+      "ctx": "Ballcatch",
+      "msgid": "Press left and right arrow keys at the same time, to make the ball go in a straight line."
     }
   },
   "voices": [
