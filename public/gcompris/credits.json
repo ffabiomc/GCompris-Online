@@ -24249,6 +24249,226 @@
     ]
   },
   {
+    "file": "activities/watercycle/resource/apert.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/watercycle/resource/boat.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/boat_parked.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/bubble.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/watercycle/resource/city.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/cloud.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/fillwater.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/harbor1.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/watercycle/resource/harbor2.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2000-2008 Bruno Coudoin and others"
+    ]
+  },
+  {
+    "file": "activities/watercycle/resource/landscape.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/motor.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/rain.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/reservoir1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/reservoir2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/reservoir3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/river.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/sea.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/shower.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/sky.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/sun.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/tuxHouse.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/tuxbath.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/vapor.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/waste.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/wastewater.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/watertower.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/resource/watertowerfill.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/watercycle/watercycle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
     "file": "activities/wordsgame/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

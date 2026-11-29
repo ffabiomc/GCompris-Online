@@ -5411,6 +5411,34 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/vertical_addition/vertical_addition.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction/vertical_subtraction.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
 | `activities/vertical_subtraction_compensation/vertical_subtraction_compensation.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
+| `activities/watercycle/resource/apert.wav` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
+| `activities/watercycle/resource/boat.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/boat_parked.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/bubble.wav` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
+| `activities/watercycle/resource/city.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/cloud.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/fillwater.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/harbor1.wav` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
+| `activities/watercycle/resource/harbor2.wav` | GPL-3.0-only | 2000-2008 Bruno Coudoin and others |
+| `activities/watercycle/resource/landscape.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/motor.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/rain.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/reservoir1.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/reservoir2.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/reservoir3.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/river.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/sea.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/shower.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/sky.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/sun.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/tuxHouse.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/tuxbath.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/vapor.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/waste.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/wastewater.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/watertower.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/resource/watertowerfill.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/watercycle/watercycle.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
 | `activities/wordsgame/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet (based on http://openclipart.org/detail/16504/castle-by-ibinbin) |
 | `activities/wordsgame/resource/default-af.json` | CC0-1.0 | 2011 friedelwolff |
 | `activities/wordsgame/resource/default-ar.json` | CC0-1.0 | 2023 Zayed Al-Saidi |

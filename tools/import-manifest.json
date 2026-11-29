@@ -2495,6 +2495,21 @@
         }
       ],
       "evalData": true
+    },
+    {
+      "id": "watercycle",
+      "engine": "watercycle",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/watercycle/resource",
+          "to": "activities/watercycle/resource"
+        },
+        {
+          "from": "src/activities/chess/resource/background-wood.svg",
+          "to": "activities/chess/resource/background-wood.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -4453,6 +4468,50 @@
     "shCounters": {
       "ctx": "ActivityConfig",
       "msgid": "Display counters"
+    },
+    "wc_start": {
+      "ctx": "Watercycle",
+      "msgid": "The sun is the main component of the water cycle. Click on the sun to start the water cycle."
+    },
+    "wc_sun": {
+      "ctx": "Watercycle",
+      "msgid": "As the sun rises, the water of the sea starts heating and evaporates."
+    },
+    "wc_cloud": {
+      "ctx": "Watercycle",
+      "msgid": "Water vapor condenses to form clouds and when clouds become heavy, it rains. Click on the cloud."
+    },
+    "wc_rain": {
+      "ctx": "Watercycle",
+      "msgid": "The rain causes rivers to swell up and this water is transported to us via motor pumps through water-towers. Click on the motor pump to supply water to residents."
+    },
+    "wc_tower": {
+      "ctx": "Watercycle",
+      "msgid": "See the tower filled with water. Activate the sewage treatment station by clicking on it."
+    },
+    "wc_shower": {
+      "ctx": "Watercycle",
+      "msgid": "Great, click on the shower, as Tux arrives home."
+    },
+    "wc_done": {
+      "ctx": "Watercycle",
+      "msgid": "Fantastic, you have completed the water cycle. You can continue playing."
+    },
+    "wcIntro0": {
+      "ctx": "Watercycle",
+      "msgid": "The water cycle (also known as the hydrologic cycle) is the journey water takes as it circulates from the land to the sky and back again. The sun's heat provides energy to evaporate water from water bodies like oceans."
+    },
+    "wcIntro1": {
+      "ctx": "Watercycle",
+      "msgid": "Plants also lose water to the air through transpiration. The water vapor cools down forming tiny droplets in clouds. When the clouds meet cool air over the land, precipitation is triggered and falls down as rain."
+    },
+    "wcIntro2": {
+      "ctx": "Watercycle",
+      "msgid": "Some of the water is trapped between rock or clay layers, called groundwater. But most of the water flows as runoff, eventually returning to the seas via rivers."
+    },
+    "wcIntro3": {
+      "ctx": "Watercycle",
+      "msgid": "Your goal is to complete the water cycle before Tux reaches home. Click on the different components which make up the water cycle. First click on the sun, then on the cloud, the water pumping station near the river, the sewage treatment, and at last regulate the switch to provide water to Tux's shower."
     }
   },
   "voices": [
