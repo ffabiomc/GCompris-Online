@@ -2233,6 +2233,17 @@
           "to": "activities/drawing_wheels/resource"
         }
       ]
+    },
+    {
+      "id": "melody",
+      "engine": "melody",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/melody/resource",
+          "to": "activities/melody/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2285,7 +2296,13 @@
     "src/core/resource/sounds/bleep.wav",
     "src/core/resource/sounds/darken.wav",
     "src/core/resource/bonus/sun_good.svg",
-    "src/core/resource/bonus/sun_bad.svg"
+    "src/core/resource/bonus/sun_bad.svg",
+    "src/core/resource/bonus/note_good.svg",
+    "src/core/resource/bonus/note_bad.svg",
+    "src/core/resource/bonus/panda_good.svg",
+    "src/core/resource/bonus/panda_bad.svg",
+    "src/core/resource/bonus/star_good.svg",
+    "src/core/resource/bonus/star_bad.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -3558,6 +3575,10 @@
     "cpFreeTitle": {
       "ctx": "compass",
       "msgid": "Free mode"
+    },
+    "audioNeeded": {
+      "ctx": "Melody",
+      "msgid": "This activity requires sound, so it will play some sounds even if the audio voices or effects are disabled in the main configuration."
     }
   },
   "voices": [

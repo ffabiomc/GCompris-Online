@@ -17494,6 +17494,93 @@
     ]
   },
   {
+    "file": "activities/melody/melody.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016-2017 Timothée Giet",
+      "2016-2017 Ilya Bizyaev"
+    ]
+  },
+  {
+    "file": "activities/melody/resource/knock.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/melody/resource/xylofon.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_part1.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_part2.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_part3.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_part4.svg",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_son1.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_son2.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_son3.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
+    "file": "activities/melody/resource/xylofon_son4.wav",
+    "license": "GPL-3.0-only",
+    "copyright": [
+      "2006 José Jorge"
+    ],
+    "comment": "Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb"
+  },
+  {
     "file": "activities/memory-case-association-tux/memory-case-association-tux.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -23112,6 +23199,34 @@
     ]
   },
   {
+    "file": "core/resource/bonus/note_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/note_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/panda_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/panda_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "core/resource/bonus/smiley_bad.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -23120,6 +23235,20 @@
   },
   {
     "file": "core/resource/bonus/smiley_good.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/star_bad.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "core/resource/bonus/star_good.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"

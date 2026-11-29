@@ -64,7 +64,7 @@ export interface ToggleSetting {
 export type Setting = RangeSetting | ChoiceSetting | ToggleSetting;
 
 /** Images from upstream core/resource/bonus/. */
-export type BonusKind = "smiley" | "flower" | "lion" | "gnu" | "tux" | "sun";
+export type BonusKind = "smiley" | "flower" | "lion" | "gnu" | "tux" | "sun" | "note" | "panda" | "star";
 
 export interface Bonus {
   good(onDone: () => void, kind?: BonusKind): void;

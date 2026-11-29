@@ -3763,6 +3763,17 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/maze/resource/tux_top_south.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/mazeinvisible/mazeinvisible.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/mazerelative/mazerelative.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/melody/melody.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/melody/resource/knock.wav` | GPL-3.0-only | 2018 Timothée Giet |
+| `activities/melody/resource/xylofon.svg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_part1.svg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_part2.svg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_part3.svg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_part4.svg` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_son1.wav` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_son2.wav` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_son3.wav` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
+| `activities/melody/resource/xylofon_son4.wav` | GPL-3.0-only | 2006 José Jorge (Made with csound for GCompris: https://github.com/gcompris/GCompris-gtk/commit/b241c73368d536452ffe0fb7d14ccf29a0d5ea40#diff-91c5b46dc84a94604a4e4d0caed9bf85590a2eddbb12d2e8dc80badf324a9dfb) |
 | `activities/memory-case-association-tux/memory-case-association-tux.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-case-association/memory-case-association.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
 | `activities/memory-enumerate/memory-enumerate.svg` | CC-BY-SA-4.0 | 2015-2023 Timothée Giet |
@@ -5265,8 +5276,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/bonus/gnu_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/lion_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/lion_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/note_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/note_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/panda_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/panda_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/smiley_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/star_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `core/resource/bonus/star_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/sun_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/sun_good.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `core/resource/bonus/tux_bad.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
