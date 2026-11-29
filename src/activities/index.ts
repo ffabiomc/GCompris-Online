@@ -43,6 +43,7 @@
 //   ballcatch    ← ballcatch
 //   morse_code   ← morse_code
 //   leftright    ← leftright
+//   left_right_click ← left_right_click
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -99,6 +100,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  left_right_click: () => import("./left_right_click/view").then((m) => m.leftRightClickEngine),
   leftright: () => import("./leftright/view").then((m) => m.leftrightEngine),
   morse_code: () => import("./morse_code/view").then((m) => m.morseCodeEngine),
   penalty: () => import("./penalty/view").then((m) => m.penaltyEngine),

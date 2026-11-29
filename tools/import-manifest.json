@@ -1961,6 +1961,17 @@
           "to": "activities/leftright/resource"
         }
       ]
+    },
+    {
+      "id": "left_right_click",
+      "engine": "left_right_click",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/left_right_click/resource",
+          "to": "activities/left_right_click/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [

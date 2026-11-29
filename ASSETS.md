@@ -3630,6 +3630,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/left_right_click/left_right_click.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/fish.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/hill.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/monkey.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/mouse.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/mouse_button.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/pond.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/left_right_click/resource/tree.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/leftright/leftright.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/leftright/resource/blackboard.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/leftright/resource/light.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
