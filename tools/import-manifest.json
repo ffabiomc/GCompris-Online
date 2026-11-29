@@ -2434,6 +2434,33 @@
           "to": "activities/canal_lock/resource"
         }
       ]
+    },
+    {
+      "id": "submarine",
+      "engine": "submarine",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/submarine/resource",
+          "to": "activities/submarine/resource"
+        },
+        {
+          "from": "src/activities/mining/resource/stone1.svg",
+          "to": "activities/mining/resource/stone1.svg"
+        },
+        {
+          "from": "src/activities/mining/resource/stone2.svg",
+          "to": "activities/mining/resource/stone2.svg"
+        },
+        {
+          "from": "src/activities/mining/resource/sparkle.svg",
+          "to": "activities/mining/resource/sparkle.svg"
+        },
+        {
+          "from": "src/activities/clickgame/resource/bubble.svg",
+          "to": "activities/clickgame/resource/bubble.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -4265,6 +4292,78 @@
     "clIntro3": {
       "ctx": "CanalLock",
       "msgid": "The water level inside the lock will change according to the side of the canal it is connected to. Use this property to help Tux get the job done."
+    },
+    "smTuto0": {
+      "ctx": "Submarine",
+      "msgid": "Move the submarine to the other side of the screen."
+    },
+    "smTuto1": {
+      "ctx": "Submarine",
+      "msgid": "The leftmost item in the control panel is the engine of the submarine, indicating the current speed of the submarine."
+    },
+    "smTuto2": {
+      "ctx": "Submarine",
+      "msgid": "Increase or decrease the velocity of the submarine using the engine."
+    },
+    "smTuto3": {
+      "ctx": "Submarine",
+      "msgid": "Press the + button to increase the velocity, or the - button to decrease the velocity."
+    },
+    "smTuto4": {
+      "ctx": "Submarine",
+      "msgid": "The item next to the engine is the ballast tank."
+    },
+    "smTuto5": {
+      "ctx": "Submarine",
+      "msgid": "The ballast tanks are used to float or dive under water."
+    },
+    "smTuto6": {
+      "ctx": "Submarine",
+      "msgid": "If the ballast tanks are empty, the submarine will float. If the ballast tanks are full of water, the submarine will dive underwater."
+    },
+    "smTuto7": {
+      "ctx": "Submarine",
+      "msgid": "Turning the upper valve on or off will alternatively allow or stop the water from filling in the ballast tank, thus allowing it to dive underwater."
+    },
+    "smTuto8": {
+      "ctx": "Submarine",
+      "msgid": "Turning the lower valve on or off will alternatively allow or stop the water from flushing out the ballast tank, thus allowing it to float on the surface of the water."
+    },
+    "smTuto9": {
+      "ctx": "Submarine",
+      "msgid": "The rightmost item in the control panel controls the diving planes of the submarine."
+    },
+    "smTuto10": {
+      "ctx": "Submarine",
+      "msgid": "The diving planes in a submarine are used to control the depth of the submarine accurately once it is underwater."
+    },
+    "smTuto11": {
+      "ctx": "Submarine",
+      "msgid": "Once the submarine is moving underwater, increasing or decreasing the angle of the planes will increase and decrease the depth of the submarine."
+    },
+    "smTuto12": {
+      "ctx": "Submarine",
+      "msgid": "The + button will increase the depth of the submarine, while the - button will decrease the depth of the submarine."
+    },
+    "smTuto13": {
+      "ctx": "Submarine",
+      "msgid": "Grab the crown to open the gate."
+    },
+    "smTuto14": {
+      "ctx": "Submarine",
+      "msgid": "Check out the help menu for the keyboard controls."
+    },
+    "smLeft": {
+      "ctx": "Controls",
+      "msgid": "Left Ballast Tank"
+    },
+    "smCentral": {
+      "ctx": "Controls",
+      "msgid": "Central Ballast Tank"
+    },
+    "smRight": {
+      "ctx": "Controls",
+      "msgid": "Right Ballast Tank"
     }
   },
   "voices": [

@@ -63,6 +63,7 @@
 //   baby_wordprocessor ← baby_wordprocessor
 //   land_safe    ← land_safe
 //   sketch       ← sketch
+//   submarine    ← submarine
 //   canal_lock   ← canal_lock
 //   railroad     ← railroad
 //   traffic      ← traffic
@@ -131,6 +132,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   traffic: () => import("./traffic/view").then((m) => m.trafficEngine),
   railroad: () => import("./railroad/view").then((m) => m.railroadEngine),
   canal_lock: () => import("./canal_lock/view").then((m) => m.canalLockEngine),
+  submarine: () => import("./submarine/view").then((m) => m.submarineEngine),
   sketch: () => import("./sketch/view").then((m) => m.sketchEngine),
   land_safe: () => import("./land_safe/view").then((m) => m.landSafeEngine),
   gravity: () => import("./gravity/view").then((m) => m.gravityEngine),

@@ -106,6 +106,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gravity`: desviar a nave dos planetas que caem, com a seta mostrando a força da gravidade, até a estação espacial; introdução sobre a lei de Newton; setas do teclado ou botões na tela | ✅ 6 níveis |
 | `land_safe`: pousar o foguete na plataforma devagar o bastante, de Ceres à Terra; empuxo em passos, motores laterais (1º conjunto) ou rotação (2º conjunto), combustível, acelerômetro e zoom ao subir demais | ✅ 14 níveis |
 | `sketch`: programa de pintura com pincéis (redondo, esboço, preenchimento, aerógrafo, spray, círculos), borracha, formas, degradês, carimbos e texto; paletas editáveis, fundo de cor ou imagem, desfazer/refazer, salvar (PNG) e abrir imagem | ✅ |
+| `submarine`: pilotar o submarino até o outro lado com o motor, os tanques de lastro (válvulas de encher e esvaziar) e os lemes de profundidade; portão que a coroa abre, navio, baleia e rochas; tutoriais nos 3 primeiros níveis; teclado como no original | ✅ 10 níveis |
 | `canal_lock`: levar o barco do Tux pela eclusa até a madeira, abrindo e fechando as comportas (amarelas) e as portas (verdes) na ordem certa, e voltar | ✅ |
 | `railroad`: memorizar o trem que parte e montá-lo de novo arrastando locomotivas e vagões; arrastar para reordenar ou para baixo para tirar; dica mostra o modelo de novo | ✅ 10 níveis |
 | `traffic`: hora do rush, deslizar os carros para tirar o vermelho pela saída; 65 quebra-cabeças; carros desenhados ou coloridos nas configurações | ✅ 13 níveis |
@@ -266,6 +267,7 @@ src/
     gravity/              port de gravity/
     land_safe/            port de land_safe/
     sketch/               port de sketch/
+    submarine/            port de submarine/
     canal_lock/           port de canal_lock/
     railroad/             port de railroad/
     traffic/              port de traffic/

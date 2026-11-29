@@ -3906,6 +3906,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/menu/resource/reading.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/sciences.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
 | `activities/menu/resource/strategy.svg` | CC-BY-SA-4.0 | 2015-2019 Timothée Giet |
+| `activities/mining/resource/sparkle.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/stone1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/mining/resource/stone2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/missing-letter/missing-letter.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/missing-letter/resource/background.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money/money.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
@@ -5308,7 +5311,20 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/solar_system/resource/venus.webp` | Unlicense | 2013 NASA (original source at https://commons.wikimedia.org/wiki/File:Venus_globe_-_transparent_background.png) |
 | `activities/solar_system/solar_system.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/submarine/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/board.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/boat-hit.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/boat.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/crown.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/down.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/rocks.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/rudder.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/submarine-broken.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/submarine.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/up.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/vanne.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/whale-hit.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/submarine/resource/whale.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/submarine.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/sudoku/resource/1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
