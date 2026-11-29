@@ -106,6 +106,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gravity`: desviar a nave dos planetas que caem, com a seta mostrando a força da gravidade, até a estação espacial; introdução sobre a lei de Newton; setas do teclado ou botões na tela | ✅ 6 níveis |
 | `land_safe`: pousar o foguete na plataforma devagar o bastante, de Ceres à Terra; empuxo em passos, motores laterais (1º conjunto) ou rotação (2º conjunto), combustível, acelerômetro e zoom ao subir demais | ✅ 14 níveis |
 | `sketch`: programa de pintura com pincéis (redondo, esboço, preenchimento, aerógrafo, spray, círculos), borracha, formas, degradês, carimbos e texto; paletas editáveis, fundo de cor ou imagem, desfazer/refazer, salvar (PNG) e abrir imagem | ✅ |
+| `football`: chutar a bola no gol puxando a linha de mira atrás dela (mais longa, mais forte); Tux goleiro maior a cada nível; campo girado no retrato | ✅ 8 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -262,6 +263,7 @@ src/
     gravity/              port de gravity/
     land_safe/            port de land_safe/
     sketch/               port de sketch/
+    football/             port de football/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

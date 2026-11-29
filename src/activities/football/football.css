@@ -1,0 +1,70 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.football {
+  position: relative;
+  background: #64b560;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.fb-area {
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  overflow: hidden;
+}
+
+.fb-field {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background-size: 100% 100%;
+}
+
+.fb-border {
+  position: absolute;
+  left: 7%;
+  top: 12.5%;
+}
+
+.fb-goal {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: calc(7% / 0.86);
+  height: 100%;
+  background: blue;
+  opacity: 0.3;
+  z-index: 10;
+}
+
+.fb-ball,
+.fb-tux,
+.fb-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.fb-ball {
+  z-index: 5;
+  cursor: grab;
+  touch-action: none;
+  -webkit-user-drag: none;
+}
+
+.fb-ball:active {
+  cursor: grabbing;
+}
+
+.fb-line {
+  height: 5px;
+  margin-top: -2.5px;
+  border-radius: 3px;
+  background: #ee4b4b;
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+.fb-line[hidden] {
+  display: none;
+}

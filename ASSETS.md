@@ -1150,7 +1150,10 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/followline/resource/fire_flame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/followline/resource/fireman.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/followline/resource/water_spot.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/football/football.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/football/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/football/resource/ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/football/resource/tux_top.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/frieze/frieze.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |

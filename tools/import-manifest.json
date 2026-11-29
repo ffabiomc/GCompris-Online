@@ -2386,6 +2386,17 @@
           "to": "activities/submarine/resource/whale.svg"
         }
       ]
+    },
+    {
+      "id": "football",
+      "engine": "football",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/football/resource",
+          "to": "activities/football/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [

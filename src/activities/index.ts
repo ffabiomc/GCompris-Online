@@ -63,6 +63,7 @@
 //   baby_wordprocessor ← baby_wordprocessor
 //   land_safe    ← land_safe
 //   sketch       ← sketch
+//   football     ← football
 //   gravity      ← gravity
 //   photo_hunter ← photo_hunter
 //   followline   ← followline
@@ -123,6 +124,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  football: () => import("./football/view").then((m) => m.footballEngine),
   sketch: () => import("./sketch/view").then((m) => m.sketchEngine),
   land_safe: () => import("./land_safe/view").then((m) => m.landSafeEngine),
   gravity: () => import("./gravity/view").then((m) => m.gravityEngine),
