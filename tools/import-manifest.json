@@ -2289,6 +2289,12 @@
           "to": "activities/piano_composition/resource"
         }
       ]
+    },
+    {
+      "id": "keyboard_training",
+      "engine": "keyboard_training",
+      "options": {},
+      "assets": []
     }
   ],
   "coreAssets": [
