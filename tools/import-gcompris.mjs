@@ -54,7 +54,26 @@ function parsePo(file) {
   const formula = header.match(/plural=([^;\n]+)/)?.[1];
   map.pluralFormula = formula ?? "n != 1";
   map.pluralIndex = formula ? new Function("n", `return Number(${formula});`) : (n) => Number(n !== 1);
+  // Obsolete entries (#~), kept apart: a fallback for strings that the
+  // upstream sources still use but the catalogue has marked obsolete.
+  map.obsolete = new Map();
   for (const block of text.split(/\n\s*\n/)) {
+    if (/^#~ msgid/m.test(block) && !/^msgid/m.test(block)) {
+      const lines = block.split("\n").filter((l) => l.startsWith("#~ ")).map((l) => l.slice(3));
+      let ctx = "", id = "", str = "", cur = null;
+      for (const line of lines) {
+        let m;
+        if ((m = line.match(/^msgctxt (".*")$/))) { cur = "ctx"; ctx = unquote(m[1]); }
+        else if ((m = line.match(/^msgid (".*")$/))) { cur = "id"; id = unquote(m[1]); }
+        else if ((m = line.match(/^msgstr (".*")$/))) { cur = "str"; str = unquote(m[1]); }
+        else if ((m = line.match(/^(".*")$/)) && cur) {
+          const v = unquote(m[1]);
+          if (cur === "ctx") ctx += v; else if (cur === "id") id += v; else str += v;
+        } else cur = null;
+      }
+      if (id && str && !/^#~?,.*fuzzy/m.test(block)) map.obsolete.set(`${ctx}${id}`, str);
+      continue;
+    }
     if (/^#~/m.test(block) && !/^msgid/m.test(block)) continue;
     let ctx = "", id = "", str = "", cur = null, fuzzy = /^#,.*fuzzy/m.test(block);
     const forms = [];
@@ -85,7 +104,9 @@ const po = Object.fromEntries(locales.map((l) => [l, parsePo(path.join(src, "poq
 
 function lookup(locale, ctx, id) {
   const m = po[locale];
-  return m.get(`${ctx}|${id}`) ?? m.get(`*${id}`);
+  // ctx may carry a disambiguation: "ColorSelector|color hue"
+  const key = ctx.includes("|") ? `${ctx}${id}` : `${ctx}|${id}`;
+  return m.get(key) ?? m.get(`*${id}`) ?? m.obsolete.get(key);
 }
 
 // ------------------------------------------------------- QML property parsing

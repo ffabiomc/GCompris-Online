@@ -2367,6 +2367,25 @@
         }
       ],
       "evalData": true
+    },
+    {
+      "id": "sketch",
+      "engine": "sketch",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/sketch/resource",
+          "to": "activities/sketch/resource"
+        },
+        {
+          "from": "src/activities/submarine/resource/background.svg",
+          "to": "activities/submarine/resource/background.svg"
+        },
+        {
+          "from": "src/activities/submarine/resource/whale.svg",
+          "to": "activities/submarine/resource/whale.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -4030,6 +4049,154 @@
     "lsGravity": {
       "ctx": "LandSafe",
       "msgid": "Gravity: %1"
+    },
+    "skTools": {
+      "ctx": "ToolsPanel",
+      "msgid": "Tools"
+    },
+    "skReset": {
+      "ctx": "ToolsPanel",
+      "msgid": "Reset tool settings"
+    },
+    "skOpacity": {
+      "ctx": "ToolsPanel",
+      "msgid": "Opacity"
+    },
+    "skSize": {
+      "ctx": "ToolsPanel",
+      "msgid": "Size"
+    },
+    "skSpeed": {
+      "ctx": "ToolsPanel",
+      "msgid": "Speed"
+    },
+    "skDensity": {
+      "ctx": "ToolsPanel",
+      "msgid": "Density"
+    },
+    "skDots": {
+      "ctx": "ToolsPanel",
+      "msgid": "Dots Size"
+    },
+    "skSmoothing": {
+      "ctx": "ToolsPanel",
+      "msgid": "Smoothing"
+    },
+    "skRotation": {
+      "ctx": "ToolsPanel",
+      "msgid": "Rotation"
+    },
+    "skMirror": {
+      "ctx": "ToolsPanel",
+      "msgid": "Mirror image"
+    },
+    "skCorners": {
+      "ctx": "GeometryTool",
+      "msgid": "Rounded Corners"
+    },
+    "skInner": {
+      "ctx": "GradientTool",
+      "msgid": "Inner Circle Size"
+    },
+    "skDrawing": {
+      "ctx": "BrushToolPanel",
+      "msgid": "Drawing Tools"
+    },
+    "skEraser": {
+      "ctx": "BrushToolPanel",
+      "msgid": "Eraser Tools"
+    },
+    "skGeometry": {
+      "ctx": "GeometryToolPanel",
+      "msgid": "Geometry Tools"
+    },
+    "skGradient": {
+      "ctx": "GradientToolPanel",
+      "msgid": "Gradient Tools"
+    },
+    "skStamp": {
+      "ctx": "StampToolPanel",
+      "msgid": "Stamp Tool"
+    },
+    "skText": {
+      "ctx": "TextToolPanel",
+      "msgid": "Text Tool"
+    },
+    "skTypeHere": {
+      "ctx": "TextToolPanel",
+      "msgid": "Type your text here"
+    },
+    "skPalettes": {
+      "ctx": "PaletteSelector",
+      "msgid": "Palettes"
+    },
+    "skPaletteColors": {
+      "ctx": "ColorSelector",
+      "msgid": "Palette Colors"
+    },
+    "skResetPalette": {
+      "ctx": "ColorSelector",
+      "msgid": "Reset palette"
+    },
+    "skSelected": {
+      "ctx": "ColorSelector",
+      "msgid": "Selected Color"
+    },
+    "skHue": {
+      "ctx": "ColorSelector|color hue",
+      "msgid": "Hue"
+    },
+    "skSaturation": {
+      "ctx": "ColorSelector|color saturation",
+      "msgid": "Saturation"
+    },
+    "skLightness": {
+      "ctx": "ColorSelector|color lightness",
+      "msgid": "Lightness"
+    },
+    "skResetColor": {
+      "ctx": "ColorSelector",
+      "msgid": "Reset Color"
+    },
+    "skSave": {
+      "ctx": "FilesPanel",
+      "msgid": "Save your image"
+    },
+    "skOpen": {
+      "ctx": "FilesPanel",
+      "msgid": "Open an image"
+    },
+    "skNewSettings": {
+      "ctx": "FilesPanel",
+      "msgid": "New image settings"
+    },
+    "skBgColor": {
+      "ctx": "FilesPanel",
+      "msgid": "Background color"
+    },
+    "skBgImage": {
+      "ctx": "FilesPanel",
+      "msgid": "Background image"
+    },
+    "skNew": {
+      "ctx": "FilesPanel",
+      "msgid": "Create a new image"
+    },
+    "skErase": {
+      "ctx": "Sketch",
+      "msgid": "Do you want to erase this image?"
+    },
+    "skYes": {
+      "ctx": "Sketch",
+      "msgid": "Yes"
+    },
+    "skNo": {
+      "ctx": "Sketch",
+      "msgid": "No"
+    },
+    "skUndoCount": {
+      "ctx": "ActivityConfig",
+      "msgid": "Number of undo: %1"
     }
   },
   "voices": [

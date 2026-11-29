@@ -23025,6 +23025,13 @@
     ]
   },
   {
+    "file": "activities/sketch/sketch.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2012-2024 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/smallnumbers/resource/background.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -23227,6 +23234,20 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/submarine/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/submarine/resource/whale.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
     ]
   },
   {

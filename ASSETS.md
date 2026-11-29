@@ -5237,6 +5237,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/sketch/resource/textMode.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
 | `activities/sketch/resource/textTools.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
 | `activities/sketch/resource/undo.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
+| `activities/sketch/sketch.svg` | CC-BY-SA-4.0 | 2012-2024 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
 | `activities/smallnumbers/resource/dice0.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
@@ -5264,6 +5265,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/solar_system/resource/uranus.webp` | Unlicense | 1986 NASA; 2018 Timothée Giet (original source at https://commons.wikimedia.org/wiki/File:Uranus.jpg) |
 | `activities/solar_system/resource/venus.webp` | Unlicense | 2013 NASA (original source at https://commons.wikimedia.org/wiki/File:Venus_globe_-_transparent_background.png) |
 | `activities/solar_system/solar_system.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/submarine/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/submarine/resource/whale.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/sudoku/resource/1.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/sudoku/resource/3.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
