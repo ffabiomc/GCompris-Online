@@ -1,0 +1,98 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.followline {
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  background: center / cover no-repeat #7fc3e8;
+}
+
+.followline img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+.fl-fireman {
+  position: absolute;
+  left: 0;
+}
+
+.fl-fire {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.fl-fire > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.fl-flame {
+  transition: opacity 2s;
+}
+
+.followline.won .fl-flame {
+  opacity: 0;
+}
+
+.fl-water {
+  position: absolute;
+  right: 0;
+  z-index: 6000;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.followline.won .fl-water {
+  opacity: 1;
+}
+
+.fl-line {
+  position: absolute;
+}
+
+.fl-part {
+  position: absolute;
+}
+
+.fl-edge {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 20%;
+  border-radius: 2px;
+  background: #30354e;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.fl-edge.top {
+  top: -10%;
+}
+
+.fl-edge.bottom {
+  top: 90%;
+}
+
+.fl-body {
+  position: absolute;
+  left: -20%;
+  top: 5%;
+  width: 120%;
+  height: 90%;
+  border-radius: 25% / 25%;
+  background: #7a7f8e;
+  z-index: 5;
+}
+
+.fl-part.done .fl-body {
+  background: #3ca7e0;
+}
+
+.fl-part.lock .fl-body {
+  background: #dd3128;
+}

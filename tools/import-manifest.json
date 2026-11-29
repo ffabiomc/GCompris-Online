@@ -2314,6 +2314,17 @@
       ],
       "datasetJs": "src/activities/piano_composition/melodies.js",
       "datasetSingle": true
+    },
+    {
+      "id": "followline",
+      "engine": "followline",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/followline/resource",
+          "to": "activities/followline/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2372,7 +2383,9 @@
     "src/core/resource/bonus/panda_good.svg",
     "src/core/resource/bonus/panda_bad.svg",
     "src/core/resource/bonus/star_good.svg",
-    "src/core/resource/bonus/star_bad.svg"
+    "src/core/resource/bonus/star_bad.svg",
+    "src/core/resource/sounds/water.wav",
+    "src/core/resource/sounds/flip.wav"
   ],
   "uiStrings": {
     "ready": {

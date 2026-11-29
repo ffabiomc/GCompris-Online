@@ -1144,7 +1144,12 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/fifteen/resource/background.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fifteen/resource/blueframe.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/find_the_day/find_the_day.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/followline/followline.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/followline/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/followline/resource/fire.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/followline/resource/fire_flame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/followline/resource/fireman.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/followline/resource/water_spot.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/football/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
@@ -5338,7 +5343,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `core/resource/sounds/completetask.wav` | CC0-1.0 | 2015 Brandon Morris (Source: https://opengameart.org/content/completion-sound) |
 | `core/resource/sounds/crash.wav` | CC0-1.0 | 2018 Jacco18; 2023 Timothée Giet (remastered version of https://freesound.org/people/Jacco18/sounds/419023/) |
 | `core/resource/sounds/darken.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `core/resource/sounds/flip.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/scroll.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
 | `core/resource/sounds/smudge.wav` | GPL-2.0-or-later | 2007 William Kendrick (Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)) |
+| `core/resource/sounds/water.wav` | CC0-1.0 | 2019 Random Mind; 2023 Timothée Giet (remastered extract from https://opengameart.org/content/sea-and-river-wave-sounds) |
 | `core/resource/sounds/win.wav` | CC0-1.0 | 2014 Gabriel Araujo (Source: https://www.freesound.org/people/GabrielAraujo/sounds/242501/) |
 | `core/resource/tuxballoon.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |

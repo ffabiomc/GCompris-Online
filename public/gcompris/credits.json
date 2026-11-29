@@ -8559,7 +8559,42 @@
     ]
   },
   {
+    "file": "activities/followline/followline.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/followline/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/followline/resource/fire.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/followline/resource/fire_flame.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/followline/resource/fireman.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/followline/resource/water_spot.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2015 Timothée Giet"
@@ -23645,6 +23680,14 @@
     "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
   },
   {
+    "file": "core/resource/sounds/flip.wav",
+    "license": "GPL-2.0-or-later",
+    "copyright": [
+      "2007 William Kendrick"
+    ],
+    "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
     "file": "core/resource/sounds/scroll.wav",
     "license": "GPL-2.0-or-later",
     "copyright": [
@@ -23659,6 +23702,15 @@
       "2007 William Kendrick"
     ],
     "comment": "Files from TuxPaint (https://sourceforge.net/p/tuxpaint/tuxpaint/ci/master/tree/data/sounds/)"
+  },
+  {
+    "file": "core/resource/sounds/water.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2019 Random Mind",
+      "2023 Timothée Giet"
+    ],
+    "comment": "remastered extract from https://opengameart.org/content/sea-and-river-wave-sounds"
   },
   {
     "file": "core/resource/sounds/win.wav",
