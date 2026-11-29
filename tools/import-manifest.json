@@ -2355,6 +2355,18 @@
           "to": "activities/gravity/resource"
         }
       ]
+    },
+    {
+      "id": "land_safe",
+      "engine": "land_safe",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/land_safe/resource",
+          "to": "activities/land_safe/resource"
+        }
+      ],
+      "evalData": true
     }
   ],
   "coreAssets": [
@@ -2415,7 +2427,9 @@
     "src/core/resource/bonus/star_good.svg",
     "src/core/resource/bonus/star_bad.svg",
     "src/core/resource/sounds/water.wav",
-    "src/core/resource/sounds/flip.wav"
+    "src/core/resource/sounds/flip.wav",
+    "src/core/resource/arrow_up.svg",
+    "src/core/resource/arrow_down.svg"
   ],
   "uiStrings": {
     "ready": {
@@ -3996,6 +4010,26 @@
     "grIntro5": {
       "ctx": "Gravity",
       "msgid": "Try to stay near the center of the screen, and anticipate by looking at the size and direction of the arrow."
+    },
+    "lsFuel": {
+      "ctx": "LandSafe",
+      "msgid": "Fuel: %1"
+    },
+    "lsAltitude": {
+      "ctx": "LandSafe",
+      "msgid": "Altitude: %1"
+    },
+    "lsVelocity": {
+      "ctx": "LandSafe",
+      "msgid": "Velocity: %1"
+    },
+    "lsAcceleration": {
+      "ctx": "LandSafe",
+      "msgid": "Acceleration: %1"
+    },
+    "lsGravity": {
+      "ctx": "LandSafe",
+      "msgid": "Gravity: %1"
     }
   },
   "voices": [

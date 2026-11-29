@@ -1,0 +1,211 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.land-safe {
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  background: center / cover no-repeat #0c1530;
+}
+
+.land-safe img {
+  -webkit-user-drag: none;
+}
+
+.ls-ground,
+.ls-pad,
+.ls-rocket,
+.ls-explosion {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.ls-ground {
+  top: auto;
+  bottom: 0;
+  transform-origin: bottom;
+  z-index: 1;
+}
+
+.ls-pad {
+  z-index: 2;
+  object-fit: fill;
+}
+
+.ls-rocket {
+  z-index: 4;
+  transform-origin: center;
+  transition: opacity 0.5s;
+}
+
+.land-safe.crashed .ls-rocket {
+  opacity: 0;
+}
+
+.ls-rocket-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ls-flame {
+  position: absolute;
+  object-fit: fill;
+  filter: drop-shadow(0 0 6px #ff7a1a);
+  animation: ls-flicker 0.12s infinite alternate;
+}
+
+.ls-flame.bottom {
+  top: calc(100% - 4px);
+  left: 50%;
+  translate: -50% 0;
+}
+
+.ls-flame.left {
+  right: 100%;
+  top: 50%;
+  translate: 0 -50%;
+  rotate: 90deg;
+  transform-origin: center;
+}
+
+.ls-flame.right {
+  left: 100%;
+  top: 50%;
+  translate: 0 -50%;
+  rotate: -90deg;
+}
+
+@keyframes ls-flicker {
+  to {
+    opacity: 0.75;
+    scale: 1 0.9;
+  }
+}
+
+.ls-explosion {
+  z-index: 5;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff6b0 0%, #ffb52e 30%, #ff400f 55%, transparent 72%);
+  opacity: 0;
+  scale: 0;
+}
+
+.land-safe.crashed .ls-explosion {
+  animation: ls-explode 0.9s ease-out forwards;
+}
+
+@keyframes ls-explode {
+  40% {
+    opacity: 1;
+    scale: 1;
+  }
+  to {
+    opacity: 0;
+    scale: 1.2;
+  }
+}
+
+.ls-osd {
+  position: absolute;
+  right: calc(var(--unit) * 1.2);
+  bottom: calc(var(--bar) * 1.3);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  color: #fff;
+  font-size: max(12px, calc(var(--unit) * 1.9));
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 2px #000;
+  pointer-events: none;
+}
+
+.ls-meter {
+  --zero: 50%;
+  position: relative;
+  box-sizing: border-box;
+  width: max(18px, calc(var(--unit) * 2.6));
+  height: max(110px, calc(var(--unit) * 20));
+  margin: 4px 0;
+  border: 2px solid lightgray;
+  border-radius: 8px;
+  background: linear-gradient(to top, red 0%, yellow var(--zero), green 100%);
+}
+
+.ls-meter-base {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: var(--zero);
+  height: 2px;
+  background: steelblue;
+}
+
+.ls-meter-cursor {
+  position: absolute;
+  left: -10%;
+  width: 120%;
+  height: 3px;
+  background: #fff;
+  box-shadow: 0 0 2px #000;
+  transition: bottom 0.1s;
+}
+
+.ls-updown,
+.ls-leftright {
+  position: absolute;
+  z-index: 19;
+  display: flex;
+  gap: calc(var(--unit) * 1.5);
+  opacity: 0.4;
+}
+
+.ls-updown {
+  right: calc(var(--unit) * 1.2 + max(18px, calc(var(--unit) * 2.6)) + 12px);
+  bottom: calc(var(--bar) * 1.3 + max(30px, calc(var(--unit) * 5)));
+  flex-direction: column;
+}
+
+.ls-leftright {
+  left: calc(var(--unit) * 1.2);
+  bottom: calc(var(--bar) * 1.3 + max(30px, calc(var(--unit) * 5)));
+}
+
+.ls-control {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.ls-control img {
+  display: block;
+  width: max(52px, calc(var(--unit) * 8));
+}
+
+.ls-ok {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 20;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  translate: -50% -50%;
+}
+
+.ls-ok img {
+  display: block;
+  width: max(70px, calc(var(--unit) * 12));
+}
+
+.ls-ok[hidden] {
+  display: none;
+}

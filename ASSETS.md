@@ -3397,7 +3397,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/instruments/resource/violin.ogg` | CC0-1.0 | 2023 Finnssound (extract of https://freesound.org/people/Finnssound/sounds/668450/) |
 | `activities/instruments/resource/violin.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
 | `activities/keyboard_training/keyboard_training.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/land_safe/land_safe.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/land_safe/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/land_safe/resource/engine.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/land_safe/resource/ground.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/land_safe/resource/landing-g.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/land_safe/resource/landing-r.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/land_safe/resource/landing-y.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/land_safe/resource/rocket.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/lang/lang.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/lang/resource/content-ar.json` | CC0-1.0 | 2021 Zayed Al-Saidi |
 | `activities/lang/resource/content-az.json` | CC0-1.0 | 2021 Kheyyam Gojayev |
@@ -5356,8 +5363,10 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/wordsgame/resource/default-uk.json` | CC0-1.0 | 2014 Yuri Chornoivan |
 | `activities/wordsgame/wordsgame.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `core/resource/apply.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `core/resource/arrow_down.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/arrow_left.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/arrow_right.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
+| `core/resource/arrow_up.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_activity_config.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_exit.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
 | `core/resource/bar_help.svg` | CC-BY-SA-4.0 | 2015-2017 Timothée Giet |
