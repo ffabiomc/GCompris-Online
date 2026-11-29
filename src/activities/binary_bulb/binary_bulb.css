@@ -1,0 +1,122 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.binary-bulb {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: repeat #2b3a42;
+}
+
+.bb-question {
+  margin: 0;
+  padding: 0.3em 0.9em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font-size: max(17px, calc(var(--unit) * 2.8));
+  font-weight: 700;
+  text-align: center;
+}
+
+.bb-bulbs {
+  --bulb: clamp(34px, min(calc((100vw - 40px) / var(--count, 8) - 8px), 16vh), 110px);
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.bb-bulb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: var(--bulb);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.bb-bulb img {
+  width: 100%;
+  aspect-ratio: 0.7;
+  object-fit: contain;
+}
+
+.bb-value {
+  min-height: 1.3em;
+  color: #fff;
+  font-size: max(14px, calc(var(--bulb) * 0.28));
+  font-weight: 700;
+}
+
+.bb-bit {
+  width: 100%;
+  border-radius: 6px;
+  background: #fff;
+  color: #373737;
+  font-size: max(16px, calc(var(--bulb) * 0.35));
+  font-weight: 700;
+  text-align: center;
+}
+
+.bb-bulb.cursor .bb-bit {
+  outline: 3px solid #ffd54a;
+}
+
+.bb-bottom {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 2);
+}
+
+.bb-sum {
+  min-width: 3em;
+  margin: 0;
+  padding: 0.15em 0.6em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font-size: max(22px, calc(var(--unit) * 4));
+  font-weight: 700;
+  text-align: center;
+}
+
+.bb-sum[hidden] {
+  display: block;
+  visibility: hidden;
+}
+
+.bb-ok {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.bb-ok img {
+  width: max(52px, calc(var(--unit) * 9));
+}
+
+.bb-table {
+  margin: 0;
+  padding: 0.5em 1em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font-size: max(15px, min(calc(var(--unit) * 3.4), 5cqh));
+}
+
+.bb-tutorial-image {
+  max-width: 100cqw;
+  max-height: 100cqh;
+  object-fit: contain;
+}
+
+.tutorial-row {
+  --count: 8;
+}

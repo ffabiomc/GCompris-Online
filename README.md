@@ -77,6 +77,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `graph-coloring`: colorir os nós de um grafo sem repetir a cor de nós ligados (ou com formas); os 7 grafos do original, primeiro com uma cor a mais, depois com o mínimo | ✅ 14 níveis |
 | `hexagon`: achar o morango escondido sob um dos hexágonos — cada hexágono tocado mostra pela cor (vermelho quente, azul frio) a distância até ele; arrastar o dedo também revela | ✅ 12 níveis |
 | `algorithm`: descobrir o padrão da fileira modelo e completar a fileira de baixo, feita com outras frutas no mesmo padrão | ✅ 7 níveis |
+| `binary_bulb`: representar números em binário acendendo lâmpadas (2, 4 ou 8 bits), com a introdução em 8 passos do original; contador de ajuda e valores visíveis nos primeiros níveis | ✅ 8 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -135,6 +136,7 @@ src/
     bonus.ts              Bonus.qml
     balloon.ts            Balloon.qml
     numpad.ts             NumPad.qml
+    tutorial.ts           Tutorial.qml (introdução em passos)
     domino.ts             Domino.qml (smallnumbers2, reversecount)
     score.ts              Score.qml
     dialog.ts             DialogHelp.qml e configurações
@@ -202,6 +204,7 @@ src/
     graph_coloring/       port de graph-coloring/
     hexagon/              port de hexagon/
     algorithm/            port de algorithm/
+    binary_bulb/          port de binary_bulb/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

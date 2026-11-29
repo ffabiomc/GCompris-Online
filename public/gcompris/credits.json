@@ -1784,6 +1784,42 @@
     ]
   },
   {
+    "file": "activities/binary_bulb/binary_bulb.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/binary_bulb/resource/bulb_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/binary_bulb/resource/bulb_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/binary_bulb/resource/multipleTwo.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/binary_bulb/resource/transistor.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Inductiveload",
+      "2018 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/braille_alphabets/braille_alphabets.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -5847,6 +5883,13 @@
       "2000, 2008 Bruno Coudoin and others"
     ],
     "comment": "based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg"
+  },
+  {
+    "file": "activities/digital_electricity/resource/texture01.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
   },
   {
     "file": "activities/drawletters/drawletters.svg",

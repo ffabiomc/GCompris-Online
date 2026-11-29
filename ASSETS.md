@@ -257,6 +257,11 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/bargame/resource/score_1.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/bargame/resource/score_2.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/bargame_2players/bargame_2players.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
+| `activities/binary_bulb/binary_bulb.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/binary_bulb/resource/bulb_off.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/binary_bulb/resource/bulb_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/binary_bulb/resource/multipleTwo.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/binary_bulb/resource/transistor.svg` | CC-BY-SA-4.0 | 2018 Inductiveload; 2018 Timothée Giet |
 | `activities/braille_alphabets/braille_alphabets.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/braille_alphabets/resource/back.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/braille_alphabets/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
@@ -784,6 +789,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/details/resource/image/VincentVanGoghBridge_0.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_1.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_background.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
+| `activities/digital_electricity/resource/texture01.webp` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/drawletters/drawletters.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/drawletters/resource/A1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |
 | `activities/drawletters/resource/B1.svg` | CC-BY-SA-4.0 | 2016 Nitish Chauhan; 2018 Timothée Giet |

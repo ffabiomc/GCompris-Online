@@ -1,0 +1,48 @@
+{
+  "objective": {
+    "en": "Count up to 3 (with counter and with values visible).",
+    "ar": "عِدّ حتى 3 (مع وجود عداد وقيم ظاهرة).",
+    "bg": "Бройте до 3 (с брояч и видими стойности).",
+    "br": "Kont betek 3 (gant ar c'honter hag an talvoudoù war-wel).",
+    "ca": "Compta fins a 3 (amb comptador i amb valors visibles).",
+    "ca@valencia": "Compta fins a 3 (amb comptador i amb valors visibles).",
+    "cs": "Počítej do 3 (s počítadlem a se zobrazenými hodnotami).",
+    "el": "Μετρήστε μέχρι το 3 (με μετρητή και με ορατές τιμές).",
+    "es": "Cuenta hasta 3 (con el contador y con los valores visibles).",
+    "eu": "3 arte zenbatu (zenbatzailearekin eta balioak ikusgai daudela).",
+    "fr": "Compter jusqu'à 3 (avec compteur et valeurs visibles).",
+    "gu": "3 સુધી ગણો (કાઉન્ટર સાથે અને મૂલ્યો દેખાય તે રીતે).",
+    "he": "ספירה עד 3 (כאשר המונה והערכים גלויים).",
+    "hr": "Broji do 3 (s brojačem i vidljivim vrijednostima).",
+    "it": "Conta fino a 3 (con contatore e con valori visibili).",
+    "ka": "დათვალეთ სამამდე (ხილული მთვლელით და მნიშვნელობებით).",
+    "lt": "Skaičiuok iki 3 (su skaitikliu ir matomomis reikšmėmis).",
+    "lv": "Skaiti līdz trīs (ar redzamu skaitītāju un vērtībām).",
+    "ml": "3 വരെ എണ്ണുക (കൗണ്ടറും വിലകളും കാണാം).",
+    "nl": "Tel tot 3 (met teller en met zichtbare waarden).",
+    "pl": "Licz do 3 (z licznikiem i z widocznymi wartościami).",
+    "pt": "Contagem até 3 (com contador e com valores visíveis).",
+    "pt_BR": "Contagem até 3 (com contador e valores visíveis).",
+    "ru": "Счёт до 3 (со счётчиком и с видимыми значениями).",
+    "sk": "Počítajte do 3 (s počítadlom a zobrazením hodnôt).",
+    "sl": "Štejte do 3 (s števcem in z vidnimi vrednostmi).",
+    "sq": "Numëroni deri në 3 (me numëratorin dhe me vlerat të dukshme).",
+    "sv": "Räkna upp till 3 (med räknare och med synliga värden).",
+    "tr": "3’e kadar say (sayaç ve değerler görünür olarak).",
+    "uk": "Лічба до 3 (із показом лічильника зі значеннями)."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "bulbCount": 2,
+      "numbersToBeConverted": [
+        1,
+        2,
+        3
+      ],
+      "enableHelp": true,
+      "bulbValueVisible": true
+    }
+  ]
+}

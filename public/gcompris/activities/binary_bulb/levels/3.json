@@ -1,0 +1,49 @@
+{
+  "objective": {
+    "en": "Count up to 15 (with counter and with values visible).",
+    "ar": "عِدّ حتى 15 (مع وجود عداد وقيم ظاهرة).",
+    "bg": "Бройте до 15 (с брояч и видими стойности).",
+    "br": "Kont betek 15 (gant ar c'honter hag an talvoudoù war-wel).",
+    "ca": "Compta fins a 15 (amb comptador i amb valors visibles).",
+    "ca@valencia": "Compta fins a 15 (amb comptador i amb valors visibles).",
+    "cs": "Počítej do 15 (s počítadlem a se zobrazenými hodnotami).",
+    "el": "Μετρήστε μέχρι το 15 (με μετρητή και με ορατές τιμές).",
+    "es": "Cuenta hasta 15 (con el contador y con los valores visibles).",
+    "eu": "15 arte zenbatu (zenbatzailearekin eta balioak ikusgai daudela).",
+    "fr": "Compter jusqu'à 15 (avec compteur et valeurs visibles).",
+    "gu": "15 સુધી ગણતરી કરો (કાઉન્ટર સાથે અને મૂલ્યો દૃશ્યમાન સાથે)",
+    "he": "ספירה עד 15 (כאשר המונה והערכים גלויים).",
+    "hr": "Broji do 15 (s brojačem i vidljivim vrijednostima).",
+    "it": "Conta fino a 15 (con contatore e con valori visibili).",
+    "ka": "დათვალეთ თხუთმეტამდე (ხილული მთვლელით და მნიშვნელობებით).",
+    "lt": "Skaičiuok iki 15 (su skaitikliu ir matomomis reikšmėmis).",
+    "lv": "Skaiti līdz 15 (ar redzamu skaitītāju un vērtībām).",
+    "ml": "15 വരെ എണ്ണുക (കൗണ്ടറും വിലകളും കാണാം).",
+    "nl": "Tel tot 15 (met teller en met zichtbare waarden).",
+    "pl": "Licz do 15 (z licznikiem i z widocznymi wartościami).",
+    "pt": "Contagem até 15 (com contador e com valores visíveis).",
+    "pt_BR": "Contagem até 15 (com contador e valores visíveis).",
+    "ru": "Счёт до 15 (со счётчиком и с видимыми значениями).",
+    "sk": "Počítajte do 15 (s počítadlom a zobrazením hodnôt).",
+    "sl": "Štejte do 15 (s števcem in z vidnimi vrednostmi).",
+    "sq": "Numëroni deri në 15 (me numëratorin dhe me vlerat të dukshme).",
+    "sv": "Räkna upp till 15 (med räknare och med synliga värden).",
+    "tr": "15’e kadar say (sayaç ve değerler görünür olarak).",
+    "uk": "Лічба до 15 (із показом лічильника зі значеннями)."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "bulbCount": 4,
+      "numbersToBeConverted": [
+        4,
+        9,
+        13,
+        15
+      ],
+      "enableHelp": true,
+      "bulbValueVisible": true
+    }
+  ]
+}

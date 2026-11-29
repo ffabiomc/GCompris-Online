@@ -1,0 +1,51 @@
+{
+  "objective": {
+    "en": "Count up to 255 (with counter and with values visible).",
+    "ar": "عِدّ حتى 255 (مع وجود عداد وقيم ظاهرة).",
+    "bg": "Бройте до 255 (с брояч и видими стойности).",
+    "br": "Kont betek 225 (gant ar c'honter hag an talvoudoù war-wel).",
+    "ca": "Compta fins a 255 (amb comptador i amb valors visibles).",
+    "ca@valencia": "Compta fins a 255 (amb comptador i amb valors visibles).",
+    "cs": "Počítej do 255 (s počítadlem a se zobrazenými hodnotami).",
+    "el": "Μετρήστε μέχρι το 255 (με μετρητή και με ορατές τιμές).",
+    "es": "Cuenta hasta 255 (con el contador y con los valores visibles).",
+    "eu": "255 arte zenbatu (zenbatzailearekin eta balioak ikusgai daudela).",
+    "fr": "Compter jusqu'à 255 (avec compteur et valeurs visibles).",
+    "gu": "255 સુધી ગણતરી કરો (કાઉન્ટર સાથે અને મૂલ્યો દૃશ્યમાન સાથે)",
+    "he": "ספירה עד 255 (כאשר המונה והערכים גלויים).",
+    "hr": "Broji do 255 (s brojačem i vidljivim vrijednostima).",
+    "it": "Conta fino a 255 (con contatore e con valori visibili).",
+    "ka": "დათვალეთ 255-მდე (ხილული მთვლელით და მნიშვნელობებით).",
+    "lt": "Skaičiuok iki 255 (su skaitikliu ir matomomis reikšmėmis).",
+    "lv": "Skaiti līdz 255 (ar redzamu skaitītāju un vērtībām).",
+    "ml": "255 വരെ എണ്ണുക (കൗണ്ടറും വിലകളും കാണാം).",
+    "nl": "Tel tot 255 (met teller en met zichtbare waarden).",
+    "pl": "Licz do 255 (z licznikiem i z widocznymi wartościami).",
+    "pt": "Contagem até 255 (com contador e com valores visíveis).",
+    "pt_BR": "Contagem até 255 (com contador e valores visíveis).",
+    "ru": "Счёт до 255 (со счётчиком и с видимыми значениями).",
+    "sk": "Počítajte do 255 (s počítadlom a zobrazením hodnôt).",
+    "sl": "Štejte do 255 (s števcem in z vidnimi vrednostmi).",
+    "sq": "Numëroni deri në 255 (me numëratorin dhe me vlerat të dukshme).",
+    "sv": "Räkna upp till 255 (med räknare och med synliga värden).",
+    "tr": "255’e kadar say (sayaç ve değerler görünür olarak).",
+    "uk": "Лічба до 255 (із показом лічильника зі значеннями)."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "bulbCount": 8,
+      "numbersToBeConverted": [
+        57,
+        152,
+        248,
+        239,
+        89,
+        101
+      ],
+      "enableHelp": true,
+      "bulbValueVisible": true
+    }
+  ]
+}

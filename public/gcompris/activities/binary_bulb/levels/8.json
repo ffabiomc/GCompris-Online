@@ -1,0 +1,51 @@
+{
+  "objective": {
+    "en": "Count up to 255 (without counter and without values visible).",
+    "ar": "عِدّ حتى 255 (بلا عداد وبلا قيم ظاهرة).",
+    "bg": "Броене до 255 (без брояч и без видими стойности).",
+    "br": "Kont betek 225 (hep ar c'honter hag an talvoudoù war-wel).",
+    "ca": "Compta fins a 255 (sense comptador i amb valors visibles).",
+    "ca@valencia": "Compta fins a 255 (sense comptador i amb valors visibles).",
+    "cs": "Počítej do 255 (bez počítadla a bez zobrazených hodnot).",
+    "el": "Μετρήστε μέχρι το 255 (χωρίς μετρητή και χωρίς ορατές τιμές).",
+    "es": "Cuenta hasta 255 (sin el contador y sin los valores visibles).",
+    "eu": "255 arte zenbatu (zenbatzailerik gabe eta balioak ikusgai ez daudela).",
+    "fr": "Compter jusqu'à 255 (sans compteur et sans valeurs visibles).",
+    "gu": "255 સુધી ગણતરી કરો (કાઉન્ટર વિના અને મૂલ્યો અદૃશ્ય સાથે)",
+    "he": "ספירה עד 255 (כאשר המונה והערכים מוסתרים).",
+    "hr": "Broji do 255 (bez brojača i bez vidljivih vrijednosti).",
+    "it": "Conta fino a 255 (senza contatore e senza valori visibili).",
+    "ka": "დათვალეთ 255-მდე (უხილავი მთვლელით და მნიშვნელობებით).",
+    "lt": "Skaičiuok iki 255 (be skaitiklio, be matomų reikšmių).",
+    "lv": "Skaiti līdz 255 (bez skaitītāja un bez redzamām vērtībām).",
+    "ml": "255 വരെ എണ്ണുക (കൗണ്ടറും വിലകളും ഇല്ലാതെ).",
+    "nl": "Tel tot 255 (zonder teller en zonder zichtbare waarden).",
+    "pl": "Licz do 255 (bez licznika, ale z widocznymi wartościami).",
+    "pt": "Contagem até 255 (sem contador e sem valores visíveis). ",
+    "pt_BR": "Contagem até 255 (sem contador e sem valores visíveis).",
+    "ru": "Счёт до 255 (без счётчика и без видимых значений).",
+    "sk": "Počítajte do 255 (bez počítadla a bez zobrazenia hodnôt).",
+    "sl": "Štejte do 255 (brez števca in brez vidnih vrednosti).",
+    "sq": "Numëroni deri në 255 (pa numëratorin dhe pa vlerat të dukshme).",
+    "sv": "Räkna upp till 255 (utan räknare och utan synliga värden).",
+    "tr": "255’e kadar say (sayaç ve değerler görünür olmadan).",
+    "uk": "Лічба до 255 (без показу лічильника і без показу значень значеннями)."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "bulbCount": 8,
+      "numbersToBeConverted": [
+        57,
+        152,
+        248,
+        239,
+        89,
+        101
+      ],
+      "enableHelp": false,
+      "bulbValueVisible": false
+    }
+  ]
+}

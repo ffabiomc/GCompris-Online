@@ -1,0 +1,49 @@
+{
+  "objective": {
+    "en": "Count up to 15 (without counter and with values visible).",
+    "ar": "عِدّ حتى 15 (بلا عداد ومع قيم ظاهرة).",
+    "bg": "Бройте до 15 (без брояч и с видими стойности).",
+    "br": "Kont betek 15 (hep ar c'honter hag an talvoudoù war-wel).",
+    "ca": "Compta fins a 15 (sense comptador i amb valors visibles).",
+    "ca@valencia": "Compta fins a 15 (sense comptador i amb valors visibles).",
+    "cs": "Počítej do 15 (bez počítadla a se zobrazenými hodnotami).",
+    "el": "Μετρήστε μέχρι το 15 (χωρίς μετρητή και με ορατές τιμές).",
+    "es": "Cuenta hasta 15 (sin el contador y con los valores visibles).",
+    "eu": "15 arte zenbatu (zenbatzailerik gabe eta balioak ikusgai daudela).",
+    "fr": "Compter jusqu'à 15 (sans compteur et avec les valeurs visibles).",
+    "gu": "15 સુધી ગણતરી કરો (કાઉન્ટર વિના અને મૂલ્યો દૃશ્યમાન સાથે)",
+    "he": "ספירה עד 15 (כאשר המונה מוסתר והערכים גלויים).",
+    "hr": "Broji do 15 (bez brojača i s vidljivim vrijednostima).",
+    "it": "Conta fino a 15 (senza contatore e con valori visibili).",
+    "ka": "დათვალეთ თხუთმეტამდე (უხილავი მთვლელით და ხილული მნიშვნელობებით).",
+    "lt": "Skaičiuok iki 15 (be skaitiklio, bet su matomomis reikšmėmis).",
+    "lv": "Skaiti līdz 15 (bez skaitītāja, bet ar redzamām vērtībām).",
+    "ml": "15 വരെ എണ്ണുക (കൗണ്ടറില്ലാതെ വിലകൾ മാത്രം കാണാം).",
+    "nl": "Tel tot 15 (zonder teller en met zichtbare waarden).",
+    "pl": "Licz do 15 (bez licznika, ale z widocznymi wartościami).",
+    "pt": "Contagem até 15 (sem contador e com valores visíveis).",
+    "pt_BR": "Contagem até 15 (sem contador e com valores visíveis).",
+    "ru": "Счёт до 15 (без счётчика и с видимыми значениями).",
+    "sk": "Počítajte do 15 (bez počítadla a so zobrazenými hodnotami).",
+    "sl": "Štejte do 15 (brez števca in z vidnimi vrednostmi).",
+    "sq": "Numëroni deri në 15 (pa numëratorin dhe me vlerat të dukshme).",
+    "sv": "Räkna upp till 15 (utan räknare och med synliga värden).",
+    "tr": "15’e kadar say (sayaç görünür olmadan ve değerler görünür olarak).",
+    "uk": "Лічба до 15 (без показу лічильника зі значеннями)."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "bulbCount": 4,
+      "numbersToBeConverted": [
+        5,
+        10,
+        14,
+        7
+      ],
+      "enableHelp": false,
+      "bulbValueVisible": true
+    }
+  ]
+}

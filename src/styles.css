@@ -508,3 +508,60 @@ input:focus-visible {
 .domino-pip-img {
   width: 30%;
 }
+
+/* core/tutorial.ts (Tutorial.qml) */
+.tutorial {
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--unit) * 1.2);
+  padding: calc(var(--unit) * 2);
+  background: inherit;
+}
+
+.tutorial-text {
+  margin: 0;
+  max-width: 60em;
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 2);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  color: #373737;
+  font-size: max(15px, calc(var(--unit) * 2.4));
+  text-align: center;
+}
+
+.tutorial-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(var(--unit) * 1.5);
+}
+
+.tutorial-button {
+  min-width: 7em;
+  padding: 0.4em 1em;
+  border: 2px solid #fff;
+  border-radius: var(--radius);
+  background: #2a6f97;
+  color: #fff;
+  font: inherit;
+  font-size: max(15px, calc(var(--unit) * 2.2));
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tutorial-button[hidden] {
+  display: none;
+}
+
+.tutorial-content {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}

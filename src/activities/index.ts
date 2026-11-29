@@ -38,6 +38,7 @@
 //   graph_coloring ← graph-coloring
 //   hexagon      ← hexagon
 //   algorithm    ← algorithm
+//   binary_bulb  ← binary_bulb
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -94,6 +95,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  binary_bulb: () => import("./binary_bulb/view").then((m) => m.binaryBulbEngine),
   algorithm: () => import("./algorithm/view").then((m) => m.algorithmEngine),
   hexagon: () => import("./hexagon/view").then((m) => m.hexagonEngine),
   graph_coloring: () => import("./graph_coloring/view").then((m) => m.graphColoringEngine),

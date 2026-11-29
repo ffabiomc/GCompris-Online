@@ -1,0 +1,48 @@
+{
+  "objective": {
+    "en": "Count up to 3 (without counter and with values visible).",
+    "ar": "عِدّ حتى 3 (بلا عداد ومع قيم ظاهرة).",
+    "bg": "Бройте до 3 (без брояч и с видими стойности).",
+    "br": "Kont betek 3 (hep ar c'honter hag an talvoudoù war-wel).",
+    "ca": "Compta fins a 3 (sense comptador i amb valors visibles).",
+    "ca@valencia": "Compta fins a 3 (sense comptador i amb valors visibles).",
+    "cs": "Počítej do 3 (bez počítadla a se zobrazenými hodnotami).",
+    "el": "Μετρήστε μέχρι το 3 (χωρίς μετρητή και με ορατές τιμές).",
+    "es": "Cuenta hasta 3 (sin el contador y con los valores visibles).",
+    "eu": "3 arte zenbatu (zenbatzailerik gabe eta balioak ikusgai daudela).",
+    "fr": "Compter jusqu'à 3 (sans compteur et avec les valeurs visibles).",
+    "gu": "3 સુધી ગણતરી કરો (કાઉન્ટર વિના અને મૂલ્યો દૃશ્યમાન સાથે)",
+    "he": "ספירה עד 3 (כאשר המונה מוסתר והערכים גלויים).",
+    "hr": "Broji do 3 (bez brojača i s vidljivim vrijednostima).",
+    "it": "Conta fino a 3 (senza contatore e con valori visibili).",
+    "ka": "დათვალეთ სამამდე (უხილავი მთვლელით და ხილული მნიშვნელობებით).",
+    "lt": "Skaičiuok iki 3 (be skaitiklio, bet su matomomis reikšmėmis).",
+    "lv": "Skaiti līdz trīs (bez skaitītāja, bet ar redzamām vērtībām).",
+    "ml": "3 വരെ എണ്ണുക (കൗണ്ടറില്ലാതെ വിലകൾ മാത്രം കാണാം).",
+    "nl": "Tel tot 3 (zonder teller en met zichtbare waarden).",
+    "pl": "Licz do 3 (bez licznika, ale z widocznymi wartościami).",
+    "pt": "Contagem até 3 (sem contador e com valores visíveis).",
+    "pt_BR": "Contagem até 3 (sem contador e com valores visíveis).",
+    "ru": "Счёт до 3 (без счётчика и с видимыми значениями).",
+    "sk": "Počítajte do 3 (bez počítadla a so zobrazenými hodnotami).",
+    "sl": "Štejte do 3 (brez števca in z vidnimi vrednostmi).",
+    "sq": "Numëroni deri në 3 (pa numëratorin dhe me vlerat të dukshme).",
+    "sv": "Räkna upp till 3 (utan räknare och med synliga värden).",
+    "tr": "3’e kadar say (sayaç görünür olmadan ve değerler görünür olarak).",
+    "uk": "Лічба до 3 (без показу лічильника зі значеннями)."
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "shuffle": true,
+      "bulbCount": 2,
+      "numbersToBeConverted": [
+        1,
+        2,
+        3
+      ],
+      "enableHelp": false,
+      "bulbValueVisible": true
+    }
+  ]
+}
