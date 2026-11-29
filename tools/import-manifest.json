@@ -1972,6 +1972,12 @@
           "to": "activities/left_right_click/resource"
         }
       ]
+    },
+    {
+      "id": "baby_keyboard",
+      "engine": "baby_keyboard",
+      "options": {},
+      "assets": []
     }
   ],
   "coreAssets": [

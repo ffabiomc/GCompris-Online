@@ -108,6 +108,7 @@ export async function openActivity(
   document.addEventListener("keydown", onKey);
 
   await instance.ready;
+  if (instance.levelCount <= 1) bar.hideLevels();
   const saved = load<number>(`level:${info.id}`, 0);
   setLevel(saved >= 0 && saved < instance.levelCount ? saved : 0);
 

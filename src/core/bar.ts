@@ -15,6 +15,8 @@ export interface BarHandlers {
 export interface Bar {
   element: HTMLElement;
   setLevel(level: number): void;
+  /** Activities with one level have no level buttons (BarEnumContent without level). */
+  hideLevels(): void;
 }
 
 export function createBar(handlers: BarHandlers, asset: (p: string) => string): Bar {
@@ -26,21 +28,17 @@ export function createBar(handlers: BarHandlers, asset: (p: string) => string): 
     return b;
   };
   const level = el("span", { className: "bar-level" });
-  const bar = el(
-    "nav",
-    { className: "bar" },
-    button("exit", "home", handlers.home),
-    button("help", "help", handlers.help),
-    button("previous", "previous", handlers.previous),
-    level,
-    button("next", "next", handlers.next),
-  );
+  const levelItems = [button("previous", "previous", handlers.previous), level, button("next", "next", handlers.next)];
+  const bar = el("nav", { className: "bar" }, button("exit", "home", handlers.home), button("help", "help", handlers.help), ...levelItems);
   if (handlers.config) bar.append(button("activity_config", "config", handlers.config));
 
   return {
     element: bar,
     setLevel(n) {
       level.textContent = String(n);
+    },
+    hideLevels() {
+      for (const item of levelItems) item.hidden = true;
     },
   };
 }

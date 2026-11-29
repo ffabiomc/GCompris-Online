@@ -1,0 +1,68 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.baby-keyboard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 2);
+  padding: calc(var(--unit) * 1.2) calc(var(--unit) * 1.2) calc(var(--bar) * 1.2);
+  background: center / cover no-repeat #fff;
+}
+
+.bk-text {
+  min-width: 2em;
+  margin: 0;
+  padding: 0 0.5em;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.5);
+  color: #d2611d;
+  font-size: max(72px, calc(var(--unit) * 18));
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  -webkit-text-stroke: 2px #fff;
+  paint-order: stroke fill;
+}
+
+.bk-text:empty {
+  visibility: hidden;
+}
+
+.bk-keyboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.bk-keyboard[hidden] {
+  display: none;
+}
+
+.bk-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.bk-key {
+  --k: max(32px, min(calc((100vw - 90px) / 10), 9vh, 64px));
+  min-width: var(--k);
+  height: var(--k);
+  border: 2px solid #5a5a5a;
+  border-radius: 8px;
+  background: #fff;
+  color: #373737;
+  font: inherit;
+  font-size: calc(var(--k) * 0.5);
+  font-weight: 700;
+  touch-action: manipulation;
+}
+
+.bk-key:active {
+  background: #ffd54a;
+}

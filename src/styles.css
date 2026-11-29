@@ -565,3 +565,7 @@ input:focus-visible {
   place-items: center;
   container-type: size;
 }
+
+.bar [hidden] {
+  display: none;
+}
