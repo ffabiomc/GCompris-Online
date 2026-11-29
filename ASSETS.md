@@ -5062,6 +5062,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/play_piano/dataset.json` | GPL-3.0-or-later | 2018 Aman Kumar Gupta |
 | `activities/play_piano/play_piano.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/play_rhythm/play_rhythm.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/play_rhythm/resource/click.wav` | CC0-1.0 | 2014 Druminfected; 2023 Timothée Giet (edited version of https://freesound.org/people/Druminfected/sounds/250552/) |
+| `activities/play_rhythm/resource/dataset.json` | GPL-3.0-or-later | 2018 Aman Kumar Gupta |
+| `activities/play_rhythm/resource/drumhead.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/play_rhythm/resource/metronome_front.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/play_rhythm/resource/metronome_needle.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/play_rhythm/resource/metronome_stand.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/play_rhythm/resource/metronome_weight.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/polygons/polygons.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/polygons/resource/parallelogram.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/polygons/resource/polygon.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |

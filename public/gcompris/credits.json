@@ -21698,6 +21698,64 @@
     ]
   },
   {
+    "file": "activities/play_rhythm/play_rhythm.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/play_rhythm/resource/click.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2014 Druminfected",
+      "2023 Timothée Giet"
+    ],
+    "comment": "edited version of https://freesound.org/people/Druminfected/sounds/250552/"
+  },
+  {
+    "file": "activities/play_rhythm/resource/dataset.json",
+    "license": "GPL-3.0-or-later",
+    "copyright": [
+      "2018 Aman Kumar Gupta"
+    ]
+  },
+  {
+    "file": "activities/play_rhythm/resource/drumhead.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/play_rhythm/resource/metronome_front.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/play_rhythm/resource/metronome_needle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/play_rhythm/resource/metronome_stand.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/play_rhythm/resource/metronome_weight.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/polygons/polygons.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

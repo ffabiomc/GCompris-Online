@@ -1,0 +1,154 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.play-rhythm {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 1);
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: #c7e4f5;
+}
+
+.pr-top {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1.2);
+}
+
+.pr-instruction {
+  flex: 1;
+  margin: 0;
+  padding: 0.4em 0.8em;
+  border: 2px solid #1a87b8;
+  border-radius: var(--radius);
+  background: #f2f7fa;
+  color: #373737;
+  font-size: max(15px, calc(var(--unit) * 2.4));
+  font-weight: 700;
+  text-align: center;
+}
+
+.play-rhythm .music-staff {
+  position: relative;
+  flex: 1;
+}
+
+.pr-marker {
+  position: absolute;
+  width: 3px;
+  translate: -50% 0;
+  background: red;
+  pointer-events: none;
+}
+
+.pr-marker[hidden] {
+  display: none;
+}
+
+.pr-bottom {
+  height: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 3);
+}
+
+.pr-drum,
+.pr-metronome {
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pr-drum img {
+  height: 100%;
+  max-width: min(30vw + 15vh, 55vw);
+  object-fit: contain;
+}
+
+.pr-drum:disabled,
+.pr-metronome:disabled {
+  cursor: default;
+}
+
+.pr-metronome {
+  position: relative;
+  aspect-ratio: 0.7;
+}
+
+.pr-metronome[hidden] {
+  display: none;
+}
+
+.pr-metronome > img,
+.pr-needle-box {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.pr-needle-box {
+  transform-origin: 50% 100%;
+}
+
+.pr-needle-box img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100%;
+  height: 100%;
+  translate: -50% -50%;
+  object-fit: contain;
+}
+
+.pr-bpm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.pr-bpm-btn {
+  width: max(40px, calc(var(--unit) * 6));
+  height: max(36px, calc(var(--unit) * 5));
+  border: 2px solid #9e9e9e;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.pr-bpm-text {
+  font-weight: 700;
+  color: #373737;
+}
+
+.pr-veil {
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.pr-veil[hidden] {
+  display: none;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .pr-bottom {
+    gap: 8px;
+    height: 24%;
+  }
+  .pr-metronome {
+    height: auto;
+    width: 26vw;
+    align-self: center;
+  }
+  .pr-drum img {
+    max-width: 42vw;
+  }
+}

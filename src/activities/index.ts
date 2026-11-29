@@ -58,6 +58,7 @@
 //   melody       ← melody
 //   play_piano   ← play_piano
 //   note_names   ← note_names
+//   play_rhythm  ← play_rhythm
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -114,6 +115,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  play_rhythm: () => import("./play_rhythm/view").then((m) => m.playRhythmEngine),
   note_names: () => import("./note_names/view").then((m) => m.noteNamesEngine),
   play_piano: () => import("./play_piano/view").then((m) => m.playPianoEngine),
   melody: () => import("./melody/view").then((m) => m.melodyEngine),

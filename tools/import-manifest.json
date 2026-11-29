@@ -2274,6 +2274,21 @@
         "file": "src/activities/note_names/resource/dataset_01.qml",
         "property": "levels"
       }
+    },
+    {
+      "id": "play_rhythm",
+      "engine": "play_rhythm",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/play_rhythm/resource",
+          "to": "activities/play_rhythm/resource"
+        },
+        {
+          "from": "src/activities/piano_composition/resource",
+          "to": "activities/piano_composition/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3701,6 +3716,18 @@
     "nnSpeed": {
       "ctx": "ActivityConfig",
       "msgid": "Speed"
+    },
+    "prMetronome": {
+      "ctx": "PlayRhythm",
+      "msgid": "Use the metronome to estimate the time intervals and play the rhythm correctly."
+    },
+    "prFollow": {
+      "ctx": "PlayRhythm",
+      "msgid": "Follow the vertical line and click on the drum or press space key to play the rhythm correctly."
+    },
+    "prBpm": {
+      "ctx": "BpmMeter",
+      "msgid": "%1 BPM"
     }
   },
   "voices": [
