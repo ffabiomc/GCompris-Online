@@ -39,7 +39,7 @@ describe("ordering engine", () => {
     const dir = path.resolve(import.meta.dirname, "../../../public/gcompris");
     const activities = JSON.parse(fs.readFileSync(path.join(dir, "activities.json"), "utf8"));
     const own = activities.filter((a: { engine: string }) => a.engine === "ordering");
-    expect(own.map((a: { id: string }) => a.id).sort()).toEqual(["ordering_alphabets", "ordering_numbers", "ordering_sentences"]);
+    expect(own.map((a: { id: string }) => a.id).sort()).toEqual(["ordering_alphabets", "ordering_chronology", "ordering_numbers", "ordering_sentences"]);
     for (const a of own) {
       const raw: RawOrderingLevel[] = a.levels.flatMap((l: { file: string }) => JSON.parse(fs.readFileSync(path.join(dir, l.file), "utf8")).data);
       for (const tr of [en, ptBR]) {
