@@ -2005,6 +2005,17 @@
           "to": "activities/positions/resource"
         }
       ]
+    },
+    {
+      "id": "target",
+      "engine": "target",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/target/resource",
+          "to": "activities/target/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [

@@ -1,0 +1,81 @@
+{
+  "objective": {
+    "en": "Maximum value: 5000.",
+    "ar": "القيمة القصوى: 5000.",
+    "bg": " Максимална стойност: 5000.",
+    "ca": "Valor màxim: 5000.",
+    "ca@valencia": "Valor màxim: 5000.",
+    "cs": "Maximální hodnota: 5000.",
+    "de": "Maximaler Wert: 5000.",
+    "es": "Valor máximo: 5000.",
+    "eu": "Gehienezko balioa: 5000.",
+    "he": "ערך מרבי: 5000.",
+    "hr": "Maksimalna vrijednost: 5000.",
+    "ia": "Valor maxime: 5000.",
+    "it": "Valore massimo: 5000.",
+    "ka": "მაქსიმალური მნიშვნელობა: 5000.",
+    "lv": "Maksimālā vērtība: 5000.",
+    "nl": "Maximum waarde: 5000.",
+    "pt_BR": "Valor máximo: 5000.",
+    "ru": "Максимальное значение: 5000.",
+    "sk": "Maximálna hodnota: 5000.",
+    "sl": "Maksimalna vrednost: 5000.",
+    "sv": "Maximalt värde: 5000.",
+    "tr": "En yüksek değer: 5000.",
+    "uk": "Максимальне значення: 5000."
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "subLevels": 5,
+      "arrows": 6,
+      "circleValues": [
+        1000,
+        300,
+        200,
+        100,
+        30,
+        10,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "subLevels": 5,
+      "arrows": 6,
+      "circleValues": [
+        3000,
+        1000,
+        300,
+        200,
+        100,
+        30,
+        10,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "subLevels": 5,
+      "arrows": 6,
+      "circleValues": [
+        5000,
+        3000,
+        1000,
+        300,
+        200,
+        100,
+        30,
+        10,
+        8,
+        4,
+        2,
+        1
+      ]
+    }
+  ]
+}

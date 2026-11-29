@@ -1,0 +1,92 @@
+{
+  "objective": {
+    "en": "Maximum value: 10.",
+    "ar": "القيمة القصوى: 10.",
+    "az": "Ən çox xal: 10.",
+    "be": "Максімальнае значэнне: 10.",
+    "bg": "Максимална стойност: 10.",
+    "br": "Talvoud uhelañ: 10.",
+    "ca": "Valor màxim: 10.",
+    "ca@valencia": "Valor màxim: 10.",
+    "cs": "Maximální hodnota: 10.",
+    "de": "Maximaler Wert: 10.",
+    "el": "Μέγιστη τιμή: 10.",
+    "eo": "Maksimuma valoro: 10.",
+    "es": "Valor máximo: 10.",
+    "et": "Maksimaalne väärtus: 10.",
+    "eu": "Gehienezko balioa: 10.",
+    "fi": "Enimmäisarvo: 10.",
+    "fr": "Valeur maximale : 10.",
+    "ga": "Uasluach: 10.",
+    "gl": "Valor máximo: 10.",
+    "gu": "મહત્તમ મૂલ્ય: 10.",
+    "he": "ערך מרבי: 10.",
+    "hr": "Najveća vrijednost: 10.",
+    "hu": "Maximális értéke 10",
+    "ia": "Valor maxime: 10.",
+    "id": "Nilai maksimal: 10.",
+    "it": "Valore massimo: 10.",
+    "ja": "最大値: 10。",
+    "ka": "მაქსიმალური მნიშვნელობა: 10.",
+    "kab": "Azal afellay: 10.",
+    "kn": "ಗರಿಷ್ಠ ಬೆಲೆ: 10.",
+    "lt": "Didžiausia reikšmė: 10.",
+    "lv": "Maksimālā vērtība: 10.",
+    "mk": "Максимална вредност: 10.",
+    "ml": "പരമാവധി വില: 10.",
+    "nl": "Maximum waarde: 10.",
+    "nn": "Høgaste verdi: 10",
+    "pl": "Wartość największa: 10.",
+    "pt": "Valor máximo: 10.",
+    "pt_BR": "Valor máximo: 10.",
+    "ro": "Valoarea maximă: 10.",
+    "ru": "Максимальное значение: 10.",
+    "sa": "अधिकतमं मूल्यम् : 10.",
+    "sk": "Maximálna hodnota: 10.",
+    "sl": "Maksimalna vrednost: 10.",
+    "sq": "Vlerë maksimum: 10.",
+    "sv": "Maximalt värde: 10.",
+    "sw": "Thamani ya juu zaidi: 10.",
+    "ta": "அதிகபட்ச விலை: 10.",
+    "tr": "En yüksek değer: 10.",
+    "uk": "Максимальне значення: 10.",
+    "zh_CN": "最大值：10。",
+    "zh_TW": "最大值：10。"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "subLevels": 5,
+      "arrows": 3,
+      "circleValues": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "subLevels": 5,
+      "arrows": 3,
+      "circleValues": [
+        7,
+        5,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "subLevels": 5,
+      "arrows": 3,
+      "circleValues": [
+        10,
+        7,
+        5,
+        3,
+        2
+      ]
+    }
+  ]
+}

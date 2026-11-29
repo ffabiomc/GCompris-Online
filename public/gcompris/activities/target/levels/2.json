@@ -1,0 +1,97 @@
+{
+  "objective": {
+    "en": "Maximum value: 50.",
+    "ar": "القيمة القصوى: 50.",
+    "az": "Ən çox xal: 50.",
+    "be": "Максімальнае значэнне: 50.",
+    "bg": "Максимална стойност: 50.",
+    "br": "Talvoud uhelañ: 50.",
+    "ca": "Valor màxim: 50.",
+    "ca@valencia": "Valor màxim: 50.",
+    "cs": "Maximální hodnota: 50.",
+    "de": "Maximaler Wert: 50.",
+    "el": "Μέγιστη τιμή: 50.",
+    "eo": "Maksimuma valoro: 50.",
+    "es": "Valor máximo: 50.",
+    "et": "Maksimaalne väärtus: 50.",
+    "eu": "Gehienezko balioa: 50.",
+    "fi": "Enimmäisarvo: 50.",
+    "fr": "Valeur maximale : 50.",
+    "ga": "Uasluach: 50.",
+    "gl": "Valor máximo: 50.",
+    "gu": "મહત્તમ મૂલ્ય: 50.",
+    "he": "ערך מרבי: 50.",
+    "hr": "Najveća vrijednost: 50.",
+    "hu": "Maximális érték 50.",
+    "ia": "Valor maxime: 50.",
+    "id": "Nilai maksimal: 50.",
+    "it": "Valore massimo: 50.",
+    "ja": "最大値: 50。",
+    "ka": "მაქსიმალური მნიშვნელობა: 50.",
+    "kab": "Azal afellay: 50.",
+    "kn": "ಗರಿಷ್ಠ ಬೆಲೆ: 50.",
+    "lt": "Didžiausia reikšmė: 50.",
+    "lv": "Maksimālā vērtība: 50.",
+    "mk": "Максимална вредност: 50.",
+    "ml": "പരമാവധി വില: 50.",
+    "nl": "Maximum waarde: 50.",
+    "nn": "Høgaste verdi: 50",
+    "pl": "Wartość największa: 50.",
+    "pt": "Valor máximo: 50.",
+    "pt_BR": "Valor máximo: 50.",
+    "ro": "Valoarea maximă: 50.",
+    "ru": "Максимальное значение: 50.",
+    "sa": "अधिकतमं मूल्यम् : ५० ।",
+    "sk": "Maximálna hodnota: 50.",
+    "sl": "Maksimalna vrednost:50.",
+    "sq": "Vlerë maksimum: 50.",
+    "sv": "Maximalt värde: 50.",
+    "sw": "Thamani ya juu zaidi: 50.",
+    "ta": "அதிகபட்ச விலை: 50.",
+    "tr": "En yüksek değer: 50.",
+    "uk": "Максимальне значення: 50.",
+    "zh_CN": "最大值：50。",
+    "zh_TW": "最大值：50。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "subLevels": 5,
+      "arrows": 4,
+      "circleValues": [
+        20,
+        10,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "subLevels": 5,
+      "arrows": 4,
+      "circleValues": [
+        30,
+        20,
+        10,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "subLevels": 5,
+      "arrows": 4,
+      "circleValues": [
+        50,
+        20,
+        10,
+        8,
+        4,
+        2,
+        1
+      ]
+    }
+  ]
+}

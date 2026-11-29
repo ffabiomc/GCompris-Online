@@ -21595,6 +21595,36 @@
     ]
   },
   {
+    "file": "activities/target/resource/arrow.wav",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2012 gezortenplotz",
+      "2006 Consul92"
+    ],
+    "comment": "\n  A mix of the 2 sounds\n    https://www.freesound.org/people/gezortenplotz/sounds/20131/ (under CC-BY-3.0)\n    https://www.freesound.org/people/Consul92/sounds/171306/ (under CC0-1.0)"
+  },
+  {
+    "file": "activities/target/resource/cross.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/target/resource/target_background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/target/target.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/tens_complement_calculate/tens_complement_calculate.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

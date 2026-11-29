@@ -5048,6 +5048,13 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/tangram/resource/tangram/p3.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/resource/tangram/p4.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tangram/tangram.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
+| `activities/target/resource/arrow.wav` | CC-BY-3.0 | 2012 gezortenplotz; 2006 Consul92 (
+  A mix of the 2 sounds
+    https://www.freesound.org/people/gezortenplotz/sounds/20131/ (under CC-BY-3.0)
+    https://www.freesound.org/people/Consul92/sounds/171306/ (under CC0-1.0)) |
+| `activities/target/resource/cross.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/target/resource/target_background.svg` | CC-BY-SA-4.0 | 2019 Timothée Giet |
+| `activities/target/target.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/tens_complement_calculate/tens_complement_calculate.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/tens_complement_find/tens_complement_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/tens_complement_swap/tens_complement_swap.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
