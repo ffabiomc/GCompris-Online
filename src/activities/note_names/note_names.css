@@ -1,0 +1,129 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.note-names {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--unit) * 0.8);
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: #c7e4f5;
+}
+
+.nn-progress {
+  position: relative;
+  align-self: flex-end;
+  width: 25%;
+  min-width: 120px;
+  height: max(20px, calc(var(--unit) * 3));
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.nn-progress[hidden] {
+  visibility: hidden;
+  display: block;
+}
+
+.nn-progress div {
+  height: 100%;
+  width: 0;
+  background: #3bb0de;
+  transition: width 0.3s;
+}
+
+.nn-progress span {
+  position: absolute;
+  font-size: 0.85em;
+  line-height: 1;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #373737;
+}
+
+.note-names .music-staff {
+  position: relative;
+  flex: 1;
+}
+
+.nn-lane {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.nn-note {
+  position: absolute;
+}
+
+.nn-middle {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1);
+  min-height: max(44px, calc(var(--unit) * 7));
+}
+
+.nn-shift {
+  width: max(44px, calc(var(--unit) * 7));
+  height: max(44px, calc(var(--unit) * 7));
+  border: 2px solid #9e9e9e;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 1.4em;
+  cursor: pointer;
+}
+
+.nn-shift[hidden] {
+  visibility: hidden;
+  display: block;
+}
+
+.nn-message {
+  flex: 1;
+  min-height: max(44px, calc(var(--unit) * 7));
+  border: 2px solid #373737;
+  border-radius: var(--radius);
+  background: #f2f7fa;
+  color: #373737;
+  font: inherit;
+  font-size: max(16px, calc(var(--unit) * 2.6));
+  font-weight: 700;
+}
+
+.nn-message[hidden] {
+  visibility: hidden;
+  display: block;
+}
+
+.nn-keys {
+  height: 30%;
+  display: flex;
+  gap: 0;
+}
+
+.note-names .music-piano {
+  flex: 1;
+}
+
+.nn-veil {
+  position: absolute;
+  inset: 0 0 calc(var(--bar) * 1.2);
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.nn-veil[hidden] {
+  display: none;
+}
+
+@media (max-aspect-ratio: 6/5) {
+  .nn-keys {
+    height: 40%;
+    flex-direction: column;
+    gap: 6px;
+  }
+}

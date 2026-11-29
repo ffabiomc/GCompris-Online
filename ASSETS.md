@@ -3934,6 +3934,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/nine_men_morris/resource/tutorial5.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
 | `activities/nine_men_morris/resource/white_piece.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
 | `activities/nine_men_morris_2players/nine_men_morris_2players.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet; 2016 Pulkit Gupta |
+| `activities/note_names/note_names.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/number_sequence/number_sequence.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/number_sequence/resource/bear1.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/number_sequence/resource/bear2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |

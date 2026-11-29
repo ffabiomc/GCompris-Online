@@ -100,6 +100,8 @@ export interface StaffOptions {
   /** Minimum number of note places on the staff (maxItemsOnTheStaff). */
   minItems?: number;
   onNoteClick?: (index: number) => void;
+  /** The staff takes the whole width, the line height from the height (note_names). */
+  fill?: boolean;
 }
 
 export interface Staff {
@@ -118,6 +120,8 @@ export interface Staff {
   /** The x of the center of a note, in the staff element (for the pulse marker). */
   noteX(index: number): number;
   layout(): void;
+  /** The line height and the position of the staff drawing in the element. */
+  geometry(): { lh: number; left: number; top: number; width: number };
 }
 
 /**
@@ -171,6 +175,10 @@ export function createStaff(ctx: ActivityContext, options: StaffOptions = {}): S
       else answers.set(i, ok);
       staff.layout();
     },
+    geometry() {
+      const width = Number(svg.getAttribute("width")) || 0;
+      return { lh, left: (box.clientWidth - width) / 2, top: (box.clientHeight - lh * 14) / 2, width };
+    },
     noteX(i) {
       return 4 * lh + i * 5 * lh + 2.5 * lh;
     },
@@ -209,8 +217,8 @@ export function createStaff(ctx: ActivityContext, options: StaffOptions = {}): S
       const H = box.clientHeight;
       if (!W || !H) return;
       const items = Math.max(options.minItems ?? 5, staff.notes.length + 1);
-      lh = Math.max(4, Math.min(H / 14, W / (5 * items)));
-      const width = lh * 5 * items;
+      lh = Math.max(4, options.fill ? Math.min(H / 14, W / 20) : Math.min(H / 14, W / (5 * items)));
+      const width = options.fill ? W : lh * 5 * items;
       svg.setAttribute("width", String(width));
       svg.setAttribute("height", String(lh * 14));
       svg.setAttribute("viewBox", `0 0 ${width} ${lh * 14}`);
@@ -270,8 +278,9 @@ export interface PianoOptions {
 
 export interface Piano {
   element: HTMLElement;
-  setKeys(white: string[], leftBlack?: boolean): void;
-  set(options: { whiteLabels?: boolean; blackLabels?: boolean; blackEnabled?: boolean; whiteEnabled?: boolean; sharp?: boolean; coloredLabels?: string[] }): void;
+  /** The white keys; with slots, fewer keys are pushed to the right (keyboardOffset). */
+  setKeys(white: string[], leftBlack?: boolean, slots?: number): void;
+  set(options: { whiteLabels?: boolean; blackLabels?: boolean; blackEnabled?: boolean; whiteEnabled?: boolean; sharp?: boolean; coloredLabels?: string[]; labelColor?: string }): void;
   /** playKey: press the n-th white key, or the black key on its left. */
   press(index: number, black: boolean): void;
 }
@@ -295,7 +304,8 @@ export function createPiano(ctx: ActivityContext, options: PianoOptions): Piano 
   const box = el("div", { className: "music-piano" });
   let keys: string[] = [];
   let leftBlack = false;
-  const state = { whiteLabels: true, blackLabels: true, blackEnabled: true, whiteEnabled: true, sharp: options.sharp ?? true, coloredLabels: options.coloredLabels ?? ["C", "D", "E", "F", "G", "A", "B"] };
+  const state = { whiteLabels: true, blackLabels: true, blackEnabled: true, whiteEnabled: true, sharp: options.sharp ?? true, coloredLabels: options.coloredLabels ?? ["C", "D", "E", "F", "G", "A", "B"], labelColor: "" };
+  let slots = 0;
   const whites: HTMLElement[] = [];
   const blacks: (HTMLElement | null)[] = [];
 
@@ -303,7 +313,7 @@ export function createPiano(ctx: ActivityContext, options: PianoOptions): Piano 
     const b = el("button", { type: "button", className: `music-key ${black ? "black" : "white"}` });
     if (labels) {
       const label = el("span", { className: "music-key-label", textContent: keyLabel(ctx, name) });
-      if (state.coloredLabels.includes(name[0])) label.style.background = noteColor(name) ?? "white";
+      if (state.coloredLabels.includes(name[0])) label.style.background = state.labelColor || (noteColor(name) ?? "white");
       b.append(label);
     }
     b.disabled = !enabled;
@@ -321,6 +331,7 @@ export function createPiano(ctx: ActivityContext, options: PianoOptions): Piano 
     blacks.length = 0;
     box.replaceChildren();
     box.style.setProperty("--whites", String(keys.length));
+    for (let i = keys.length; i < slots; i++) box.append(el("div", { className: "music-slot" }));
     keys.forEach((w, i) => {
       const slot = el("div", { className: "music-slot" });
       const white = key(w, false, state.whiteEnabled, state.whiteLabels);
@@ -341,9 +352,10 @@ export function createPiano(ctx: ActivityContext, options: PianoOptions): Piano 
 
   return {
     element: box,
-    setKeys(white, left = false) {
+    setKeys(white, left = false, n = 0) {
       keys = white;
       leftBlack = left;
+      slots = n;
       render();
     },
     set(o) {
@@ -355,4 +367,31 @@ export function createPiano(ctx: ActivityContext, options: PianoOptions): Piano 
       if (k && !(k as HTMLButtonElement).disabled) k.dispatchEvent(new PointerEvent("pointerdown"));
     },
   };
+}
+
+/**
+ * A note alone (with its ledger lines), drawn like on a staff of line height
+ * lh: 5 lh wide, 14 lh high, to slide over a staff (note_names).
+ */
+export function noteSprite(ctx: ActivityContext, note: MusicNote, clef: Clef, lh: number, color = ""): SVGSVGElement {
+  const svgNS = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(svgNS, "svg");
+  const node = (tag: string, attrs: Record<string, string | number>) => {
+    const n = document.createElementNS(svgNS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+    return n;
+  };
+  svg.setAttribute("width", String(5 * lh));
+  svg.setAttribute("height", String(14 * lh));
+  const pos = staffPosition(note, clef) ?? 3;
+  const thick = Math.max(1, lh * 0.2);
+  for (let k = 3; k >= pos + 3; k--) svg.append(node("rect", { x: 0, y: k * lh - thick / 2, width: 5 * lh, height: thick, fill: "black" }));
+  for (let k = 9; k <= pos + 3; k++) svg.append(node("rect", { x: 0, y: k * lh - thick / 2, width: 5 * lh, height: thick, fill: "black" }));
+  const down = pos <= 3;
+  const top = down ? (pos + 2) * lh : (pos - 1) * lh;
+  const g = node("g", down ? { transform: `rotate(180 ${2.5 * lh} ${top + 2.5 * lh})` } : {});
+  if (color) g.append(node("circle", { cx: 2.5 * lh, cy: top + 2.5 * lh, r: 2 * lh, fill: color, opacity: 0.8 }));
+  g.append(node("image", { href: ctx.asset(`activities/piano_composition/resource/note${note.type}.svg`), x: 0, y: top, width: 5 * lh, height: 5 * lh }));
+  svg.append(g);
+  return svg;
 }

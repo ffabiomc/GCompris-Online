@@ -2259,6 +2259,21 @@
           "to": "activities/piano_composition/resource"
         }
       ]
+    },
+    {
+      "id": "note_names",
+      "engine": "note_names",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/piano_composition/resource",
+          "to": "activities/piano_composition/resource"
+        }
+      ],
+      "datasetQml": {
+        "file": "src/activities/note_names/resource/dataset_01.qml",
+        "property": "levels"
+      }
     }
   ],
   "coreAssets": [
@@ -3674,6 +3689,18 @@
     "ppColorless": {
       "ctx": "ActivityConfig",
       "msgid": "Display colorless notes."
+    },
+    "nnObjective": {
+      "ctx": "dataset_01",
+      "msgid": "This activity will teach you to read notes from F1 in bass clef up to D6 in treble clef.<br>On each level you will learn new notes and practice the ones you have already learned.<br>Reference notes are colored in red and will help you to read the notes placed around them."
+    },
+    "nnNewNote": {
+      "ctx": "NoteNames",
+      "msgid": "New note: %1"
+    },
+    "nnSpeed": {
+      "ctx": "ActivityConfig",
+      "msgid": "Speed"
     }
   },
   "voices": [

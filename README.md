@@ -96,6 +96,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `compass`: desenhar com o compasso (mover pela perna sem lápis, abrir pela outra perna ou pelo círculo da ponta, girar e desenhar pelo lápis, girar sem desenhar pela dobradiça ou botão direito; Ctrl inverte o alinhamento à grade); modo modelo com 19 figuras em passos e modo livre com tamanho da tela e da grade; caneta, desfazer/refazer, salvar SVG + PNG, abrir o SVG salvo | ✅ 19 níveis |
 | `melody`: ouvir o xilofone e tocar a mesma melodia (2 a 4 lâminas, 3 a 12 notas, cada vez mais rápida); teclas 1–4 e Espaço para repetir | ✅ 10 níveis |
 | `play_piano`: tocar no piano as notas da pauta (clave de sol nos níveis 1–5, de fá nos 6–10, teclas pretas nos níveis 4, 5, 9 e 10); notas coloridas ou não nas configurações; teclas 1–8 e F2–F7, Espaço repete, Backspace desfaz | ✅ 10 níveis |
+| `note_names`: as notas deslizam na pauta até a clave; tocar a tecla certa antes que cheguem (F1 na clave de fá até D6 na de sol); cada nível apresenta as notas novas e depois as mistura com as já aprendidas até 100%; velocidade nas configurações; teclas 1–7 e ← → | ✅ 18 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -242,6 +243,7 @@ src/
     compass/              port de compass/
     melody/               port de melody/
     play_piano/           port de play_piano/
+    note_names/           port de note_names/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)
