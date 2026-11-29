@@ -1,0 +1,226 @@
+{
+  "objective": {
+    "en": "Play with words of 4 letters.",
+    "ar": "اِلْعَب بِكَلِمَات بِها 4 حُرُوف.",
+    "az": "4 hərfli sözlərlə oyun",
+    "be": "Гуляць са словамі з 4 літар.",
+    "bg": "Игра с думи от 4 букви.",
+    "br": "C'hoari gant gerioù 4 lizherenn.",
+    "ca": "Juga amb paraules de 4 lletres.",
+    "ca@valencia": "Juga amb paraules de 4 lletres.",
+    "cs": "Hraj si se slovy o 4 písmenech.",
+    "de": "Spiele mit Wörtern mit 4 Buchstaben",
+    "el": "Παιχνίδι με λέξεις που έχουν 4 γράμματα.",
+    "eo": "Ludu per vortoj de 4 literoj.",
+    "es": "Juega con palabras de 4 letras.",
+    "et": "Mängi neljatäheliste sõnadega.",
+    "eu": "Jokatu 4 letrako hitzekin.",
+    "fa": "بازی با کلمات ۴ حرفی.",
+    "fi": "Pelaa nelikirjaimisin sanoin.",
+    "fr": "Jouer avec des mots de 4 lettres.",
+    "ga": "Imir le focail ina bhfuil 4 litir.",
+    "gl": "Xogar con palabras de 4 letras.",
+    "gu": "4 અક્ષરોના શબ્દો સાથે રમો.",
+    "he": "לשחק עם מילים באורך 4 אותיות.",
+    "hr": "Igrajte se riječima od 4 slova.",
+    "hu": "Játék négy betűs szavakkal.",
+    "id": "Bermain dengan kata-kata 4 huruf.",
+    "it": "Gioca con parole di 4 lettere.",
+    "ka": "თამაში ოთხასოიანი სიტყვებით.",
+    "kab": "Urar s wawalen n 4 yisekkilen.",
+    "kn": "4 ಅಕ್ಷರಗಳಿರುವ ಪದಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisti su 4 raidžių žodžiais.",
+    "lv": "Spēlē ar vārdiem ar četriem burtiem.",
+    "mk": "Играјте со зборови од 4 букви.",
+    "ml": "4 അക്ഷരങ്ങളുള്ള വാക്കുകൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met woorden van 4 letters spelen.",
+    "nn": "Leik med ord på fire bokstavar",
+    "pl": "Graj ze słowami o długości 4 liter.",
+    "pt": "Jogar com palavras de 4 letras.",
+    "pt_BR": "Jogue com palavras de 4 letras.",
+    "ro": "Joacă cu cuvinte din 4 litere.",
+    "ru": "Игра со словами из 4 букв.",
+    "sa": "४ अक्षराणां शब्दैः सह क्रीडन्तु।",
+    "sk": "Hrať so slovami o 4 hláskach.",
+    "sl": "Igraj se z besedami s 4 črkami.",
+    "sq": "Luani me fjalë me 4 shkronja.",
+    "sv": "Lek med fyrabokstavsord.",
+    "sw": "Cheza na maneno ya herufi 4.",
+    "ta": "4 எழுத்து வார்த்தைகளுடன் விளையாடுங்கள்.",
+    "tr": "4 harfli sözcüklerle oyna.",
+    "uk": "Грати зі словами з 4 літер.",
+    "zh_CN": "用 4 个字母的单词进行游戏。",
+    "zh_TW": "用四個字母的單字來玩。"
+  },
+  "difficulty": 3,
+  "data": [
+    [
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 3,
+        "columns": 4
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 4,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      }
+    ]
+  ]
+}

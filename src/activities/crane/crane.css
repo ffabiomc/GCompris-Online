@@ -1,0 +1,182 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.crane {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max(18px, calc(var(--unit) * 3.5)) minmax(0, 1fr);
+  grid-template-rows: max(22px, calc(var(--unit) * 4)) minmax(0, 1fr) max(56px, calc(var(--unit) * 11));
+  gap: 0 calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1) calc(var(--unit) * 1.5) calc(var(--bar) * 1.2);
+  background: center / cover no-repeat #cfe8f3;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.crane img {
+  -webkit-user-drag: none;
+}
+
+.cr-beam {
+  grid-area: 1 / 1 / 2 / 3;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  z-index: 3;
+}
+
+.cr-mast {
+  grid-area: 1 / 2 / 4 / 3;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.cr-board {
+  grid-area: 2 / 1;
+  position: relative;
+  margin-top: calc(var(--unit) * 1);
+  border: max(4px, calc(var(--unit) * 0.8)) solid #77c0d9;
+  border-radius: calc(var(--radius) * 0.5);
+  background: #b9e2f0;
+  overflow: hidden;
+}
+
+.cr-model {
+  grid-area: 2 / 3;
+  display: grid;
+  border-color: #e294b7;
+  background: #f0b9d2;
+}
+
+.cr-cells,
+.cr-model {
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+}
+
+.cr-cells {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  z-index: 2;
+}
+
+.cr-cell {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.cr-cell img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.grid .cr-cell {
+  outline: 1px solid #77c0d9;
+}
+
+.cr-model.grid .cr-cell {
+  outline-color: #e294b7;
+}
+
+.cr-selector {
+  position: absolute;
+  width: calc(100% / var(--cols));
+  height: calc(100% / var(--rows));
+  object-fit: fill;
+  pointer-events: none;
+  transition: left 0.2s, top 0.2s;
+  z-index: 4;
+}
+
+.cr-cable {
+  position: absolute;
+  top: 0;
+  width: max(3px, calc(var(--unit) * 0.5));
+  translate: -50% 0;
+  background: #373737;
+  transition: left 0.2s, height 0.2s;
+  z-index: 3;
+}
+
+.cr-command {
+  grid-area: 3 / 1;
+  justify-self: center;
+  align-self: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4%;
+  height: 90%;
+  aspect-ratio: 3.5;
+  max-width: 100%;
+  padding: 0 4%;
+  background: center / contain no-repeat;
+}
+
+.cr-arrow {
+  height: 75%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.cr-arrow img {
+  width: 100%;
+  height: 100%;
+}
+
+.cr-arrow:active,
+.cr-arrow.pressed {
+  opacity: 0.6;
+}
+
+.cr-body {
+  grid-area: 3 / 2 / 4 / 4;
+  justify-self: start;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left;
+  z-index: 2;
+}
+
+.crane .score {
+  grid-area: 3 / 3;
+  justify-self: end;
+  align-self: center;
+  position: static;
+}
+
+/* Portrait: board, commands, then the model. */
+@media (max-aspect-ratio: 1/1) {
+  .crane {
+    grid-template-columns: minmax(0, 1fr) max(16px, calc(var(--unit) * 3));
+    grid-template-rows: max(20px, calc(var(--unit) * 3.5)) minmax(0, 1fr) max(70px, calc(var(--unit) * 12)) minmax(0, 1fr);
+  }
+  .cr-mast {
+    grid-area: 1 / 2 / 4 / 3;
+  }
+  .cr-model {
+    grid-area: 4 / 1 / 5 / 3;
+    margin-top: 6px;
+  }
+  .cr-command {
+    grid-area: 3 / 1;
+    justify-self: start;
+  }
+  .cr-body {
+    display: none;
+  }
+  .crane .score {
+    grid-area: 3 / 1;
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "objective": {
+    "en": "Play with images.",
+    "ar": "العب بالصور.",
+    "az": "Şəkillər ilə oyun",
+    "be": "Гуляйце з выявамі.",
+    "bg": "Игра с картинки.",
+    "br": "C'hoari gant skeudennoù.",
+    "ca": "Juga amb imatges.",
+    "ca@valencia": "Juga amb imatges.",
+    "cs": "Hraj si s obrázky.",
+    "de": "Spielen mit Bildern.",
+    "el": "Παιχνίδι με εικόνες.",
+    "eo": "Ludu kun bildoj.",
+    "es": "Juega con imágenes.",
+    "et": "Mängi piltidega.",
+    "eu": "Jokatu irudiekin.",
+    "fa": "بازی با تصاویر.",
+    "fi": "Leiki kuvilla.",
+    "fr": "Jouer avec des images.",
+    "ga": "Imir le híomhánna",
+    "gl": "Xogar con imaxes.",
+    "gu": "છબીઓ સાથે રમો.",
+    "he": "לשחק עם תמונות.",
+    "hr": "Igraj se slikama.",
+    "hu": "Képes memóriajáték",
+    "id": "Bermain dengan gambar.",
+    "it": "Gioca con le immagini.",
+    "ka": "თამაში გამოსახულებებით.",
+    "kab": "Urar s tugniwin.",
+    "kn": "ಚಿತ್ರಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisti su paveikslėliais ir raidėmis.",
+    "lv": "Spēlējies ar attēliem.",
+    "mk": "Меморија игра со слики.",
+    "ml": "ചിത്രങ്ങൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met afbeeldingen spelen",
+    "nn": "Leik med bilete",
+    "pl": "Graj z obrazami.",
+    "pt": "Jogar com imagens.",
+    "pt_BR": "Jogue com imagens.",
+    "ro": "Joacă cu imagini.",
+    "ru": "Игра с изображениями.",
+    "sa": "चित्रैः सह क्रीडन्तु।",
+    "sk": "Hrať s obrázkami.",
+    "sl": "Igraj se s slikami.",
+    "sq": "Luani me figura.",
+    "sv": "Lek med bilder.",
+    "sw": "Cheza na picha.",
+    "ta": "படங்களுடன் விளையாடுங்கள்.",
+    "tr": "Görsellerle oyna.",
+    "uk": "Грати із зображеннями.",
+    "zh_CN": "用图片进行游戏。",
+    "zh_TW": "用影像來玩。"
+  },
+  "difficulty": 2,
+  "data": [
+    [
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/bulb.svg",
+          "activities/crane/resource/letter-a.svg"
+        ],
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/rectangle1.svg",
+          "activities/crane/resource/rectangle2.svg"
+        ],
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/square2.svg",
+          "activities/crane/resource/triangle1.svg"
+        ],
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/tux.svg",
+          "activities/crane/resource/water_drop1.svg"
+        ],
+        "showGrid": true,
+        "inLine": false,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/water_drop2.svg",
+          "activities/crane/resource/water_spot1.svg"
+        ],
+        "showGrid": true,
+        "inLine": false,
+        "rows": 3,
+        "columns": 4
+      }
+    ],
+    [
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/bulb.svg",
+          "activities/crane/resource/letter-a.svg",
+          "activities/crane/resource/letter-b.svg"
+        ],
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/letter-b.svg",
+          "activities/crane/resource/rectangle1.svg"
+        ],
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/square1.svg",
+          "activities/crane/resource/square2.svg",
+          "activities/crane/resource/triangle1.svg"
+        ],
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/tux.svg",
+          "activities/crane/resource/water_drop1.svg"
+        ],
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/water_drop1.svg",
+          "activities/crane/resource/water_drop2.svg",
+          "activities/crane/resource/water_spot1.svg"
+        ],
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      }
+    ],
+    [
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/bulb.svg",
+          "activities/crane/resource/letter-a.svg",
+          "activities/crane/resource/letter-b.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/letter-b.svg",
+          "activities/crane/resource/rectangle1.svg",
+          "activities/crane/resource/rectangle2.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/rectangle1.svg",
+          "activities/crane/resource/rectangle2.svg",
+          "activities/crane/resource/square1.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/square2.svg",
+          "activities/crane/resource/triangle1.svg",
+          "activities/crane/resource/triangle2.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/tux.svg",
+          "activities/crane/resource/water_drop1.svg",
+          "activities/crane/resource/water_drop2.svg",
+          "activities/crane/resource/water_spot1.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      }
+    ],
+    [
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/bulb.svg",
+          "activities/crane/resource/letter-a.svg",
+          "activities/crane/resource/letter-b.svg",
+          "activities/crane/resource/rectangle1.svg"
+        ],
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/letter-b.svg",
+          "activities/crane/resource/rectangle1.svg",
+          "activities/crane/resource/rectangle2.svg",
+          "activities/crane/resource/square1.svg",
+          "activities/crane/resource/square2.svg"
+        ],
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/rectangle2.svg",
+          "activities/crane/resource/square1.svg",
+          "activities/crane/resource/square2.svg",
+          "activities/crane/resource/triangle1.svg",
+          "activities/crane/resource/triangle2.svg"
+        ],
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/square1.svg",
+          "activities/crane/resource/square2.svg",
+          "activities/crane/resource/triangle1.svg",
+          "activities/crane/resource/triangle2.svg",
+          "activities/crane/resource/tux.svg",
+          "activities/crane/resource/water_drop1.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": false,
+        "images": [
+          "activities/crane/resource/square2.svg",
+          "activities/crane/resource/triangle1.svg",
+          "activities/crane/resource/triangle2.svg",
+          "activities/crane/resource/tux.svg",
+          "activities/crane/resource/water_drop1.svg",
+          "activities/crane/resource/water_drop2.svg",
+          "activities/crane/resource/water_spot1.svg"
+        ],
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      }
+    ]
+  ]
+}

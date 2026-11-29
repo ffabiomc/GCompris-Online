@@ -1,0 +1,226 @@
+{
+  "objective": {
+    "en": "Play with words of 3 letters.",
+    "ar": "اِلْعَب بِكَلِمَات بِها 3 حُرُوف.",
+    "az": "3 hərfli sözlərlə oyun",
+    "be": "Гуляць са словамі з 3 літар.",
+    "bg": "Игра с думи от 3 букви.",
+    "br": "C'hoari gant gerioù 3 lizherenn.",
+    "ca": "Juga amb paraules de 3 lletres.",
+    "ca@valencia": "Juga amb paraules de 3 lletres.",
+    "cs": "Hraj si se slovy o 3 písmenech.",
+    "de": "Spiele mit Wörtern mit 3 Buchstaben",
+    "el": "Παιχνίδι με λέξεις που έχουν 3 γράμματα.",
+    "eo": "Ludu per vortoj de 3 literoj.",
+    "es": "Juega con palabras de 3 letras.",
+    "et": "Mängi kolmetäheliste sõnadega.",
+    "eu": "Jokatu 3 letrako hitzekin.",
+    "fa": "بازی با کلمات ۳ حرفی.",
+    "fi": "Pelaa kolmikirjaimisin sanoin.",
+    "fr": "Jouer avec des mots de 3 lettres.",
+    "ga": "Imir le focail ina bhfuil 3 litir.",
+    "gl": "Xogar con palabras de 3 letras.",
+    "gu": "3 અક્ષરોના શબ્દો સાથે રમો.",
+    "he": "לשחק עם מילים באורך 3 אותיות.",
+    "hr": "Igrajte se riječima od 3 slova.",
+    "hu": "Játék három betűs szavakkal.",
+    "id": "Bermain dengan kata-kata 3 huruf.",
+    "it": "Gioca con parole di 3 lettere.",
+    "ka": "თამაში სამასოიანი სიტყვებით.",
+    "kab": "Urar s wawalen n kraḍ yisekkilen.",
+    "kn": "3 ಅಕ್ಷರಗಳಿರುವ ಪದಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisti su 3 raidžių žodžiais.",
+    "lv": "Spēlē ar vārdiem ar trim burtiem.",
+    "mk": "Играјте со зборови од 3 букви.",
+    "ml": "3 അക്ഷരങ്ങളുള്ള വാക്കുകൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met woorden van 3 letters spelen.",
+    "nn": "Leik med ord på tre bokstavar",
+    "pl": "Graj ze słowami o długości 3 liter.",
+    "pt": "Jogar com palavras de 3 letras.",
+    "pt_BR": "Jogue com palavras de 3 letras.",
+    "ro": "Joacă cu cuvinte din 3 litere.",
+    "ru": "Игра со словами из 3 букв.",
+    "sa": "३ अक्षराणां शब्दैः सह क्रीडन्तु।",
+    "sk": "Hrať so slovami o 3 hláskach.",
+    "sl": "Igraj se z besedami s 3 črkami.",
+    "sq": "Luani me fjalë me 3 shkronja.",
+    "sv": "Lek med trebokstavsord.",
+    "sw": "Cheza na maneno ya herufi 3.",
+    "ta": "3 எழுத்து வார்த்தைகளுடன் விளையாடுங்கள்.",
+    "tr": "3 harfli sözcüklerle oyna.",
+    "uk": "Грати зі словами з 3 літер.",
+    "zh_CN": "用 3 个字母的单词进行游戏。",
+    "zh_TW": "用三個字母的單字來玩。"
+  },
+  "difficulty": 3,
+  "data": [
+    [
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 3,
+        "columns": 4
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 3,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      }
+    ]
+  ]
+}

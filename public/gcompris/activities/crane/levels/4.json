@@ -1,0 +1,226 @@
+{
+  "objective": {
+    "en": "Play with words of 5 letters.",
+    "ar": "اِلْعَب بِكَلِمَات بِها 5 حُرُوف.",
+    "az": "5 hərfli sözlərlə oyun",
+    "be": "Гуляць са словамі з 5 літар.",
+    "bg": "Игра с думи от 5 букви.",
+    "br": "C'hoari gant gerioù 5 lizherenn.",
+    "ca": "Juga amb paraules de 5 lletres.",
+    "ca@valencia": "Juga amb paraules de 5 lletres.",
+    "cs": "Hraj si se slovy o 5 písmenech.",
+    "de": "Spiele mit Wörtern mit 5 Buchstaben",
+    "el": "Παιχνίδι με λέξεις που έχουν 5 γράμματα.",
+    "eo": "Ludu per vortoj de 5 literoj.",
+    "es": "Juega con palabras de 5 letras.",
+    "et": "Mängi viietäheliste sõnadega.",
+    "eu": "Jokatu 5 letrako hitzekin.",
+    "fa": "بازی با کلمات ۵ حرفی.",
+    "fi": "Pelaa viisikirjaimisin sanoin.",
+    "fr": "Jouer avec des mots de 5 lettres.",
+    "ga": "Imir le focail ina bhfuil 5 litir.",
+    "gl": "Xogar con palabras de 5 letras.",
+    "gu": "5 અક્ષરોના શબ્દો સાથે રમો.",
+    "he": "לשחק עם מילים באורך 5 אותיות.",
+    "hr": "Igrajte se riječima od 5 slova.",
+    "hu": "Játék öt betűs szavakkal.",
+    "id": "Bermain dengan kata-kata 5 huruf.",
+    "it": "Gioca con parole di 5 lettere.",
+    "ka": "თამაში ხუთასოიანი სიტყვებით.",
+    "kab": "Urar s wawalen n 5 yisekkilen.",
+    "kn": "5 ಅಕ್ಷರಗಳಿರುವ ಪದಗಳನ್ನು ಉಪಯೋಗಿಸಿ ಆಡಿರಿ.",
+    "lt": "Žaisti su 5 raidžių žodžiais.",
+    "lv": "Spēlē ar vārdiem ar pieciem burtiem.",
+    "mk": "Играјте со зборови од 5 букви.",
+    "ml": "5 അക്ഷരങ്ങളുള്ള വാക്കുകൾ കൊണ്ട് കളിക്കുക.",
+    "nl": "Met woorden van 5 letters spelen.",
+    "nn": "Leik med ord på fem bokstavar",
+    "pl": "Graj ze słowami o długości 5 liter.",
+    "pt": "Jogar com palavras de 5 letras.",
+    "pt_BR": "Jogue com palavras de 5 letras.",
+    "ro": "Joacă cu cuvinte din 5 litere.",
+    "ru": "Игра со словами из 5 букв.",
+    "sa": "५ अक्षराणां शब्दैः सह क्रीडन्तु।",
+    "sk": "Hrať so slovami o 5 hláskach.",
+    "sl": "Igraj se z besedami s 5 črkami.",
+    "sq": "Luani me fjalë me 5 shkronja.",
+    "sv": "Lek med fembokstavsord.",
+    "sw": "Cheza na maneno ya herufi 5.",
+    "ta": "5 எழுத்து வார்த்தைகளுடன் விளையாடுங்கள்.",
+    "tr": "5 harfli sözcüklerle oyna.",
+    "uk": "Грати зі словами з 5 літер.",
+    "zh_CN": "用 5 个字母的单词进行游戏。",
+    "zh_TW": "用五個字母的單字來玩。"
+  },
+  "difficulty": 3,
+  "data": [
+    [
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 4,
+        "columns": 5
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": true,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": true,
+        "inLine": false,
+        "rows": 5,
+        "columns": 6
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      }
+    ],
+    [
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 4,
+        "columns": 5
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": true,
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      },
+      {
+        "isWord": true,
+        "wordLength": 5,
+        "showGrid": false,
+        "inLine": false,
+        "rows": 6,
+        "columns": 7
+      }
+    ]
+  ]
+}

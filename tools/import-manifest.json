@@ -2016,6 +2016,22 @@
           "to": "activities/target/resource"
         }
       ]
+    },
+    {
+      "id": "crane",
+      "engine": "crane",
+      "options": {},
+      "evalData": true,
+      "assets": [
+        {
+          "from": "src/activities/crane/resource",
+          "to": "activities/crane/resource"
+        },
+        {
+          "from": "src/activities/crane/resource/letters",
+          "to": "activities/crane/resource/letters"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2930,6 +2946,18 @@
     "lrRight": {
       "ctx": "Leftright",
       "msgid": "Right hand"
+    },
+    "craneWords3": {
+      "ctx": "crane",
+      "msgid": "cat;dog;win;red;yes;big;box;air;arm;car;bus;fun;day;eat;hat;leg;ice;old;egg"
+    },
+    "craneWords4": {
+      "ctx": "crane",
+      "msgid": "blue;best;good;area;bell;coat;easy;farm;food;else;girl;give;hero;help;hour;sand;song"
+    },
+    "craneWords5": {
+      "ctx": "crane",
+      "msgid": "happy;child;white;apple;brown;truth;fresh;green;horse;hotel;house;paper;shape;shirt;study"
     }
   },
   "voices": [
