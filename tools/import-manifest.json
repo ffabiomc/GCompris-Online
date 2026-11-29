@@ -1950,6 +1950,17 @@
           "to": "activities/morse_code/resource"
         }
       ]
+    },
+    {
+      "id": "leftright",
+      "engine": "leftright",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/leftright/resource",
+          "to": "activities/leftright/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2856,6 +2867,14 @@
     "msAlphaValue": {
       "ctx": "MorseCode",
       "msgid": "Alphabet/Numeric value: %1"
+    },
+    "lrLeft": {
+      "ctx": "Leftright",
+      "msgid": "Left hand"
+    },
+    "lrRight": {
+      "ctx": "Leftright",
+      "msgid": "Right hand"
     }
   },
   "voices": [

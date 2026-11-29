@@ -1,0 +1,72 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.leftright {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 1.5);
+  padding: calc(var(--unit) * 1.5) calc(var(--unit) * 1.2) calc(var(--bar) * 1.3);
+  background: #f7e6c1;
+}
+
+/* The blackboard keeps its proportions (1.33) in the space left. */
+.lr-board {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+
+.lr-board > * {
+  grid-area: 1 / 1;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.lr-blackboard,
+.lr-light {
+  width: min(100cqw, 133cqh);
+  height: min(75cqw, 100cqh);
+  object-fit: contain;
+}
+
+.lr-light,
+.lr-hand {
+  transition: opacity 0.3s ease-in-out;
+}
+
+.lr-hand {
+  width: min(52cqw, 70cqh);
+  height: min(52cqw, 70cqh);
+  object-fit: contain;
+}
+
+.lr-board.off .lr-light,
+.lr-board.off .lr-hand {
+  opacity: 0;
+}
+
+.lr-buttons {
+  display: flex;
+  gap: calc(var(--unit) * 2);
+  width: min(100%, 60em);
+}
+
+.lr-answer {
+  position: relative;
+  flex: 1;
+  padding: 0.5em;
+  border: 3px solid #fff;
+  border-radius: var(--radius);
+  background: #ffd54a;
+  color: #373737;
+  font: inherit;
+  font-size: max(17px, calc(var(--unit) * 3));
+  font-weight: 700;
+  cursor: pointer;
+}

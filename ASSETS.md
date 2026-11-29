@@ -3630,6 +3630,17 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/learn_digits/resource/hands-9.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_quantities/learn_quantities.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
 | `activities/learn_subtractions/learn_subtractions.svg` | CC-BY-SA-4.0 | 2020-2021 Timothée Giet |
+| `activities/leftright/leftright.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/leftright/resource/blackboard.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/leftright/resource/light.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/leftright/resource/main_droite_dessus_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/main_droite_paume_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/main_gauche_dessus_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/main_gauche_paume_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/poing_droit_dessus_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/poing_droit_paume_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/poing_gauche_dessus_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
+| `activities/leftright/resource/poing_gauche_paume_0.webp` | GPL-3.0-only | 2000-2008 Bruno Coudoin |
 | `activities/letter-in-word/letter-in-word.svg` | CC-BY-SA-4.0 | 2016-2017 Timothée Giet; 2016-2017 Ilya Bizyaev |
 | `activities/lightsoff/lightsoff.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/lightsoff/resource/back.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |

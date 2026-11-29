@@ -81,6 +81,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `penalty`: clicar duas vezes no lado do gol antes que a barra encha (9 níveis, cada vez mais rápida); as setas ← ↑ → também chutam | ✅ 9 níveis |
 | `ballcatch`: apertar as duas setas (ou tocar as duas metades da praia) ao mesmo tempo para a bola ir reto até o Tux | ✅ 9 níveis |
 | `morse_code`: enviar e receber mensagens em código Morse (letras, algarismos e palavras; também de ouvido, com a luz piscando), com a introdução, o mapa de códigos, a dica com a conversão e o teclado virtual | ✅ 21 níveis |
+| `leftright`: dizer se a mão (aberta ou fechada, de costas ou de palma, girada) é a esquerda ou a direita; as setas ← → também respondem | ✅ 6 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -211,6 +212,7 @@ src/
     penalty/              port de penalty/
     ballcatch/            port de ballcatch/
     morse_code/           port de morse_code/
+    leftright/            port de leftright/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)
