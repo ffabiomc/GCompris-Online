@@ -3976,6 +3976,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/mosaic/resource/pencils.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/mosaic/resource/pencils_paper.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/mosaic/resource/tux.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/multiple_choice_questions/multiple_choice_questions.svg` | CC-BY-SA-4.0 | 2025 Timothée Giet |
 | `activities/nine_men_morris/nine_men_morris.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet; 2016 Pulkit Gupta |
 | `activities/nine_men_morris/resource/black_piece.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |
 | `activities/nine_men_morris/resource/board.svg` | CC-BY-SA-4.0 | 2016-2021 Timothée Giet |

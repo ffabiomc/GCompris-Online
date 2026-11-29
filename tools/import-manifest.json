@@ -2472,6 +2472,17 @@
           "to": "activities/mining/resource"
         }
       ]
+    },
+    {
+      "id": "multiple_choice_questions",
+      "engine": "multiple_choice_questions",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/sketch/resource/fileOpen.svg",
+          "to": "activities/sketch/resource/fileOpen.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
