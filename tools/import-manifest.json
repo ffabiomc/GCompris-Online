@@ -2301,6 +2301,19 @@
       "engine": "baby_wordprocessor",
       "options": {},
       "assets": []
+    },
+    {
+      "id": "piano_composition",
+      "engine": "piano_composition",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/piano_composition/resource",
+          "to": "activities/piano_composition/resource"
+        }
+      ],
+      "datasetJs": "src/activities/piano_composition/melodies.js",
+      "datasetSingle": true
     }
   ],
   "coreAssets": [
@@ -3764,6 +3777,154 @@
     "bwAudio": {
       "ctx": "ActivityConfig",
       "msgid": "Play characters' sound when typed"
+    },
+    "pcIntro0": {
+      "ctx": "piano_composition",
+      "msgid": "This is the treble clef staff for high pitched notes."
+    },
+    "pcIntro1": {
+      "ctx": "piano_composition",
+      "msgid": "This is the bass clef staff for low pitched notes."
+    },
+    "pcIntro2": {
+      "ctx": "piano_composition",
+      "msgid": "The black keys are sharp and flat keys. Sharp notes have a ♯ sign."
+    },
+    "pcIntro3": {
+      "ctx": "piano_composition",
+      "msgid": "Each black key has two names: flat and sharp. Flat notes have ♭ sign."
+    },
+    "pcIntro4": {
+      "ctx": "piano_composition",
+      "msgid": "Click on the note symbol to write different length notes such as whole notes, half notes, quarter notes and eighth notes."
+    },
+    "pcIntro5": {
+      "ctx": "piano_composition",
+      "msgid": "Rests are equivalent to notes during which silence is maintained. Click on the rest symbol to select the rest length and then click on the add button to enter it to the staff."
+    },
+    "pcIntro6": {
+      "ctx": "piano_composition",
+      "msgid": "Now you can load music and also save your compositions."
+    },
+    "pcSaved": {
+      "ctx": "piano_composition",
+      "msgid": "Melody saved to your file (%1)"
+    },
+    "pcWhole": {
+      "ctx": "OptionsRow",
+      "msgid": "Whole note"
+    },
+    "pcHalf": {
+      "ctx": "OptionsRow",
+      "msgid": "Half note"
+    },
+    "pcQuarter": {
+      "ctx": "OptionsRow",
+      "msgid": "Quarter note"
+    },
+    "pcEighth": {
+      "ctx": "OptionsRow",
+      "msgid": "Eighth note"
+    },
+    "pcWholeRest": {
+      "ctx": "OptionsRow",
+      "msgid": "Whole rest"
+    },
+    "pcHalfRest": {
+      "ctx": "OptionsRow",
+      "msgid": "Half rest"
+    },
+    "pcQuarterRest": {
+      "ctx": "OptionsRow",
+      "msgid": "Quarter rest"
+    },
+    "pcEighthRest": {
+      "ctx": "OptionsRow",
+      "msgid": "Eighth rest"
+    },
+    "pcWholeRestAdded": {
+      "ctx": "OptionsRow",
+      "msgid": "Whole rest added"
+    },
+    "pcHalfRestAdded": {
+      "ctx": "OptionsRow",
+      "msgid": "Half rest added"
+    },
+    "pcQuarterRestAdded": {
+      "ctx": "OptionsRow",
+      "msgid": "Quarter rest added"
+    },
+    "pcEighthRestAdded": {
+      "ctx": "OptionsRow",
+      "msgid": "Eighth rest added"
+    },
+    "pcPiano": {
+      "ctx": "OptionsRow",
+      "msgid": "Piano"
+    },
+    "pcLyrics": {
+      "ctx": "OptionsRow",
+      "msgid": "Lyrics"
+    },
+    "pcPlay": {
+      "ctx": "OptionsRow",
+      "msgid": "Play melody"
+    },
+    "pcUndo": {
+      "ctx": "OptionsRow",
+      "msgid": "Undo"
+    },
+    "pcSharp": {
+      "ctx": "OptionsRow",
+      "msgid": "Sharp notes"
+    },
+    "pcFlat": {
+      "ctx": "OptionsRow",
+      "msgid": "Flat notes"
+    },
+    "pcTreble": {
+      "ctx": "KeyOption",
+      "msgid": "Treble clef"
+    },
+    "pcBass": {
+      "ctx": "KeyOption",
+      "msgid": "Bass clef"
+    },
+    "pcTrebleAdded": {
+      "ctx": "KeyOption",
+      "msgid": "Treble clef added"
+    },
+    "pcBassAdded": {
+      "ctx": "KeyOption",
+      "msgid": "Bass clef added"
+    },
+    "pcEraseAll": {
+      "ctx": "Piano_composition",
+      "msgid": "You have not selected any note. Do you want to erase all the notes?"
+    },
+    "pcLoadType": {
+      "ctx": "Piano_composition",
+      "msgid": "Select the type of melody to load."
+    },
+    "pcPredefined": {
+      "ctx": "Piano_composition",
+      "msgid": "Pre-defined melodies"
+    },
+    "pcSavedMelodies": {
+      "ctx": "Piano_composition",
+      "msgid": "Your saved melodies"
+    },
+    "pcMelodies": {
+      "ctx": "MelodyList",
+      "msgid": "Melodies"
+    },
+    "pcTitle": {
+      "ctx": "LyricsArea",
+      "msgid": "Title: %1"
+    },
+    "pcOrigin": {
+      "ctx": "LyricsArea",
+      "msgid": "Origin: %1"
     }
   },
   "voices": [

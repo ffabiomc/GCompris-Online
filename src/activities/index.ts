@@ -61,6 +61,7 @@
 //   play_rhythm  ← play_rhythm
 //   keyboard_training ← keyboard_training
 //   baby_wordprocessor ← baby_wordprocessor
+//   piano_composition ← piano_composition
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -117,6 +118,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  piano_composition: () => import("./piano_composition/view").then((m) => m.pianoCompositionEngine),
   baby_wordprocessor: () => import("./baby_wordprocessor/view").then((m) => m.babyWordprocessorEngine),
   keyboard_training: () => import("./keyboard_training/view").then((m) => m.keyboardTrainingEngine),
   play_rhythm: () => import("./play_rhythm/view").then((m) => m.playRhythmEngine),

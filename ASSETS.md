@@ -5033,6 +5033,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/penalty/resource/penalty_ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/penalty/resource/penalty_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/penalty/resource/penalty_player.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/piano_composition/piano_composition.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
 | `activities/piano_composition/resource/add.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
 | `activities/piano_composition/resource/bassClef.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
 | `activities/piano_composition/resource/bassClefButton.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |

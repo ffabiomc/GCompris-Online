@@ -100,6 +100,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `play_rhythm`: ouvir o ritmo e tocá-lo no tambor (ou Espaço) quando a linha vermelha passa pelas notas; nos níveis pares a linha some e o metrônomo dá a pulsação; andamento de 50 a 180 BPM | ✅ 9 níveis |
 | `keyboard_training`: digitar a letra mostrada, com as letras de cada nível de gletters no idioma escolhido; maiúsculas nas configurações; teclado na tela em telas de toque | ✅ níveis da lista de palavras |
 | `baby_wordprocessor`: escrever livremente, transformar a linha em título, subtítulo ou parágrafo, salvar (baixa um HTML) e abrir de novo; som das letras nas configurações | ✅ |
+| `piano_composition`: compor no piano; cada nível acrescenta algo (clave de fá, escolha de clave e teclas pretas, bemóis, durações, pausas, abrir as 34 melodias do original com letra e salvar no navegador); tocar, apagar, desfazer, andamento | ✅ 7 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -250,6 +251,7 @@ src/
     play_rhythm/          port de play_rhythm/
     keyboard_training/    port de keyboard_training/
     baby_wordprocessor/   port de baby_wordprocessor/
+    piano_composition/    port de piano_composition/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

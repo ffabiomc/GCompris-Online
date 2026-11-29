@@ -229,30 +229,10 @@ export function createStaff(ctx: ActivityContext, options: StaffOptions = {}): S
       svg.append(node("rect", { x: width - thick * 4, y: 4 * lh, width: thick, height: 4 * lh + thick, fill: "black" }));
       svg.append(node("image", { href: res(`${staff.clef.toLowerCase()}Clef.svg`), x: 0, y: 2 * lh, width: 4 * lh, height: 8 * lh }));
       staff.notes.forEach((n, i) => {
-        const pos = staffPosition(n, staff.clef);
-        if (pos === undefined) return;
-        const x = 4 * lh + i * 5 * lh;
-        const g = node("g", {});
+        const g = drawNote(ctx, n, staff.clef, 4 * lh + i * 5 * lh, 0, lh, { colored, highlighted: highlighted === i, answer: answers.get(i) });
+        if (!g) return;
         g.style.cursor = options.onNoteClick ? "pointer" : "";
         if (options.onNoteClick) g.addEventListener("click", () => options.onNoteClick!(i));
-        // Ledger lines
-        if (n.type !== "Rest") {
-          for (let k = 3; k >= pos + 3; k--) g.append(node("rect", { x, y: k * lh - thick / 2, width: 5 * lh, height: thick, fill: "black" }));
-          for (let k = 9; k <= pos + 3; k++) g.append(node("rect", { x, y: k * lh - thick / 2, width: 5 * lh, height: thick, fill: "black" }));
-        }
-        const down = n.type !== "Rest" && pos <= 3;
-        const top = down ? (pos + 2) * lh : (pos - 1) * lh;
-        if (highlighted === i) g.append(node("rect", { x: x + 2, y: top + 2, width: 5 * lh - 4, height: 5 * lh * 0.9, rx: lh, fill: "none", stroke: "#373737", "stroke-width": lh * 0.5 }));
-        const inner = node("g", down ? { transform: `rotate(180 ${x + 2.5 * lh} ${top + 2.5 * lh})` } : {});
-        if (n.type !== "Rest" && colored.includes(n.name[0]))
-          inner.append(node("circle", { cx: x + 2.5 * lh, cy: top + 2.5 * lh, r: 2 * lh, fill: noteColor(n.name) ?? "white", opacity: 0.8 }));
-        inner.append(node("image", { href: res(n.type === "Rest" ? `rest${n.name}.svg` : `note${n.type}.svg`), x, y: top, width: 5 * lh, height: 5 * lh }));
-        g.append(inner);
-        const accidental = n.type !== "Rest" ? (n.name[1] === "#" ? "sharp" : n.name[1] === "b" ? "flat" : "") : "";
-        // Accidental at the bottom left of the note image, answer mark at the bottom right (upright).
-        const bottom = down ? top + 2 * lh : top + 5 * lh;
-        if (accidental) g.append(node("image", { href: res(`black${accidental}.svg`), x: x - lh * 0.4, y: (down ? (pos + 3) * lh : bottom) - 2 * lh, width: 2 * lh, height: 2 * lh }));
-        if (answers.has(i)) g.append(node("image", { href: res(answers.get(i) ? "passed.svg" : "failed.svg"), x: x + 3 * lh, y: (down ? (pos + 3) * lh : bottom) - 2 * lh, width: 2 * lh, height: 2 * lh }));
         svg.append(g);
       });
     },
@@ -394,4 +374,63 @@ export function noteSprite(ctx: ActivityContext, note: MusicNote, clef: Clef, lh
   g.append(node("image", { href: ctx.asset(`activities/piano_composition/resource/note${note.type}.svg`), x: 0, y: top, width: 5 * lh, height: 5 * lh }));
   svg.append(g);
   return svg;
+}
+
+const SVG_NS = "http://www.w3.org/2000/svg";
+function svgNode(tag: string, attrs: Record<string, string | number>) {
+  const n = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+  return n;
+}
+
+/**
+ * MusicElement: a note (or rest) at x on a staff whose top (4 lines above
+ * the first line) is at y, with ledger lines, color, accidental, highlight
+ * and answer mark. Returns undefined for a note out of the staff.
+ */
+export function drawNote(
+  ctx: ActivityContext,
+  n: MusicNote,
+  clef: Clef,
+  x: number,
+  y: number,
+  lh: number,
+  o: { colored?: string[]; highlighted?: boolean; selected?: boolean; answer?: boolean } = {},
+): SVGGElement | undefined {
+  const res = (f: string) => ctx.asset(`activities/piano_composition/resource/${f}`);
+  const pos = staffPosition(n, clef);
+  if (pos === undefined) return undefined;
+  const thick = Math.max(1, lh * 0.2);
+  const g = svgNode("g", {}) as SVGGElement;
+  if (n.type !== "Rest") {
+    for (let k = 3; k >= pos + 3; k--) g.append(svgNode("rect", { x, y: y + k * lh - thick / 2, width: 5 * lh, height: thick, fill: "black" }));
+    for (let k = 9; k <= pos + 3; k++) g.append(svgNode("rect", { x, y: y + k * lh - thick / 2, width: 5 * lh, height: thick, fill: "black" }));
+  }
+  const down = n.type !== "Rest" && pos <= 3;
+  const top = y + (down ? (pos + 2) * lh : (pos - 1) * lh);
+  if (o.selected) g.append(svgNode("rect", { x, y: top, width: 5 * lh, height: 5 * lh * 0.9, rx: lh, fill: "blue", opacity: 0.6, stroke: "white" }));
+  if (o.highlighted) g.append(svgNode("rect", { x: x + 2, y: top + 2, width: 5 * lh - 4, height: 5 * lh * 0.9, rx: lh, fill: "none", stroke: "#373737", "stroke-width": lh * 0.5 }));
+  const inner = svgNode("g", down ? { transform: `rotate(180 ${x + 2.5 * lh} ${top + 2.5 * lh})` } : {});
+  if (n.type !== "Rest" && o.colored?.includes(n.name[0])) inner.append(svgNode("circle", { cx: x + 2.5 * lh, cy: top + 2.5 * lh, r: 2 * lh, fill: noteColor(n.name) ?? "white", opacity: 0.8 }));
+  inner.append(svgNode("image", { href: res(n.type === "Rest" ? `rest${n.name}.svg` : `note${n.type}.svg`), x, y: top, width: 5 * lh, height: 5 * lh }));
+  g.append(inner);
+  const accidental = n.type !== "Rest" ? (n.name[1] === "#" ? "sharp" : n.name[1] === "b" ? "flat" : "") : "";
+  const markY = (down ? y + (pos + 3) * lh : top + 5 * lh) - 2 * lh;
+  if (accidental) g.append(svgNode("image", { href: res(`black${accidental}.svg`), x: x - lh * 0.4, y: markY, width: 2 * lh, height: 2 * lh }));
+  if (o.answer !== undefined) g.append(svgNode("image", { href: res(o.answer ? "passed.svg" : "failed.svg"), x: x + 3 * lh, y: markY, width: 2 * lh, height: 2 * lh }));
+  return g;
+}
+
+/** Staff: the 5 lines from x to x + width, the top of the staff at y. */
+export function drawStaffLines(svg: SVGElement, x: number, y: number, width: number, lh: number, end = false) {
+  const thick = Math.max(1, lh * 0.2);
+  for (let i = 0; i < 5; i++) svg.append(svgNode("rect", { x, y: y + (i + 4) * lh, width, height: thick, fill: "black" }));
+  svg.append(svgNode("rect", { x: x + width - (end ? thick * 2 : thick), y: y + 4 * lh, width: end ? thick * 2 : thick, height: 4 * lh + thick, fill: "black" }));
+  if (end) svg.append(svgNode("rect", { x: x + width - thick * 4, y: y + 4 * lh, width: thick, height: 4 * lh + thick, fill: "black" }));
+}
+
+export function drawClef(ctx: ActivityContext, svg: SVGElement, clef: Clef, x: number, y: number, lh: number): SVGElement {
+  const img = svgNode("image", { href: ctx.asset(`activities/piano_composition/resource/${clef.toLowerCase()}Clef.svg`), x, y: y + 2 * lh, width: 4 * lh, height: 8 * lh });
+  svg.append(img);
+  return img;
 }
