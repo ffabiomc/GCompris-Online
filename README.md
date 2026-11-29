@@ -106,6 +106,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gravity`: desviar a nave dos planetas que caem, com a seta mostrando a força da gravidade, até a estação espacial; introdução sobre a lei de Newton; setas do teclado ou botões na tela | ✅ 6 níveis |
 | `land_safe`: pousar o foguete na plataforma devagar o bastante, de Ceres à Terra; empuxo em passos, motores laterais (1º conjunto) ou rotação (2º conjunto), combustível, acelerômetro e zoom ao subir demais | ✅ 14 níveis |
 | `sketch`: programa de pintura com pincéis (redondo, esboço, preenchimento, aerógrafo, spray, círculos), borracha, formas, degradês, carimbos e texto; paletas editáveis, fundo de cor ou imagem, desfazer/refazer, salvar (PNG) e abrir imagem | ✅ |
+| `balancebox`: inclinar a caixa (setas, deslizar o dedo ou o sensor de inclinação do celular) para levar a bola à porta, sem cair nos buracos e apertando os contatos numerados em ordem | ✅ 23 níveis |
 | `watercycle`: completar o ciclo da água antes de o Tux chegar em casa: sol, evaporação, nuvem e chuva, rio, bomba e caixa d'água, estação de esgoto e chuveiro; introdução sobre o ciclo | ✅ |
 | `share`: colocar meninos e meninas no centro e dividir os doces igualmente entre eles, com o resto no cesto; enunciados com histórias e níveis sorteados | ✅ |
 | `multiple_choice_questions`: perguntas de uma ou várias respostas certas, com texto de retorno; usa o conjunto de exemplo do original e abre perguntas próprias de um arquivo JSON no mesmo formato | ✅ 3 níveis de exemplo |
@@ -271,6 +272,7 @@ src/
     gravity/              port de gravity/
     land_safe/            port de land_safe/
     sketch/               port de sketch/
+    balancebox/           port de balancebox/
     watercycle/           port de watercycle/
     share/                port de share/
     multiple_choice_questions/ port de multiple_choice_questions/

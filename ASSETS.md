@@ -247,6 +247,14 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/babyshapes/resource/shapeBackground/T_round_cookie.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_sugar_box.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
 | `activities/babyshapes/resource/shapeBackground/T_yogurt.svg` | CC-BY-SA-4.0 | 2015-2021 Timothée Giet |
+| `activities/balancebox/balancebox.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet; 2015 Holger Kaelberer |
+| `activities/balancebox/resource/ball.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/balancebox/resource/button-normal.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/balancebox/resource/button-pressed.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/balancebox/resource/door.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/balancebox/resource/door_closed.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/balancebox/resource/hole.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/balancebox/resource/levels-default.json` | CC0-1.0 | 2015 Holger Kaelberer |
 | `activities/ballcatch/ballcatch.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/ballcatch/resource/arrow_key.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/ballcatch/resource/ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |

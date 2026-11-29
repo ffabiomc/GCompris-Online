@@ -1714,6 +1714,63 @@
     ]
   },
   {
+    "file": "activities/balancebox/balancebox.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet",
+      "2015 Holger Kaelberer"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/ball.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/button-normal.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/button-pressed.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/door.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/door_closed.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/hole.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/balancebox/resource/levels-default.json",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2015 Holger Kaelberer"
+    ]
+  },
+  {
     "file": "activities/ballcatch/ballcatch.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

@@ -2510,6 +2510,17 @@
           "to": "activities/chess/resource/background-wood.svg"
         }
       ]
+    },
+    {
+      "id": "balancebox",
+      "engine": "balancebox",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/balancebox/resource",
+          "to": "activities/balancebox/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
