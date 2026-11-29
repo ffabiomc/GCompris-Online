@@ -49,6 +49,7 @@
 //   positions    ← positions
 //   target       ← target
 //   crane        ← crane
+//   clockgame    ← clockgame
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -105,6 +106,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  clockgame: () => import("./clockgame/view").then((m) => m.clockgameEngine),
   crane: () => import("./crane/view").then((m) => m.craneEngine),
   target: () => import("./target/view").then((m) => m.targetEngine),
   positions: () => import("./positions/view").then((m) => m.positionsEngine),

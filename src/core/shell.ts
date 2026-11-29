@@ -6,7 +6,7 @@ import { createBar } from "./bar";
 import { createBonus } from "./bonus";
 import { getNextLevel, getPreviousLevel, el } from "./core";
 import { openConfig, openHelp, type Dialog } from "./dialog";
-import { t, tr } from "./i18n";
+import { t, tn, tr } from "./i18n";
 import { createSounds } from "./sounds";
 import { createVoices } from "./voices";
 import { load, save } from "./storage";
@@ -89,6 +89,7 @@ export async function openActivity(
       bonus,
       sounds,
       t,
+      tn,
       tr,
       settings,
       asset,

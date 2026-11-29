@@ -87,6 +87,8 @@ export interface ActivityContext {
   bonus: Bonus;
   sounds: Sounds;
   t(key: string): string;
+  /** Plural form of a "forms" string for n (qsTr with %n). */
+  tn(key: string, n: number): string;
   tr(value: Translated | undefined): string;
   settings: Record<string, number>;
   /** Asks the shell to move to the next level (after a won bonus). */

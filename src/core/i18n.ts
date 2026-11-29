@@ -37,8 +37,9 @@ let current = "en";
 
 export async function initI18n(base: string): Promise<void> {
   const res = await fetch(`${base}ui-strings.json`);
-  const json = (await res.json()) as { locales: string[]; strings: Record<string, Translated> };
+  const json = (await res.json()) as { locales: string[]; pluralRules?: Record<string, string>; strings: Record<string, Translated> };
   locales = json.locales;
+  pluralRules = json.pluralRules ?? {};
   strings = { ...json.strings, ...LOCAL };
   setLocale(load<string | null>("locale", null) ?? detectLocale());
 }
@@ -129,6 +130,30 @@ export function tr(value: Translated | undefined): string {
 
 export function t(key: string): string {
   return tr(strings[key]) || key;
+}
+
+let pluralRules: Record<string, string> = {};
+const pluralFns = new Map<string, (n: number) => number>();
+
+/**
+ * qsTr("%n minute(s)", "", n): the plural form for n of a "forms" string
+ * (forms separated by \u0001), with "%n" replaced.
+ */
+export function tn(key: string, n: number): string {
+  const value = strings[key];
+  const loc = value?.[current] ? current : value?.[current.split(/[_@]/)[0]] ? current.split(/[_@]/)[0] : "en";
+  const forms = (tr(value) || key).split("\u0001");
+  let fn = pluralFns.get(loc);
+  if (!fn) {
+    const formula = pluralRules[loc] ?? "n != 1";
+    try {
+      fn = new Function("n", `return Number(${formula});`) as (n: number) => number;
+    } catch {
+      fn = (x) => Number(x !== 1);
+    }
+    pluralFns.set(loc, fn);
+  }
+  return (forms[fn(n)] ?? forms.at(-1)!).replace("%n", String(n));
 }
 
 export function localeName(locale: string): string {

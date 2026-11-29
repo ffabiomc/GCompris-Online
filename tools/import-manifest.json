@@ -2032,6 +2032,17 @@
           "to": "activities/crane/resource/letters"
         }
       ]
+    },
+    {
+      "id": "clockgame",
+      "engine": "clockgame",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/clockgame/resource",
+          "to": "activities/clockgame/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2958,6 +2969,37 @@
     "craneWords5": {
       "ctx": "crane",
       "msgid": "happy;child;white;apple;brown;truth;fresh;green;horse;hotel;house;paper;shape;shirt;study"
+    },
+    "ckSet": {
+      "ctx": "Clockgame",
+      "msgid": "Set the watch to:"
+    },
+    "ckHours": {
+      "ctx": "Clockgame",
+      "msgid": "%n hour(s)",
+      "forms": "%n hours"
+    },
+    "ckMinutes": {
+      "ctx": "Clockgame",
+      "msgid": "%n minute(s)",
+      "forms": "%n minutes"
+    },
+    "ckSeconds": {
+      "ctx": "Clockgame",
+      "msgid": "%n second(s)",
+      "forms": "%n seconds"
+    },
+    "ck12": {
+      "ctx": "ActivityConfig",
+      "msgid": "12 hours"
+    },
+    "ck24": {
+      "ctx": "ActivityConfig",
+      "msgid": "24 hours"
+    },
+    "ckSystem": {
+      "ctx": "ActivityConfig",
+      "msgid": "Select a clock system"
     }
   },
   "voices": [

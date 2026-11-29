@@ -4681,6 +4681,34 @@
     "comment": "Images are from xfishtank"
   },
   {
+    "file": "activities/clockgame/clockgame.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clockgame/resource/clock_bg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clockgame/resource/clock_setter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/clockgame/resource/clock_zones.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/color_mix/color_mix.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

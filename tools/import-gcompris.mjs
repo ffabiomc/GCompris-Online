@@ -52,6 +52,7 @@ function parsePo(file) {
   const header = (text.split(/\n\s*\n/).find((b) => /^msgid ""$/m.test(b)) ?? "")
     .split("\n").filter((l) => /^(msgstr )?"/.test(l)).map((l) => unquote(l.replace(/^msgstr /, ""))).join("");
   const formula = header.match(/plural=([^;\n]+)/)?.[1];
+  map.pluralFormula = formula ?? "n != 1";
   map.pluralIndex = formula ? new Function("n", `return Number(${formula});`) : (n) => Number(n !== 1);
   for (const block of text.split(/\n\s*\n/)) {
     if (/^#~/m.test(block) && !/^msgid/m.test(block)) continue;
@@ -505,7 +506,21 @@ fs.writeFileSync(path.join(out, "activities.json"), JSON.stringify(activities) +
 for (const a of manifest.coreAssets) copy(a, a.replace(/^src\//, ""));
 
 const ui = {};
-for (const [key, { ctx, msgid, plural }] of Object.entries(manifest.uiStrings)) {
+const pluralRules = {};
+for (const [key, { ctx, msgid, plural, forms }] of Object.entries(manifest.uiStrings)) {
+  if (forms) {
+    // qsTr("…%n…", "", n) for any n: every form, separated by \u0001, picked at
+    // run time with the language's Plural-Forms formula (pluralRules).
+    ui[key] = { en: `${msgid}\u0001${forms}` };
+    for (const l of locales) {
+      const f = po[l].plurals.get(`${ctx}|${msgid}`);
+      if (f) {
+        ui[key][l] = f.join("\u0001");
+        pluralRules[l] = po[l].pluralFormula;
+      }
+    }
+    continue;
+  }
   if (plural) {
     // qsTr("…%n…", "", n): one string per n from 1 to PLURAL_MAX ("key|n"),
     // chosen with each language's Plural-Forms; "%n" is left to replace.
@@ -525,7 +540,7 @@ for (const [key, { ctx, msgid, plural }] of Object.entries(manifest.uiStrings)) 
     if (v && v !== msgid) ui[key][l] = v;
   }
 }
-fs.writeFileSync(path.join(out, "ui-strings.json"), JSON.stringify({ locales: ["en", ...locales], strings: ui }, null, 2) + "\n");
+fs.writeFileSync(path.join(out, "ui-strings.json"), JSON.stringify({ locales: ["en", ...locales], pluralRules, strings: ui }, null, 2) + "\n");
 
 // -------------------------------------------------------------------- voices
 const voiceIndex = {};

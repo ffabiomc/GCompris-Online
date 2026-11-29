@@ -635,6 +635,10 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/clickgame/resource/shark1.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
 | `activities/clickgame/resource/six_barred.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
 | `activities/clickgame/resource/teeth.webp` | Unlicense | 1992-1996 Jonathan Greenblatt, Dave Lemke, Eric Bina (Images are from xfishtank) |
+| `activities/clockgame/clockgame.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/clockgame/resource/clock_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/clockgame/resource/clock_setter.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/clockgame/resource/clock_zones.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/color_mix/color_mix.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/color_mix/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/color_mix/resource/background2.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
