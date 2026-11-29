@@ -1,0 +1,113 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.canal-lock {
+  position: relative;
+  overflow: hidden;
+  background-size: 100% 100%;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cl-sun,
+.cl-cloud1,
+.cl-cloud2 {
+  position: absolute;
+  width: min(120px, 15%);
+}
+
+.cl-sun {
+  left: 8px;
+  top: 8px;
+}
+
+.cl-cloud1 {
+  left: 18%;
+  top: 10%;
+}
+
+.cl-cloud2 {
+  left: 25%;
+  top: 2%;
+  width: min(130px, 16%);
+}
+
+.cl-area {
+  position: absolute;
+  inset: 0 0 var(--bar);
+}
+
+.cl-ground {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--bar) * -1);
+  background: #805451;
+}
+
+.cl-tile {
+  position: absolute;
+  background-repeat: repeat-x;
+}
+
+.cl-stage {
+  position: absolute;
+}
+
+.cl-canal {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cl-part {
+  position: absolute;
+  translate: -50% 0;
+  transition-property: height;
+  transition-timing-function: linear;
+}
+
+.cl-water {
+  background: #4f76d6;
+  transition-duration: 3500ms;
+}
+
+.cl-lock {
+  background: #dfb625;
+}
+
+.cl-door {
+  background: #31cb25;
+}
+
+.cl-click {
+  cursor: pointer;
+}
+
+/* upstream's mouse areas reach 20 px around the bars */
+.cl-click::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+}
+
+.cl-light {
+  position: absolute;
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.cl-light.mirror {
+  transform: scaleX(-1);
+}
+
+.cl-boat {
+  position: absolute;
+  translate: -50% 0;
+  cursor: pointer;
+  z-index: 2;
+  transition:
+    left 3500ms ease,
+    bottom 3500ms ease;
+  -webkit-user-drag: none;
+}

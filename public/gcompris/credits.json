@@ -1997,6 +1997,122 @@
     ]
   },
   {
+    "file": "activities/canal_lock/canal_lock.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/boat1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/boat2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/canal_left.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/canal_lock.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/canal_right.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/cloud1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/cloud2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/door_close.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2012 lolamadeus"
+    ],
+    "comment": "https://www.freesound.org/people/lolamadeus/sounds/161230/"
+  },
+  {
+    "file": "activities/canal_lock/resource/door_open.wav",
+    "license": "CC0-1.0",
+    "copyright": [
+      "2012 lolamadeus"
+    ],
+    "comment": "https://www.freesound.org/people/lolamadeus/sounds/161228/"
+  },
+  {
+    "file": "activities/canal_lock/resource/light_green.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/light_red.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/lock.wav",
+    "license": "CC-BY-3.0",
+    "copyright": [
+      "2009 MAJ061785"
+    ],
+    "comment": "https://www.freesound.org/people/MAJ061785/sounds/85533/"
+  },
+  {
+    "file": "activities/canal_lock/resource/sky.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/sun.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2022 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/canal_lock/resource/water_fill.wav",
+    "license": "CC-BY-4.0",
+    "copyright": [
+      "2007 inchadney"
+    ],
+    "comment": "https://www.freesound.org/people/inchadney/sounds/34681/"
+  },
+  {
     "file": "activities/categorization/categorization.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

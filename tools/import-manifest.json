@@ -2423,6 +2423,17 @@
           "to": "activities/railroad/resource/sounds"
         }
       ]
+    },
+    {
+      "id": "canal_lock",
+      "engine": "canal_lock",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/canal_lock/resource",
+          "to": "activities/canal_lock/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -4242,6 +4253,18 @@
     "rrIntro2": {
       "ctx": "Railroad",
       "msgid": "If you forgot the model, you can click on the Hint button to view it again."
+    },
+    "clIntro1": {
+      "ctx": "CanalLock",
+      "msgid": "Your goal is to lead Tux across the canal lock to get the wooden logs, using the different types of water locks available."
+    },
+    "clIntro2": {
+      "ctx": "CanalLock",
+      "msgid": "The vertical colored bars represent the water locks, which can be operated by clicking on them. Two locks of the same type cannot be operated simultaneously."
+    },
+    "clIntro3": {
+      "ctx": "CanalLock",
+      "msgid": "The water level inside the lock will change according to the side of the canal it is connected to. Use this property to help Tux get the job done."
     }
   },
   "voices": [
