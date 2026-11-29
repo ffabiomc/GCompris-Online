@@ -41,6 +41,7 @@
 //   binary_bulb  ← binary_bulb
 //   penalty      ← penalty
 //   ballcatch    ← ballcatch
+//   morse_code   ← morse_code
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -97,6 +98,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  morse_code: () => import("./morse_code/view").then((m) => m.morseCodeEngine),
   penalty: () => import("./penalty/view").then((m) => m.penaltyEngine),
   ballcatch: () => import("./ballcatch/view").then((m) => m.ballcatchEngine),
   binary_bulb: () => import("./binary_bulb/view").then((m) => m.binaryBulbEngine),

@@ -1938,6 +1938,18 @@
           "to": "activities/ballcatch/resource"
         }
       ]
+    },
+    {
+      "id": "morse_code",
+      "engine": "morse_code",
+      "options": {},
+      "evalData": true,
+      "assets": [
+        {
+          "from": "src/activities/morse_code/resource",
+          "to": "activities/morse_code/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -2820,6 +2832,30 @@
     "bcTutoDesktop": {
       "ctx": "Ballcatch",
       "msgid": "Press left and right arrow keys at the same time, to make the ball go in a straight line."
+    },
+    "msTitle": {
+      "ctx": "FirstScreen",
+      "msgid": "Exploring Morse Code"
+    },
+    "msIntro1": {
+      "ctx": "FirstScreen",
+      "msgid": "Morse code was developed by Samuel Morse. It is a method of transmitting text information as a series of on-off tones, lights, or clicks."
+    },
+    "msIntro2": {
+      "ctx": "FirstScreen",
+      "msgid": "Each Morse code symbol represents either a text character (letter or numeral) or a prosign and is represented by a unique sequence of dots and dashes. The duration of a dash is three times the duration of a dot. To increase the speed of the communication, the code was designed so that the most common letters have the shorter sequences of dots and dashes.\nFor example, the most common letter in English, the letter \"E\", has the shortest code, a single dot."
+    },
+    "msStart": {
+      "ctx": "FirstScreen",
+      "msgid": "When you are ready, click on Tux and we will converse in Morse code."
+    },
+    "msMorseValue": {
+      "ctx": "MorseCode",
+      "msgid": "Morse value: %1"
+    },
+    "msAlphaValue": {
+      "ctx": "MorseCode",
+      "msgid": "Alphabet/Numeric value: %1"
     }
   },
   "voices": [

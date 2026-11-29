@@ -3785,6 +3785,13 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/money_back/money_back.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money_back_cents/money_back_cents.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/money_cents/money_cents.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/morse_code/morse_code.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/morse_code/resource/dash.wav` | Apache-2.0 | 2019 Crasy Marvin |
+| `activities/morse_code/resource/dot.wav` | Apache-2.0 | 2019 Crasy Marvin |
+| `activities/morse_code/resource/ledOff.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/morse_code/resource/ledOn.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/morse_code/resource/morseButton.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/morse_code/resource/silence.wav` | CC-BY-SA-4.0 | 2022 Johnny Jazeix |
 | `activities/mosaic/mosaic.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/mosaic/resource/background.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/mosaic/resource/banana.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
