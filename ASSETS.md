@@ -4952,6 +4952,13 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/planegame/resource/cloud.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/cloud_storm.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/planegame/resource/tuxhelico.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/positions/positions.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/positions/resource/back_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/positions/resource/boy.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/positions/resource/front_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/positions/resource/left_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/positions/resource/right_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/positions/resource/top_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/readingh/readingh.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/readingh/resource/reading-bg.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |
 | `activities/readingv/readingv.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet |

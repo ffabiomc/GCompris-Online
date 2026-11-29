@@ -283,8 +283,8 @@ function evalMemoryDataQml(file) {
   const s = memoryStubs;
   // `import "../../../money/moneyConstants.js" as MoneyConstants` (Memory stays a stub).
   for (const m of fs.readFileSync(file, "utf8").matchAll(/^import\s+"([^"]+\.js)"\s+as\s+(\w+)/gm)) {
-    if (m[2] in s || m[1].startsWith("qrc:")) continue;
-    scope[m[2]] = evalJsLibrary(path.resolve(path.dirname(file), m[1]));
+    if (m[2] in s || (m[1].startsWith("qrc:") && !m[1].startsWith("qrc:/gcompris/src/activities/"))) continue;
+    scope[m[2]] = evalJsLibrary(m[1].startsWith("qrc:") ? path.join(src, m[1].slice("qrc:/gcompris/".length)) : path.resolve(path.dirname(file), m[1]));
   }
   for (const [key, expr] of Object.entries(props)) {
     if (!key.startsWith("$fn")) continue;

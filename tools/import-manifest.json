@@ -1993,6 +1993,18 @@
           "to": "activities/colors/resource"
         }
       ]
+    },
+    {
+      "id": "positions",
+      "engine": "positions",
+      "options": {},
+      "evalData": true,
+      "assets": [
+        {
+          "from": "src/activities/positions/resource",
+          "to": "activities/positions/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
