@@ -8461,6 +8461,20 @@
     ]
   },
   {
+    "file": "activities/followline/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/football/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/fractions_create/fractions_create.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -14735,6 +14749,13 @@
     ]
   },
   {
+    "file": "activities/gravity/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2015-2020 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/guess24/guess24.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
@@ -15269,6 +15290,13 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2023 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/land_safe/resource/background.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2017 Timothée Giet"
     ]
   },
   {
@@ -21647,6 +21675,27 @@
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/simplepaint/resource/cursor.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/simplepaint/resource/eraser.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/simplepaint/simplepaint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018-2020 Timothée Giet"
     ]
   },
   {

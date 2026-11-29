@@ -51,6 +51,7 @@
 //   crane        ← crane
 //   clockgame    ← clockgame
 //   solar_system ← solar_system
+//   simplepaint  ← simplepaint
 //   sudoku       ← sudoku
 //   reading      ← readingh, readingv
 //   redraw       ← redraw, redraw_symmetrical
@@ -107,6 +108,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   redraw: () => import("./redraw/view").then((m) => m.redrawEngine),
   reading: () => import("./reading/view").then((m) => m.readingEngine),
   sudoku: () => import("./sudoku/view").then((m) => m.sudokuEngine),
+  simplepaint: () => import("./simplepaint/view").then((m) => m.simplepaintEngine),
   solar_system: () => import("./solar_system/view").then((m) => m.solarSystemEngine),
   clockgame: () => import("./clockgame/view").then((m) => m.clockgameEngine),
   crane: () => import("./crane/view").then((m) => m.craneEngine),

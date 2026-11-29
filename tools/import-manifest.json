@@ -2056,6 +2056,137 @@
       ],
       "datasetJs": "src/activities/solar_system/Dataset.js",
       "datasetSingle": true
+    },
+    {
+      "id": "simplepaint",
+      "engine": "simplepaint",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/simplepaint/resource",
+          "to": "activities/simplepaint/resource"
+        },
+        {
+          "from": "src/activities/algebra_by/resource/background.svg",
+          "to": "activities/algebra_by/resource/background.svg"
+        },
+        {
+          "from": "src/activities/align4_2players/resource/background.svg",
+          "to": "activities/align4_2players/resource/background.svg"
+        },
+        {
+          "from": "src/activities/bargame/resource/background.svg",
+          "to": "activities/bargame/resource/background.svg"
+        },
+        {
+          "from": "src/activities/braille_alphabets/resource/background.svg",
+          "to": "activities/braille_alphabets/resource/background.svg"
+        },
+        {
+          "from": "src/activities/click_on_letter/resource/background.svg",
+          "to": "activities/click_on_letter/resource/background.svg"
+        },
+        {
+          "from": "src/activities/color_mix/resource/background.svg",
+          "to": "activities/color_mix/resource/background.svg"
+        },
+        {
+          "from": "src/activities/colors/resource/background.svg",
+          "to": "activities/colors/resource/background.svg"
+        },
+        {
+          "from": "src/activities/crane/resource/background.svg",
+          "to": "activities/crane/resource/background.svg"
+        },
+        {
+          "from": "src/activities/enumerate/resource/background.svg",
+          "to": "activities/enumerate/resource/background.svg"
+        },
+        {
+          "from": "src/activities/fifteen/resource/background.svg",
+          "to": "activities/fifteen/resource/background.svg"
+        },
+        {
+          "from": "src/activities/followline/resource/background.svg",
+          "to": "activities/followline/resource/background.svg"
+        },
+        {
+          "from": "src/activities/football/resource/background.svg",
+          "to": "activities/football/resource/background.svg"
+        },
+        {
+          "from": "src/activities/gletters/resource/background.svg",
+          "to": "activities/gletters/resource/background.svg"
+        },
+        {
+          "from": "src/activities/gravity/resource/background.svg",
+          "to": "activities/gravity/resource/background.svg"
+        },
+        {
+          "from": "src/activities/hangman/resource/background.svg",
+          "to": "activities/hangman/resource/background.svg"
+        },
+        {
+          "from": "src/activities/hanoi_real/resource/background.svg",
+          "to": "activities/hanoi_real/resource/background.svg"
+        },
+        {
+          "from": "src/activities/instruments/resource/background.svg",
+          "to": "activities/instruments/resource/background.svg"
+        },
+        {
+          "from": "src/activities/land_safe/resource/background.svg",
+          "to": "activities/land_safe/resource/background.svg"
+        },
+        {
+          "from": "src/activities/magic-hat-minus/resource/background.svg",
+          "to": "activities/magic-hat-minus/resource/background.svg"
+        },
+        {
+          "from": "src/activities/menu/resource/background.svg",
+          "to": "activities/menu/resource/background.svg"
+        },
+        {
+          "from": "src/activities/missing-letter/resource/background.svg",
+          "to": "activities/missing-letter/resource/background.svg"
+        },
+        {
+          "from": "src/activities/mosaic/resource/background.svg",
+          "to": "activities/mosaic/resource/background.svg"
+        },
+        {
+          "from": "src/activities/redraw/resource/background.svg",
+          "to": "activities/redraw/resource/background.svg"
+        },
+        {
+          "from": "src/activities/scalesboard/resource/background.svg",
+          "to": "activities/scalesboard/resource/background.svg"
+        },
+        {
+          "from": "src/activities/smallnumbers/resource/background.svg",
+          "to": "activities/smallnumbers/resource/background.svg"
+        },
+        {
+          "from": "src/activities/smallnumbers2/resource/background.svg",
+          "to": "activities/smallnumbers2/resource/background.svg"
+        },
+        {
+          "from": "src/activities/sudoku/resource/background.svg",
+          "to": "activities/sudoku/resource/background.svg"
+        },
+        {
+          "from": "src/activities/target/resource/target_background.svg",
+          "to": "activities/target/resource/target_background.svg"
+        },
+        {
+          "from": "src/activities/tic_tac_toe/resource/background.svg",
+          "to": "activities/tic_tac_toe/resource/background.svg"
+        },
+        {
+          "from": "src/activities/wordsgame/resource/background.svg",
+          "to": "activities/wordsgame/resource/background.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [

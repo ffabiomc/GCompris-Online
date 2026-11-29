@@ -1130,6 +1130,8 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/fifteen/resource/background.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/fifteen/resource/blueframe.svg` | CC-BY-SA-4.0 | 2016-2026 Timothée Giet |
 | `activities/find_the_day/find_the_day.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/followline/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/football/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/fractions_create/fractions_create.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/fractions_find/fractions_find.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/frieze/frieze.svg` | CC-BY-SA-4.0 | 2024 Timothée Giet |
@@ -3291,6 +3293,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/graph-coloring/resource/shapes/star.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/star_simple.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/graph-coloring/resource/shapes/triangle.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/gravity/resource/background.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
 | `activities/guess24/guess24.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
 | `activities/guess24/resource/guess24.json` | CC0-1.0 | 2023 Bruno Anselme |
 | `activities/guesscount/guesscount.svg` | CC-BY-SA-4.0 | 2017 Rahul Yadav; 2017 Timothée Giet |
@@ -3366,6 +3369,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/instruments/resource/tuba.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
 | `activities/instruments/resource/violin.ogg` | CC0-1.0 | 2023 Finnssound (extract of https://freesound.org/people/Finnssound/sounds/668450/) |
 | `activities/instruments/resource/violin.svg` | CC-BY-SA-4.0 | 2023 Timothée Giet |
+| `activities/land_safe/resource/background.svg` | CC-BY-SA-4.0 | 2017 Timothée Giet |
 | `activities/lang/lang.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/lang/resource/content-ar.json` | CC0-1.0 | 2021 Zayed Al-Saidi |
 | `activities/lang/resource/content-az.json` | CC0-1.0 | 2021 Kheyyam Gojayev |
@@ -5056,6 +5060,9 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/scalesboard/scalesboard.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard_weight/scalesboard_weight.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/scalesboard_weight_avoirdupois/scalesboard_weight_avoirdupois.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/simplepaint/resource/cursor.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/simplepaint/resource/eraser.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
+| `activities/simplepaint/simplepaint.svg` | CC-BY-SA-4.0 | 2018-2020 Timothée Giet |
 | `activities/sixteen/sixteen.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/smallnumbers/resource/background.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/smallnumbers/resource/default-en.json` | CC0-1.0 | 2014 Bruno Coudoin |
