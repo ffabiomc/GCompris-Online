@@ -1,0 +1,164 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.photo-hunter {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  user-select: none;
+  background: center / cover no-repeat #c9e6f2;
+}
+
+.photo-hunter img {
+  -webkit-user-drag: none;
+}
+
+.ph-top {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--unit) * 1.2);
+  padding: calc(var(--unit) * 1.2);
+}
+
+.ph-instruction {
+  flex: 1;
+  margin: 0;
+  padding: 0.4em 0.8em;
+  border: 2px solid #1a87b8;
+  border-radius: var(--radius);
+  background: #f2f7fa;
+  color: #373737;
+  font-size: max(15px, calc(var(--unit) * 2.4));
+  font-weight: 700;
+  text-align: center;
+}
+
+.ph-hint {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.ph-hint img {
+  display: block;
+  width: max(44px, calc(var(--unit) * 7));
+}
+
+.photo-hunter.helping .ph-hint {
+  filter: drop-shadow(0 0 4px #ffe14d);
+}
+
+.ph-frame {
+  position: relative;
+  flex: 1;
+  margin: 0 calc(var(--unit) * 1.2) calc(var(--bar) * 1.4);
+}
+
+.ph-card {
+  position: absolute;
+  cursor: pointer;
+  transition:
+    left 1s ease-in-out,
+    top 1s ease-in-out;
+}
+
+.ph-picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ph-diff {
+  position: absolute;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.ph-card.hidden .ph-diff {
+  opacity: 0;
+}
+
+.ph-card.hidden .ph-diff.found {
+  opacity: 1;
+  transition: opacity 0.5s;
+}
+
+.ph-circle {
+  position: absolute;
+  box-sizing: border-box;
+  translate: -50% -50%;
+  border: 3px solid #e83535bf;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ph-card.shown .ph-circle {
+  border-color: #3535e8bf;
+}
+
+.ph-circle.found {
+  opacity: 1;
+  animation: ph-circle 0.7s;
+}
+
+@keyframes ph-circle {
+  from {
+    scale: 0;
+  }
+}
+
+.ph-cross {
+  position: absolute;
+  z-index: 3;
+  translate: -50% -50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ph-cross.show {
+  animation: ph-cross 0.8s;
+}
+
+@keyframes ph-cross {
+  50% {
+    opacity: 1;
+  }
+}
+
+.ph-star {
+  position: absolute;
+  z-index: 5;
+  translate: -50% -50%;
+  color: #ffe14d;
+  font-size: calc(var(--unit) * 3);
+  pointer-events: none;
+  animation: ph-star 800ms ease-out forwards;
+}
+
+@keyframes ph-star {
+  to {
+    translate: calc(-50% + var(--dx)) calc(-50% + var(--dy));
+    opacity: 0;
+    scale: 0.4;
+  }
+}
+
+.ph-slider {
+  position: absolute;
+  height: 36px;
+  margin: 0;
+  visibility: hidden;
+  accent-color: #1a87b8;
+}
+
+.photo-hunter.helping .ph-slider {
+  visibility: visible;
+}
+
+.photo-hunter.helping .ph-card {
+  cursor: default;
+}

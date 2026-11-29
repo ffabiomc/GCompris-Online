@@ -5038,6 +5038,52 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/penalty/resource/penalty_ball.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/penalty/resource/penalty_bg.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
 | `activities/penalty/resource/penalty_player.svg` | CC-BY-SA-4.0 | 2015 Timothée Giet |
+| `activities/photo_hunter/photo_hunter.svg` | CC-BY-SA-4.0 | 2016 Timothée Giet; 2017 Harpreet S |
+| `activities/photo_hunter/resource/photo1.svg` | CC-BY-SA-4.0 | 2014 Moini; 2023 Timothée Giet (based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green) |
+| `activities/photo_hunter/resource/photo10.svg` | CC-BY-SA-4.0 | 2008 Peileppe; 2023 Timothée Giet (based on https://openclipart.org/detail/17626/Peileppe-Castle) |
+| `activities/photo_hunter/resource/photo10_1.svg` | CC-BY-SA-4.0 | 2008 Peileppe; 2023 Timothée Giet (based on https://openclipart.org/detail/17626/Peileppe-Castle) |
+| `activities/photo_hunter/resource/photo10_2.svg` | CC-BY-SA-4.0 | 2008 Peileppe; 2023 Timothée Giet (based on https://openclipart.org/detail/17626/Peileppe-Castle) |
+| `activities/photo_hunter/resource/photo10_3.svg` | CC-BY-SA-4.0 | 2008 Peileppe; 2023 Timothée Giet (based on https://openclipart.org/detail/17626/Peileppe-Castle) |
+| `activities/photo_hunter/resource/photo10_4.svg` | CC-BY-SA-4.0 | 2008 Peileppe; 2023 Timothée Giet (based on https://openclipart.org/detail/17626/Peileppe-Castle) |
+| `activities/photo_hunter/resource/photo1_1.svg` | CC-BY-SA-4.0 | 2014 Moini; 2023 Timothée Giet (based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green) |
+| `activities/photo_hunter/resource/photo1_2.svg` | CC-BY-SA-4.0 | 2014 Moini; 2023 Timothée Giet (based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green) |
+| `activities/photo_hunter/resource/photo1_3.svg` | CC-BY-SA-4.0 | 2014 Moini; 2023 Timothée Giet (based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green) |
+| `activities/photo_hunter/resource/photo2.svg` | CC-BY-SA-4.0 | 2016 Gordon Dylan Johnson; 2023 Timothée Giet (based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape) |
+| `activities/photo_hunter/resource/photo2_1.svg` | CC-BY-SA-4.0 | 2016 Gordon Dylan Johnson; 2023 Timothée Giet (based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape) |
+| `activities/photo_hunter/resource/photo2_2.svg` | CC-BY-SA-4.0 | 2016 Gordon Dylan Johnson; 2023 Timothée Giet (based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape) |
+| `activities/photo_hunter/resource/photo2_3.svg` | CC-BY-SA-4.0 | 2016 Gordon Dylan Johnson; 2023 Timothée Giet (based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape) |
+| `activities/photo_hunter/resource/photo3.svg` | CC-BY-SA-4.0 | 2007 carlitos; 2023 Timothée Giet (based on https://openclipart.org/detail/8006/carlitos-Cartoon-Landscape) |
+| `activities/photo_hunter/resource/photo3_1.svg` | CC-BY-SA-4.0 | 2007 carlitos; 2023 Timothée Giet (based on https://openclipart.org/detail/8006/carlitos-Cartoon-Landscape) |
+| `activities/photo_hunter/resource/photo3_2.svg` | CC-BY-SA-4.0 | 2007 carlitos; 2023 Timothée Giet (based on https://openclipart.org/detail/8006/carlitos-Cartoon-Landscape) |
+| `activities/photo_hunter/resource/photo4.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape) |
+| `activities/photo_hunter/resource/photo4_1.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape) |
+| `activities/photo_hunter/resource/photo4_2.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape) |
+| `activities/photo_hunter/resource/photo4_3.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape) |
+| `activities/photo_hunter/resource/photo4_4.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape) |
+| `activities/photo_hunter/resource/photo5.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/185885/cyberscoty-landscape) |
+| `activities/photo_hunter/resource/photo5_1.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/185885/cyberscoty-landscape) |
+| `activities/photo_hunter/resource/photo5_2.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/185885/cyberscoty-landscape) |
+| `activities/photo_hunter/resource/photo5_3.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/185885/cyberscoty-landscape) |
+| `activities/photo_hunter/resource/photo5_4.svg` | CC-BY-SA-4.0 | 2013 Cyber Scooty; 2023 Timothée Giet (based on https://openclipart.org/detail/185885/cyberscoty-landscape) |
+| `activities/photo_hunter/resource/photo6.svg` | CC-BY-SA-4.0 | 2013 OlKu; 2023 Timothée Giet (based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern) |
+| `activities/photo_hunter/resource/photo6_1.svg` | CC-BY-SA-4.0 | 2013 OlKu; 2023 Timothée Giet (based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern) |
+| `activities/photo_hunter/resource/photo6_2.svg` | CC-BY-SA-4.0 | 2013 OlKu; 2023 Timothée Giet (based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern) |
+| `activities/photo_hunter/resource/photo6_3.svg` | CC-BY-SA-4.0 | 2013 OlKu; 2023 Timothée Giet (based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern) |
+| `activities/photo_hunter/resource/photo7.svg` | CC-BY-SA-4.0 | 2010 slabbie; 2023 Timothée Giet (based on https://openclipart.org/detail/79099/Land-1) |
+| `activities/photo_hunter/resource/photo7_1.svg` | CC-BY-SA-4.0 | 2010 slabbie; 2023 Timothée Giet (based on https://openclipart.org/detail/79099/Land-1) |
+| `activities/photo_hunter/resource/photo7_2.svg` | CC-BY-SA-4.0 | 2010 slabbie; 2023 Timothée Giet (based on https://openclipart.org/detail/79099/Land-1) |
+| `activities/photo_hunter/resource/photo7_3.svg` | CC-BY-SA-4.0 | 2010 slabbie; 2023 Timothée Giet (based on https://openclipart.org/detail/79099/Land-1) |
+| `activities/photo_hunter/resource/photo8.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo8_1.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo8_2.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo8_3.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo8_4.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo8_5.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo8_6.svg` | CC-BY-SA-4.0 | 2011 palomaironique; 2023 Timothée Giet (based on https://openclipart.org/detail/142357/Landscape-001-Summer) |
+| `activities/photo_hunter/resource/photo9.svg` | CC-BY-SA-4.0 | 2014 Olku; 2023 Timothée Giet (based on https://openclipart.org/detail/205417/montains) |
+| `activities/photo_hunter/resource/photo9_1.svg` | CC-BY-SA-4.0 | 2014 Olku; 2023 Timothée Giet (based on https://openclipart.org/detail/205417/montains) |
+| `activities/photo_hunter/resource/photo9_2.svg` | CC-BY-SA-4.0 | 2014 Olku; 2023 Timothée Giet (based on https://openclipart.org/detail/205417/montains) |
+| `activities/photo_hunter/resource/photo9_3.svg` | CC-BY-SA-4.0 | 2014 Olku; 2023 Timothée Giet (based on https://openclipart.org/detail/205417/montains) |
 | `activities/piano_composition/piano_composition.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
 | `activities/piano_composition/resource/add.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |
 | `activities/piano_composition/resource/bassClef.svg` | CC-BY-SA-4.0 | 2018-2025 Timothée Giet |

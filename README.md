@@ -102,6 +102,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `baby_wordprocessor`: escrever livremente, transformar a linha em título, subtítulo ou parágrafo, salvar (baixa um HTML) e abrir de novo; som das letras nas configurações | ✅ |
 | `piano_composition`: compor no piano; cada nível acrescenta algo (clave de fá, escolha de clave e teclas pretas, bemóis, durações, pausas, abrir as 34 melodias do original com letra e salvar no navegador); tocar, apagar, desfazer, andamento | ✅ 7 níveis |
 | `followline`: levar a trava vermelha pela mangueira até o fogo sem sair dela (a trava recua fora da mangueira); mouse ou dedo | ✅ 8 níveis |
+| `photo_hunter`: achar as diferenças entre duas imagens; a dica sobrepõe as imagens com uma barra para passar de uma à outra | ✅ 10 níveis |
 | `sudoku`: sudoku com símbolos e números, de grades 3×3 a 9×9 (regiões em 4×4 e 9×9); só aceita símbolos válidos e mostra os conflitos em vermelho | ✅ 13 níveis, 68 grades |
 | `readingh`, `readingv`: leitura rápida na horizontal e na vertical — as palavras da lista do idioma aparecem uma a uma; depois, a palavra pedida estava entre elas? Velocidade configurável | ✅ 2 atividades |
 | `redraw`, `redraw_symmetrical`: reproduzir um desenho quadriculado, igual ou espelhado, escolhendo a cor e clicando ou arrastando sobre as casas | ✅ 2 atividades, 38 + 21 níveis |
@@ -254,6 +255,7 @@ src/
     baby_wordprocessor/   port de baby_wordprocessor/
     piano_composition/    port de piano_composition/
     followline/           port de followline/
+    photo_hunter/         port de photo_hunter/
     hangman/              port de hangman/
     sudoku/               port de sudoku/
     reading/              port de readingh/ (usada por readingh e readingv)

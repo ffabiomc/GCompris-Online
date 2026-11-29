@@ -2325,6 +2325,25 @@
           "to": "activities/followline/resource"
         }
       ]
+    },
+    {
+      "id": "photo_hunter",
+      "engine": "photo_hunter",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/photo_hunter/resource",
+          "to": "activities/photo_hunter/resource"
+        },
+        {
+          "from": "src/activities/fifteen/resource/background.svg",
+          "to": "activities/fifteen/resource/background.svg"
+        },
+        {
+          "from": "src/activities/tic_tac_toe/resource/cross.svg",
+          "to": "activities/tic_tac_toe/resource/cross.svg"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3938,6 +3957,14 @@
     "pcOrigin": {
       "ctx": "LyricsArea",
       "msgid": "Origin: %1"
+    },
+    "phSlider": {
+      "ctx": "PhotoHunter",
+      "msgid": "Drag the slider to show the differences."
+    },
+    "phClick": {
+      "ctx": "PhotoHunter",
+      "msgid": "Click on the differences between the two images."
     }
   },
   "voices": [

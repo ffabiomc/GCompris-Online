@@ -21529,6 +21529,419 @@
     ]
   },
   {
+    "file": "activities/photo_hunter/photo_hunter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Timothée Giet",
+      "2017 Harpreet S"
+    ]
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Moini",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo10.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2008 Peileppe",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/17626/Peileppe-Castle"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo10_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2008 Peileppe",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/17626/Peileppe-Castle"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo10_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2008 Peileppe",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/17626/Peileppe-Castle"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo10_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2008 Peileppe",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/17626/Peileppe-Castle"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo10_4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2008 Peileppe",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/17626/Peileppe-Castle"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo1_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Moini",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo1_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Moini",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo1_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Moini",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/193191/05-Mai-Paint-it-green"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Gordon Dylan Johnson",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo2_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Gordon Dylan Johnson",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo2_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Gordon Dylan Johnson",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo2_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2016 Gordon Dylan Johnson",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/241524/Animals-Flourish-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2007 carlitos",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/8006/carlitos-Cartoon-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo3_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2007 carlitos",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/8006/carlitos-Cartoon-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo3_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2007 carlitos",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/8006/carlitos-Cartoon-Landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo4_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo4_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo4_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo4_4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/188283/cyberscooty-watermill-in-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/185885/cyberscoty-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo5_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/185885/cyberscoty-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo5_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/185885/cyberscoty-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo5_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/185885/cyberscoty-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo5_4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 Cyber Scooty",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/185885/cyberscoty-landscape"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 OlKu",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo6_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 OlKu",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo6_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 OlKu",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo6_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2013 OlKu",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/178626/fir-forest-horizontaly-seamless-pattern"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo7.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2010 slabbie",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/79099/Land-1"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo7_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2010 slabbie",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/79099/Land-1"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo7_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2010 slabbie",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/79099/Land-1"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo7_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2010 slabbie",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/79099/Land-1"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8_4.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8_5.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo8_6.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2011 palomaironique",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/142357/Landscape-001-Summer"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo9.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Olku",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/205417/montains"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo9_1.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Olku",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/205417/montains"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo9_2.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Olku",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/205417/montains"
+  },
+  {
+    "file": "activities/photo_hunter/resource/photo9_3.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2014 Olku",
+      "2023 Timothée Giet"
+    ],
+    "comment": "based on https://openclipart.org/detail/205417/montains"
+  },
+  {
     "file": "activities/piano_composition/piano_composition.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
