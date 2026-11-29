@@ -677,6 +677,12 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/comparator/comparator.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/comparator/resource/equal.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
 | `activities/comparator/resource/superior.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet |
+| `activities/compass/compass.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/compass/resource/angle.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/compass/resource/compass.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/compass/resource/leg.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/compass/resource/pen.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
+| `activities/compass/resource/step.svg` | CC-BY-SA-4.0 | 2026 Timothée Giet |
 | `activities/crane/crane.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
 | `activities/crane/resource/arrow_down.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |
 | `activities/crane/resource/arrow_left.svg` | CC-BY-SA-4.0 | 2015-2020 Timothée Giet |

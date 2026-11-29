@@ -1,0 +1,106 @@
+{
+  "objective": {
+    "en": "The twist",
+    "ar": "الالتواء",
+    "bg": " Обратът",
+    "ca": "El tomb",
+    "ca@valencia": "El tomb",
+    "cs": "Copy",
+    "es": "El giro",
+    "gu": "મરોડ",
+    "he": "הפיתול",
+    "hr": "Preokret",
+    "it": "L'intreccio",
+    "ka": "კლაკნილი",
+    "lv": "Pagrieziens",
+    "nl": "De draai",
+    "pt_BR": "A reviravolta",
+    "ru": "Твист",
+    "sk": "Otočenie",
+    "sl": "Preobrat",
+    "sv": "Flätan",
+    "tr": "Büküm",
+    "uk": "Вигин"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "title": {
+        "en": "The twist",
+        "ar": "الالتواء",
+        "bg": " Обратът",
+        "ca": "El tomb",
+        "ca@valencia": "El tomb",
+        "cs": "Copy",
+        "es": "El giro",
+        "gu": "મરોડ",
+        "he": "הפיתול",
+        "hr": "Preokret",
+        "it": "L'intreccio",
+        "ka": "კლაკნილი",
+        "lv": "Pagrieziens",
+        "nl": "De draai",
+        "pt_BR": "A reviravolta",
+        "ru": "Твист",
+        "sk": "Otočenie",
+        "sl": "Preobrat",
+        "sv": "Flätan",
+        "tr": "Büküm",
+        "uk": "Вигин"
+      },
+      "size": 700,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -150,
+          "centerY": 0,
+          "radius": 50,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": -100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": 50,
+          "centerY": 0,
+          "radius": 150,
+          "start": 270,
+          "end": 450
+        },
+        {
+          "centerX": 100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 270,
+          "end": 450
+        },
+        {
+          "centerX": 150,
+          "centerY": 0,
+          "radius": 50,
+          "start": 270,
+          "end": 90
+        },
+        {
+          "centerX": -50,
+          "centerY": 0,
+          "radius": 150,
+          "start": 90,
+          "end": 270
+        }
+      ]
+    }
+  ]
+}

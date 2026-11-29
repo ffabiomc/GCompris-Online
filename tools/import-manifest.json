@@ -2213,6 +2213,26 @@
           "to": "activities/sketch/resource"
         }
       ]
+    },
+    {
+      "id": "compass",
+      "engine": "compass",
+      "options": {},
+      "evalData": true,
+      "assets": [
+        {
+          "from": "src/activities/compass/resource",
+          "to": "activities/compass/resource"
+        },
+        {
+          "from": "src/activities/sketch/resource",
+          "to": "activities/sketch/resource"
+        },
+        {
+          "from": "src/activities/drawing_wheels/resource",
+          "to": "activities/drawing_wheels/resource"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -3454,6 +3474,90 @@
     "dwNo": {
       "ctx": "DrawingWheels",
       "msgid": "No"
+    },
+    "cpPrev": {
+      "ctx": "Compass",
+      "msgid": "Previous step"
+    },
+    "cpNext": {
+      "ctx": "Compass",
+      "msgid": "Next step"
+    },
+    "cpAll": {
+      "ctx": "Compass",
+      "msgid": "All steps"
+    },
+    "cpCurrent": {
+      "ctx": "Compass",
+      "msgid": "Current step"
+    },
+    "cpFile": {
+      "ctx": "Compass",
+      "msgid": "File menu"
+    },
+    "cpSettings": {
+      "ctx": "Compass",
+      "msgid": "Compass and grid settings"
+    },
+    "cpPen": {
+      "ctx": "Compass",
+      "msgid": "Pen settings"
+    },
+    "cpHideTemplate": {
+      "ctx": "Compass",
+      "msgid": "Hide template"
+    },
+    "cpShowTemplate": {
+      "ctx": "Compass",
+      "msgid": "Show template"
+    },
+    "cpHideCompass": {
+      "ctx": "Compass",
+      "msgid": "Hide compass and grid"
+    },
+    "cpShowCompass": {
+      "ctx": "Compass",
+      "msgid": "Show compass and grid"
+    },
+    "cpCanvasSize": {
+      "ctx": "Compass",
+      "msgid": "Canvas size"
+    },
+    "cpGridSpacing": {
+      "ctx": "Compass",
+      "msgid": "Grid spacing"
+    },
+    "cpSnap": {
+      "ctx": "Compass",
+      "msgid": "Snap to grid"
+    },
+    "cpShowGrid": {
+      "ctx": "Compass",
+      "msgid": "Show grid"
+    },
+    "cpColor": {
+      "ctx": "Compass",
+      "msgid": "Color"
+    },
+    "cpOpacity": {
+      "ctx": "Compass",
+      "msgid": "Opacity"
+    },
+    "cpPenSize": {
+      "ctx": "Compass",
+      "msgid": " Pen size"
+    },
+    "cpTemplateMode": {
+      "ctx": "ActivityConfig",
+      "msgid": "Template Mode"
+    },
+    "cpFreeMode": {
+      "ctx": "ActivityConfig",
+      "msgid": "Free Mode"
+    },
+    "cpFreeTitle": {
+      "ctx": "compass",
+      "msgid": "Free mode"
     }
   },
   "voices": [

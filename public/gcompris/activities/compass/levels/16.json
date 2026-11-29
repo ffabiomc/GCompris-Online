@@ -1,0 +1,159 @@
+{
+  "objective": {
+    "en": "The face",
+    "ar": "الوجه",
+    "bg": " Лицето",
+    "ca": "La cara",
+    "ca@valencia": "La cara",
+    "cs": "Obličej",
+    "de": "Das Gesicht",
+    "es": "La cara",
+    "gu": "ચહેરો",
+    "he": "הפרצוף",
+    "hr": "Lice",
+    "ia": "Le facie",
+    "it": "Il volto",
+    "ka": "სახე",
+    "lv": "Seja",
+    "nl": "Het gezicht",
+    "pt_BR": "O rosto",
+    "ru": "Лицо",
+    "sk": "Tvár",
+    "sl": "Obraz",
+    "sv": "Ansiktet",
+    "tr": "Yüz",
+    "uk": "Обличчя"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "title": {
+        "en": "The face",
+        "ar": "الوجه",
+        "bg": " Лицето",
+        "ca": "La cara",
+        "ca@valencia": "La cara",
+        "cs": "Obličej",
+        "de": "Das Gesicht",
+        "es": "La cara",
+        "gu": "ચહેરો",
+        "he": "הפרצוף",
+        "hr": "Lice",
+        "ia": "Le facie",
+        "it": "Il volto",
+        "ka": "სახე",
+        "lv": "Seja",
+        "nl": "Het gezicht",
+        "pt_BR": "O rosto",
+        "ru": "Лицо",
+        "sk": "Tvár",
+        "sl": "Obraz",
+        "sv": "Ansiktet",
+        "tr": "Yüz",
+        "uk": "Обличчя"
+      },
+      "size": 850,
+      "gridStep": 25,
+      "steps": [
+        {
+          "centerX": -175,
+          "centerY": -75,
+          "radius": 150,
+          "start": 300,
+          "end": 420
+        },
+        {
+          "centerX": 175,
+          "centerY": -75,
+          "radius": 150,
+          "start": 300,
+          "end": 420
+        },
+        {
+          "centerX": -175,
+          "centerY": -225,
+          "radius": 150,
+          "start": 120,
+          "end": 240
+        },
+        {
+          "centerX": 175,
+          "centerY": -225,
+          "radius": 150,
+          "start": 120,
+          "end": 240
+        },
+        {
+          "centerX": -175,
+          "centerY": -175,
+          "radius": 25,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 175,
+          "centerY": -175,
+          "radius": 25,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -175,
+          "centerY": -175,
+          "radius": 75,
+          "start": 66,
+          "end": 294
+        },
+        {
+          "centerX": 175,
+          "centerY": -175,
+          "radius": 75,
+          "start": 66,
+          "end": 294
+        },
+        {
+          "centerX": 0,
+          "centerY": -25,
+          "radius": 125,
+          "start": 129,
+          "end": 231
+        },
+        {
+          "centerX": 0,
+          "centerY": 25,
+          "radius": 103,
+          "start": 104,
+          "end": 256
+        },
+        {
+          "centerX": 0,
+          "centerY": -50,
+          "radius": 250,
+          "start": 127,
+          "end": 233
+        },
+        {
+          "centerX": 0,
+          "centerY": 50,
+          "radius": 200,
+          "start": 110,
+          "end": 250
+        },
+        {
+          "centerX": -175,
+          "centerY": -75,
+          "radius": 257.5,
+          "start": 322,
+          "end": 390
+        },
+        {
+          "centerX": 175,
+          "centerY": -75,
+          "radius": 257.5,
+          "start": 330,
+          "end": 398
+        }
+      ]
+    }
+  ]
+}

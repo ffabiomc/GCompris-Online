@@ -1,0 +1,96 @@
+{
+  "objective": {
+    "en": "The snail",
+    "ar": "الحلزون",
+    "bg": " Охлювът",
+    "ca": "El caragol",
+    "ca@valencia": "El caragol",
+    "cs": "Šnek",
+    "de": "Die Schnecke",
+    "es": "El caracol",
+    "gu": "ગોકળગાય",
+    "he": "השבלול",
+    "hr": "Puž",
+    "ia": "Le limace",
+    "it": "La lumaca",
+    "ka": "ლოკოკინა",
+    "lv": "Gliemezis",
+    "nl": "De slak",
+    "pt_BR": "O caracol",
+    "ru": "Улитка",
+    "sk": "Slimák",
+    "sl": "Polž",
+    "sv": "Snigeln",
+    "tr": "Salyangoz",
+    "uk": "Слимак"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "title": {
+        "en": "The snail",
+        "ar": "الحلزون",
+        "bg": " Охлювът",
+        "ca": "El caragol",
+        "ca@valencia": "El caragol",
+        "cs": "Šnek",
+        "de": "Die Schnecke",
+        "es": "El caracol",
+        "gu": "ગોકળગાય",
+        "he": "השבלול",
+        "hr": "Puž",
+        "ia": "Le limace",
+        "it": "La lumaca",
+        "ka": "ლოკოკინა",
+        "lv": "Gliemezis",
+        "nl": "De slak",
+        "pt_BR": "O caracol",
+        "ru": "Улитка",
+        "sk": "Slimák",
+        "sl": "Polž",
+        "sv": "Snigeln",
+        "tr": "Salyangoz",
+        "uk": "Слимак"
+      },
+      "size": 700,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 50,
+          "start": 270,
+          "end": 90
+        },
+        {
+          "centerX": -50,
+          "centerY": 0,
+          "radius": 100,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 150,
+          "start": 270,
+          "end": 90
+        },
+        {
+          "centerX": -50,
+          "centerY": 0,
+          "radius": 200,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": -200,
+          "centerY": 50,
+          "radius": 70.7,
+          "start": 315,
+          "end": 45
+        }
+      ]
+    }
+  ]
+}

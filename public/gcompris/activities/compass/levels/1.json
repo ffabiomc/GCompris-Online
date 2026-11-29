@@ -1,0 +1,89 @@
+{
+  "objective": {
+    "en": "The target",
+    "ar": "الهدف",
+    "bg": " Целта",
+    "ca": "La diana",
+    "ca@valencia": "La diana",
+    "cs": "Cíl",
+    "de": "Das Ziel",
+    "es": "El objetivo",
+    "gu": "લક્ષ્ય",
+    "he": "היעד",
+    "hr": "Cilj",
+    "ia": "Le objectivo",
+    "it": "Il bersaglio",
+    "ka": "სამიზნე",
+    "lv": "Mērķis",
+    "nl": "Het doel",
+    "pt_BR": "O alvo",
+    "ru": "Мишень",
+    "sk": "Cieľ",
+    "sl": "Cilj",
+    "sv": "Målet",
+    "tr": "Hedef",
+    "uk": "Мішень"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "title": {
+        "en": "The target",
+        "ar": "الهدف",
+        "bg": " Целта",
+        "ca": "La diana",
+        "ca@valencia": "La diana",
+        "cs": "Cíl",
+        "de": "Das Ziel",
+        "es": "El objetivo",
+        "gu": "લક્ષ્ય",
+        "he": "היעד",
+        "hr": "Cilj",
+        "ia": "Le objectivo",
+        "it": "Il bersaglio",
+        "ka": "სამიზნე",
+        "lv": "Mērķis",
+        "nl": "Het doel",
+        "pt_BR": "O alvo",
+        "ru": "Мишень",
+        "sk": "Cieľ",
+        "sl": "Cilj",
+        "sv": "Målet",
+        "tr": "Hedef",
+        "uk": "Мішень"
+      },
+      "size": 600,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 50,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 150,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

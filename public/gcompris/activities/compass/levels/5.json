@@ -1,0 +1,122 @@
+{
+  "objective": {
+    "en": "The clover",
+    "ar": "البرسيم",
+    "bg": " Детелината",
+    "ca": "El trèvol",
+    "ca@valencia": "El trèvol",
+    "cs": "Jetel",
+    "es": "El trébol",
+    "fi": "Apila",
+    "gu": "ત્રિપર્ણી",
+    "he": "התלתן",
+    "hr": "Djetelina",
+    "it": "Il trifoglio",
+    "ka": "სამყურა",
+    "lv": "Āboliņš",
+    "nl": "De klaver",
+    "pt_BR": "O trevo",
+    "ru": "Клевер",
+    "sk": "Ďatelina",
+    "sl": "Deteljica",
+    "sv": "Klövern",
+    "tr": "Yonca",
+    "uk": "Листок конюшини"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The clover",
+        "ar": "البرسيم",
+        "bg": " Детелината",
+        "ca": "El trèvol",
+        "ca@valencia": "El trèvol",
+        "cs": "Jetel",
+        "es": "El trébol",
+        "fi": "Apila",
+        "gu": "ત્રિપર્ણી",
+        "he": "התלתן",
+        "hr": "Djetelina",
+        "it": "Il trifoglio",
+        "ka": "სამყურა",
+        "lv": "Āboliņš",
+        "nl": "De klaver",
+        "pt_BR": "O trevo",
+        "ru": "Клевер",
+        "sk": "Ďatelina",
+        "sl": "Deteljica",
+        "sv": "Klövern",
+        "tr": "Yonca",
+        "uk": "Листок конюшини"
+      },
+      "size": 900,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": -100,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 100,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -150,
+          "centerY": 0,
+          "radius": 50,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 150,
+          "centerY": 0,
+          "radius": 50,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": -150,
+          "radius": 50,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 150,
+          "radius": 50,
+          "start": 0,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

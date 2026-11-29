@@ -1,0 +1,110 @@
+{
+  "objective": {
+    "en": "The daisy",
+    "ar": "الأقحوان",
+    "bg": " Маргаритката",
+    "ca": "La margarida",
+    "ca@valencia": "La margarida",
+    "cs": "Sedmikráska",
+    "de": "Das Gänseblümchen",
+    "es": "La margarita",
+    "fi": "Päivänkakkara",
+    "gu": "ડેઝીનું ફૂલ",
+    "he": "החיננית",
+    "hr": "Tratinčica",
+    "it": "La margherita",
+    "ka": "გვირილა",
+    "lv": "Pīpene",
+    "nl": "Het madeliefje",
+    "pt_BR": "A margarida",
+    "ru": "Маргаритка",
+    "sk": "Sedmokráska",
+    "sl": "Marjetica",
+    "sv": "Prästkragen",
+    "tr": "Papatya",
+    "uk": "Стокротка"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The daisy",
+        "ar": "الأقحوان",
+        "bg": " Маргаритката",
+        "ca": "La margarida",
+        "ca@valencia": "La margarida",
+        "cs": "Sedmikráska",
+        "de": "Das Gänseblümchen",
+        "es": "La margarita",
+        "fi": "Päivänkakkara",
+        "gu": "ડેઝીનું ફૂલ",
+        "he": "החיננית",
+        "hr": "Tratinčica",
+        "it": "La margherita",
+        "ka": "გვირილა",
+        "lv": "Pīpene",
+        "nl": "Het madeliefje",
+        "pt_BR": "A margarida",
+        "ru": "Маргаритка",
+        "sk": "Sedmokráska",
+        "sl": "Marjetica",
+        "sv": "Prästkragen",
+        "tr": "Papatya",
+        "uk": "Стокротка"
+      },
+      "size": 600,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -200,
+          "centerY": 0,
+          "radius": 200,
+          "start": 30,
+          "end": 150
+        },
+        {
+          "centerX": -100,
+          "centerY": -173,
+          "radius": 200,
+          "start": 90,
+          "end": 210
+        },
+        {
+          "centerX": 100,
+          "centerY": -173,
+          "radius": 200,
+          "start": 150,
+          "end": 270
+        },
+        {
+          "centerX": 200,
+          "centerY": 0,
+          "radius": 200,
+          "start": 210,
+          "end": 330
+        },
+        {
+          "centerX": 100,
+          "centerY": 173,
+          "radius": 200,
+          "start": 270,
+          "end": 30
+        },
+        {
+          "centerX": -100,
+          "centerY": 173,
+          "radius": 200,
+          "start": 330,
+          "end": 90
+        }
+      ]
+    }
+  ]
+}

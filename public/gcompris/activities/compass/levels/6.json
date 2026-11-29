@@ -1,0 +1,108 @@
+{
+  "objective": {
+    "en": "The balloon",
+    "ar": "البالون",
+    "bg": " Балонът",
+    "ca": "El globus",
+    "ca@valencia": "El globus",
+    "cs": "Balón",
+    "de": "Der Ballon",
+    "es": "El globo",
+    "gu": "ફુગ્ગો",
+    "he": "הבלון",
+    "hr": "Balon",
+    "it": "Il palloncino",
+    "ka": "ბუშტი",
+    "lv": "Balons",
+    "nl": "De ballon",
+    "pt_BR": "O balão",
+    "ru": "Воздушный шар",
+    "sk": "Balón",
+    "sl": "Balon",
+    "sv": "Ballongen",
+    "tr": "Balon",
+    "uk": "Повітряна куля"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The balloon",
+        "ar": "البالون",
+        "bg": " Балонът",
+        "ca": "El globus",
+        "ca@valencia": "El globus",
+        "cs": "Balón",
+        "de": "Der Ballon",
+        "es": "El globo",
+        "gu": "ફુગ્ગો",
+        "he": "הבלון",
+        "hr": "Balon",
+        "it": "Il palloncino",
+        "ka": "ბუშტი",
+        "lv": "Balons",
+        "nl": "De ballon",
+        "pt_BR": "O balão",
+        "ru": "Воздушный шар",
+        "sk": "Balón",
+        "sl": "Balon",
+        "sv": "Ballongen",
+        "tr": "Balon",
+        "uk": "Повітряна куля"
+      },
+      "size": 600,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -200,
+          "centerY": 0,
+          "radius": 200,
+          "start": 90,
+          "end": 150
+        },
+        {
+          "centerX": -100,
+          "centerY": -173,
+          "radius": 200,
+          "start": 150,
+          "end": 210
+        },
+        {
+          "centerX": 100,
+          "centerY": -173,
+          "radius": 200,
+          "start": 210,
+          "end": 270
+        },
+        {
+          "centerX": 200,
+          "centerY": 0,
+          "radius": 200,
+          "start": 270,
+          "end": 330
+        },
+        {
+          "centerX": 100,
+          "centerY": 173,
+          "radius": 200,
+          "start": 330,
+          "end": 30
+        },
+        {
+          "centerX": -100,
+          "centerY": 173,
+          "radius": 200,
+          "start": 30,
+          "end": 90
+        }
+      ]
+    }
+  ]
+}

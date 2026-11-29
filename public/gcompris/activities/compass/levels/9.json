@@ -1,0 +1,103 @@
+{
+  "objective": {
+    "en": "The soccer ball",
+    "ar": "كرة القدم",
+    "bg": " Футболната топка",
+    "ca": "La pilota de futbol",
+    "ca@valencia": "La pilota de futbol",
+    "cs": "Fotbalový míč",
+    "de": "Der Fußball",
+    "es": "El balón de fútbol",
+    "fi": "Jalkapallo",
+    "gu": "ફૂટબોલ",
+    "he": "הכדורגל",
+    "hr": "Nogometna lopta",
+    "it": "Il pallone da calcio",
+    "ka": "ფეხბურთის ბურთი",
+    "lv": "Futbola bumba",
+    "nl": "De voetbal",
+    "pt_BR": "A bola de futebol",
+    "ru": "Футбольный мяч",
+    "sk": "Futbalová lopta",
+    "sl": "Nogometna žoga",
+    "sv": "Fotbollen",
+    "tr": "Futbol topu",
+    "uk": "Футбольний м'яч"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The soccer ball",
+        "ar": "كرة القدم",
+        "bg": " Футболната топка",
+        "ca": "La pilota de futbol",
+        "ca@valencia": "La pilota de futbol",
+        "cs": "Fotbalový míč",
+        "de": "Der Fußball",
+        "es": "El balón de fútbol",
+        "fi": "Jalkapallo",
+        "gu": "ફૂટબોલ",
+        "he": "הכדורגל",
+        "hr": "Nogometna lopta",
+        "it": "Il pallone da calcio",
+        "ka": "ფეხბურთის ბურთი",
+        "lv": "Futbola bumba",
+        "nl": "De voetbal",
+        "pt_BR": "A bola de futebol",
+        "ru": "Футбольный мяч",
+        "sk": "Futbalová lopta",
+        "sl": "Nogometna žoga",
+        "sv": "Fotbollen",
+        "tr": "Futbol topu",
+        "uk": "Футбольний м'яч"
+      },
+      "size": 720,
+      "gridStep": 20,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 80,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -300,
+          "centerY": 0,
+          "radius": 184.4,
+          "start": 50,
+          "end": 130
+        },
+        {
+          "centerX": 0,
+          "centerY": -300,
+          "radius": 184.4,
+          "start": 140,
+          "end": 220
+        },
+        {
+          "centerX": 300,
+          "centerY": 0,
+          "radius": 184.4,
+          "start": 230,
+          "end": 310
+        },
+        {
+          "centerX": 0,
+          "centerY": 300,
+          "radius": 184.4,
+          "start": 320,
+          "end": 400
+        }
+      ]
+    }
+  ]
+}

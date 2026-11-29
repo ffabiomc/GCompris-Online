@@ -1,0 +1,99 @@
+{
+  "objective": {
+    "en": "The peony",
+    "ar": "الفاوانيا",
+    "bg": " Божурът",
+    "ca": "La peònia",
+    "ca@valencia": "La peònia",
+    "cs": "Pivoňka",
+    "es": "La peonía",
+    "gu": "પિઓની ફૂલ",
+    "he": "אדמונית",
+    "hr": "Božur",
+    "it": "La peonia",
+    "ka": "პიონი",
+    "lv": "Peonija",
+    "nl": "Het pioen",
+    "pt_BR": "A peônia",
+    "ru": "Пион",
+    "sk": "Pivonka",
+    "sl": "Potonika",
+    "sv": "Pionen",
+    "tr": "Şakayık",
+    "uk": "Півонія"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The peony",
+        "ar": "الفاوانيا",
+        "bg": " Божурът",
+        "ca": "La peònia",
+        "ca@valencia": "La peònia",
+        "cs": "Pivoňka",
+        "es": "La peonía",
+        "gu": "પિઓની ફૂલ",
+        "he": "אדמונית",
+        "hr": "Božur",
+        "it": "La peonia",
+        "ka": "პიონი",
+        "lv": "Peonija",
+        "nl": "Het pioen",
+        "pt_BR": "A peônia",
+        "ru": "Пион",
+        "sk": "Pivonka",
+        "sl": "Potonika",
+        "sv": "Pionen",
+        "tr": "Şakayık",
+        "uk": "Півонія"
+      },
+      "size": 600,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 270,
+          "end": 90
+        },
+        {
+          "centerX": 0,
+          "centerY": -100,
+          "radius": 100,
+          "start": 0,
+          "end": 180
+        },
+        {
+          "centerX": 100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": 0,
+          "centerY": 100,
+          "radius": 100,
+          "start": 180,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

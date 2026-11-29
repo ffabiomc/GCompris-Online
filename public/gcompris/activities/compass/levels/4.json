@@ -1,0 +1,194 @@
+{
+  "objective": {
+    "en": "The carpet of flowers",
+    "ar": "سجادة الزهور",
+    "bg": " Килимът от цветя",
+    "ca": "La catifa de flors",
+    "ca@valencia": "La catifa de flors",
+    "cs": "Květinový koberec",
+    "de": "Der Blumenteppich",
+    "es": "La alfombra de flores",
+    "fi": "Kukkamatto",
+    "gu": "ફૂલોની ચાદર",
+    "he": "שטיח הפרחים",
+    "hr": "Tepih cvijeća",
+    "it": "Il tappeto di fiori",
+    "ka": "ყვავილების ხალიჩა",
+    "lv": "Ziedu paklājs",
+    "nl": "Het bloementapijt",
+    "pt_BR": "O tapete de flores",
+    "ru": "Ковёр из цветов",
+    "sk": "Koberec kvetov",
+    "sl": "Cvetna preproga",
+    "sv": "Mattan av blommor",
+    "tr": "Çiçek halısı",
+    "uk": "Килим з квітів"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The carpet of flowers",
+        "ar": "سجادة الزهور",
+        "bg": " Килимът от цветя",
+        "ca": "La catifa de flors",
+        "ca@valencia": "La catifa de flors",
+        "cs": "Květinový koberec",
+        "de": "Der Blumenteppich",
+        "es": "La alfombra de flores",
+        "fi": "Kukkamatto",
+        "gu": "ફૂલોની ચાદર",
+        "he": "שטיח הפרחים",
+        "hr": "Tepih cvijeća",
+        "it": "Il tappeto di fiori",
+        "ka": "ყვავილების ხალიჩა",
+        "lv": "Ziedu paklājs",
+        "nl": "Het bloementapijt",
+        "pt_BR": "O tapete de flores",
+        "ru": "Ковёр из цветов",
+        "sk": "Koberec kvetov",
+        "sl": "Cvetna preproga",
+        "sv": "Mattan av blommor",
+        "tr": "Çiçek halısı",
+        "uk": "Килим з квітів"
+      },
+      "size": 800,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -50,
+          "centerY": -86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 50,
+          "centerY": -86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 50,
+          "centerY": 86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -50,
+          "centerY": 86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -200,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -150,
+          "centerY": -86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": -166,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": -166,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 100,
+          "centerY": -166,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 150,
+          "centerY": -86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 200,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 150,
+          "centerY": 86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 100,
+          "centerY": 166,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 166,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": 166,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -150,
+          "centerY": 86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

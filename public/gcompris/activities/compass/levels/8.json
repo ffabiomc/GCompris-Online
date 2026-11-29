@@ -1,0 +1,94 @@
+{
+  "objective": {
+    "en": "The periwinkle",
+    "ar": "العناقية",
+    "bg": " Зеленика",
+    "ca": "La vinca",
+    "ca@valencia": "La vinca",
+    "cs": "Brčál barvínek",
+    "de": "Das Immergrün",
+    "es": "La violeta",
+    "gu": "બારમાસીનું ફૂલ",
+    "he": "חילזון הים",
+    "hr": "Mali zimzelen",
+    "it": "La pervinca",
+    "ka": "გველის სურო",
+    "lv": "Kapmirte",
+    "nl": "De maagdenpalm",
+    "pt_BR": "A pervinca",
+    "ru": "Барвинок",
+    "sk": "Brčál",
+    "sl": "Zimzelen",
+    "sv": "Vintergrönan",
+    "tr": "Cezayir menekşesi",
+    "uk": "Барвінок"
+  },
+  "difficulty": 2,
+  "data": [
+    {
+      "title": {
+        "en": "The periwinkle",
+        "ar": "العناقية",
+        "bg": " Зеленика",
+        "ca": "La vinca",
+        "ca@valencia": "La vinca",
+        "cs": "Brčál barvínek",
+        "de": "Das Immergrün",
+        "es": "La violeta",
+        "gu": "બારમાસીનું ફૂલ",
+        "he": "חילזון הים",
+        "hr": "Mali zimzelen",
+        "it": "La pervinca",
+        "ka": "გველის სურო",
+        "lv": "Kapmirte",
+        "nl": "De maagdenpalm",
+        "pt_BR": "A pervinca",
+        "ru": "Барвинок",
+        "sk": "Brčál",
+        "sl": "Zimzelen",
+        "sv": "Vintergrönan",
+        "tr": "Cezayir menekşesi",
+        "uk": "Барвінок"
+      },
+      "size": 600,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -200,
+          "centerY": 0,
+          "radius": 200,
+          "start": 30,
+          "end": 150
+        },
+        {
+          "centerX": 0,
+          "centerY": -200,
+          "radius": 200,
+          "start": 120,
+          "end": 240
+        },
+        {
+          "centerX": 200,
+          "centerY": 0,
+          "radius": 200,
+          "start": 210,
+          "end": 330
+        },
+        {
+          "centerX": 0,
+          "centerY": 200,
+          "radius": 200,
+          "start": 300,
+          "end": 60
+        }
+      ]
+    }
+  ]
+}

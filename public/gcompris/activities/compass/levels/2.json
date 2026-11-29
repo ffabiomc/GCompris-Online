@@ -1,0 +1,87 @@
+{
+  "objective": {
+    "en": "The shell",
+    "ar": "الصدفة",
+    "bg": " Черупката",
+    "ca": "La closca",
+    "ca@valencia": "La closca",
+    "cs": "Skořápka",
+    "es": "El caparazón",
+    "gu": "કવચ",
+    "he": "הקונכייה",
+    "hr": "Školjka",
+    "ia": "Le concha",
+    "it": "La conchiglia",
+    "ka": "გარსი",
+    "lv": "Gliemežvāks",
+    "nl": "De schelp",
+    "pt_BR": "A concha",
+    "ru": "Ракушка",
+    "sk": "Mušľa",
+    "sl": "Školjka",
+    "sv": "Snäckan",
+    "tr": "Kabuk",
+    "uk": "Мушля"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "title": {
+        "en": "The shell",
+        "ar": "الصدفة",
+        "bg": " Черупката",
+        "ca": "La closca",
+        "ca@valencia": "La closca",
+        "cs": "Skořápka",
+        "es": "El caparazón",
+        "gu": "કવચ",
+        "he": "הקונכייה",
+        "hr": "Školjka",
+        "ia": "Le concha",
+        "it": "La conchiglia",
+        "ka": "გარსი",
+        "lv": "Gliemežvāks",
+        "nl": "De schelp",
+        "pt_BR": "A concha",
+        "ru": "Ракушка",
+        "sk": "Mušľa",
+        "sl": "Školjka",
+        "sv": "Snäckan",
+        "tr": "Kabuk",
+        "uk": "Мушля"
+      },
+      "size": 700,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": -150,
+          "centerY": 0,
+          "radius": 50,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -50,
+          "centerY": 0,
+          "radius": 150,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 200,
+          "start": 0,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

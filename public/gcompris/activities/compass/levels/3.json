@@ -1,0 +1,110 @@
+{
+  "objective": {
+    "en": "The lotus flower",
+    "ar": "زهرة اللوتس",
+    "bg": " Лотосовото цвете",
+    "ca": "La flor de lotus",
+    "ca@valencia": "La flor de lotus",
+    "cs": "Lotosový květ",
+    "de": "Die Lotosblüte",
+    "es": "La flor de loto",
+    "fi": "Lootuskukka",
+    "gu": "કમળનું ફૂલ",
+    "he": "פרח הלוטוס",
+    "hr": "Cvijet lotosa",
+    "it": "Il fiore di loto",
+    "ka": "ლოტუსის ყვავილი",
+    "lv": "Lotosa zieds",
+    "nl": "De lotusbloem",
+    "pt_BR": "A flor de lótus",
+    "ru": "Цветок лотоса",
+    "sk": "Lotosový kvet",
+    "sl": "Lotusov cvet",
+    "sv": "Lotusblomman",
+    "tr": "Nilüfer",
+    "uk": "Квітка лотоса"
+  },
+  "difficulty": 1,
+  "data": [
+    {
+      "title": {
+        "en": "The lotus flower",
+        "ar": "زهرة اللوتس",
+        "bg": " Лотосовото цвете",
+        "ca": "La flor de lotus",
+        "ca@valencia": "La flor de lotus",
+        "cs": "Lotosový květ",
+        "de": "Die Lotosblüte",
+        "es": "La flor de loto",
+        "fi": "Lootuskukka",
+        "gu": "કમળનું ફૂલ",
+        "he": "פרח הלוטוס",
+        "hr": "Cvijet lotosa",
+        "it": "Il fiore di loto",
+        "ka": "ლოტუსის ყვავილი",
+        "lv": "Lotosa zieds",
+        "nl": "De lotusbloem",
+        "pt_BR": "A flor de lótus",
+        "ru": "Цветок лотоса",
+        "sk": "Lotosový kvet",
+        "sl": "Lotusov cvet",
+        "sv": "Lotusblomman",
+        "tr": "Nilüfer",
+        "uk": "Квітка лотоса"
+      },
+      "size": 600,
+      "gridStep": 50,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -50,
+          "centerY": -86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 50,
+          "centerY": -86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 100,
+          "centerY": 0,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 50,
+          "centerY": 86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -50,
+          "centerY": 86,
+          "radius": 100,
+          "start": 0,
+          "end": 360
+        }
+      ]
+    }
+  ]
+}

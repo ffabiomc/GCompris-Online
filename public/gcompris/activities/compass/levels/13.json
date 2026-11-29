@@ -1,0 +1,141 @@
+{
+  "objective": {
+    "en": "The swirl",
+    "ar": "الدوامة",
+    "bg": " Вихрушката",
+    "ca": "El remolí",
+    "ca@valencia": "El remolí",
+    "cs": "Vír",
+    "es": "El remolino",
+    "gu": "વમળ",
+    "he": "הסחרור",
+    "hr": "Vrtlog",
+    "it": "Il vortice",
+    "ka": "მორევი",
+    "lv": "Virpulis",
+    "nl": "De werveling",
+    "pt_BR": "O redemoinho",
+    "ru": "Вихрь",
+    "sk": "Špirála",
+    "sl": "Vrtinec",
+    "sv": "Virveln",
+    "tr": "Girdap",
+    "uk": "Вихор"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "title": {
+        "en": "The swirl",
+        "ar": "الدوامة",
+        "bg": " Вихрушката",
+        "ca": "El remolí",
+        "ca@valencia": "El remolí",
+        "cs": "Vír",
+        "es": "El remolino",
+        "gu": "વમળ",
+        "he": "הסחרור",
+        "hr": "Vrtlog",
+        "it": "Il vortice",
+        "ka": "მორევი",
+        "lv": "Virpulis",
+        "nl": "De werveling",
+        "pt_BR": "O redemoinho",
+        "ru": "Вихрь",
+        "sk": "Špirála",
+        "sl": "Vrtinec",
+        "sv": "Virveln",
+        "tr": "Girdap",
+        "uk": "Вихор"
+      },
+      "size": 660,
+      "gridStep": 30,
+      "steps": [
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 60,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 120,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 180,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": 0,
+          "centerY": 0,
+          "radius": 240,
+          "start": 0,
+          "end": 360
+        },
+        {
+          "centerX": -60,
+          "centerY": 0,
+          "radius": 60,
+          "start": 270,
+          "end": 90
+        },
+        {
+          "centerX": 0,
+          "centerY": -60,
+          "radius": 60,
+          "start": 0,
+          "end": 180
+        },
+        {
+          "centerX": 60,
+          "centerY": 0,
+          "radius": 60,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": 0,
+          "centerY": 60,
+          "radius": 60,
+          "start": 180,
+          "end": 360
+        },
+        {
+          "centerX": -180,
+          "centerY": 0,
+          "radius": 60,
+          "start": 90,
+          "end": 270
+        },
+        {
+          "centerX": 0,
+          "centerY": -180,
+          "radius": 60,
+          "start": 180,
+          "end": 360
+        },
+        {
+          "centerX": 180,
+          "centerY": 0,
+          "radius": 60,
+          "start": 270,
+          "end": 90
+        },
+        {
+          "centerX": 0,
+          "centerY": 180,
+          "radius": 60,
+          "start": 0,
+          "end": 180
+        }
+      ]
+    }
+  ]
+}

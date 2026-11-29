@@ -4975,6 +4975,48 @@
     ]
   },
   {
+    "file": "activities/compass/compass.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/compass/resource/angle.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/compass/resource/compass.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/compass/resource/leg.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/compass/resource/pen.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/compass/resource/step.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2026 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/crane/crane.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
