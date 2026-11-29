@@ -3832,6 +3832,7 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/number_sequence/resource/sapin2.svg` | GPL-3.0-or-later | 2000-2018 Timothée Giet (Original images from Olivier Ponchaut (https://github.com/gcompris/GCompris-gtk/blob/master/src/drawnumber-activity/resources/drawnumber/README)) |
 | `activities/numbers-odd-even/numbers-odd-even.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/ordering_alphabets/ordering_alphabets.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
+| `activities/ordering_chronology/ordering_chronology.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/ordering_numbers/ordering_numbers.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/ordering_sentences/ordering_sentences.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |
 | `activities/oware/oware.svg` | CC-BY-SA-4.0 | 2021 Timothée Giet |

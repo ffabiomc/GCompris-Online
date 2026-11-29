@@ -1,0 +1,62 @@
+{
+  "objective": {
+    "en": "Tux gathers an apple.",
+    "ar": "يلتقط «تُكس»  تفاحة.",
+    "az": "Tuks alma yığır.",
+    "be": "Тукс дастае яблык.",
+    "bg": "Тъкс събира ябълки.",
+    "br": "Dastum a ra Tuks un aval.",
+    "ca": "En Tux cull una poma.",
+    "ca@valencia": "En Tux cull una poma.",
+    "cs": "Tux sbírá jablko.",
+    "de": "Tux pflückt einen Apfel.",
+    "el": "Ο Tux μαζεύει ένα μήλο.",
+    "eo": "Tux kolektas pomon.",
+    "es": "Tux recoge una manzana.",
+    "et": "Tux ja õunapuu.",
+    "eu": "Tuxek sagar bat jasotzen du.",
+    "fi": "Tux poimii omenan.",
+    "fr": "Tux ramasse une pomme.",
+    "gl": "Tux recolle unha mazá.",
+    "gu": "ટક્સ સફરજન એકત્રિત કરે છે.",
+    "he": "טאקס אוסף תפוח.",
+    "hr": "Tux skuplja jabuku.",
+    "hu": "Tux almafát nevel.",
+    "id": "Tux mengumpulkan apel.",
+    "it": "Tux raccoglie una mela.",
+    "ka": "ტუქსი აგროვებს ვაშლებს.",
+    "kn": "ಟಕ್ಸ್ ಆಪಲ್ ಸಂಗ್ರಹಿಸುವನು .",
+    "lt": "Tuksas pasiima obuolį.",
+    "lv": "Tukss vāc ābolus.",
+    "mk": "Тукс собира јаболко.",
+    "ml": "ടക്സ് ആപ്പിൾ പെറുക്കുന്നു.",
+    "nl": "Tux pakt een appel.",
+    "nn": "Tux og epletreet",
+    "pl": "Tux zbiera jabłko.",
+    "pt": "O Tux apanha uma maçã.",
+    "pt_BR": "Tux pega uma maçã.",
+    "ro": "Tux culege un măr.",
+    "ru": "Тукс собирает яблоки.",
+    "sa": "टक्सः एकं सेबं सङ्गृह्णाति।",
+    "sk": "Tux zbiera jablko.",
+    "sl": "Tux zbira jabolka.",
+    "sq": "Tux-i merr një mollë.",
+    "sv": "Tux plockar ett äpple.",
+    "sw": "Tux anakusanya tufaha.",
+    "ta": "டக்ஸ் ஆப்பிளை சேகரிக்கிறது.",
+    "tr": "Tux bir elma topladı.",
+    "uk": "Тукс збирає яблука.",
+    "zh_TW": "小企鵝收集蘋果。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "values": [
+        "activities/chronos/resource/images/tuxtree-01.svg",
+        "activities/chronos/resource/images/tuxtree-02.svg",
+        "activities/chronos/resource/images/tuxtree-03.svg",
+        "activities/chronos/resource/images/tuxtree-04.svg"
+      ]
+    }
+  ]
+}

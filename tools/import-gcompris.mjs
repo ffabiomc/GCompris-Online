@@ -450,7 +450,9 @@ for (const act of manifest.activities) {
       info.levels.push({ id: String(i + 1), file: rel });
     });
   }
-  for (const level of act.datasetQml ? [] : (plain(p.levels) ?? [])) {
+  // `levels` in the manifest overrides ActivityInfo's (ordering_chronology
+  // ships its example levels disabled upstream).
+  for (const level of act.datasetQml ? [] : (act.levels ?? plain(p.levels) ?? [])) {
     const levelFile = path.join(dir, "resource", level, "Data.qml");
     const d = act.engine === "memory" || act.evalData ? null : qmlProperties(levelFile);
     const data = d

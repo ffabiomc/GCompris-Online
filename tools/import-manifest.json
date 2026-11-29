@@ -575,6 +575,19 @@
       }
     },
     {
+      "id": "ordering_chronology",
+      "engine": "ordering",
+      "evalData": true,
+      "options": {
+        "mode": "chronology"
+      },
+      "levels": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
       "id": "gnumch-equality",
       "engine": "gnumch",
       "options": {
@@ -2710,6 +2723,10 @@
     "g24Instruction": {
       "ctx": "Guess24",
       "msgid": "Use the four numbers with given operators to find 24."
+    },
+    "orderChronology": {
+      "ctx": "ordering",
+      "msgid": "Drag and drop the items in chronological order."
     }
   },
   "voices": [

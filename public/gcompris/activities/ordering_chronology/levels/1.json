@@ -1,0 +1,61 @@
+{
+  "objective": {
+    "en": "Cycle of life of a flower.",
+    "ar": "دورة حياة زهرة.",
+    "az": "Bir çiçəyin həyat dövrü.",
+    "bg": "Жизнен цикъл на цветята.",
+    "br": "Kelc'hiad buhez ur vleunienn",
+    "ca": "Cicle de vida d'una flor.",
+    "ca@valencia": "Cicle de vida d'una flor.",
+    "cs": "Cyklus života květiny.",
+    "de": "Lebenszyklus einer Blume.",
+    "el": "Ο κύκλος ζωής ενός λουλουδιού.",
+    "eo": "Ciklo de vivo de floro.",
+    "es": "Ciclo de vida de una flor.",
+    "et": "Lille elutsükkel.",
+    "eu": "Lore baten bizitzaren zikloa.",
+    "fi": "Kukan elämänkierto.",
+    "fr": "Cycle de vie d'une fleur.",
+    "gl": "Ciclo de vida dunha flor.",
+    "gu": "ફૂલનું જીવનચક્ર.",
+    "he": "מחזור החיים של פרח.",
+    "hr": "Životni ciklus cvijeta.",
+    "hu": "Egy virág életciklusai.",
+    "id": "Siklus hidup setangkai bunga.",
+    "it": "Ciclo di vita di un fiore.",
+    "ka": "ყვავილის ცხოვრები სტილი.",
+    "kn": "ಒಂದು ಹೂವಿನ ಜೀವನ ಚಕ್ರ.",
+    "lt": "Gėlės gyvavimo ciklas.",
+    "lv": "Puķes dzīves cikls.",
+    "mk": "Циклус на живот на цвет.",
+    "ml": "ഒരു പൂവിന്റെ ജീവിത ചക്രം.",
+    "nl": "Levenscyclus van een bloem.",
+    "nn": "Hagestell",
+    "pl": "Cykl życia kwiatu.",
+    "pt": "Ciclo da vida de uma flor.",
+    "pt_BR": "Ciclo de vida de uma flor.",
+    "ro": "Ciclul vieții unei flori.",
+    "ru": "Жизненный цикл цветка.",
+    "sa": "पुष्पस्य जीवनचक्रम् ।",
+    "sk": "Životný cyklus kvetiny.",
+    "sl": "Cikel življenja rože.",
+    "sq": "Cikli i jetës i një luleje.",
+    "sv": "En blommas livscykel.",
+    "sw": "Mzunguko wa maisha ya maua.",
+    "ta": "ஒரு பூவின் வாழ்க்கைச் சுழற்சி.",
+    "tr": "Bir çiçeğin yaşam çevrimi.",
+    "uk": "Цикл життя квітки.",
+    "zh_TW": "花的一生。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "values": [
+        "activities/chronos/resource/images/garden-01.svg",
+        "activities/chronos/resource/images/garden-02.svg",
+        "activities/chronos/resource/images/garden-03.svg",
+        "activities/chronos/resource/images/garden-04.svg"
+      ]
+    }
+  ]
+}

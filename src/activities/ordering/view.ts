@@ -15,6 +15,7 @@ const INSTRUCTION: Record<string, string> = {
   "alphabets-ascending": "orderAlphaAsc",
   "alphabets-descending": "orderAlphaDesc",
   sentences: "orderSentences",
+  chronology: "orderChronology",
 };
 
 export const orderingEngine: Engine = {
@@ -58,7 +59,7 @@ export const orderingEngine: Engine = {
       expected = g.expected;
       target.replaceChildren();
       origin.replaceChildren(...g.shuffled.map(item));
-      const key = lv.instruction ? "" : mode === "sentences" ? INSTRUCTION.sentences : INSTRUCTION[`${mode}-${lv.mode}`];
+      const key = lv.instruction ? "" : mode === "sentences" || mode === "chronology" ? INSTRUCTION[mode] : INSTRUCTION[`${mode}-${lv.mode}`];
       instruction.textContent = lv.instruction ?? ctx.t(key);
       blocked = false;
       update();

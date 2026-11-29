@@ -1,0 +1,62 @@
+{
+  "objective": {
+    "en": "Travel to the Moon.",
+    "ar": "السفر إلى القمر.",
+    "az": "Aya səyahət",
+    "bg": "Пътуване до Луната.",
+    "br": "Beaj betek al Loar.",
+    "ca": "Viatge a la Lluna.",
+    "ca@valencia": "Viatge a la Lluna.",
+    "cs": "Cesta na Měsíc.",
+    "de": "Reise zum Mond.",
+    "el": "Από τη Γη στη Σελήνη.",
+    "eo": "Vojaĝu al la Luno.",
+    "es": "Viaje a la Luna.",
+    "et": "Reisi Kuule.",
+    "eu": "Ilargira bidaia.",
+    "fi": "Matkusta kuuhun.",
+    "fr": "Voyage vers la Lune.",
+    "gl": "Viaxe á Lúa.",
+    "gu": "ચંદ્રની મુસાફરી.",
+    "he": "מסע לירח.",
+    "hr": "Putovanje na Mjesec.",
+    "hu": "Utazás a Holdra.",
+    "id": "Perjalanan ke Bulan.",
+    "it": "Viaggia sulla luna.",
+    "ka": "მოგზაურობა მთვარემდე.",
+    "kab": "Inig ɣer wayyur.",
+    "kn": "ಚಂದ್ರನತ್ತ ಪ್ರಯಾಣ.",
+    "lt": "Kelionė į mėnulį.",
+    "lv": "Ceļojums uz Mēnesi.",
+    "mk": "Патување на Месечината.",
+    "ml": "ചന്ദ്രനിലേക്കുള്ള യാത്ര.",
+    "nl": "Reis naar de Maan.",
+    "nn": "Månevandringa",
+    "pl": "Podróż na Księżyc.",
+    "pt": "Viagem à Lua.",
+    "pt_BR": "Viagem à Lua.",
+    "ro": "Călătorie spre Lună.",
+    "ru": "Путешествие на Луну.",
+    "sa": "चन्द्रं प्रति यात्रा ।",
+    "sk": "Cesta na Mesiac.",
+    "sl": "Potovanje na luno.",
+    "sq": "Shkoni në Hënë.",
+    "sv": "Resa till månen.",
+    "sw": "Kusafiri kwa Mwezi.",
+    "ta": "சந்திரனுக்கு பயணம்.",
+    "tr": "Aya Yolculuk.",
+    "uk": "Подорож на Місяць.",
+    "zh_TW": "到月球旅行。"
+  },
+  "difficulty": 5,
+  "data": [
+    {
+      "values": [
+        "activities/chronos/resource/images/moon-01.svg",
+        "activities/chronos/resource/images/moon-02.svg",
+        "activities/chronos/resource/images/moon-03.svg",
+        "activities/chronos/resource/images/moon-04.svg"
+      ]
+    }
+  ]
+}
