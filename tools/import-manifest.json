@@ -2408,6 +2408,21 @@
           "to": "activities/traffic/resource"
         }
       ]
+    },
+    {
+      "id": "railroad",
+      "engine": "railroad",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/railroad/resource",
+          "to": "activities/railroad/resource"
+        },
+        {
+          "from": "src/activities/railroad/resource/sounds",
+          "to": "activities/railroad/resource/sounds"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -4219,6 +4234,14 @@
     "skUndoCount": {
       "ctx": "ActivityConfig",
       "msgid": "Number of undo: %1"
+    },
+    "rrIntro1": {
+      "ctx": "Railroad",
+      "msgid": "Observe and remember the train before the timer ends and then drag the items to set up a similar train."
+    },
+    "rrIntro2": {
+      "ctx": "Railroad",
+      "msgid": "If you forgot the model, you can click on the Hint button to view it again."
     }
   },
   "voices": [

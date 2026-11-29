@@ -1,0 +1,129 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.railroad {
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.rr-top {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 20%;
+}
+
+.rr-train {
+  position: absolute;
+  left: 2px;
+  bottom: 0;
+  display: flex;
+  min-height: calc(var(--cell) * 0.42);
+  z-index: 1;
+}
+
+.rr-item {
+  display: block;
+  -webkit-user-drag: none;
+  touch-action: none;
+  cursor: grab;
+  transition: scale 0.1s;
+}
+
+.rr-train .rr-item {
+  width: var(--cell);
+  height: calc(var(--cell) * 0.42);
+  object-fit: contain;
+}
+
+.rr-samples {
+  position: absolute;
+  left: 0;
+  top: 20%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 1fr);
+  grid-auto-rows: var(--row);
+  z-index: 2;
+}
+
+.rr-samples[hidden] {
+  display: none;
+}
+
+.rr-cell {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.rr-samples .rr-item {
+  width: var(--sample);
+  height: calc(var(--sample) * 100 / 240);
+}
+
+@media (hover: hover) {
+  .rr-samples .rr-item:hover,
+  [data-phase="build"] .rr-train .rr-item:hover {
+    scale: 1.1;
+  }
+}
+
+.rr-rails span {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #8c8c8c;
+  z-index: 1;
+}
+
+[data-phase="intro"] .rr-rails,
+[data-phase="show"] .rr-rails,
+[data-phase="leaving"] .rr-rails,
+[data-phase="hint"] .rr-rails {
+  display: none;
+}
+
+.rr-ghost {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  pointer-events: none;
+  aspect-ratio: 240 / 100;
+}
+
+.rr-controls {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 3;
+}
+
+.rr-ok,
+.rr-hint {
+  width: min(64px, 9vh);
+  height: min(64px, 9vh);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.rr-ok img,
+.rr-hint img {
+  width: 100%;
+  height: 100%;
+}
+
+.rr-ok[hidden] {
+  display: none;
+}
