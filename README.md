@@ -6,6 +6,8 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 
 ## Estado atual
 
+**Porte concluído: 203 de 205 atividades do GCompris.** As duas que faltam não são atividades: `menu` é a página inicial (aqui substituída pelo menu do site) e `template` é o modelo vazio usado para criar atividades novas no original. Todas foram testadas em computador, celular (retrato e paisagem) e tablet.
+
 | Atividade original | Status |
 |---|---|
 | `clickgame`: Clique em mim | ✅ 6 níveis |
@@ -154,6 +156,7 @@ O núcleo já faz o seguinte:
 - atalhos de teclado (dígitos, Backspace, Enter, Esc)
 - nível atual e preferências salvos no navegador
 - **64 idiomas** vindos das traduções oficiais, incluindo idiomas escritos da direita para a esquerda
+- instalável como app (no celular: *Adicionar à tela inicial*) e uso **offline**: o `public/sw.js` guarda o site e cada atividade já aberta, que passa a funcionar sem internet
 
 ## Rodando
 
@@ -330,6 +333,6 @@ Atividades que compartilham código no original compartilham a engine aqui. É o
 
 ## Licença
 
-O código é **GPL-3.0-or-later**, a mesma licença do GCompris. A exceção é `src/activities/analog_electricity/cktsim.js`, o simulador de circuitos do MIT usado pelo original, que mantém sua licença **AGPL-3.0-only**. Os assets importados mantêm a licença de origem (CC-BY-SA-4.0, CC0-1.0, GPL, OFL-1.1 e outras). A lista arquivo por arquivo, com autoria, está em [`ASSETS.md`](ASSETS.md), e os textos das licenças em `LICENSES/`.
+O código é **GPL-3.0-or-later**, a mesma licença do GCompris. A exceção é `src/activities/analog_electricity/cktsim.js`, o simulador de circuitos do MIT usado pelo original, que mantém sua licença **AGPL-3.0-only**. Os assets importados mantêm a licença de origem (CC-BY-SA-4.0, CC0-1.0, GPL, OFL-1.1 e outras). A lista arquivo por arquivo, com autoria, está em [`ASSETS.md`](ASSETS.md), e os textos das licenças em `LICENSES/`. Os ícones do app (`public/icon-192.png` e `public/icon-512.png`) são derivados de `core/resource/tuxballoon.svg` (CC-BY-SA-4.0, Timothée Giet) e seguem a mesma licença.
 
 GCompris é © Bruno Coudoin, Timothée Giet e a comunidade KDE. Este projeto não é afiliado ao KDE.

@@ -53,3 +53,10 @@ async function boot() {
 }
 
 boot();
+
+// Instalável e offline (só no build: no dev o cache atrapalharia).
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  addEventListener("load", () => {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+  });
+}
