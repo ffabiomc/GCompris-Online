@@ -1,0 +1,311 @@
+{
+  "objective": {
+    "en": "Using both the main area and the loop area.",
+    "ar": "استعمل المنطقة الرئيسة ومنطقة الحلقات معًا.",
+    "az": "Əsas və sonsuz təkrarlanma sahəsinin hər ikisiniz istifadə edin.",
+    "bg": "Използване както на основната зона, така и на зоната на контура.",
+    "br": "Implijout an tachennoù pennañ ha boukl.",
+    "ca": "S'usen ambdues, tant l'àrea principal com l'àrea de bucle.",
+    "ca@valencia": "S'utilitzen ambdues, tant l'àrea principal com l'àrea de bucle.",
+    "cs": "Použití jak hlavní, tak smyčkové oblasti.",
+    "de": "Verwende sowohl den Hauptbereich als auch den Schleifenbereich.",
+    "el": "Χρήση και της κύριας περιοχής και της περιοχής του βρόχου.",
+    "eo": "Uzante kaj la ĉefan areon kaj la bukloareon.",
+    "es": "Usando el área principal y el área del bucle.",
+    "et": "Kasutades nii põhiala kui ka silmusala.",
+    "eu": "Biak, eremu nagusia eta begizta eremua erabiltzea.",
+    "fi": "Käyttämällä sekä pääaluetta että silmukka-aluetta.",
+    "fr": "Utilisation à la fois de la zone principale et de la zone de boucle.",
+    "gl": "Usando tanto a zona principal como a zona de bucle.",
+    "gu": "મુખ્ય વિસ્તાર અને લૂપ વિસ્તાર બંનેનો ઉપયોગ કરીને.",
+    "he": "שימוש באזור המרכזי ובאזור הלולאה.",
+    "hr": "Korištenje glavne funkcije i područja petlje.",
+    "hu": "A főablak és a hurok terület használatával.",
+    "id": "Memakai area utama dan area pengulangan.",
+    "it": "Utilizzo dell'area principale e dell'area dei cicli.",
+    "ka": "მთავარი და მარყუჟის ალაგის გამოყენებით.",
+    "kn": "ಪ್ರಧಾನ ವಿಭಾಗ ಮತ್ತು ಲೂಪ್ ವಿಭಾಗವನ್ನು ಬಳಸುವುದು.",
+    "lt": "Naudojamasi  pagrindine sritimi ir ciklo sritimi.",
+    "lv": "sIzmantojot gan pamata zonu, gan cikla zonu.",
+    "mk": "Користејќи ја и главната област и областа на јамката.",
+    "ml": "പ്രധാന വിഭാഗവും ലൂപ് വിഭാഗവും ഉപയോഗിച്ചുകൊണ്ട്.",
+    "nl": "Zowel het hoofdgebied als het lusgebied wordt gebruikt.",
+    "nn": "Bruk både hovudfunksjonsområdet og lykkjeområdet",
+    "pl": "Używanie zarówno obszaru głównego jak i pętli.",
+    "pt": "A usar tanto a área principal como a do ciclo.",
+    "pt_BR": "Usando a área principal e a área de laço.",
+    "ro": "Folosind atât zona principală cât și zona de buclă.",
+    "ru": "Использовать главную область и область цикла.",
+    "sa": "मुख्यक्षेत्रस्य लूप् क्षेत्रस्य च उपयोगेन ।",
+    "sl": "Uporaba obeh glavnega območja in območja zanke.",
+    "sq": "Duke përdorur si zonën kryesore, ashtu edhe atë të veprimeve.",
+    "sv": "Med användning av både huvudarean och snurrarean.",
+    "sw": "Kutumia eneo kuu na eneo la kitanzi.",
+    "ta": "முக்கிய பிரிவு மற்றும் லூப் பிரிவைப் பயன்படுத்தி.",
+    "tr": "Hem ana alan hem döngü alanı kullanılıyor.",
+    "uk": "Використовувати основну панель і панель циклу.",
+    "zh_TW": "同時使用主程式區與迴圈區。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "map": [
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        }
+      ],
+      "fish": {
+        "x": 3,
+        "y": 1
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "execute-loop"
+      ],
+      "maxNumberOfInstructions": 5
+    },
+    {
+      "map": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        }
+      ],
+      "fish": {
+        "x": 1,
+        "y": 3
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "execute-loop"
+      ],
+      "maxNumberOfInstructions": 4
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        }
+      ],
+      "fish": {
+        "x": 3,
+        "y": 3
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "execute-loop"
+      ],
+      "maxNumberOfInstructions": 6
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 3
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 3
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "execute-loop"
+      ],
+      "maxNumberOfInstructions": 8
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 2
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 2
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "execute-loop"
+      ],
+      "maxNumberOfInstructions": 8
+    }
+  ]
+}

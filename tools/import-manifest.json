@@ -2521,6 +2521,18 @@
           "to": "activities/balancebox/resource"
         }
       ]
+    },
+    {
+      "id": "programmingMaze",
+      "engine": "programmingMaze",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/programmingMaze/resource",
+          "to": "activities/programmingMaze/resource"
+        }
+      ],
+      "evalData": true
     }
   ],
   "coreAssets": [
@@ -4523,6 +4535,86 @@
     "wcIntro3": {
       "ctx": "Watercycle",
       "msgid": "Your goal is to complete the water cycle before Tux reaches home. Click on the different components which make up the water cycle. First click on the sun, then on the cloud, the water pumping station near the river, the sewage treatment, and at last regulate the switch to provide water to Tux's shower."
+    },
+    "pmConstraint": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Reach the fish in less than %1 instructions."
+    },
+    "pmMain": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Main function"
+    },
+    "pmProcedure": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Procedure"
+    },
+    "pmLoop": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Loop"
+    },
+    "pmT1a": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Instruction Area:"
+    },
+    "pmT1b": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "There are 3 instructions which you can use to code and lead Tux to the fish:"
+    },
+    "pmT1c": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "<b>1. Move forward:</b> Moves Tux one step forward in the direction it is facing."
+    },
+    "pmT1d": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "<b>2. Turn left:</b> Turns Tux to the left."
+    },
+    "pmT1e": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "<b>3. Turn right:</b> Turns Tux to the right."
+    },
+    "pmT2a": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Main Function:"
+    },
+    "pmT2b": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "The execution of the code starts here."
+    },
+    "pmT2c": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "-Click on any instruction in the <b>instruction area</b> to add it to the <b>Main Function</b>."
+    },
+    "pmT2d": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "-The instructions will execute in order until there's none left, or until a dead-end, or when Tux reaches the fish."
+    },
+    "pmT3a": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Procedure:"
+    },
+    "pmT3b": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "<b>Procedure</b> is a reusable set of instructions which can be <b>used in the code by calling it where needed</b>."
+    },
+    "pmT3c": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "-To <b>switch</b> between the <b>Procedure area</b> and the <b>Main Function area</b> to add your code, click on the <b>Procedure</b> or <b>Main Function</b> label."
+    },
+    "pmT4a": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "Loop:"
+    },
+    "pmT4b": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "<b>Loop</b> is a sequence of instructions that is <b>continually repeated the number of times defined by the number inside it</b>."
+    },
+    "pmT4c": {
+      "ctx": "ProgrammingMaze",
+      "msgid": "-To <b>switch</b> between the <b>Loop area</b> and the <b>Main Function area</b> to add your code, click on the <b>Loop</b> or <b>Main Function</b> label."
+    },
+    "pmChoose": {
+      "ctx": "InstructionArea",
+      "msgid": "Choose the instructions"
     }
   },
   "voices": [

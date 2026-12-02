@@ -297,7 +297,9 @@ function evalJsLibrary(file) {
     .join("\n");
   const names = [...code.matchAll(/^var\s+(\w+)/gm)].map((m) => m[1]);
   const s = memoryStubs;
-  return new Function("qsTr", "Memory", "GCompris", "Core", `${code}\nreturn { ${names.join(", ")} };`)(s.qsTr, s.Memory, s.GCompris, s.Core);
+  // Qt.createComponent and friends: unused by the data, stubbed out
+  const Qt = new Proxy({}, { get: () => () => null });
+  return new Function("qsTr", "Memory", "GCompris", "Core", "Qt", `${code}\nreturn { ${names.join(", ")} };`)(s.qsTr, s.Memory, s.GCompris, s.Core, Qt);
 }
 function evalMemoryDataQml(file) {
   const props = qmlProperties(file);

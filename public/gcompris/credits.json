@@ -22747,6 +22747,55 @@
     ]
   },
   {
+    "file": "activities/programmingMaze/programmingMaze.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/programmingMaze/resource/background-pm.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/programmingMaze/resource/call-procedure.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/programmingMaze/resource/execute-loop.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/programmingMaze/resource/move-forward.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/programmingMaze/resource/turn-left.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/programmingMaze/resource/turn-right.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2019-2021 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/railroad/railroad.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

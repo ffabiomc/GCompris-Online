@@ -1,0 +1,273 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+
+.programming-maze {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 12px;
+  padding: 10px 10px calc(var(--bar) * 1.2);
+  box-sizing: border-box;
+  background-size: cover;
+  user-select: none;
+  -webkit-user-select: none;
+  --cell: clamp(44px, 7vmin, 76px);
+}
+
+.pm-left,
+.pm-right {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  min-width: 0;
+}
+
+.pm-maze {
+  flex: 1;
+  min-height: 120px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  container-type: size;
+}
+
+.pm-board {
+  position: relative;
+  aspect-ratio: var(--cols) / var(--rows);
+  width: min(100cqw, 100cqh * var(--cols) / var(--rows));
+}
+
+.pm-tile,
+.pm-fish,
+.pm-tux {
+  position: absolute;
+  width: calc(100% / var(--cols));
+  height: calc(100% / var(--rows));
+  -webkit-user-drag: none;
+}
+
+.pm-fish,
+.pm-tux {
+  object-fit: contain;
+  padding: 1.5%;
+  box-sizing: border-box;
+}
+
+.pm-tux {
+  z-index: 1;
+  transition-property: left, top, rotate;
+  transition-timing-function: ease-in-out;
+}
+
+.pm-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.5);
+  color: #373737;
+  font: inherit;
+  font-size: clamp(15px, 2.4vmin, 22px);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.pm-header.static {
+  background: rgba(255, 255, 255, 0.85);
+  cursor: default;
+}
+
+.pm-header.active {
+  background: #fff;
+  box-shadow: 0 0 0 3px #e77935;
+}
+
+.pm-header img {
+  height: 28px;
+}
+
+.pm-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pm-instruction,
+.pm-cell {
+  position: relative;
+  width: var(--cell);
+  height: var(--cell);
+  padding: 4px;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.pm-instruction img,
+.pm-cell img {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.pm-instruction.clicked {
+  animation: pm-click 0.3s;
+}
+
+@keyframes pm-click {
+  50% {
+    scale: 0.8;
+  }
+}
+
+.pm-palette.full .pm-instruction,
+.running .pm-instruction {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.pm-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pm-constraint {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #373737;
+  font-size: clamp(14px, 2.2vmin, 20px);
+}
+
+.pm-run {
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.pm-run.small {
+  width: 44px;
+  height: 44px;
+}
+
+.pm-run img {
+  width: 100%;
+  height: 100%;
+}
+
+.running .pm-run {
+  opacity: 0.5;
+}
+
+.pm-code {
+  display: grid;
+  grid-template-columns: repeat(4, var(--cell));
+  grid-auto-rows: var(--cell);
+  gap: 6px;
+  align-content: start;
+  min-height: calc(var(--cell) * 2 + 18px);
+  padding: 6px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.pm-code.active {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.pm-cell.editing {
+  box-shadow: inset 0 0 0 100px rgba(255, 0, 0, 0.2);
+}
+
+.pm-cell.current {
+  background: #f3bc9a;
+}
+
+.pm-cell.dragging {
+  opacity: 0.3;
+}
+
+.pm-delete {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #d33;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pm-ghost {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.pm-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pm-sub[hidden],
+.pm-loop[hidden] {
+  display: none;
+}
+
+.pm-loop {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pm-loop-button,
+.pm-loop-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  color: #373737;
+  font: inherit;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.pm-loop-button {
+  cursor: pointer;
+}
+
+@media (max-aspect-ratio: 1/1) {
+  .programming-maze {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    overflow-y: auto;
+    --cell: clamp(40px, 10vw, 60px);
+  }
+  .pm-maze {
+    flex: none;
+    height: 30vh;
+  }
+}

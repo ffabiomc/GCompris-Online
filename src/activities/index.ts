@@ -63,6 +63,7 @@
 //   baby_wordprocessor ← baby_wordprocessor
 //   land_safe    ← land_safe
 //   sketch       ← sketch
+//   programmingMaze ← programmingMaze
 //   balancebox   ← balancebox
 //   watercycle   ← watercycle
 //   share        ← share
@@ -143,6 +144,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   share: () => import("./share/view").then((m) => m.shareEngine),
   watercycle: () => import("./watercycle/view").then((m) => m.watercycleEngine),
   balancebox: () => import("./balancebox/view").then((m) => m.balanceboxEngine),
+  programmingMaze: () => import("./programmingMaze/view").then((m) => m.programmingMazeEngine),
   sketch: () => import("./sketch/view").then((m) => m.sketchEngine),
   land_safe: () => import("./land_safe/view").then((m) => m.landSafeEngine),
   gravity: () => import("./gravity/view").then((m) => m.gravityEngine),

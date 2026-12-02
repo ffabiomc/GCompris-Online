@@ -1,0 +1,299 @@
+{
+  "objective": {
+    "en": "Using the main area only.",
+    "ar": "استعمل المنطقة الرئيسة فقط.",
+    "az": "Yalnız əsas sahəni istifadə edin.",
+    "bg": "Използване само на основната област.",
+    "br": "Implijout an dachenn bennañ hekpen.",
+    "ca": "Només s'usa l'àrea principal.",
+    "ca@valencia": "Només s'utilitza l'àrea principal.",
+    "cs": "Použít pouze hlavní oblast.",
+    "de": "Benutze nur den Hauptbereich.",
+    "el": "Χρήση της κύριας περιοχής μόνο.",
+    "eo": "Uzante la ĉefan areon nur.",
+    "es": "Usando solo el área principal.",
+    "et": "Kasutades ainult põhiala.",
+    "eu": "Eremu nagusia bakarrik erabiltzea.",
+    "fi": "Käytä vain pääaluetta.",
+    "fr": "Utilise uniquement la zone principale.",
+    "gl": "Usando só a zona principal.",
+    "gu": "માત્ર મુખ્ય વિસ્તારનો ઉપયોગ કરીને.",
+    "he": "שימוש באזור המרכזי בלבד.",
+    "hr": "Korištenje samo glavne funkcije.",
+    "hu": "Csak a fő területet használva.",
+    "id": "Hanya memakai area utama.",
+    "it": "Utilizzo della sola area principale.",
+    "ka": "მხოლოდ, მთავარი ალაგის გამოყენებით.",
+    "kn": "ಪ್ರಧಾನ ವಿಭಾಗವನ್ನು ಮಾತ್ರ ಬಳಸುವುದು.",
+    "lt": "Naudojamasi tik pagrindine sritimi.",
+    "lv": "Izmantojot tikai pamata zonu.",
+    "mk": "Користење само на главната област.",
+    "ml": "പ്രധാവ വിഭാഗം മാത്രം ഉപയോഗിച്ചുകൊണ്ട്.",
+    "nl": "Alleen het hoofdgebied wordt gebruikt.",
+    "nn": "Bruk berre hovudfunksjonsområdet",
+    "pl": "Używanie tylko obszaru głównego.",
+    "pt": "A usar apenas a área principal.",
+    "pt_BR": "Usando somente a área principal.",
+    "ro": "Folosind doar zona principală.",
+    "ru": "Использовать только главную область.",
+    "sa": "केवलं मुख्यक्षेत्रस्य उपयोगः।",
+    "sk": "Použiť len hlavnú oblasť.",
+    "sl": "Uporaba samo glavnega območja.",
+    "sq": "Duke përdorur vetëm zonën kryesore.",
+    "sv": "Bara med användning av huvudarean.",
+    "sw": "Tumia eneo kuu tu.",
+    "ta": "முக்கிய பகுதியை மட்டும் பயன்படுத்தி.",
+    "tr": "Yalnızca ana alan kullanılıyor.",
+    "uk": "Використовувати лише основну панель.",
+    "zh_TW": "只使用主程式區。"
+  },
+  "difficulty": 3,
+  "data": [
+    {
+      "map": [
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 2
+        }
+      ],
+      "fish": {
+        "x": 3,
+        "y": 2
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right"
+      ],
+      "maxNumberOfInstructions": 4
+    },
+    {
+      "map": [
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        }
+      ],
+      "fish": {
+        "x": 3,
+        "y": 1
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right"
+      ],
+      "maxNumberOfInstructions": 8
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        }
+      ],
+      "fish": {
+        "x": 2,
+        "y": 3
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right"
+      ],
+      "maxNumberOfInstructions": 14
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 2
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 2
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right"
+      ],
+      "maxNumberOfInstructions": 14
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 2
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 2
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right"
+      ],
+      "maxNumberOfInstructions": 15
+    }
+  ]
+}

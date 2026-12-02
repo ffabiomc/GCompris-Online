@@ -1,0 +1,340 @@
+{
+  "objective": {
+    "en": "Using both the main area and the procedure area.",
+    "ar": "استعمل المنطقة الرئيسة ومنطقة الإجراءات معًا.",
+    "az": "Əsas və prosedura sahəsinin hər ikisini istifadə edin.",
+    "be": "Выкарыстанне зоны праграмы і зоны працэдуры разам.",
+    "bg": "Използване както на основната зона, така и на зоната на обработване.",
+    "br": "Implijout an dachenn bennañ hag an dachenn argerzhadurel.",
+    "ca": "S'usen ambdues, tant l'àrea principal com l'àrea de procediment.",
+    "ca@valencia": "S'utilitzen ambdues, tant l'àrea principal com l'àrea de procediment.",
+    "cs": "Použití jak hlavní, tak procedurové oblasti.",
+    "de": "Benutze sowohl den Hauptbereich als auch den Anweisungsbereich.",
+    "el": "Χρήση και της κύριας περιοχής και της περιοχής με τις διαδικασίες.",
+    "eo": "Uzante kaj la ĉefan areon kaj la procedareon.",
+    "es": "Usando el área principal y el área del procedimiento.",
+    "et": "Kasutades nii peamist ala kui ka protseduuriala.",
+    "eu": "Biak, eremu nagusia eta prozedura eremua erabiltzea.",
+    "fi": "Käyttäen sekä pääaluetta että toimenpidealuetta.",
+    "fr": "Utilisation à la fois de la zone principale et la zone de procédure.",
+    "gl": "Usando tanto a zona principal como a zona de procedemento.",
+    "gu": "મુખ્ય વિસ્તાર અને પ્રક્રિયા વિસ્તાર બંનેનો ઉપયોગ કરીને.",
+    "he": "שימוש באזור המרכזי וכן באזור ההליכים.",
+    "hr": "Korištenje glavne funkcije i područja procedura.",
+    "hu": "A fő terület és az eljárások rész használatával.",
+    "id": "Memakai area utama dan area prosedur.",
+    "it": "Utilizzo dell'area principale e dell'area delle procedure.",
+    "ka": "მთავარი და პროცედურის ალაგის გამოყენებით.",
+    "kn": "ಪ್ರಧಾನ ವಿಭಾಗ ಮತ್ತು ಪ್ರೊಸೀಜರ್ ವಿಭಾಗವನ್ನು ಬಳಸುವುದು.",
+    "lt": "Naudojamasi  pagrindine sritimi ir procedūros sritimi.",
+    "lv": "Izmantojot gan pamata zonu, gan procedūru zonu",
+    "mk": "Користејќи ја и главната област и областа за процедура.",
+    "ml": "പ്രധാന വിഭാഗവും പ്രൊസീജർ വിഭാഗവും ഉപയോഗിച്ചുകൊണ്ട്.",
+    "nl": "Het hoofdgebied en het proceduregebied worden beiden gebruikt",
+    "nn": "Bruk både hovudfunksjonsområdet og prosedyreområdet",
+    "pl": "Używanie zarówno obszaru głównego jak i proceduralnego.",
+    "pt": "A usar tanto a área principal como a de procedimentos.",
+    "pt_BR": "Usando a área principal e a área de procedimentos.",
+    "ro": "Folosind atât zona principală cât și zona de procedură.",
+    "ru": "Использовать главную область и процедурную область.",
+    "sa": "मुख्यक्षेत्रस्य प्रक्रियाक्षेत्रस्य च उपयोगेन।",
+    "sl": "Uporaba obeh glavnega območja in proceduralnega območja.",
+    "sq": "Duke përdorur si zonën kryesore, ashtu edhe atë të veprimeve.",
+    "sv": "Med användning av både huvudarean och procedurarean.",
+    "sw": "Kutumia eneo kuu na eneo la utaratibu.",
+    "ta": "முக்கியப் பிரிவு, செய்முறைப் பிரிவைப் பயன்படுத்தி.",
+    "tr": "Hem ana alan hem prosedür alanı kullanılıyor.",
+    "uk": "Використовувати основну панель і панель процедури.",
+    "zh_TW": "同時使用主程式區與副程式區。"
+  },
+  "difficulty": 4,
+  "data": [
+    {
+      "map": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 2
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        }
+      ],
+      "fish": {
+        "x": 1,
+        "y": 3
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "call-procedure"
+      ],
+      "maxNumberOfInstructions": 7
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 3
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 3
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "call-procedure"
+      ],
+      "maxNumberOfInstructions": 10
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 0
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "call-procedure"
+      ],
+      "maxNumberOfInstructions": 12
+    },
+    {
+      "map": [
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 3,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 0
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "fish": {
+        "x": 0,
+        "y": 2
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "call-procedure"
+      ],
+      "maxNumberOfInstructions": 14
+    },
+    {
+      "map": [
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 3
+        },
+        {
+          "x": 3,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 3
+        },
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 4,
+          "y": 1
+        },
+        {
+          "x": 4,
+          "y": 0
+        }
+      ],
+      "fish": {
+        "x": 4,
+        "y": 0
+      },
+      "instructions": [
+        "move-forward",
+        "turn-left",
+        "turn-right",
+        "call-procedure"
+      ],
+      "maxNumberOfInstructions": 15
+    }
+  ]
+}

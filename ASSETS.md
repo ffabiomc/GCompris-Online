@@ -5197,6 +5197,13 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/positions/resource/left_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/positions/resource/right_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/positions/resource/top_side.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/programmingMaze/programmingMaze.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
+| `activities/programmingMaze/resource/background-pm.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
+| `activities/programmingMaze/resource/call-procedure.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
+| `activities/programmingMaze/resource/execute-loop.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
+| `activities/programmingMaze/resource/move-forward.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
+| `activities/programmingMaze/resource/turn-left.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
+| `activities/programmingMaze/resource/turn-right.svg` | CC-BY-SA-4.0 | 2019-2021 Timothée Giet |
 | `activities/railroad/railroad.svg` | CC-BY-SA-4.0 | 2015-2022 Timothée Giet |
 | `activities/railroad/resource/loco0.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/railroad/resource/loco1.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
