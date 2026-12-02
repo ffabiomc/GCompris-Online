@@ -2533,6 +2533,29 @@
         }
       ],
       "evalData": true
+    },
+    {
+      "id": "renewable_energy",
+      "engine": "renewable_energy",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/renewable_energy/resource",
+          "to": "activities/renewable_energy/resource"
+        },
+        {
+          "from": "src/activities/renewable_energy/resource/wind",
+          "to": "activities/renewable_energy/resource/wind"
+        },
+        {
+          "from": "src/activities/renewable_energy/resource/solar",
+          "to": "activities/renewable_energy/resource/solar"
+        },
+        {
+          "from": "src/activities/renewable_energy/resource/hydroelectric",
+          "to": "activities/renewable_energy/resource/hydroelectric"
+        }
+      ]
     }
   ],
   "coreAssets": [
@@ -4615,6 +4638,26 @@
     "pmChoose": {
       "ctx": "InstructionArea",
       "msgid": "Choose the instructions"
+    },
+    "reWarning": {
+      "ctx": "RenewableEnergy",
+      "msgid": "It is not possible to consume more electricity than what is produced. There is a key limitation in the distribution of electricity, with minor exceptions, electrical energy cannot be stored, and therefore it must be generated as it is needed. A sophisticated system of control is therefore required to ensure electric generation very closely matches the demand. If supply and demand are not in balance, generation plants and transmission equipment can shut down which, in the worst cases, can lead to a major regional blackout."
+    },
+    "reIntro0": {
+      "ctx": "RenewableEnergy",
+      "msgid": "Tux has come back from fishing on his boat. Bring the electrical system back up so he can have light in his home."
+    },
+    "reIntro1": {
+      "ctx": "RenewableEnergy",
+      "msgid": "Click on different active elements: sun, cloud, dam, solar array, wind farm and transformers, in order to reactivate the entire electrical system."
+    },
+    "reIntro2": {
+      "ctx": "RenewableEnergy",
+      "msgid": "When the system is back up and Tux is in his home, push the light button for him. To win you must switch on all the consumers while all the producers are up."
+    },
+    "reIntro3": {
+      "ctx": "RenewableEnergy",
+      "msgid": "Learn about an electrical system based on renewable energy. Enjoy."
     }
   },
   "voices": [

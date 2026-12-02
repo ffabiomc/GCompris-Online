@@ -5242,6 +5242,39 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/redraw/resource/white.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/redraw/resource/yellow.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
 | `activities/redraw_symmetrical/redraw_symmetrical.svg` | CC-BY-SA-4.0 | 2020 Timothée Giet |
+| `activities/renewable_energy/renewable_energy.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/consumer_pole.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/dam_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/dam_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/damwire_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/damwire_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/stepdownwire_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/stepdownwire_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/stepupwire_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/hydroelectric/stepupwire_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/lightsoff.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/lightson.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/resident_bigon.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/resident_smallon.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/solar/solar_panel_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/solar/solar_panel_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/solar/solar_power_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/solar/solar_power_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/solar/solar_wire_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/solar/solar_wire_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/transformer_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/transformer_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/tux_house_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/blade.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/cloud_blowing.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/cloud_quiet.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/mast.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/wind_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/wind_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/wind_power_off.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
+| `activities/renewable_energy/resource/wind/wind_power_on.svg` | CC-BY-SA-4.0 | 2022 Timothée Giet (images in resource/ are based on artwork by Cabaraux Stéphane, 2008) |
 | `activities/reversecount/resource/fish-blue.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower0.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |
 | `activities/reversecount/resource/flower1.svg` | CC-BY-SA-4.0 | 2016-2019 Timothée Giet |

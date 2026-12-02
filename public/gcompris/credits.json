@@ -23065,6 +23065,270 @@
     ]
   },
   {
+    "file": "activities/renewable_energy/renewable_energy.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/consumer_pole.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/dam_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/dam_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/damwire_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/damwire_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/stepdownwire_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/stepdownwire_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/stepupwire_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/hydroelectric/stepupwire_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/lightsoff.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/lightson.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/resident_bigon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/resident_smallon.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/solar/solar_panel_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/solar/solar_panel_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/solar/solar_power_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/solar/solar_power_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/solar/solar_wire_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/solar/solar_wire_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/transformer_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/transformer_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/tux_house_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/blade.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/cloud_blowing.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/cloud_quiet.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/mast.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/wind_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/wind_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/wind_power_off.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
+    "file": "activities/renewable_energy/resource/wind/wind_power_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2022 Timothée Giet"
+    ],
+    "comment": "images in resource/ are based on artwork by Cabaraux Stéphane, 2008"
+  },
+  {
     "file": "activities/reversecount/resource/fish-blue.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [

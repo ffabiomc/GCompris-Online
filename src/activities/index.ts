@@ -63,6 +63,7 @@
 //   baby_wordprocessor ← baby_wordprocessor
 //   land_safe    ← land_safe
 //   sketch       ← sketch
+//   renewable_energy ← renewable_energy
 //   programmingMaze ← programmingMaze
 //   balancebox   ← balancebox
 //   watercycle   ← watercycle
@@ -145,6 +146,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   watercycle: () => import("./watercycle/view").then((m) => m.watercycleEngine),
   balancebox: () => import("./balancebox/view").then((m) => m.balanceboxEngine),
   programmingMaze: () => import("./programmingMaze/view").then((m) => m.programmingMazeEngine),
+  renewable_energy: () => import("./renewable_energy/view").then((m) => m.renewableEnergyEngine),
   sketch: () => import("./sketch/view").then((m) => m.sketchEngine),
   land_safe: () => import("./land_safe/view").then((m) => m.landSafeEngine),
   gravity: () => import("./gravity/view").then((m) => m.gravityEngine),
