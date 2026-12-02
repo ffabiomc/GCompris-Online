@@ -6578,7 +6578,308 @@
     "comment": "based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg"
   },
   {
+    "file": "activities/digital_electricity/digital_electricity.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/7SegmentDisplay.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7Segment.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentA_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentB_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentC_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentD_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentE_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentF_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/BCDTo7SegmentG_on.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/DigitalLightOff.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/DigitalLightOn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/arrowDown.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/arrowUp.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/bcdCounter.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/comparator.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/deleteOn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/gateAnd.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/gateNand.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/gateNor.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/gateNot.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/gateOr.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/gateXor.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/info.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/one.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/rotate.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplay.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayA.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayB.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayC.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayD.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayE.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayF.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/sevenSegmentDisplayG.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/signalGenerator.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/switchOff.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/switchOn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/tPoint.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
     "file": "activities/digital_electricity/resource/texture01.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/texture02.webp",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/tools.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/zero.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/zoomIn.svg",
+    "license": "CC-BY-SA-4.0",
+    "copyright": [
+      "2018 Timothée Giet"
+    ]
+  },
+  {
+    "file": "activities/digital_electricity/resource/zoomOut.svg",
     "license": "CC-BY-SA-4.0",
     "copyright": [
       "2018 Timothée Giet"

@@ -887,7 +887,50 @@ Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Nã
 | `activities/details/resource/image/VincentVanGoghBridge_0.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_1.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
 | `activities/details/resource/image/VincentVanGoghBridge_background.webp` | Unlicense | 2000, 2008 Bruno Coudoin and others (based on an original painting by Van Gogh, Public domain image, https://commons.wikimedia.org/wiki/File:Vincent_Van_Gogh_0014.jpg) |
+| `activities/digital_electricity/digital_electricity.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/7SegmentDisplay.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7Segment.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentA_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentB_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentC_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentD_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentE_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentF_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/BCDTo7SegmentG_on.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/DigitalLightOff.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/DigitalLightOn.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/arrowDown.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/arrowUp.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/bcdCounter.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/comparator.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/deleteOn.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/gateAnd.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/gateNand.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/gateNor.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/gateNot.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/gateOr.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/gateXor.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/info.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/one.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/rotate.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplay.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayA.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayB.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayC.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayD.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayE.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayF.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/sevenSegmentDisplayG.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/signalGenerator.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/switchOff.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/switchOn.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/tPoint.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/digital_electricity/resource/texture01.webp` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/texture02.webp` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/tools.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/zero.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/zoomIn.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
+| `activities/digital_electricity/resource/zoomOut.svg` | CC-BY-SA-4.0 | 2018 Timothée Giet |
 | `activities/drawing_wheels/drawing_wheels.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |
 | `activities/drawing_wheels/resource/gear.svg` | CC-BY-SA-4.0 | 2025 Bruno Anselme |
 | `activities/drawing_wheels/resource/hidden.svg` | CC-BY-SA-4.0 | 2018, 2025 Timothée Giet |

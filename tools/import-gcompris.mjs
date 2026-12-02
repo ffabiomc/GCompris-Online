@@ -331,6 +331,56 @@ function evalMemoryDataQml(file) {
   };
 }
 
+// ------------------------------------------------- circuit tutorials
+// digital_electricity / analog_electricity TutorialDataset.qml: a QtObject
+// whose properties refer to each other. qsTr() gives tokens so that
+// concatenations survive; `result` functions become truth tables.
+function importCircuitDataset(act, info) {
+  const file = path.join(src, act.circuitDataset);
+  const props = qmlProperties(file);
+  const tok = (s) => `\u0001${s}\u0002`;
+  const scope = {};
+  for (const [key, expr] of Object.entries(props)) {
+    if (key.startsWith("$fn")) continue;
+    scope[key] = new Function("scope", "qsTr", `with (scope) { return (${expr}); }`)(scope, tok);
+  }
+  const ctx = path.basename(file, ".qml");
+  const walk = (v) => {
+    if (typeof v === "function") {
+      const n = v.length;
+      return Array.from({ length: 1 << n }, (_, i) => Number(v(...Array.from({ length: n }, (_, k) => (i >> (n - 1 - k)) & 1))));
+    }
+    if (Array.isArray(v)) return v.map(walk);
+    if (typeof v === "string" && v.includes("\u0001")) {
+      const t = {};
+      for (const l of ["en", ...locales]) {
+        let changed = false;
+        const text = v.replace(/\u0001([\s\S]*?)\u0002/g, (_, id) => {
+          const x = l === "en" ? null : lookup(l, ctx, id);
+          if (x && x !== id) changed = true;
+          return x || id;
+        });
+        if (l === "en" || changed) t[l] = text;
+      }
+      return t;
+    }
+    if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)]));
+    return v;
+  };
+  // components are written once, and referred to by their QML file
+  const components = {};
+  for (const c of scope.componentList) components[c.componentSource] = walk(c);
+  const ref = (list) => list.map((c) => c.componentSource);
+  const levels = scope.tutorialLevels.map((l) =>
+    walk({ ...l, inputComponentList: ref(l.inputComponentList), playAreaComponentList: ref(l.playAreaComponentList), type: [].concat(l.type)[0] }),
+  );
+  const data = { components, componentList: ref(scope.componentList), problemType: scope.problemType, tutorialLevels: levels };
+  const rel = `activities/${act.id}/tutorial.json`;
+  fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
+  fs.writeFileSync(path.join(out, rel), JSON.stringify(data) + "\n");
+  info.tutorial = rel;
+}
+
 // ------------------------------------------------- explore_* boards
 // resource/board/board<n>.qml: QtObject properties (backgroundImage, tab,
 // instructions), evaluated with the same stubs; images and sounds are copied.
@@ -488,6 +538,7 @@ for (const act of manifest.activities) {
     info.levels.push({ id: level, file: rel, objective: data.objective, difficulty: data.difficulty });
   }
   if (act.boards) importBoards(act, info);
+  if (act.circuitDataset) importCircuitDataset(act, info);
   if (act.explore) importExploreBoards(act, info);
   for (const a of act.assets ?? []) {
     const from = path.join(src, a.from);
