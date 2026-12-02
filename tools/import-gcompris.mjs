@@ -676,6 +676,8 @@ fs.writeFileSync(path.join(out, "credits.json"), JSON.stringify(credits, null, 2
 const licDir = path.join(root, "LICENSES");
 fs.rmSync(licDir, { recursive: true, force: true });
 fs.mkdirSync(licDir);
+// cktsim.js (analog_electricity) is ported code under the AGPL
+licensesUsed.add("AGPL-3.0-only");
 for (const id of [...licensesUsed].sort()) fs.copyFileSync(path.join(src, "LICENSES", `${id}.txt`), path.join(licDir, `${id}.txt`));
 const md = ["# Créditos dos assets", "", "Gerado por `tools/import-gcompris.mjs` a partir do `REUSE.toml` do GCompris. Não edite à mão.", "", "| Arquivo | Licença | Autoria |", "|---|---|---|"];
 for (const c of credits) md.push(`| \`${c.file}\` | ${c.license} | ${c.copyright.join("; ")}${c.comment ? ` (${c.comment})` : ""} |`);
