@@ -13,9 +13,11 @@
   flex: none;
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
+  align-content: flex-start;
   gap: calc(var(--unit) * 0.8);
   padding: 4px;
-  overflow-y: auto;
+  overflow: hidden;
   scrollbar-width: thin;
 }
 
@@ -93,7 +95,10 @@
     flex-direction: column;
   }
   .sp-palette {
+    --swatch: max(36px, calc(var(--unit) * 5.5));
     flex-direction: row;
-    overflow: auto hidden;
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow: visible;
   }
 }
