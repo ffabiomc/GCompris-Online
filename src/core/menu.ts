@@ -51,16 +51,42 @@ export function renderMenu(
     return b;
   });
 
+  // Categories inside a section (Menu.qml: Numeration / Arithmetic /
+  // Measures in math, and so on); the first one is selected on entry.
+  const categoryBar = el("nav", { className: "menu-categories" });
+  categoryBar.setAttribute("aria-label", "GCompris");
+  const categories = load<Record<string, string>>("category", {});
+
   const grid = el("ul", { className: "menu-grid" });
-  root.append(header, nav, grid);
+  root.append(header, nav, categoryBar, grid);
   renderGrid();
+
+  function renderCategories(): string | null {
+    const list = CATEGORIES[current];
+    categoryBar.hidden = !list;
+    categoryBar.replaceChildren();
+    if (!list) return null;
+    const selected = list.includes(categories[current]) ? categories[current] : list[0];
+    for (const c of list) {
+      const b = el("button", { type: "button", className: "menu-category", textContent: t(`category.${c}`) });
+      b.setAttribute("aria-pressed", String(c === selected));
+      b.addEventListener("click", () => {
+        categories[current] = c;
+        save("category", categories);
+        renderGrid();
+      });
+      categoryBar.append(b);
+    }
+    return selected;
+  }
 
   function renderGrid() {
     buttons.forEach((b, i) => b.setAttribute("aria-pressed", String(tags[i] === current)));
+    const category = renderCategories();
     grid.replaceChildren();
     // Easiest first, like the difficulty filter of the upstream menu.
     const sorted = activities
-      .filter((a) => current === "all" || hasTag(a, current))
+      .filter((a) => (category ? hasTag(a, category) : current === "all" || hasTag(a, current)))
       .sort((a, b) => a.difficulty - b.difficulty || tr(a.title).localeCompare(tr(b.title)));
     for (const a of sorted) {
       const link = el(
@@ -75,6 +101,13 @@ export function renderMenu(
     }
   }
 }
+
+const CATEGORIES: Record<string, string[]> = {
+  discovery: ["logic", "arts", "music"],
+  sciences: ["experiment", "history", "geography"],
+  math: ["numeration", "arithmetic", "measures"],
+  reading: ["letters", "words", "vocabulary"],
+};
 
 const SECTIONS = ["all", "computer", "discovery", "sciences", "fun", "math", "puzzle", "reading", "strategy"];
 

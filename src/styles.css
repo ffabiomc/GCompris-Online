@@ -764,3 +764,34 @@ body > .dialog-backdrop {
   background: #e3e8ec;
   color: #333;
 }
+
+/* Categories of a section (Menu.qml categoriesGrid). */
+.menu-categories {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: calc(var(--unit) * 1);
+  margin: 0 0 calc(var(--unit) * 2.5);
+}
+
+.menu-categories[hidden] {
+  display: none;
+}
+
+.menu-category {
+  min-height: 44px;
+  padding: calc(var(--unit) * 0.8) calc(var(--unit) * 1);
+  border: 3px solid transparent;
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: #2a4a5a;
+  font-size: max(15px, calc(var(--unit) * 2.2));
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.menu-category[aria-pressed="true"] {
+  border-color: #1a87b8;
+  background: #1a87b8;
+  color: #fff;
+}

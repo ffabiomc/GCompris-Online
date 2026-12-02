@@ -4834,6 +4834,54 @@
     "anWarn2": {
       "ctx": "cktsim",
       "msgid": "Warning! Simulator might produce meaningless results or no result with this circuit."
+    },
+    "category.logic": {
+      "ctx": "Menu",
+      "msgid": "Logic"
+    },
+    "category.arts": {
+      "ctx": "Menu",
+      "msgid": "Fine Arts"
+    },
+    "category.music": {
+      "ctx": "Menu",
+      "msgid": "Music"
+    },
+    "category.experiment": {
+      "ctx": "Menu",
+      "msgid": "Experiment"
+    },
+    "category.history": {
+      "ctx": "Menu",
+      "msgid": "History"
+    },
+    "category.geography": {
+      "ctx": "Menu",
+      "msgid": "Geography"
+    },
+    "category.numeration": {
+      "ctx": "Menu",
+      "msgid": "Numeration"
+    },
+    "category.arithmetic": {
+      "ctx": "Menu",
+      "msgid": "Arithmetic"
+    },
+    "category.measures": {
+      "ctx": "Menu",
+      "msgid": "Measures"
+    },
+    "category.letters": {
+      "ctx": "Menu",
+      "msgid": "Letters"
+    },
+    "category.words": {
+      "ctx": "Menu",
+      "msgid": "Words"
+    },
+    "category.vocabulary": {
+      "ctx": "Menu",
+      "msgid": "Vocabulary"
     }
   },
   "voices": [
