@@ -9,7 +9,7 @@ export interface Dialog {
   close(): void;
 }
 
-function openDialog(host: HTMLElement, title: string, body: HTMLElement, onClose?: () => void): Dialog {
+export function openDialog(host: HTMLElement, title: string, body: HTMLElement, onClose?: () => void): Dialog {
   const close = el("button", { className: "dialog-close", type: "button", title: t("close") });
   close.setAttribute("aria-label", t("close"));
   const box = el("div", { className: "dialog" }, el("header", {}, el("h2", { textContent: title }), close), body);

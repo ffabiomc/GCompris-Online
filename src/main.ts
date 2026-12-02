@@ -5,6 +5,7 @@ import { engines } from "./activities";
 import { initI18n, loadActivityTexts, tr } from "./core/i18n";
 import { initVoices } from "./core/voices";
 import { renderMenu } from "./core/menu";
+import { keepOfflineUpToDate } from "./core/offline";
 import { openActivity, type Shell } from "./core/shell";
 import type { ActivityInfo } from "./core/types";
 
@@ -58,5 +59,7 @@ boot();
 if (import.meta.env.PROD && "serviceWorker" in navigator) {
   addEventListener("load", () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+    // Everything was made available offline: fetch what a new version changed.
+    void keepOfflineUpToDate();
   });
 }

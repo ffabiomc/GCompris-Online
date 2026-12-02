@@ -157,6 +157,7 @@ O núcleo já faz o seguinte:
 - nível atual e preferências salvos no navegador
 - **64 idiomas** vindos das traduções oficiais, incluindo idiomas escritos da direita para a esquerda
 - instalável como app (no celular: *Adicionar à tela inicial*) e uso **offline**: o `public/sw.js` guarda o site e cada atividade já aberta, que passa a funcionar sem internet
+- botão **Disponibilizar offline** no menu: baixa o site inteiro (cerca de 86 MB) de uma vez, com barra de progresso, e permite remover os dados depois. A lista de arquivos (`offline.json`, com o hash de cada um) é gerada no build pelo `vite.config.ts`; quando sai uma versão nova, o aparelho baixa sozinho só o que mudou na próxima visita com internet
 
 ## Rodando
 

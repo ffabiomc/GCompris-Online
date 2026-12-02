@@ -3,6 +3,7 @@
 
 import { el } from "./core";
 import { getLocale, getLocales, localeName, setLocale, t, tr } from "./i18n";
+import { offlineButton } from "./offline-ui";
 import { load, save } from "./storage";
 import type { ActivityInfo } from "./types";
 
@@ -27,7 +28,10 @@ export function renderMenu(
     onLanguageChange();
   });
 
-  const header = el("header", { className: "menu-header" }, el("h1", { textContent: "GCompris" }), select);
+  const tools = el("div", { className: "menu-tools" }, select);
+  const offline = offlineButton();
+  if (offline) tools.prepend(offline);
+  const header = el("header", { className: "menu-header" }, el("h1", { textContent: "GCompris" }), tools);
 
   // Section icons, like the upstream menu (only sections with activities).
   const tags = SECTIONS.filter((s) => s === "all" || activities.some((a) => hasTag(a, s)));

@@ -60,6 +60,8 @@ self.addEventListener("fetch", (event) => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== location.origin) return;
+  // Downloads of the "offline" button and the file list go to the network.
+  if (["reload", "no-store"].includes(request.cache)) return;
   const range = request.headers.get("Range");
 
   event.respondWith((async () => {
