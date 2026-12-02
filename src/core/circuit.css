@@ -224,6 +224,7 @@
 }
 
 .ck-info-text {
+  white-space: pre-line;
   max-width: 900px;
   font-size: clamp(15px, 2.5vmin, 22px);
   text-align: center;
@@ -328,4 +329,57 @@
   color: #3f6f71;
   font-weight: bold;
   font-size: min(22cqh, 11cqw);
+}
+
+/* analog_electricity */
+.an-label {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  translate: -50% 0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.25;
+  white-space: pre;
+  text-align: center;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.an-label[hidden] {
+  display: none;
+}
+
+.ck-overlays .an-wiper-area {
+  position: absolute;
+  inset: auto;
+  width: auto;
+  height: auto;
+}
+
+.ck-overlays .an-wiper {
+  position: absolute;
+  left: -5%;
+  width: 110%;
+  height: 20%;
+  background: #535353;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.ck-overlays .an-wiper::after {
+  content: "";
+  position: absolute;
+  inset: -60% 0;
+}
+
+.an-wiper-line {
+  position: absolute;
+  height: 4px;
+  margin-top: -2px;
+  background: #535353;
+  transform-origin: 0 50%;
 }

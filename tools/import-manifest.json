@@ -2568,6 +2568,18 @@
         }
       ],
       "circuitDataset": "src/activities/digital_electricity/TutorialDataset.qml"
+    },
+    {
+      "id": "analog_electricity",
+      "engine": "analog_electricity",
+      "options": {},
+      "assets": [
+        {
+          "from": "src/activities/analog_electricity/resource",
+          "to": "activities/analog_electricity/resource"
+        }
+      ],
+      "circuitDataset": "src/activities/analog_electricity/TutorialDataset.qml"
     }
   ],
   "coreAssets": [
@@ -4774,6 +4786,54 @@
     "deNorHead": {
       "ctx": "NorGate",
       "msgid": "NOT (A OR B)"
+    },
+    "anBatteryInfo": {
+      "ctx": "Battery",
+      "msgid": "Battery is used for powering up electrical devices. It can supply voltage in a closed circuit. Which means there should be a path for the current to flow from one terminal of the battery to the other."
+    },
+    "anBulbInfo": {
+      "ctx": "Bulb",
+      "msgid": "Bulb glows when it has enough power. Its intensity is proportional to the supplied voltage. It will be broken if there is a power greater than a certain limit."
+    },
+    "anConnectionInfo": {
+      "ctx": "Connection",
+      "msgid": "A simple connection point to connect several wires in an electrical circuit."
+    },
+    "anRedLedInfo": {
+      "ctx": "RedLed",
+      "msgid": "Red LED converts electrical energy into red light energy. It can glow only if the current flow is in the direction of the arrow. Electrical energy more than a certain limit can break it."
+    },
+    "anResistorInfo": {
+      "ctx": "Resistor",
+      "msgid": "Resistors are used to reduce the current flow in an electrical circuit."
+    },
+    "anRheostatInfo": {
+      "ctx": "Rheostat",
+      "msgid": "Rheostat is used to vary resistance in an electrical circuit."
+    },
+    "anSwitch1Info": {
+      "ctx": "Switch1",
+      "msgid": "Switch can connect or disconnect the conducting path in an electrical circuit."
+    },
+    "anSwitch2Info": {
+      "ctx": "Switch2",
+      "msgid": "A three points switch can toggle a circuit between two connection points."
+    },
+    "anVolt": {
+      "ctx": "Battery",
+      "msgid": "V = %1V"
+    },
+    "anAmp": {
+      "ctx": "Battery",
+      "msgid": "I = %1A"
+    },
+    "anWarn1": {
+      "ctx": "cktsim",
+      "msgid": "Warning! Circuit has a voltage source loop or a source shorted by a wire, please remove the wire causing the short."
+    },
+    "anWarn2": {
+      "ctx": "cktsim",
+      "msgid": "Warning! Simulator might produce meaningless results or no result with this circuit."
     }
   },
   "voices": [

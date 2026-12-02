@@ -106,6 +106,7 @@ Este é um **port**, não um fork. A lógica de cada atividade é reescrita em T
 | `gravity`: desviar a nave dos planetas que caem, com a seta mostrando a força da gravidade, até a estação espacial; introdução sobre a lei de Newton; setas do teclado ou botões na tela | ✅ 6 níveis |
 | `land_safe`: pousar o foguete na plataforma devagar o bastante, de Ceres à Terra; empuxo em passos, motores laterais (1º conjunto) ou rotação (2º conjunto), combustível, acelerômetro e zoom ao subir demais | ✅ 14 níveis |
 | `sketch`: programa de pintura com pincéis (redondo, esboço, preenchimento, aerógrafo, spray, círculos), borracha, formas, degradês, carimbos e texto; paletas editáveis, fundo de cor ou imagem, desfazer/refazer, salvar (PNG) e abrir imagem | ✅ |
+| `analog_electricity`: montar circuitos elétricos com pilhas, lâmpadas, interruptores, resistor, reostato e LED vermelho, simulados com o cktsim.js do original (tensões e correntes, curto-circuito, lâmpada e LED queimados); níveis de tutorial e modo livre | ✅ |
 | `digital_electricity`: montar circuitos digitais com entradas, interruptores, portas lógicas, comparador, contador BCD, decodificador e display de 7 segmentos; níveis de tutorial com verificação e modo livre | ✅ |
 | `renewable_energy`: religar a rede elétrica do Tux com energia renovável (represa, parque eólico, painéis solares e transformadores) e acender as casas sem consumir mais do que se produz | ✅ 3 níveis |
 | `programmingMaze`: programar o Tux até o peixe com andar, virar à esquerda e à direita, procedimentos e laços; editar, reordenar e apagar instruções; tutorial | ✅ |
@@ -275,6 +276,7 @@ src/
     gravity/              port de gravity/
     land_safe/            port de land_safe/
     sketch/               port de sketch/
+    analog_electricity/   port de analog_electricity/
     digital_electricity/  port de digital_electricity/
     renewable_energy/     port de renewable_energy/
     programmingMaze/      port de programmingMaze/
@@ -328,6 +330,6 @@ Atividades que compartilham código no original compartilham a engine aqui. É o
 
 ## Licença
 
-O código é **GPL-3.0-or-later**, a mesma licença do GCompris. Os assets importados mantêm a licença de origem (CC-BY-SA-4.0, CC0-1.0, GPL, OFL-1.1 e outras). A lista arquivo por arquivo, com autoria, está em [`ASSETS.md`](ASSETS.md), e os textos das licenças em `LICENSES/`.
+O código é **GPL-3.0-or-later**, a mesma licença do GCompris. A exceção é `src/activities/analog_electricity/cktsim.js`, o simulador de circuitos do MIT usado pelo original, que mantém sua licença **AGPL-3.0-only**. Os assets importados mantêm a licença de origem (CC-BY-SA-4.0, CC0-1.0, GPL, OFL-1.1 e outras). A lista arquivo por arquivo, com autoria, está em [`ASSETS.md`](ASSETS.md), e os textos das licenças em `LICENSES/`.
 
 GCompris é © Bruno Coudoin, Timothée Giet e a comunidade KDE. Este projeto não é afiliado ao KDE.

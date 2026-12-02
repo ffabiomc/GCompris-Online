@@ -517,10 +517,7 @@ export function createCircuit(o: CircuitOptions) {
   };
   rotLeftBtn.addEventListener("click", () => rotate(-1));
   rotRightBtn.addEventListener("click", () => rotate(1));
-  infoBtn.addEventListener("click", () => {
-    if (!selected) return;
-    const c = o.info(selected);
-    deselect();
+  function showInfo(c: InfoContent) {
     infoText.textContent = c.text;
     infoImage.hidden = !c.image;
     if (c.image) infoImage.src = url(c.image);
@@ -538,6 +535,12 @@ export function createCircuit(o: CircuitOptions) {
       for (const row of c.table) row.forEach((v, i) => infoTable.append(el("span", { className: `ck-td ${i < ins ? "in" : "out"}`, textContent: v })));
     }
     infoPanel.hidden = false;
+  }
+  infoBtn.addEventListener("click", () => {
+    if (!selected) return;
+    const c = o.info(selected);
+    deselect();
+    showInfo(c);
   });
 
   const ro = new ResizeObserver(layout);
@@ -552,6 +555,11 @@ export function createCircuit(o: CircuitOptions) {
       return wires;
     },
     url,
+    painted,
+    showInfo,
+    hideInfo() {
+      infoPanel.hidden = true;
+    },
     addPart,
     connect,
     placePart,

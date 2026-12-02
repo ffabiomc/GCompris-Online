@@ -63,6 +63,7 @@
 //   baby_wordprocessor ← baby_wordprocessor
 //   land_safe    ← land_safe
 //   sketch       ← sketch
+//   analog_electricity ← analog_electricity
 //   digital_electricity ← digital_electricity
 //   renewable_energy ← renewable_energy
 //   programmingMaze ← programmingMaze
@@ -149,6 +150,7 @@ export const engines: Record<string, () => Promise<Engine>> = {
   programmingMaze: () => import("./programmingMaze/view").then((m) => m.programmingMazeEngine),
   renewable_energy: () => import("./renewable_energy/view").then((m) => m.renewableEnergyEngine),
   digital_electricity: () => import("./digital_electricity/view").then((m) => m.digitalElectricityEngine),
+  analog_electricity: () => import("./analog_electricity/view").then((m) => m.analogElectricityEngine),
   sketch: () => import("./sketch/view").then((m) => m.sketchEngine),
   land_safe: () => import("./land_safe/view").then((m) => m.landSafeEngine),
   gravity: () => import("./gravity/view").then((m) => m.gravityEngine),
